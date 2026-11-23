@@ -1,3 +1,6 @@
+import { ELEMENTS } from "@/lib/elemental-maneuvers";
+import { markActionShape } from "@/lib/mark-schema";
+import { divineActionShapes } from "@/lib/divine-points";
 import { phaseNoticeSchema } from "@/lib/combat-visual-schema";
 import { z } from "zod";
 const num = z.number().int().min(0).max(99999),
@@ -9,6 +12,12 @@ const base = z
       .min(12)
       .max(80)
       .regex(/^[a-zA-Z0-9-]+$/),
+    explorationAfterSessionId: z
+      .string()
+      .min(12)
+      .max(80)
+      .regex(/^[a-zA-Z0-9-]+$/)
+      .optional(),
     combatSessionId: z
       .string()
       .min(12)
@@ -19,7 +28,65 @@ const base = z
     title: z.string().min(1).max(120),
   })
   .strict();
+const elemental = base.extend({
+  type: z.literal("elemental"),
+  element: z.enum(ELEMENTS),
+});
+const d20s = z.array(z.number().int().min(1).max(20)).min(1).max(100);
+const elementalActionSchema = z.discriminatedUnion("move", [
+  elemental.extend({
+    move: z.literal("lash"),
+    grade: z.enum(["I", "II", "III", "IV", "V"]),
+    regent: z.enum(["Espírito", "Intelecto"]),
+    dice: d20s,
+    damageDice: z.array(z.number().int().min(1).max(10)).min(1).max(6),
+    target: z
+      .object({
+        armor: num,
+        defenseAttribute: num,
+        ignoreCover: z.boolean(),
+        burning: z.boolean(),
+        extinguish: z.boolean(),
+      })
+      .strict()
+      .optional(),
+  }),
+  elemental.extend({
+    move: z.literal("guard"),
+    reinforced: z.boolean(),
+    target: z
+      .object({
+        armor: num,
+        attackTotal: delta,
+        attackAttribute: num,
+        defenseAttribute: num,
+        existingBonus: z.union([z.literal(0), z.literal(2), z.literal(4)]),
+      })
+      .strict()
+      .optional(),
+  }),
+  elemental.extend({
+    move: z.literal("attune"),
+    style: z.enum(["simples", "imbuída", "intensa"]),
+    support: z.enum(["arma", "corpo", "objeto", "técnica"]),
+  }),
+  elemental.extend({
+    move: z.literal("manipulate"),
+    kind: z.enum(["cotidiana", "intervenção", "moldagem"]),
+    abundant: z.boolean(),
+  }),
+]);
 export const combatActionSchema = z.discriminatedUnion("type", [
+  base.extend(markActionShape),
+  base.extend(divineActionShapes[0]),
+  base.extend(divineActionShapes[1]),
+  elementalActionSchema,
+  base.extend({
+    type: z.literal("spontaneousBlessing"),
+    blessingId: z.string().min(1).max(120),
+    dc: z.union([z.literal(0), z.literal(12), z.literal(15)]),
+    dice: d20s.optional(),
+  }),
   base.extend({ type: z.literal("cursedTurnEnd") }),
   base.extend({
     type: z.literal("cursedStrike"),
@@ -126,6 +193,10 @@ export const combatActionSchema = z.discriminatedUnion("type", [
     .strict(),
   base.extend({
     type: z.literal("execute"),
+    debtKarma: z.number().int().min(0).max(6).multipleOf(2).optional(),
+    debtShield: z.number().int().min(0).max(6).multipleOf(2).optional(),
+    divineSpend: z.number().int().min(0).max(10).optional(),
+    devotionCompatible: z.boolean().optional(),
     invocationId: z.string().min(1).max(80).optional(),
     techniqueId: z.string().min(1).max(80).optional(),
     succeeded: z.boolean().optional(),

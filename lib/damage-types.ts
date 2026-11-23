@@ -1,7 +1,9 @@
+import { corruptedFormState } from "@/lib/corrupted-form";
 import type { CharacterPayload } from "@/lib/character-model";
 import {
   calculateAutomaticBonuses,
   getStageIndex,
+  getFinalSkill,
 } from "@/lib/character-rules";
 import {
   calculateElementalDefense,
@@ -12,7 +14,35 @@ export function damageResistance(
   type: DamageType,
   expression = "",
 ) {
-  const base = calculateAutomaticBonuses(draft).resistance,
+  const automatic = calculateAutomaticBonuses(draft);
+  const form = corruptedFormState(
+    draft,
+    getFinalSkill(draft, automatic, "Controle da Corrupção"),
+  );
+  const skin =
+    form.full && form.selected.includes("pele")
+      ? (draft.corruption.formDamageType ?? "")
+      : "";
+  const physical = type === "Marcial";
+  const chosenPhysical =
+    physical &&
+    skin
+      .toLowerCase()
+      .split(/[^a-záéíóú]+/)
+      .includes(expression.toLowerCase()) &&
+    ["cortante", "perfurante", "contundente"].includes(
+      expression.toLowerCase(),
+    );
+  const chosenElement =
+    skin && type.startsWith("Elemental / ")
+      ? calculateElementalDefense({ [skin]: 2 }, type)
+      : 0;
+  const base = Math.max(
+      automatic.resistance,
+      physical ? form.physicalResistance : 0,
+      chosenPhysical ? 2 : 0,
+      chosenElement,
+    ),
     stage = getStageIndex(draft.stage);
   const element = type.startsWith("Elemental / ") ? type.slice(12) : expression;
   if (draft.race === "Demônio")

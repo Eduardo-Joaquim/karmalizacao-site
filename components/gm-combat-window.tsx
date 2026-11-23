@@ -1081,7 +1081,7 @@ export function GmCombatWindow({
         );
       commitRuntime(finishGmRound(runtime.current));
       setMessage(
-        "Rodada avançada. Reações renovadas; durações reduzidas. Manutenção das invocações vinculadas processada.",
+        "Rodada avançada. Reações renovadas e durações atualizadas. Confira os ciclos de invocação nas fichas vinculadas.",
       );
     } finally {
       roundInFlight.current = false;

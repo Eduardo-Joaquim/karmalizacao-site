@@ -45,7 +45,7 @@ test('visual controls are silent, dock is collapsible and all regions contain mo
 test('registered matrix techniques pay Favor and Corruption risk atomically',()=>{
  let d=model.createBlankCharacter();d.name='Marcado';d.corruption.enabled=true;d.corruption.charge=7;d.attributes.Espírito.base=5;d.techniques=[{id:'matrix-risk',name:'Incisão',concept:'',source:'Marca',matrix:'Corrupto',grade:'IV',cost:'6',calculation:'6 base',attribute:'Presença',skill:'Controle da Corrupção',action:'Principal',range:'Contato',targetAreaDuration:'',test:'',totalSuccess:'3d8 de dano',partialSuccess:'Metade',failure:'Nada',limits:'',signature:false}];
  const next=engine.applyCombatAction(d,{id:crypto.randomUUID(),actorName:'Player',title:'Incisão',type:'execute',techniqueId:'matrix-risk',cost:6,kind:'technique'});assert.equal(next.corruption.charge,8);assert.equal(next.combatState.currentLife,engine.liveState(d).currentLife-4);assert.equal(next.combatState.currentKarma,engine.liveState(d).currentKarma-6);
- d.techniques[0].matrix='Divino';d.divine.favor=0;assert.throws(()=>engine.applyCombatAction(d,{id:crypto.randomUUID(),actorName:'Player',title:'Incisão',type:'execute',techniqueId:'matrix-risk',cost:6,kind:'technique'}),/Favor/);assert.equal(d.corruption.charge,7);
+ d.techniques[0].matrix='Divino';d.divine.divinePoints=0;assert.equal(engine.applyCombatAction(d,{id:crypto.randomUUID(),actorName:'Player',title:'Incisão',type:'execute',techniqueId:'matrix-risk',cost:6,kind:'technique'}).divine.divinePoints,0);assert.equal(d.corruption.charge,7);
 });
 test('legacy human training no longer grants levels and records survive validation',async()=>{
  const d=model.createBlankCharacter();d.name='Sentinela';d.race='Humano';d.stage='Etapa II';d.allocations.humanTraining='Luta';
@@ -96,12 +96,19 @@ test('combat deducts maintenance once, expires counters and reports bloodied and
  assert.equal(critical.impetus,2);
  assert.match(critical.lastActionLog.details,/20 natural/);
  act({type:'condition',condition:'Lento',remove:false,rounds:1});
- assert.equal(act({type:'summon',invocationId:'test-invocation',operation:'maintain'}).currentKarma,5);
+ assert.throws(()=>act({type:'summon',invocationId:'test-invocation',operation:'maintain'}),/ciclo já estão cobertas/);
  const advanced=act({type:'round'});
- assert.equal(advanced.currentKarma,5);
+ assert.equal(advanced.currentKarma,6);
  assert.equal(advanced.domainRounds.Força,1);
  assert.deepEqual(advanced.activeConditions,[]);
- assert.equal(act({type:'round'}).currentKarma,4);
+ assert.equal(act({type:'round'}).currentKarma,6);
+ act({type:'round'});act({type:'round'});
+ const due=act({type:'round'});assert.equal(due.summons['test-invocation'].activeRounds,6);assert.equal(due.currentKarma,6);assert.match(due.lastActionLog.details,/Manutenção devida/);
+ const payment={id:crypto.randomUUID(),actorName:'Teste',title:'Manutenção',type:'summon',invocationId:'test-invocation',operation:'maintain'};
+ draft=engine.applyCombatAction(draft,payment);assert.equal(engine.liveState(draft).currentKarma,5);assert.equal(engine.liveState(draft).summons['test-invocation'].maintenanceCoveredThrough,10);
+ assert.equal(engine.applyCombatAction(draft,payment),draft);
+ assert.throws(()=>act({...payment,id:crypto.randomUUID()}),/ciclo já estão cobertas/);
+ act({type:'summon',invocationId:'test-invocation',operation:'dismiss'});assert.equal(engine.liveState(draft).summons['test-invocation'].active,false);assert.equal(engine.liveState(draft).summons['test-invocation'].fractures??0,0);
 });
 
 test('shared inventory operations touch only existing item usage and refuse authored fields', async () => {
@@ -159,6 +166,8 @@ test('exploration charges once and only reaching zero adds a Fratura', () => {
  const act=(data)=>{draft=engine.applyCombatAction(draft,{id:crypto.randomUUID(),actorName:'Teste',title:'Teste',...data});return engine.liveState(draft);};
  const summon=(operation,delta)=>act({type:'summon',invocationId:'test-invocation',operation,delta});
  assert.equal(act({type:'round'}).currentKarma,9);
+ assert.equal(summon('explore').currentKarma,9);
+ act({type:'scene'});
  assert.equal(summon('explore').currentKarma,6);
  assert.equal(summon('explore').currentKarma,6);
  assert.equal(summon('life',-5).summons['test-invocation'].fractures,3);

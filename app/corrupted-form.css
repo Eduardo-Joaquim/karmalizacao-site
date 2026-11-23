@@ -135,3 +135,66 @@
     padding: 1rem;
   }
 }
+
+.mark-phases,
+.mark-activation {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  gap: 0.6rem;
+  margin: 0.8rem 0;
+}
+.mark-phases {
+  padding: 0;
+  list-style: none;
+}
+.mark-phases li {
+  display: grid;
+  gap: 0.25rem;
+  border-inline-start: 2px solid #67576b;
+  padding: 0.65rem;
+  color: #c7bdc9;
+  background: #100e1633;
+}
+.mark-phases [aria-current="step"] {
+  border-color: #e3bf72;
+  background: #3b3134;
+  color: #f6e4b7;
+}
+.mark-phases small,
+.mutation-option em {
+  font: 0.7rem monospace;
+  letter-spacing: 0.035em;
+}
+.mutation-option em {
+  display: block;
+  color: #c5a8d1;
+  margin-bottom: 0.25rem;
+}
+.mark-activation label {
+  display: grid;
+  gap: 0.4rem;
+  align-content: start;
+}
+.mark-activation p {
+  grid-column: 1/-1;
+}
+.mark-benefits dt {
+  font-weight: bold;
+  color: #ead0ed;
+}
+.mark-benefits dd {
+  margin: 0 0 0.8rem;
+  line-height: 1.6;
+}
+.corrupted-form-editor textarea {
+  width: 100%;
+  padding: 0.6rem;
+  background: #100f16;
+  color: #eee3f0;
+  border: 1px solid #6b5872;
+  border-radius: 4px;
+}
+.corrupted-form-editor summary {
+  cursor: pointer;
+  padding: 0.6rem 0;
+}

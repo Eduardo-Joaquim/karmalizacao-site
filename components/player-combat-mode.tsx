@@ -6,6 +6,10 @@ import "@/app/inventory.css";
 import "@/app/live-combat.css";
 import "@/app/table-play.css";
 
+import { ElementalManeuversCard } from "@/components/elemental-maneuvers-card";
+import { trainedElements } from "@/lib/elemental-maneuvers";
+import { DivineCommunionPanel } from "@/components/divine-communion-panel";
+import { communionStats } from "@/lib/divine-points";
 import { CombatResourceFeedback } from "@/components/combat-resource-feedback";
 import { InventoryManager } from "@/components/inventory-manager";
 import { RuneCombat } from "@/components/rune-combat";
@@ -28,6 +32,7 @@ import {
 } from "@/lib/character-rules";
 import {
   characterMax,
+  registeredMarkCost,
   damageDice,
   defaultApproach,
   impetusLimit,
@@ -38,13 +43,17 @@ import {
 import { combatId } from "@/lib/combat-id";
 import { playerArts, type CombatArt } from "@/lib/combat-repertoire";
 import type { CombatAction } from "@/lib/combat-types";
-import { corruptedFormState, corruptionControlDC } from "@/lib/corrupted-form";
+import { MarkCombatPanel } from "@/components/mark-combat-panel";
 import { damageResistance } from "@/lib/damage-types";
 import {
   blessingAttribute,
   playableBlessingGrants,
 } from "@/lib/divine-blessings";
 import {
+  activeInvocations,
+  invocationCycle,
+  invocationMaintenance,
+  invocationSceneDue,
   calculateInvocationStats,
   invocationAttack,
 } from "@/lib/invocation-rules";
@@ -163,6 +172,7 @@ export function PlayerCombatMode({
     skill !== "Persuasão"
       ? "Presença"
       : (skillAttrs[skill] ?? defaultApproach(skill));
+  const [physicalExpression, setPhysicalExpression] = useState("");
   const [damageType, setDamageType] = useState<DamageType>("Marcial");
   const [primaryDefenses, setPrimaryDefenses] = useState<
     Record<string, number>
@@ -174,9 +184,12 @@ export function PlayerCombatMode({
     ? calculateElementalDefense(primaryDefenses, incomingElement)
     : 0;
   const protection = Math.max(
-    damageResistance(draft, damageType),
+    damageResistance(draft, damageType, physicalExpression),
     elementalProtection,
   );
+  const [divineSpends, setDivineSpends] = useState<Record<string, number>>({});
+  const canPray =
+    communionStats(draft).level > 0 && !draft.divine.runtime?.profaned;
   const [spendImpetus, setSpendImpetus] = useState(false);
   const impetus = spendImpetus && Boolean(s.impetus);
 
@@ -240,6 +253,19 @@ export function PlayerCombatMode({
     total?: number;
     dice?: number[];
   } | null>(null);
+  const [markDebt, setMarkDebt] = useState({ karma: 0, shield: 0 });
+  function costForArt(art: CombatArt) {
+    try {
+      const base = art.cost ?? Number(manual[art.id]);
+      return Math.max(
+        0,
+        registeredMarkCost(draft, art.techniqueId ?? art.name, base) -
+          (canPray ? (divineSpends[art.id] ?? 0) : 0) * 2,
+      );
+    } catch {
+      return Infinity;
+    }
+  }
   function execute(art: CombatArt) {
     if (art.id === "class-Sobrescrita de Vetor (Transcrição Reativa)") {
       setNotice(
@@ -256,6 +282,7 @@ export function PlayerCombatMode({
     }
 
     const cost = art.cost ?? Number(manual[art.id]);
+    const spend = canPray ? (divineSpends[art.id] ?? 0) : 0;
     if (
       art.cost === null &&
       (!manual[art.id] || !Number.isInteger(cost) || cost < 0)
@@ -266,7 +293,8 @@ export function PlayerCombatMode({
     try {
       if (art.skill === "Manifestação de Bênção" && !art.attribute)
         throw Error("Registre o atributo regente desta Bênção na ficha.");
-      if (cost > availableKarma(s)) throw Error("Karma insuficiente.");
+      if (costForArt(art) > availableKarma(s))
+        throw Error("Karma insuficiente.");
       if (
         art.damage &&
         art.skill &&
@@ -286,6 +314,7 @@ export function PlayerCombatMode({
               0,
               0,
               impetus,
+              art.techniqueId ?? art.name,
             )
           : null;
       const damage = art.damage
@@ -309,6 +338,12 @@ export function PlayerCombatMode({
       const data = {
         type: "execute",
         techniqueId: art.techniqueId,
+        ...(draft.techniques.some(
+          (t) => t.id === art.techniqueId && t.matrix === "Corrupto",
+        )
+          ? { debtKarma: markDebt.karma, debtShield: markDebt.shield }
+          : {}),
+        divineSpend: spend || undefined,
         impetus: Boolean(test && impetus),
         selection: test?.selection,
         cost,
@@ -349,21 +384,17 @@ export function PlayerCombatMode({
       }
       op(data as Parameters<typeof op>[0], art.name);
       setNotice(
-        `${art.name} · ${cost} Karma${test ? ` · teste ${test.total}` : ""}${outcome ? ` · ${outcome} · dano ${finalDamage}` : damage ? ` · dano ${damage.total}` : ""}`,
+        `${art.name} · ${Math.max(0, cost - 2 * spend)} Karma${spend ? ` e ${spend} PD` : ""}${test ? ` · teste ${test.total}` : ""}${outcome ? ` · ${outcome} · dano ${finalDamage}` : damage ? ` · dano ${damage.total}` : ""}`,
       );
     } catch (e) {
       setNotice((e as Error).message);
     }
   }
   const tolerance = alchemyState(
-      getFinalAttribute(draft, a, "Constituição"),
-      draft.alchemicalSaturation,
-      hasAxiom(draft, 8) ? 2 : 0,
-    ),
-    form = corruptedFormState(
-      draft,
-      getFinalSkill(draft, a, "Controle da Corrupção"),
-    );
+    getFinalAttribute(draft, a, "Constituição"),
+    draft.alchemicalSaturation,
+    hasAxiom(draft, 8) ? 2 : 0,
+  );
   const arts = playerArts(draft),
     skills = ALL_SKILLS.filter(
       (n) =>
@@ -516,6 +547,21 @@ export function PlayerCombatMode({
             ))}
           </select>
         </label>
+        {damageType === "Marcial" &&
+          draft.corruption.formTraits?.includes("pele") && (
+            <label>
+              Tipo físico
+              <select
+                value={physicalExpression}
+                onChange={(e) => setPhysicalExpression(e.target.value)}
+              >
+                <option value="">Sem tipo especificado</option>
+                {["Cortante", "Perfurante", "Contundente"].map((type) => (
+                  <option key={type}>{type}</option>
+                ))}
+              </select>
+            </label>
+          )}
         {incomingElement && (
           <details>
             <summary>Defesas elementais</summary>
@@ -635,69 +681,19 @@ export function PlayerCombatMode({
             {n} Saturação
           </button>
         ))}
-        <span>
-          Corrupção {draft.corruption.charge}/10 · CD{" "}
-          {corruptionControlDC(draft)} (CD {corruptionControlDC(draft, 16)} na
-          Matriz Corrupta)
-        </span>
-        {[-1, 1].map((n) => (
-          <button
-            key={n}
-            onClick={() =>
-              op(
-                { type: "resource", resource: "charge", delta: n },
-                "Carga de Corrupção",
-              )
-            }
-          >
-            {n > 0 ? "+" : ""}
-            {n} Carga
-          </button>
-        ))}
-        <button
-          disabled={
-            !draft.corruption.formActive &&
-            (form.issues.length > 0 || !form.selected.length)
-          }
-          onClick={() =>
-            op(
-              { type: "form", active: !draft.corruption.formActive },
-              draft.corruption.formActive
-                ? "Encerrar Forma"
-                : "Transformação Corrompida",
-            )
-          }
-        >
-          {draft.corruption.formActive
-            ? "Encerrar Forma"
-            : "Transformar · Movimento · 6 Karma"}
-        </button>
-        {draft.corruption.formActive && (
-          <>
-            <span>
-              {draft.corruption.formTurns ?? 0} turnos corporais acumulados ·
-              Controle na ativação e nos eventos exigidos
-            </span>
-            <button
-              disabled={s.currentKarma < 1}
-              onClick={() =>
-                op(
-                  {
-                    type: "execute",
-                    cost: 1,
-                    kind: "ability",
-                    details:
-                      "Manutenção corporal do início do turno, sem novo Controle. Registre uma vez por turno após a ativação.",
-                  },
-                  "Manter mutações · 1 Karma",
-                )
-              }
-            >
-              Manutenção · 1 Karma
-            </button>
-          </>
-        )}
       </div>
+      <MarkCombatPanel
+        draft={draft}
+        send={op}
+        adjust={(delta) =>
+          op(
+            { type: "resource", resource: "charge", delta },
+            "Carga de Corrupção",
+          )
+        }
+        debt={markDebt}
+        setDebt={setMarkDebt}
+      />
       <div className="live-controls">
         <label>
           Condição{" "}
@@ -773,31 +769,14 @@ export function PlayerCombatMode({
       </div>
       {draft.divine.enabled && (
         <section className="divine-altar">
-          <header>
-            <small>PODER DIVINO</small>
-            <h2>Favor Divino · {draft.divine.favor}/3</h2>
-          </header>
-          <div className="live-controls">
-            {[-1, 1].map((delta) => (
-              <button
-                key={delta}
-                disabled={
-                  pending > 0 ||
-                  (delta < 0
-                    ? draft.divine.favor === 0
-                    : draft.divine.favor === 3)
-                }
-                onClick={() =>
-                  op(
-                    { type: "resource", resource: "favor", delta },
-                    "Ajustar Favor Divino",
-                  )
-                }
-              >
-                {delta > 0 ? "+1" : "−1"} Favor
-              </button>
-            ))}
-          </div>
+          <h2>Poder Divino</h2>
+          {draft.divine.expression.includes("Comunhão") && (
+            <DivineCommunionPanel
+              draft={draft}
+              send={send}
+              disabled={pending > 0}
+            />
+          )}
           {draft.divine.expression.includes("Bênção") &&
             playableBlessingGrants(draft.divine)
               .filter((b) => b.name)
@@ -1044,6 +1023,11 @@ export function PlayerCombatMode({
             })}
         </div>
       </section>
+      <ElementalManeuversCard
+        draft={draft}
+        training={trainedElements(draft, a)}
+        send={send}
+      />
       <section>
         <h2>Artes e habilidades</h2>
         <label>
@@ -1098,6 +1082,32 @@ export function PlayerCombatMode({
                 <p className="combat-preserve">{t.text}</p>
               </details>
               {t.calculation && <TechniqueCost>{t.calculation}</TechniqueCost>}
+              {canPray &&
+                (draft.techniques.find((tech) => tech.id === t.techniqueId)
+                  ?.matrix === "Divino" ||
+                  t.id === "class-Restauração Revigorante") && (
+                  <label>
+                    PD para abater até 2 Karma cada{" "}
+                    <input
+                      type="number"
+                      min={0}
+                      max={Math.min(
+                        draft.divine.divinePoints,
+                        Math.ceil((t.cost ?? Number(manual[t.id] ?? 0)) / 2),
+                      )}
+                      value={divineSpends[t.id] ?? 0}
+                      onChange={(e) =>
+                        setDivineSpends({
+                          ...divineSpends,
+                          [t.id]: Math.max(
+                            0,
+                            Math.min(10, Math.floor(Number(e.target.value))),
+                          ),
+                        })
+                      }
+                    />
+                  </label>
+                )}
               {t.cost === null && (
                 <label>
                   Custo desta execução{" "}
@@ -1116,11 +1126,21 @@ export function PlayerCombatMode({
                 disabled={
                   Boolean(pendingOutcome) ||
                   pending > 0 ||
-                  (t.cost !== null && s.currentKarma < t.cost)
+                  (t.cost !== null && availableKarma(s) < costForArt(t))
                 }
                 onClick={() => execute(t)}
               >
-                Executar (−{t.cost ?? manual[t.id] ?? "?"} Karma)
+                Executar (
+                {t.cost === null && !manual[t.id]
+                  ? "?"
+                  : Number.isFinite(costForArt(t))
+                    ? costForArt(t)
+                    : "indisponível"}{" "}
+                Karma
+                {canPray && divineSpends[t.id]
+                  ? ` + ${divineSpends[t.id]} PD`
+                  : ""}
+                )
               </button>
             </article>
           ))}
@@ -1131,14 +1151,17 @@ export function PlayerCombatMode({
         <div className="live-art-grid">
           {draft.invocations.map((i) => {
             const st = calculateInvocationStats(i),
-              unit = s.summons?.[i.id] ?? {
-                life: st.life,
-                active: false,
-                fractures: undefined,
-                explorationPaid: false,
-              };
+              unit = s.summons?.[i.id] ?? { life: st.life, active: false };
             const fractures = unit.fractures ?? i.fractures,
               attack = invocationAttack(i, fractures);
+            const activePacts = activeInvocations(draft, s.summons);
+            const cost = invocationMaintenance(draft, i, activePacts[0]?.id);
+            const callCost = st.callCost + Number(activePacts.length > 0);
+            const cycle = invocationCycle(unit);
+            const sceneDue =
+              unit.active && invocationSceneDue(unit) && cost > 0;
+            const cycleDue = unit.active && cycle.due && cost > 0;
+            const due = sceneDue || cycleDue;
             const stat = (attr: string) =>
               attr === i.mainAttribute
                 ? st.mainAttribute
@@ -1219,7 +1242,8 @@ export function PlayerCombatMode({
                     unit.active ||
                     pending > 0 ||
                     fractures >= 3 ||
-                    unit.life <= 0
+                    unit.life <= 0 ||
+                    availableKarma(s) < callCost
                   }
                   onClick={() =>
                     op(
@@ -1228,34 +1252,55 @@ export function PlayerCombatMode({
                     )
                   }
                 >
-                  Chamar (−{st.callCost} Karma)
+                  Chamar (−{callCost} Karma)
                 </button>
                 <small>
-                  Manutenção: {st.maintenance} Karma base por rodada em combate
-                  ou por cena de exploração com esforço.
+                  Manutenção (5 rodadas / entre cenas) · {cost} Karma
                 </small>
-                {unit.active && !s.inCombat && (
-                  <button
-                    type="button"
-                    disabled={unit.explorationPaid}
-                    onClick={() =>
-                      op(
-                        {
-                          type: "summon",
-                          invocationId: i.id,
-                          operation: "explore",
-                        },
-                        "Taxa de exploração",
-                      )
-                    }
-                  >
-                    {unit.explorationPaid
-                      ? "Taxa da cena registrada"
-                      : "Registrar esforço na exploração"}
-                  </button>
+                {unit.active && s.inCombat && (
+                  <p>Ciclo: {cycle.position}/5 rodadas</p>
+                )}
+                {due && (
+                  <div>
+                    <p>
+                      {sceneDue
+                        ? "Manutenção devida entre cenas"
+                        : "Manutenção devida"}
+                    </p>
+                    <button
+                      disabled={pending > 0 || availableKarma(s) < cost}
+                      onClick={() =>
+                        op(
+                          {
+                            type: "summon",
+                            invocationId: i.id,
+                            operation: sceneDue ? "explore" : "maintain",
+                          },
+                          "Pagar manutenção",
+                        )
+                      }
+                    >
+                      Pagar manutenção ({cost} Karma)
+                    </button>
+                    <button
+                      disabled={pending > 0}
+                      onClick={() =>
+                        op(
+                          {
+                            type: "summon",
+                            invocationId: i.id,
+                            operation: "dismiss",
+                          },
+                          "Dispensar sem Fratura",
+                        )
+                      }
+                    >
+                      Dispensar sem Fratura
+                    </button>
+                  </div>
                 )}
                 <button
-                  disabled={!unit.active}
+                  disabled={!unit.active || due}
                   onClick={() => {
                     const dice = randomDice(attack.dice),
                       bonus = attack.bonus,
@@ -1298,6 +1343,7 @@ export function PlayerCombatMode({
                     <button
                       disabled={
                         !unit.active ||
+                        due ||
                         (i.ability.karma === undefined &&
                           manual[i.id] === undefined)
                       }
@@ -1319,7 +1365,8 @@ export function PlayerCombatMode({
                   </>
                 )}
                 <button
-                  disabled={!unit.active}
+                  hidden={due}
+                  disabled={!unit.active || pending > 0}
                   onClick={() =>
                     op(
                       {

@@ -14,12 +14,49 @@ export class CombatProtocolError extends Error {
   }
 }
 
+/** Only explicitly submitted exploration actions may follow a closed encounter. */
+export function isExplorationAction(action: CombatAction): boolean {
+  switch (action.type) {
+    case "spontaneousBlessing":
+    case "scene":
+    case "rest":
+    case "divinePoints":
+      return true;
+    case "elemental":
+      return action.move === "manipulate" || action.move === "attune";
+    case "summon":
+      return ["explore", "dismiss", "repair", "call"].includes(
+        action.operation,
+      );
+    case "divineRitual":
+      return ["end", "start", "liturgy"].includes(action.operation);
+    default:
+      return false;
+  }
+}
+
 /** A receipt is retained for the complete encounter, independently of the visual feed. */
 export function prepareCombatSession(
   state: LiveCombatState,
   action: CombatAction,
 ): { session: CombatSessionState; duplicate: boolean } {
   const current = state.session;
+  if (action.explorationAfterSessionId) {
+    if (
+      !isExplorationAction(action) ||
+      action.combatSessionId ||
+      current?.id !== action.explorationAfterSessionId ||
+      current.status !== "closed"
+    )
+      throw new CombatProtocolError(
+        "SESSION_MISMATCH",
+        "A cena de exploração mudou. Sincronize a ficha.",
+      );
+    return {
+      session: current,
+      duplicate: current.appliedActionIds.includes(action.id),
+    };
+  }
   if (action.type === "session" && action.operation === "start") {
     if (current?.id === action.sessionId) {
       if (current.status === "closed")

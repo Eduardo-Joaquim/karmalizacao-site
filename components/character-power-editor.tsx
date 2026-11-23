@@ -1,4 +1,6 @@
 "use client";
+import { ElementalManeuversCard } from "@/components/elemental-maneuvers-card";
+import { trainedElements } from "@/lib/elemental-maneuvers";
 import { TechniqueMatrixEditor } from "@/components/technique-matrix-editor";
 import runes from "@/data/karmic-runes.json";
 import axioms from "@/data/path-axioms.json";
@@ -79,6 +81,9 @@ import {
 } from "@/lib/character-rules";
 
 type PowerEditorProps = {
+  sendDivine?: (
+    action: import("@/lib/combat-types").CombatAction,
+  ) => Promise<void>;
   draft: CharacterPayload;
   automatic: AutomaticBonuses;
   onChange: (next: CharacterPayload) => void;
@@ -193,6 +198,7 @@ function createTechnique(): TechniqueRecord {
 }
 
 export function CharacterPowerEditor({
+  sendDivine,
   draft,
   automatic,
   onChange,
@@ -836,6 +842,10 @@ export function CharacterPowerEditor({
             uma técnica.
           </SectionHeading>
 
+          <ElementalManeuversCard
+            draft={draft}
+            training={trainedElements(draft, automatic)}
+          />
           <div className="character-form-grid two-columns compact-form">
             <div className="character-field">
               <Label htmlFor="elemental-affinity" className="character-label">
@@ -1120,7 +1130,11 @@ export function CharacterPowerEditor({
                         ...draft.corruption,
                         charge: values[0] ?? 0,
                         ...((values[0] ?? 0) >= 10
-                          ? { formActive: false, formBlocked: true }
+                          ? {
+                              formActive: false,
+                              formStage: "none" as const,
+                              formBlocked: true,
+                            }
                           : {}),
                       })
                     }
@@ -1146,7 +1160,6 @@ export function CharacterPowerEditor({
                   />
                   {(
                     [
-                      ["voicePromise", "Promessa da Voz"],
                       ["mutation", "Mutação"],
                       ["fissure", "Fissura"],
                       ["formFunction", "Função da Forma corrompida"],
@@ -1206,7 +1219,11 @@ export function CharacterPowerEditor({
               />
             </div>
             {draft.divine.enabled ? (
-              <BlessingEditor draft={draft} onChange={updateDivine} />
+              <BlessingEditor
+                draft={draft}
+                onChange={updateDivine}
+                send={sendDivine}
+              />
             ) : (
               <p className="empty-power-copy">
                 Ative para registrar uma Bênção ou Comunhão Divina.

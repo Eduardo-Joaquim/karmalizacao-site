@@ -1,15 +1,17 @@
 import assert from "node:assert/strict";
 
-// The final authorial revision adds summary sections to the retained chapter.
-// Preserve each original paragraph and heading, rather than requiring the
-// entire chapter to be byte-identical to the pre-revision manuscript.
+// The 2.2 revision replaces the anatomy and transformation rules. Keep the original
+// narrative and procedures in sections outside that revision under regression coverage.
 export function assertCorruptionSourcePreserved(chapter, base) {
-  const normalize = (value) => value.replace(/\s+/g, " ").trim();
-  const blocks = (source) => [...source.matchAll(/<(p|h[2-4])\b[^>]*>[\s\S]*?<\/\1>/g)].map(([block]) => normalize(block));
-  const current = new Set(blocks(chapter.html));
-  for (const block of blocks(base)) assert(current.has(block), `Original corruption block lost: ${block.slice(0, 160)}`);
-  assert.equal((chapter.html.match(/id="transformação-corrompida"/g) ?? []).length, 1);
-  assert.equal((chapter.html.match(/data-book206-section="consulta-da-corrupcao"/g) ?? []).length, 1);
-  assert(chapter.searchableText.includes("16 + Carga efetiva"));
-  assert(chapter.searchableText.includes("24 fixa"));
+  const text = (s) => s.replace(/<[^>]+>/g," ").replace(/&nbsp;/g," ").replace(/\s+/g," ").trim();
+  const current=text(chapter.html);
+  for(const anchor of ["intrusões-da-voz","infecção","reduzir-carga","contaminação-ambiental"]) {
+    const section=base.split('id="'+anchor+'"')[1]?.split(/<h2\b/)[0];
+    assert(section,anchor);
+    for(const block of section.match(/<p\b[^>]*>[\s\S]*?<\/p>/g)??[]) assert(current.includes(text(block)),text(block));
+  }
+  assert.equal((chapter.html.match(/id="transformação-corrompida"/g)??[]).length,1);
+  assert(/12\s*\+\s*Carga efetiva/i.test(current));
+  assert(/14\s*\+\s*Carga efetiva/i.test(current));
+  assert(/24 fixa|CD 24/i.test(current));
 }

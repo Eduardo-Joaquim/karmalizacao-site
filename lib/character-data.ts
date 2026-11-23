@@ -21,6 +21,7 @@ import {
 } from "@/lib/character-rules";
 import { canonicalizeBlessings } from "@/lib/divine-blessings";
 import { reconcileCursedRuneInscriptions } from "@/lib/cursed-rune-model";
+import { communionStats, limitDivinePoints } from "@/lib/divine-points";
 export * from "@/lib/character-model";
 export function normalizeCharacterPayload(
   payload: Partial<CharacterPayload>,
@@ -69,10 +70,33 @@ export function normalizeCharacterPayload(
     skills,
     allocations: { ...blank.allocations, ...(payload.allocations ?? {}) },
     personalPath: { ...blank.personalPath, ...(payload.personalPath ?? {}) },
-    corruption: { ...blank.corruption, ...(payload.corruption ?? {}) },
+    corruption: {
+      ...blank.corruption,
+      ...(payload.corruption ?? {}),
+      promiseText:
+        payload.corruption?.promiseText ??
+        payload.corruption?.voicePromise ??
+        "",
+      formStage:
+        payload.corruption?.charge === 10
+          ? "none"
+          : (payload.corruption?.formStage ??
+            (payload.corruption?.formActive ? "full" : "none")),
+      formActive:
+        payload.corruption?.charge !== 10 &&
+        (payload.corruption?.formStage
+          ? payload.corruption.formStage !== "none"
+          : !!payload.corruption?.formActive),
+      formBlocked:
+        payload.corruption?.charge === 10 || payload.corruption?.formBlocked,
+    },
     divine: {
       ...blank.divine,
       ...(payload.divine ?? {}),
+      divinePoints: limitDivinePoints(
+        payload.divine?.divinePoints ?? payload.divine?.favor ?? 0,
+      ),
+      favor: undefined,
       blessings: Array.isArray(payload.divine?.blessings)
         ? payload.divine.blessings
         : undefined,
@@ -181,6 +205,14 @@ export function normalizeCharacterPayload(
       : 0,
   };
   normalized.divine = canonicalizeBlessings(normalized.divine);
+  if (
+    payload.divine?.runtime?.initiated === undefined &&
+    communionStats(normalized).level > 0
+  )
+    normalized.divine.runtime = {
+      ...normalized.divine.runtime,
+      initiated: true,
+    };
   const max = calculateDerivedStats(
     normalized,
     calculateAutomaticBonuses(normalized),
@@ -188,6 +220,8 @@ export function normalizeCharacterPayload(
   const old = payload.combat,
     live = payload.combatState;
   normalized.combatState = {
+    mark: live?.mark,
+    currentDivinePoints: normalized.divine.divinePoints,
     session: live?.session,
     summons: live?.summons ?? {},
     runes: live?.runes ?? [],

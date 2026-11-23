@@ -3,6 +3,13 @@ import { getD1 } from "@/db";
 import { normalizeCharacterPayload } from "@/lib/character-data";
 import { characterPayloadSchema } from "@/lib/character-schema";
 import { applyCombatAction } from "@/lib/combat-engine";
+import {
+  sourceTable,
+  sourceRead,
+  sourceCoordinates,
+  sourcePredicate,
+  sourceDebit,
+} from "@/lib/divine-source-store";
 import { CombatProtocolError } from "@/lib/combat-session";
 import { combatRequestSchema } from "@/lib/combat-validation";
 import { readJsonBody, RequestBodyError } from "@/lib/request-body";
@@ -109,9 +116,34 @@ export async function POST(request: Request) {
       const old = normalizeCharacterPayload(
         characterPayloadSchema.parse(JSON.parse(row.payload)),
       );
+      const visit =
+        action.type === "divinePoints" &&
+        action.operation === "source" &&
+        action.source &&
+        action.balance !== undefined
+          ? action
+          : undefined;
+      let shared: { scope: string; name: string; balance: number } | undefined;
+      if (visit) {
+        const [scope, name] = sourceCoordinates(
+          id,
+          old.combatState?.session,
+          visit.tableCode,
+          visit.source!,
+        );
+        await db.prepare(sourceTable).run();
+        const known = await db
+          .prepare(sourceRead)
+          .bind(scope, name)
+          .first<{ remaining: number }>();
+        shared = { scope, name, balance: known?.remaining ?? visit.balance! };
+      }
       let next;
       try {
-        const applied = applyCombatAction(old, action);
+        const applied = applyCombatAction(
+          old,
+          shared && visit ? { ...visit, balance: shared.balance } : action,
+        );
         if (applied === old)
           return response(
             {
@@ -153,12 +185,43 @@ export async function POST(request: Request) {
           Number.isFinite(previousTime) ? previousTime + 1 : 0,
         ),
       ).toISOString();
-      const result = await db
-        .prepare(
-          `UPDATE characters SET payload = ?, updated_at = ? WHERE ${authWhere} AND payload = ?`,
-        )
-        .bind(nextPayload, updatedAt, id, email, token, token, row.payload)
-        .run();
+      const sql = `UPDATE characters SET payload = ?, updated_at = ? WHERE ${authWhere} AND payload = ?`;
+      const params = [
+        nextPayload,
+        updatedAt,
+        id,
+        email,
+        token,
+        token,
+        row.payload,
+      ];
+      const result = shared
+        ? (
+            await db.batch([
+              db
+                .prepare(sql + sourcePredicate)
+                .bind(
+                  ...params,
+                  shared.scope,
+                  shared.name,
+                  shared.balance,
+                  shared.balance,
+                ),
+              db
+                .prepare(sourceDebit)
+                .bind(
+                  shared.scope,
+                  shared.name,
+                  shared.balance -
+                    ((next.divine?.divinePoints ?? 0) -
+                      old.divine.divinePoints),
+                ),
+            ])
+          )[0]
+        : await db
+            .prepare(sql)
+            .bind(...params)
+            .run();
       if (result.success && result.meta.changes === 1)
         return response({ id, payload: next, updatedAt }, 200, etag(updatedAt));
     }

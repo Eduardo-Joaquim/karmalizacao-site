@@ -1305,7 +1305,7 @@ export function getSkillTest(
   );
   const formDice =
     racialDice +
-    (form.active &&
+    (form.full &&
     form.selected.includes("instinto") &&
     draft.corruption.formFocus === testPurpose &&
     ((testPurpose === "evasion" && skill === "Reflexos") ||

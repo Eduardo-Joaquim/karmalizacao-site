@@ -65,7 +65,14 @@ export function playerArts(d: CharacterPayload): CombatArt[] {
         name: a.name,
         category: "Classe",
         usage: a.usage,
-        cost: usageCost(a.usage),
+        cost:
+          a.name === "Restauração Revigorante" &&
+          d.divine.enabled &&
+          d.divine.expression.includes("Comunhão") &&
+          d.divine.deity.trim() &&
+          getFinalSkill(d, calculateAutomaticBonuses(d), "Comunhão Divina") >= 1
+            ? 8
+            : usageCost(a.usage),
         text: a.effect,
       });
   for (const a of cls?.amplifications ?? [])
@@ -181,7 +188,7 @@ export function playerArts(d: CharacterPayload): CombatArt[] {
   if (d.divine.enabled) {
     if (d.divine.expression.includes("Bênção"))
       for (const b of playableBlessingGrants(d.divine))
-        if (b.name)
+        if (b.name && !b.dormant)
           arts.push({
             id: `blessing-${b.id}`,
             name: b.name,
@@ -210,7 +217,7 @@ export function playerArts(d: CharacterPayload): CombatArt[] {
         category: `Comunhão · ${d.divine.deity || "Divindade não registrada"}`,
         cost: null,
         usage:
-          "Custo, Favor e condições conforme a liturgia ou o milagre escolhido.",
+          "Consulte o custo em Karma e a oferenda da liturgia ou do milagre. Cada PD pode abater até 2 Karma.",
         text: [d.divine.liturgies, d.divine.miracles]
           .filter(Boolean)
           .join("\n"),

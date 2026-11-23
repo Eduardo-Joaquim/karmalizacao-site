@@ -1,10 +1,19 @@
+import { DivineCommunionPanel } from "@/components/divine-communion-panel";
+import { SpontaneousBlessingPanel } from "@/components/spontaneous-blessing";
+import type { CombatAction } from "@/lib/combat-types";
 import { DivineRoll } from "@/components/blessing-editor";
 import { CatalogBlessingDetails } from "@/components/catalog-blessing-details";
 import { playerCatalogEntry } from "@/lib/blessings-filter";
 import { type CharacterPayload } from "@/lib/character-data";
 import { playableBlessingGrants } from "@/lib/divine-blessings";
 
-export function DivineAltar({ draft }: { draft: CharacterPayload }) {
+export function DivineAltar({
+  draft,
+  onCombatAction,
+}: {
+  draft: CharacterPayload;
+  onCombatAction?: (action: CombatAction) => Promise<void>;
+}) {
   const divine = draft.divine;
 
   return (
@@ -34,6 +43,11 @@ export function DivineAltar({ draft }: { draft: CharacterPayload }) {
                 draft={draft}
                 attribute={blessing.regentAttribute}
                 skill="Manifestação de Bênção"
+              />
+              <SpontaneousBlessingPanel
+                draft={draft}
+                blessing={blessing}
+                send={onCombatAction}
               />
               {catalog && (
                 <CatalogBlessingDetails blessing={catalog.blessing} />
@@ -79,9 +93,7 @@ export function DivineAltar({ draft }: { draft: CharacterPayload }) {
           <header>
             <small>{divine.pantheon}</small>
             <h3>Comunhão Divina · {divine.deity || "Vínculo divino"}</h3>
-            <p>
-              Favor {divine.favor}/3 · Nível de poder {divine.powerLevel}/5
-            </p>
+            <p>Nível de poder {divine.powerLevel}/5</p>
           </header>
           <DivineRoll
             draft={draft}
@@ -89,6 +101,7 @@ export function DivineAltar({ draft }: { draft: CharacterPayload }) {
             skill="Comunhão Divina"
           />
           <p>{divine.jurisdictions}</p>
+          <DivineCommunionPanel draft={draft} />
           <div className="divine-grid">
             <section>
               <h4>Liturgias</h4>

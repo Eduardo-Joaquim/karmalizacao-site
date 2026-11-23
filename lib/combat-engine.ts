@@ -1,4 +1,11 @@
 import {
+  advanceDivine,
+  communionStats,
+  applyDivineAction,
+  mergeDivineRuntime,
+  payDivineDiscount,
+} from "@/lib/divine-points";
+import {
   ALL_SKILLS,
   type AttributeName,
   type CharacterPayload,
@@ -21,7 +28,22 @@ import type {
   LiveCombatState,
 } from "@/lib/combat-types";
 import { visualFromRoll } from "@/lib/combat-visuals";
-import { corruptedFormState, corruptionControlDC } from "@/lib/corrupted-form";
+import {
+  characterControlDC,
+  corruptedFormState,
+  markTechniqueCost,
+  settleMarkDebt,
+} from "@/lib/corrupted-form";
+import {
+  advanceMarkTurn,
+  applyMarkAction,
+  reconcileMark,
+  resetMarkScene,
+} from "@/lib/corrupted-runtime";
+import {
+  resolveElementalMove,
+  resolveSpontaneousBlessing,
+} from "@/lib/elemental-runtime";
 import { cursedRuneKey } from "@/lib/cursed-runes";
 import {
   curseRulesVersion,
@@ -37,7 +59,14 @@ import {
   prepareCombatSession,
   completeCombatSession,
 } from "@/lib/combat-session";
-import { calculateInvocationStats } from "@/lib/invocation-rules";
+import {
+  activeInvocations,
+  calculateInvocationStats,
+  invocationCycle,
+  invocationMaintenance,
+  invocationSceneDue,
+  INVOCATION_CYCLE_LENGTH,
+} from "@/lib/invocation-rules";
 import {
   availableKarma,
   hasVectorInterception,
@@ -54,7 +83,6 @@ import {
 } from "@/lib/table-play";
 import {
   calculateElementalDefense,
-  CORRUPT_CONTROL_BASE,
   corruptionMatrixRisk,
   techniqueGradeIndex,
 } from "@/lib/technique-matrices";
@@ -90,7 +118,9 @@ export function liveState(draft: CharacterPayload): LiveCombatState {
     old = draft.combat,
     s = draft.combatState;
   return {
+    currentDivinePoints: draft.divine.divinePoints ?? draft.divine.favor ?? 0,
     session: s?.session,
+    mark: s?.mark ? { ...s.mark } : undefined,
     cursedWeapons: s?.cursedWeapons ?? {},
     cursedTurnClosed: s?.cursedTurnClosed,
     runes: s?.runes ?? [],
@@ -125,6 +155,14 @@ export function withLiveState(
 ): CharacterPayload {
   return {
     ...draft,
+    divine: {
+      ...draft.divine,
+      divinePoints:
+        s.currentDivinePoints ??
+        draft.divine.divinePoints ??
+        draft.divine.favor ??
+        0,
+    },
     combatState: s,
     combat: {
       life: s.currentLife,
@@ -159,6 +197,7 @@ export function mergeCombat(
         }
       : item;
   });
+  const mergedDivine = mergeDivineRuntime(remote, local);
   return reconcileCursedRuneInscriptions(
     withLiveState(
       {
@@ -168,17 +207,20 @@ export function mergeCombat(
           ...local.combat!,
           temporaryCharges: remote.combat?.temporaryCharges ?? 0,
         },
-        divine: { ...local.divine, favor: remote.divine.favor },
+        divine: mergedDivine,
         alchemicalSaturation: remote.alchemicalSaturation,
         corruption: {
           ...local.corruption,
           charge: remote.corruption.charge,
+          formStage:
+            remote.corruption.formStage ??
+            (remote.corruption.formActive ? "full" : "none"),
           formActive: remote.corruption.formActive,
           formTurns: remote.corruption.formTurns,
           formBlocked: remote.corruption.formBlocked,
         },
       },
-      liveState(remote),
+      { ...liveState(remote), currentDivinePoints: mergedDivine.divinePoints },
     ),
   );
 }
@@ -293,6 +335,7 @@ export function skillRoll(
   extraBonus = 0,
   extraDice = 0,
   impetus = false,
+  techniqueIdOrAbilityName?: string,
 ) {
   if (!ALL_SKILLS.some((s) => s === skill))
     throw new Error("Perícia desconhecida.");
@@ -307,6 +350,33 @@ export function skillRoll(
     approach ?? defaultApproach(skill),
     undefined,
     purpose,
+  );
+  const mark = draft.combatState?.mark;
+  const round = draft.combatState?.round ?? 1;
+  const form = corruptionFormForCombat(draft);
+  const technique = draft.techniques.find(
+    (t) => t.id === techniqueIdOrAbilityName,
+  );
+  const profetisa =
+    purpose === "technique" &&
+    form.discount > 0 &&
+    relevantMarkArt(draft, techniqueIdOrAbilityName, form.full) &&
+    (form.full || mark?.profetisaRound !== round);
+  const namedInstinct =
+    purpose === "technique" &&
+    skill !== "Controle da Corrupção" &&
+    form.full &&
+    form.selected.includes("instinto") &&
+    draft.corruption.formFocus === "technique" &&
+    technique?.matrix === "Corrupto" &&
+    [technique.id, technique.name].includes(
+      draft.corruption.formFunction.trim(),
+    );
+  const absorbed = (mark?.nextTestThrough ?? -1) >= round;
+  const markDice = Number(profetisa) + Number(namedInstinct) + Number(absorbed);
+  extraDice += Math.min(
+    markDice,
+    Math.max(0, 3 - Math.max(0, circumstance) - test.formDice - extraDice),
   );
   const penalties = test.inventoryPenalty.dicePenalty,
     raw = test.baseDice + circumstance - penalties + extraDice;
@@ -362,15 +432,65 @@ export function registeredTechniqueCost(
   return { base, reduction, total: base - reduction };
 }
 
-function invocationMaintenance(
+function corruptionFormForCombat(draft: CharacterPayload) {
+  return corruptedFormState(
+    draft,
+    getFinalSkill(
+      draft,
+      calculateAutomaticBonuses(draft),
+      "Controle da Corrupção",
+    ),
+  );
+}
+
+function relevantMarkArt(
   draft: CharacterPayload,
-  invocation: CharacterPayload["invocations"][number],
-  firstId?: string,
+  idOrName: string | undefined,
+  full: boolean,
 ) {
-  const base =
-    calculateInvocationStats(invocation).maintenance +
-    Number(invocation.id !== firstId);
-  return hasAxiom(draft, 7) && base > 0 ? Math.max(1, base - 1) : base;
+  if (!idOrName) return false;
+  const technique = draft.techniques.find((t) => t.id === idOrName);
+  if (technique)
+    return (
+      technique.matrix === "Corrupto" ||
+      (!full &&
+        (technique.skill === "Controle da Corrupção" ||
+          /^controle$/i.test((technique.concept ?? "").trim())))
+    );
+  return (
+    draft.className === "Ocultista" && draft.classAbilities.includes(idOrName)
+  );
+}
+
+export function registeredMarkCost(
+  draft: CharacterPayload,
+  idOrName: string,
+  cost: number,
+) {
+  const technique = draft.techniques.find((t) => t.id === idOrName);
+  const control = getFinalSkill(
+    draft,
+    calculateAutomaticBonuses(draft),
+    "Controle da Corrupção",
+  );
+  const form = corruptedFormState(draft, control);
+  if (
+    technique &&
+    (technique.matrix === "Corrupto" ||
+      draft.corruption.signatureTechnique === technique.id)
+  ) {
+    const registered = registeredTechniqueCost(technique);
+    return markTechniqueCost(
+      draft,
+      technique,
+      registered?.total ?? cost,
+      control,
+      registered?.reduction,
+    );
+  }
+  if (cost > 0 && form.discount && relevantMarkArt(draft, idOrName, form.full))
+    return Math.max(1, cost - form.discount);
+  return cost;
 }
 
 export function applyCombatAction(
@@ -394,6 +514,7 @@ export function applyCombatAction(
     kind: "resource",
   };
   if (op.type === "session") {
+    if (op.operation === "close") s.inCombat = false;
     event.details =
       op.operation === "start"
         ? "Encontro conectado iniciado."
@@ -446,15 +567,12 @@ export function applyCombatAction(
         life: stats.life,
         active: false,
       };
-    const active = draft.invocations.filter(
-      (entry) => s.summons?.[entry.id]?.active,
-    );
-    const nextRound = Math.min(99999, s.round + 1);
-    if (op.operation === "explore" && (s.inCombat || !current.active))
-      throw Error(
-        "A taxa de exploração exige uma invocação ativa fora de combate.",
-      );
-    if (op.operation === "explore" && current.explorationPaid) return draft;
+    const active = activeInvocations(draft, s.summons);
+
+    if (op.operation === "explore" && !current.active)
+      throw Error("A manutenção entre cenas exige uma invocação ativa.");
+    if (op.operation === "explore" && !invocationSceneDue(current))
+      return draft;
     if (op.operation === "repair" && (s.inCombat || current.active))
       throw Error("Repare a invocação recolhida fora de combate.");
     const fractures = current.fractures ?? invocation.fractures;
@@ -467,20 +585,13 @@ export function applyCombatAction(
     const cost =
       op.operation === "call"
         ? stats.callCost + Number(active.length > 0)
-        : op.operation === "maintain"
+        : op.operation === "maintain" || op.operation === "explore"
           ? invocationMaintenance(draft, invocation, active[0]?.id)
-          : op.operation === "explore"
-            ? invocationMaintenance(draft, invocation, invocation.id)
-            : 0;
-    if (
-      op.operation === "maintain" &&
-      (current.maintainedThroughRound ?? 0) >= nextRound
-    )
-      throw Error("Manutenção da próxima rodada já paga.");
+          : 0;
+    if (op.operation === "maintain" && !invocationCycle(current).due)
+      throw Error("As cinco rodadas deste ciclo já estão cobertas.");
     if (op.operation === "maintain" && (!s.inCombat || !current.active))
-      throw Error(
-        "A manutenção por rodada exige combate e uma invocação ativa.",
-      );
+      throw Error("A manutenção exige combate e uma invocação ativa.");
     if (op.operation === "call" && current.active)
       throw Error("Invocação já ativa.");
     if (op.operation === "call") {
@@ -508,14 +619,32 @@ export function applyCombatAction(
     const unit = { ...current };
     if (op.operation === "call") {
       unit.active = true;
-      unit.maintainedThroughRound = s.round;
+      unit.activeRounds = 1;
+      unit.maintenanceCoveredThrough = INVOCATION_CYCLE_LENGTH;
+      unit.explorationPaid = true;
+      // Compact the active order so a later call never displaces the first pact.
+      s.summons = Object.fromEntries(
+        Object.entries(s.summons ?? {}).map(([id, entry]) => {
+          const index = active.findIndex((pact) => pact.id === id);
+          return [id, index < 0 ? entry : { ...entry, callOrder: index }];
+        }),
+      );
+      unit.callOrder = active.length;
       if (unit.life <= 0)
         throw Error(
           "Restaure a criatura pelos procedimentos de reparação antes de chamar.",
         );
     }
-    if (op.operation === "dismiss") unit.active = false;
-    if (op.operation === "maintain") unit.maintainedThroughRound = nextRound;
+    if (op.operation === "dismiss") {
+      unit.active = false;
+      unit.activeRounds = 0;
+      unit.maintenanceCoveredThrough = 0;
+      unit.explorationPaid = undefined;
+      unit.callOrder = undefined;
+    }
+    if (op.operation === "maintain")
+      unit.maintenanceCoveredThrough =
+        invocationCycle(current).covered + INVOCATION_CYCLE_LENGTH;
     if (op.operation === "explore") unit.explorationPaid = true;
     if (op.operation === "repair") {
       unit.fractures = 0;
@@ -525,12 +654,24 @@ export function applyCombatAction(
       unit.life = clamp(unit.life + (op.delta ?? 0), stats.life);
       if (current.active && current.life > 0 && unit.life === 0) {
         unit.active = false;
+        unit.activeRounds = 0;
+        unit.maintenanceCoveredThrough = 0;
+        unit.callOrder = undefined;
+        unit.explorationPaid = undefined;
         unit.fractures = clamp(fractures + 1, 3);
       }
     }
     s.summons = { ...s.summons, [invocation.id]: unit };
     event.kind = "ability";
+    event.karmaSpent = cost;
     event.details = `${invocation.name}: ${unit.life}/${stats.life} Vida · ${cost} Karma · ${unit.active ? "ativa" : "recolhida"} · ${unit.fractures ?? fractures}/3 Fraturas${op.operation === "repair" ? " · Reparo registrado após 1 TE, Criação CD 14 e 2 M$ em peças." : ""}`;
+  }
+  if (op.type === "divinePoints" || op.type === "divineRitual") {
+    const result = applyDivineAction(next, s, op);
+    next.divine = result.divine;
+    s.currentDivinePoints = result.divine.divinePoints;
+    event.details = result.details;
+    event.kind = "resource";
   }
   if (op.type === "inventoryUse") {
     const item = draft.inventory.find((entry) => entry.id === op.itemId);
@@ -580,11 +721,13 @@ export function applyCombatAction(
     if (op.resource === "reactions")
       s.reactions = clamp(s.reactions + op.delta, 10);
     if (op.resource === "favor") {
-      if (!draft.divine.enabled) throw Error("Poder Divino não está ativo.");
+      if (communionStats(next).level < 1 || next.divine.runtime?.profaned)
+        throw Error("A Comunhão deve estar ativa e reparada.");
       next.divine = {
-        ...draft.divine,
-        favor: clamp(draft.divine.favor + op.delta, 3),
+        ...next.divine,
+        divinePoints: clamp(next.divine.divinePoints + op.delta, 10),
       };
+      s.currentDivinePoints = next.divine.divinePoints;
     }
     if (op.resource === "saturation")
       next.alchemicalSaturation = clamp(
@@ -671,9 +814,46 @@ export function applyCombatAction(
       };
     }
   }
+  // An encounter boundary ends the combat cycle without charging a partial cycle.
+  const endOfCombat = op.type === "toggle" && s.inCombat && !op.active;
+  const encounterBoundary =
+    op.type === "session" &&
+    (op.operation === "close" ||
+      (s.session !== undefined && s.session.id !== op.sessionId));
+  if (endOfCombat || encounterBoundary) {
+    s.summons = Object.fromEntries(
+      Object.entries(s.summons ?? {}).map(([id, unit]) => [
+        id,
+        unit.active
+          ? {
+              ...unit,
+              activeRounds: 1,
+              maintenanceCoveredThrough: INVOCATION_CYCLE_LENGTH,
+              explorationPaid: !invocationSceneDue(unit),
+            }
+          : unit,
+      ]),
+    );
+  }
   if (op.type === "toggle") s.inCombat = op.active;
   if (op.type === "execute") {
     let riskText = "";
+    let markDebt = 0;
+    let cost = op.cost;
+    const artKey = op.techniqueId ?? op.title;
+    if (!op.invocationId && (op.kind === "ability" || op.kind === "technique"))
+      cost = registeredMarkCost(draft, artKey, cost);
+    if (op.diceResults?.length && !op.invocationId && s.mark) {
+      delete s.mark.nextTestThrough;
+      const form = corruptionFormForCombat(draft);
+      if (
+        form.formStage === "partial" &&
+        form.archetype === "profetisa" &&
+        (op.kind === "ability" || op.kind === "technique") &&
+        relevantMarkArt(draft, artKey, false)
+      )
+        s.mark.profetisaRound = s.round;
+    }
     if (
       op.kind === "ability" &&
       draft.className === "Tanque" &&
@@ -737,12 +917,7 @@ export function applyCombatAction(
           sourceId: op.id,
           label: art.name,
         });
-      if (art.matrix === "Divino" && grade >= 3) {
-        if (draft.divine.favor < 1)
-          throw Error("Esta técnica exige 1 Favor Divino.");
-        next.divine = { ...draft.divine, favor: draft.divine.favor - 1 };
-        riskText += "1 Favor Divino consumido. ";
-      }
+
       if (art.matrix === "Corrupto" && grade >= 0) {
         if (!draft.corruption.enabled)
           throw Error("A matriz Corrupta exige a Marca.");
@@ -767,12 +942,20 @@ export function applyCombatAction(
             10,
           ),
         };
-        s.currentLife = clamp(s.currentLife - risk.life, max.life);
-        const dc = corruptionControlDC(next, CORRUPT_CONTROL_BASE);
-        riskText += `Risco da matriz: +${risk.temporary} temporárias, +${risk.charge} efetiva, ${risk.life} Vida. ${next.corruption.charge === 10 ? "Ruptura: Controle CD 24." : risk.immediateControl ? `Faça um Controle imediato CD ${dc}${risk.disadvantage ? " com Desvantagem" : ""}.` : risk.endOfTurnControl ? `Faça um Controle CD ${dc} no fim do turno.` : "O desgaste já foi aplicado."} `;
+        markDebt = risk.life;
+        const addedTemporary =
+          next.combat.temporaryCharges - (draft.combat?.temporaryCharges ?? 0);
+        s.mark = {
+          ...s.mark,
+          matrixTemporary: Math.min(
+            next.combat.temporaryCharges,
+            (s.mark?.matrixTemporary ?? 0) + Math.max(0, addedTemporary),
+          ),
+        };
+        const dc = characterControlDC({ ...next, combatState: s }, true);
+        riskText += `Risco da matriz: +${risk.temporary} temporárias, +${risk.charge} efetiva. ${next.corruption.charge === 10 ? "Ruptura: Controle CD 24." : risk.immediateControl ? `Faça um Controle imediato CD ${dc}${risk.disadvantage ? " com Desvantagem" : ""}.` : risk.endOfTurnControl ? `Faça um Controle CD ${dc} no fim do turno.` : "O desgaste já foi aplicado."} `;
       }
     }
-    let cost = op.cost;
     if (op.invocationId) {
       const invocation = draft.invocations.find(
         (entry) => entry.id === op.invocationId,
@@ -782,18 +965,37 @@ export function applyCombatAction(
         throw Error("Chame a invocação antes de comandar.");
       if (op.kind === "ability" && invocation.ability.karma !== undefined)
         cost = invocation.ability.karma;
-      if (!s.inCombat && !unit.explorationPaid) {
-        const fee = invocationMaintenance(draft, invocation, invocation.id);
-        cost += fee;
-        riskText += `Taxa de exploração da cena: ${fee} Karma. `;
-        s.summons = {
-          ...s.summons,
-          [invocation.id]: { ...unit, explorationPaid: true },
-        };
-      }
+      if (
+        (invocationSceneDue(unit) || invocationCycle(unit).due) &&
+        invocationMaintenance(draft, invocation) > 0
+      )
+        throw Error("Pague a manutenção do ciclo ou dispense a invocação.");
     }
+    const divinePayment = payDivineDiscount(next, s, op, cost);
+    next.divine = divinePayment.divine;
+    s.currentDivinePoints = divinePayment.divine.divinePoints;
+    cost = divinePayment.karma;
     if (availableKarma(s) < cost) throw Error("Karma insuficiente.");
     s.currentKarma -= cost;
+    if (markDebt) {
+      const tolerance =
+        draft.race === "Demônio" &&
+        getFinalRacialStage(draft.stage) >= 2 &&
+        s.mark?.demonDebtRound !== s.round;
+      const paid = settleMarkDebt(
+        markDebt,
+        { karma: op.debtKarma, shield: op.debtShield },
+        availableKarma(s),
+        s.tempShield,
+        tolerance ? 2 : 0,
+      );
+      s.currentKarma -= paid.karma;
+      cost += paid.karma;
+      s.tempShield -= paid.shield;
+      s.currentLife = Math.max(0, s.currentLife - paid.life);
+      if (paid.prevented) s.mark = { ...s.mark, demonDebtRound: s.round };
+      riskText += `Dívida da Marca: ${paid.karma} Karma, ${paid.shield} Escudo, ${paid.life} Vida${paid.prevented ? " (Tolerância racial aplicada)" : ""}. `;
+    }
     Object.assign(event, {
       kind: op.kind,
       karmaSpent: cost,
@@ -984,6 +1186,27 @@ export function applyCombatAction(
     event.karmaSpent = activation.cost;
     event.kind = "ability";
   }
+  if (op.type === "elemental" || op.type === "spontaneousBlessing") {
+    const result =
+      op.type === "elemental"
+        ? resolveElementalMove(draft, op)
+        : resolveSpontaneousBlessing(draft, s.inCombat, op);
+    if (result.cost > availableKarma(s)) throw Error("Karma insuficiente.");
+    if (result.reaction && s.reactions < 1) throw Error("Reação indisponível.");
+    if (result.apex)
+      commitGradeVApex(s, {
+        kind: "other",
+        sourceId: op.id,
+        label: "Açoite Elemental V",
+      });
+    if (result.reaction) s.reactions -= 1;
+    s.currentKarma -= result.cost;
+    Object.assign(event, result.roll, {
+      kind: "ability",
+      karmaSpent: result.cost,
+      details: result.details,
+    });
+  }
   if (op.type === "barrier") {
     if (
       getFinalSkill(
@@ -1003,30 +1226,38 @@ export function applyCombatAction(
     event.karmaSpent = cost;
     event.details = `Barreira Kármica: +${bonus} CA apenas nesta incidência; CA pessoal de referência ${max.armor + bonus}. Compare antes do dano. Não inclui Esquiva/Bloqueio; contra aliado use a CA dele. A CA permanente não muda.`;
   }
+  if (op.type === "mark") applyMarkAction(next, s, op, event);
   if (op.type === "form") {
-    if (op.active) {
-      const form = corruptedFormState(
-        draft,
-        getFinalSkill(
+    // A client opened before 2.2 can still deactivate or activate the full form.
+    const roll = op.active
+      ? skillRoll(
           draft,
-          calculateAutomaticBonuses(draft),
           "Controle da Corrupção",
-        ),
-      );
-      if (form.issues.length || !form.selected.length)
-        throw Error(
-          form.issues[0] ?? "Registre as mutações da Forma na ficha.",
-        );
-      if (draft.corruption.formActive) throw Error("Mutações já ativas.");
-      if (availableKarma(s) < 6) throw Error("Karma insuficiente.");
-      s.currentKarma -= 6;
-      event.karmaSpent = 6;
-    }
-    next.corruption = { ...draft.corruption, formActive: op.active };
-    event.kind = "ability";
-    event.details = op.active
-      ? "Movimento e 6 Karma; resolva um Controle na ativação conjunta de rede e mutações. Manutenção de 1 Karma por turno seguinte, sem teste por esse pagamento."
-      : "Mutações encerradas; contador corporal da cena preservado. Se acumulou cinco turnos, aplique Exausto.";
+          "Presença",
+          draft.className === "Ocultista" ? 1 : 0,
+          undefined,
+          randomDice,
+          draft.className === "Ocultista" ? 2 : 0,
+        )
+      : undefined;
+    applyMarkAction(
+      next,
+      s,
+      {
+        type: "mark",
+        operation: op.active ? "activateFull" : "endForm",
+        controlTotal: roll?.total,
+        dice:
+          op.active && draft.corruption.formArchetype === "simbiotico"
+            ? randomDice(2, 8)
+            : undefined,
+        tissueDice:
+          op.active && draft.corruption.formTraits?.includes("tecido")
+            ? randomDice(2, 6)
+            : undefined,
+      },
+      event,
+    );
   }
   if (op.type === "round" && s.round < 99999) {
     s = clearCursedCycles(draft, s, "C3");
@@ -1055,35 +1286,36 @@ export function applyCombatAction(
         .filter(([, rounds]) => rounds > 1)
         .map(([name, rounds]) => [name, rounds - 1]),
     );
-    if (next.corruption.formActive)
-      next.corruption = {
-        ...next.corruption,
-        formTurns: Math.min(999, (next.corruption.formTurns ?? 0) + 1),
-      };
-    const active = draft.invocations.filter(
-      (invocation) => s.summons?.[invocation.id]?.active,
-    );
+    const active = activeInvocations(draft, s.summons);
     const summons = { ...s.summons };
-    const dismissed: string[] = [];
+    const due: string[] = [];
     for (const invocation of s.inCombat ? active : []) {
       const unit = summons[invocation.id];
-      if ((unit.maintainedThroughRound ?? 0) >= s.round) continue;
-      const cost = invocationMaintenance(draft, invocation, active[0]?.id);
-      if (availableKarma(s) < cost) {
-        summons[invocation.id] = { ...unit, active: false };
-        dismissed.push(invocation.name || "Invocação");
-      } else {
-        s.currentKarma -= cost;
-        summons[invocation.id] = { ...unit, maintainedThroughRound: s.round };
+      const cycle = invocationCycle(unit);
+      if (cycle.due || invocationSceneDue(unit)) continue;
+      const activeRounds = Math.min(99999, cycle.round + 1);
+      let covered = cycle.covered;
+      if (activeRounds > covered) {
+        const cost = invocationMaintenance(draft, invocation, active[0]?.id);
+        if (cost === 0) covered += INVOCATION_CYCLE_LENGTH;
+        else due.push(`${invocation.name || "Invocação"} (${cost} Karma)`);
       }
+      summons[invocation.id] = {
+        ...unit,
+        activeRounds,
+        explorationPaid: true,
+        maintenanceCoveredThrough: covered,
+      };
     }
     s.summons = summons;
-    event.karmaSpent = karmaBefore - s.currentKarma;
-    event.details =
-      `Manutenção: ${event.karmaSpent} Karma.${dismissed.length ? ` Recolhidas por falta de Karma: ${dismissed.join(", ")}.` : ""}`.slice(
-        0,
-        1600,
-      );
+    event.karmaSpent = 0;
+    event.details = due.length
+      ? `Manutenção devida: ${due.join(", ")}. Escolha pagar ou dispensar sem Fratura.`.slice(
+          0,
+          1600,
+        )
+      : "Rodada avançada.";
+    if (next.corruption.enabled || s.mark) advanceMarkTurn(next, s, event);
   }
   if (op.type === "scene") {
     s.cursedTurnClosed = false;
@@ -1125,14 +1357,25 @@ export function applyCombatAction(
         {
           ...unit,
           maintainedThroughRound: undefined,
-          explorationPaid: undefined,
+          activeRounds: unit.active ? 1 : 0,
+          maintenanceCoveredThrough: unit.active ? INVOCATION_CYCLE_LENGTH : 0,
+          explorationPaid:
+            unit.active &&
+            !s.inCombat &&
+            draft.invocations.some(
+              (invocation) =>
+                invocation.id === id &&
+                invocationMaintenance(draft, invocation) > 0,
+            )
+              ? false
+              : true,
         },
       ]),
     );
     s.round = 1;
     s.reactions = 1;
     s.domainRounds = {};
-    next.corruption = { ...next.corruption, formTurns: 0 };
+    if (next.corruption.enabled || s.mark) resetMarkScene(next, s);
   }
   if (op.type === "rest") {
     s.cursedTurnClosed = false;
@@ -1144,6 +1387,9 @@ export function applyCombatAction(
           {
             ...unit,
             active: false,
+            activeRounds: 0,
+            maintenanceCoveredThrough: 0,
+            callOrder: undefined,
             maintainedThroughRound: undefined,
             explorationPaid: undefined,
           },
@@ -1178,20 +1424,34 @@ export function applyCombatAction(
       domainRounds: {},
       temporaryCharges: 0,
     };
-    next.corruption = {
-      ...draft.corruption,
-      formBlocked: false,
-      formActive: false,
-      formTurns: 0,
-    };
+    resetMarkScene(next, s);
+    next.corruption = { ...next.corruption, formBlocked: false };
     event.details =
       "Descanso longo seguro: recursos restaurados e Saturação limpa; Carga de Corrupção e condições exigem suas regras próprias.";
   }
-  if (next.corruption.charge === 10 && next.corruption.formActive) {
-    event.details =
-      (event.details ?? "") +
-      " Carga 10: resolva a Ruptura CD 24. Ao encerrar: Carga 7, Forma encerrada e bloqueada, Exausto.";
+  if (
+    ["round", "scene", "rest", "session"].includes(op.type) ||
+    (next.divine.runtime?.ritual &&
+      (s.currentLife === 0 ||
+        s.activeConditions.some((c) =>
+          c.toLowerCase().includes("inconsciente"),
+        )))
+  ) {
+    next.divine = advanceDivine(
+      next,
+      s,
+      op.type === "session" ? "scene" : op.type,
+    );
+    s.currentDivinePoints = next.divine.divinePoints;
   }
+  if (
+    op.type === "session" &&
+    op.operation === "start" &&
+    s.session &&
+    s.session.id !== op.sessionId
+  )
+    resetMarkScene(next, s);
+  if (next.corruption.enabled || s.mark) reconcileMark(next, s, event);
   if (
     !s.impetusBloodied &&
     before > Math.floor(max.life / 2) &&

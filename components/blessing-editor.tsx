@@ -1,4 +1,5 @@
 "use client";
+import { DivineCommunionPanel } from "@/components/divine-communion-panel";
 import { CatalogBlessingDetails } from "@/components/catalog-blessing-details";
 import { PantheonBlessingsPortal } from "@/components/pantheon-blessings-portal";
 import {
@@ -101,10 +102,12 @@ function Text({
   );
 }
 export function BlessingEditor({
+  send,
   draft,
   onChange,
 }: {
   draft: CharacterPayload;
+  send?: (action: import("@/lib/combat-types").CombatAction) => Promise<void>;
   onChange: (patch: Partial<DivineState>) => void;
 }) {
   const [catalogNotice, setCatalogNotice] = useState("");
@@ -188,20 +191,34 @@ export function BlessingEditor({
                 );
             };
             const regent = (
-              <label className="divine-field">
-                <span>Atributo regente da Bênção</span>
-                <select
-                  value={b.regentAttribute}
-                  onChange={(e) =>
-                    update(i, { regentAttribute: e.target.value })
-                  }
-                >
-                  <option value="">Escolha</option>
-                  {ATTRIBUTES.map((a) => (
-                    <option key={a}>{a}</option>
-                  ))}
-                </select>
-              </label>
+              <>
+                <label className="divine-field">
+                  <span>Atributo regente da Bênção</span>
+                  <select
+                    value={b.regentAttribute}
+                    onChange={(e) =>
+                      update(i, { regentAttribute: e.target.value })
+                    }
+                  >
+                    <option value="">Escolha</option>
+                    {ATTRIBUTES.map((a) => (
+                      <option key={a}>{a}</option>
+                    ))}
+                  </select>
+                </label>
+                <label className="divine-field">
+                  <span>Estado da Bênção</span>
+                  <select
+                    value={b.dormant ? "dormente" : "desperta"}
+                    onChange={(e) =>
+                      update(i, { dormant: e.target.value === "dormente" })
+                    }
+                  >
+                    <option value="desperta">Desperta</option>
+                    <option value="dormente">Dormente</option>
+                  </select>
+                </label>
+              </>
             );
             if (catalog)
               return (
@@ -503,32 +520,23 @@ export function BlessingEditor({
               value={d.jurisdictions}
               onChange={(jurisdictions) => onChange({ jurisdictions })}
             />
-            {(["favor", "powerLevel"] as const).map((key) => (
-              <label className="divine-field" key={key}>
-                <span>
-                  {key === "favor"
-                    ? "Favor Divino (0–3)"
-                    : "Nível de poder (0–5)"}
-                </span>
-                <input
-                  type="number"
-                  min={0}
-                  max={key === "favor" ? 3 : 5}
-                  value={d[key]}
-                  onChange={(e) =>
-                    onChange({
-                      [key]: Math.max(
-                        0,
-                        Math.min(
-                          key === "favor" ? 3 : 5,
-                          Math.floor(Number(e.target.value)),
-                        ),
-                      ),
-                    })
-                  }
-                />
-              </label>
-            ))}
+            <label className="divine-field">
+              Nível de poder (0–5)
+              <input
+                type="number"
+                min={0}
+                max={5}
+                value={d.powerLevel}
+                onChange={(e) =>
+                  onChange({
+                    powerLevel: Math.min(
+                      5,
+                      Math.max(0, Math.trunc(Number(e.target.value))),
+                    ),
+                  })
+                }
+              />
+            </label>
             {(["liturgies", "miracles"] as const).map((key) => (
               <label className="divine-field" key={key}>
                 <span>{key === "liturgies" ? "Liturgias" : "Milagres"}</span>
@@ -541,6 +549,7 @@ export function BlessingEditor({
               </label>
             ))}
           </div>
+          <DivineCommunionPanel draft={draft} send={send} />
         </section>
       )}
     </div>

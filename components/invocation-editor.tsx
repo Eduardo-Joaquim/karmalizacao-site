@@ -27,6 +27,7 @@ import {
   type InvocationRecord,
 } from "@/lib/character-data";
 import {
+  INVOCATION_MAINTENANCE_LABEL,
   calculateInvocationStats,
   getInvocationWarnings,
   invocationAttack,
@@ -351,7 +352,7 @@ export function InvocationEditor({
                   ["Dano", stats.damage],
                   ["Movimento", `${stats.movement} m`],
                   ["Chamada", `Principal · ${stats.callCost} Karma`],
-                  ["Manutenção", `${stats.maintenance} Karma`],
+                  [INVOCATION_MAINTENANCE_LABEL, `${stats.maintenance} Karma`],
                 ].map(([label, value]) => (
                   <div key={label}>
                     <span>{label}</span>

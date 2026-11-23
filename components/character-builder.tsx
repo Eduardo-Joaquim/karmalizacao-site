@@ -45,6 +45,7 @@ import {
   Unlink,
   UserCircle2,
 } from "lucide-react";
+import { initiateCommunion } from "@/lib/divine-points";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
 
@@ -475,7 +476,7 @@ export function CharacterBuilder({
 
   function commitDraft(next: CharacterPayload) {
     editRevision.current += 1;
-    setDraft(next);
+    setDraft(initiateCommunion(draft, next));
     setDirty(true);
   }
 
@@ -586,7 +587,7 @@ export function CharacterBuilder({
         };
       }
 
-      return next;
+      return initiateCommunion(current, next);
     });
     setDirty(true);
   }
@@ -1981,6 +1982,7 @@ export function CharacterBuilder({
                       </div>
                     )}
                     <CharacterPowerEditor
+                      sendDivine={send}
                       draft={draft}
                       automatic={automatic}
                       onChange={commitDraft}

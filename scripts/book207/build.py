@@ -48,14 +48,20 @@ def main():
     importlib.import_module('book207.cursed').apply(book)
     importlib.import_module('book209.elemental').apply(book)
     importlib.import_module('book210.revision').apply(book)
+    importlib.import_module('book220.revision').apply(book)
     for item in book['chapters']:
         normalize_chapter(item)
         index_chapter(item)
     path.write_text(json.dumps(book, ensure_ascii=False, indent=2) + '\n')
     manuscript = []
-    for item in book['chapters']:
-        if item['number'] > 20:
-            continue
+    # The book's unified manuscript now includes the Bestiary as chapter 21.
+    bestiary = json.loads((ROOT / 'data/bestiary.json').read_text())
+    normalize_chapter(bestiary)
+    index_chapter(bestiary)
+    (ROOT / 'data/bestiary.json').write_text(json.dumps(bestiary, ensure_ascii=False, indent=2) + '\n')
+    export_chapters = [item for item in book['chapters'] if item['number'] <= 20] + [bestiary]
+    assert [item['number'] for item in export_chapters] == list(range(1, 22))
+    for item in export_chapters:
         content = subprocess.check_output(['pandoc', '-f', 'html', '-t', 'gfm', '--wrap=none'], input=re.sub(r'<!--.*?-->', '', item['html'], flags=re.S), text=True)
         manuscript.append('# ' + item['title'] + '\n\n' + content)
     (ROOT / 'docs/regras.md').write_text('\n\n'.join(manuscript))

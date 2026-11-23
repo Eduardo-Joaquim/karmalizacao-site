@@ -1,4 +1,7 @@
 "use client";
+import { ElementalManeuversCard } from "@/components/elemental-maneuvers-card";
+import { trainedElements } from "@/lib/elemental-maneuvers";
+import { InvocationExploration } from "@/components/invocation-exploration";
 import { CorruptedFormEditor } from "@/components/corrupted-form-editor";
 import { DivineAltar } from "@/components/divine-altar";
 import {
@@ -48,6 +51,7 @@ import {
   type AutomaticBonuses,
 } from "@/lib/character-rules";
 import {
+  INVOCATION_MAINTENANCE_LABEL,
   calculateInvocationStats,
   invocationAttack,
 } from "@/lib/invocation-rules";
@@ -133,6 +137,7 @@ export function CharacterSheetView({
   const race = getRaceRule(draft.race);
   const classDefinition = getClassDefinition(draft.className);
   const activeDomains = draft.domains.filter((domain) => domain.enabled);
+  const elementalTraining = trainedElements(draft, automatic);
   const visibleInvocations = draft.invocations.filter(hasInvocationContent);
   return (
     <div className="character-sheet-view">
@@ -496,8 +501,13 @@ export function CharacterSheetView({
         </SheetSection>
       ) : null}
 
-      {hasElementalContent(draft) ? (
+      {hasElementalContent(draft) || elementalTraining.length > 0 ? (
         <SheetSection icon={Flame} title="Poder elemental & subdobras">
+          <ElementalManeuversCard
+            draft={draft}
+            training={elementalTraining}
+            send={readOnly ? undefined : onCombatAction}
+          />
           <div className="sheet-readonly-grid compact">
             <ReadonlyValue label="Afinidade">{draft.affinity}</ReadonlyValue>
             <ReadonlyValue label="Fonte elemental principal">
@@ -590,7 +600,10 @@ export function CharacterSheetView({
 
       {draft.divine.enabled ? (
         <SheetSection icon={Landmark} title="Poder divino">
-          <DivineAltar draft={draft} />
+          <DivineAltar
+            draft={draft}
+            onCombatAction={readOnly ? undefined : onCombatAction}
+          />
         </SheetSection>
       ) : null}
 
@@ -602,6 +615,9 @@ export function CharacterSheetView({
 
       {visibleInvocations.length ? (
         <SheetSection icon={Ghost} title="Invocações">
+          {onCombatAction && !draft.combatState?.inCombat && (
+            <InvocationExploration draft={draft} send={onCombatAction} />
+          )}
           <div className="sheet-invocation-list">
             {visibleInvocations.map((invocation) => {
               const stats = calculateInvocationStats(invocation);
@@ -657,7 +673,10 @@ export function CharacterSheetView({
                       ["Dano", stats.damage],
                       ["Movimento", `${stats.movement} m`],
                       ["Chamada", `Principal · ${stats.callCost} Karma`],
-                      ["Manutenção", `${stats.maintenance} Karma`],
+                      [
+                        INVOCATION_MAINTENANCE_LABEL,
+                        `${stats.maintenance} Karma`,
+                      ],
                     ].map(([label, value]) => (
                       <div key={label}>
                         <span>{label}</span>

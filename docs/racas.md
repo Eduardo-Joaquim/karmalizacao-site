@@ -57,7 +57,7 @@ O arqueiro élfico lê a paisagem pelo que ela devolve: a sombra entre folhas, o
 #### Etapa VI — Zênite Astral
 
 - **Aprimoramento / Passiva:** Você recebe +1 ponto em Agilidade, Intelecto ou Espírito.
-- **Ativação / Reação:** Uma vez por cena, como Ação Livre, você pode entrar em Zênite Astral por 3 rodadas: durante essas três rodadas, enquanto estiver em Harmonia, recebe +1d20 em testes de Canalização de Karma, Controles elementais e Pontaria; suas técnicas custam 2 Karma a menos, até o mínimo de 1, e deixam um rastro luminoso. Um aliado que atravesse esse rastro recebe Vantagem (+1d20) no próximo teste de ataque, Reflexos ou Acrobacia que realizar até o fim do próximo turno dele.
+- **Ativação / Reação:** Uma vez por cena, pagando 1 Karma, como Ação Livre, você pode entrar em Zênite Astral por 3 rodadas: durante essas três rodadas, enquanto estiver em Harmonia, recebe +1d20 em testes de Canalização de Karma, Controles elementais e Pontaria; suas técnicas custam 2 Karma a menos, até o mínimo de 1, e deixam um rastro luminoso. Um aliado que atravesse esse rastro recebe Vantagem (+1d20) no próximo teste de ataque, Reflexos ou Acrobacia que realizar até o fim do próximo turno dele.
 
 ### Anão
 
@@ -84,7 +84,7 @@ A montanha não se apressa. Cada golpe contra ela ensina à pedra onde devolver 
 
 #### Etapa VI — Monólito de Ferro
 
-- **Aprimoramento / Passiva:** Você recebe +1 ponto em Constituição ou Força, e seu limite máximo de Cargas de Bigorna sobe para 4; a Resistência concedida pelas cargas continua limitada a 3 pontos (Resistência Alta). Uma vez por cena, como Ação Livre ou Reação ao sofrer um Acerto Total, você assume o Monólito de Ferro por 3 rodadas.
+- **Aprimoramento / Passiva:** Você recebe +1 ponto em Constituição ou Força, e seu limite máximo de Cargas de Bigorna sobe para 4; a Resistência concedida pelas cargas continua limitada a 3 pontos (Resistência Alta). Uma vez por cena, pagando 1 Karma, como Ação Livre ou Reação ao sofrer um Acerto Total, você assume o Monólito de Ferro por 3 rodadas.
 - **Ativação / Reação:** Nesse período, reduz à metade todo dano sofrido e fica imune a movimento forçado, Caído e Atordoado. O solo a até 4 m de você torna-se terreno difícil apenas para inimigos.
 
 ### Demi-humano

@@ -12,10 +12,16 @@ export async function characterRevision(
   } = payload;
   const value = {
     ...construction,
-    divine: { ...payload.divine, favor: undefined },
+    divine: {
+      ...payload.divine,
+      favor: undefined,
+      divinePoints: undefined,
+      runtime: undefined,
+    },
     corruption: {
       ...payload.corruption,
       charge: undefined,
+      formStage: undefined,
       formActive: undefined,
       formTurns: undefined,
       formBlocked: undefined,

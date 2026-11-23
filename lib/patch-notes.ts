@@ -9,6 +9,19 @@ export type PatchNote = {
 // Mais recente primeiro. Não inventar datas ou versões para registros históricos.
 export const PATCH_NOTES: readonly PatchNote[] = [
   {
+    id: "patch-2-2-0-2026-11-22-fontes-de-poder",
+    version: "2.2.0",
+    label: "Patch 2.2.0 - 22/11/2026",
+    title: "Equilíbrio das Fontes de Poder",
+    highlights: [
+      "Monólito de Ferro e Zênite Astral passam a custar 1 Karma para ativar, mantendo o limite de uma vez por cena. Os custos-base em Karma da Matriz Divina e das Liturgias e habilidades de panteão sobem em 1. Capítulos 5, 10 e 13.",
+      "A Marca ganha três fases, Enxertos desde a primeira Carga, três arquétipos de transformação, doze mutações, Promessa Pessoal e Técnica Especial. A dívida pode ser quitada em parcelas de Vida, Karma livre e Escudo Temporário. Capítulos 6, 10 e 14.",
+      "Comunhão Divina passa a usar uma reserva de até 10 Pontos Divinos, com recuperação por Presença, pagamento de milagres e quatro moldes de Ritual Divino. Oito Liturgias e os nove panteões recebem suas novas regras. Capítulos 6, 10 e 13.",
+      "Manipulação elemental passa a indicar escala, custo e dificuldade para obstáculos e intervenções. Controles treinados concedem Açoite, Guarda e Atribuição Elemental. Bênçãos ganham orientação para o uso espontâneo do Núcleo em exploração. Capítulos 9, 10, 12 e 13.",
+      "A Chamada de uma invocação cobre cinco rodadas. A manutenção vence na sexta rodada de cada criatura e depois a cada cinco rodadas, com escolha entre pagar e dispensar sem Fratura. Em exploração, vale a transição entre cenas substanciais. Capítulos 6, 11, 15, 19 e 21.",
+    ],
+  },
+  {
     id: "patch-2-1-0-2026-11-17-leitura-e-regras-r2",
     version: "2.1.0",
     label: "Patch 2.1.0 - 17/11/2026",

@@ -145,6 +145,7 @@ function canonicalGrant(grant: BlessingGrant): BlessingGrant {
   );
   return {
     ...canonical,
+    dormant: grant.dormant,
     regentAttribute: grant.regentAttribute,
     matrices: grant.matrices,
   };

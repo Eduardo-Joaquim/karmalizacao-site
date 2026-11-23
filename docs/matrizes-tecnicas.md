@@ -64,3 +64,5 @@ O desgaste corrupto atinge a Vida diretamente, sem Escudo ou armadura. Registre 
 **Reconheça a doutrina da classe.** Um Duelista ou Pugilista pode economizar 1 Karma em uma manobra comprada; um Conjurador, em alcance, área ou sustentação; um Assassino, em precisão ou ocultação; um Tanque, em bloqueio ou proteção aliada. A economia só vale quando existe um componente que a doutrina possa aperfeiçoar. Ela entra no mesmo limite de redução da técnica.
 
 **Por fim, dê medida ao efeito.** Compre alcance, área, duração, controle ou proteção. Indique o alvo, o teste, a defesa e o que sobra no parcial. Uma condição precisa de gatilho e duração; um redutor precisa impor uma restrição que importe na mesa. O nome de uma técnica não lhe concede uma segunda ação, dano adicional ou uma defesa que não foi registrada.
+
+A Matriz Divina usa custos-base próprios: Grau I 3 Karma, II 4 Karma, III 5 Karma, IV 7 Karma e V 13 Karma. Seus dados-base permanecem 1d8, 1d10, 2d6, 2d8 e 3d8.

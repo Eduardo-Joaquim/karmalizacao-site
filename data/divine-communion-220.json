@@ -1,0 +1,371 @@
+{
+  "version": "2.2.0",
+  "liturgies": [
+    {
+      "id": "liturgia-pressagio",
+      "name": "Presságio",
+      "html": "<p><strong>Acesso -</strong> Grau I · Comunhão 1.</p>\n<p><code>Movimento</code>, <code>2 Karma</code> (ou <code>1 PD</code>), <code>15m</code>. Faz pergunta sobre perigo espiritual, consagração, Profanação, juramento, possessão ou direção ligada à Jurisdição (<code>Presença + Comunhão CD 15</code>). <strong>Oferenda (<code>+1 PD</code>):</strong> recebe automaticamente uma segunda resposta curta revelando uma vulnerabilidade, gatilho ou limite do fenômeno identificado.</p>\n"
+    },
+    {
+      "id": "liturgia-prece-de-amparo",
+      "name": "Prece de Amparo",
+      "html": "<p><strong>Acesso -</strong> Grau I · Comunhão 1.</p>\n<p><strong><code>Ação Extra</code></strong>, <code>3 Karma</code> (ou <code>1 PD</code>), <code>5m</code>, automático. Um voluntário recebe <strong><code>+2</code></strong> no próximo teste defensivo, Evasão ou ação diretamente amparada pelo Preceito até o início do próximo turno do celebrante. <strong>Oferenda (<code>+1 PD</code>):</strong> estende o benefício a até <code>3 aliados</code> voluntários no alcance.</p>\n"
+    },
+    {
+      "id": "liturgia-decreto-de-sancao",
+      "name": "Decreto de Sanção",
+      "html": "<p><strong>Acesso -</strong> Grau I · Comunhão 1.</p>\n<p><code>Ação Principal</code>, <code>3 Karma</code> (ou <code>1 PD</code>), <code>15m</code>, 1 alvo. Ataque direto de <code>Presença + Comunhão Divina</code> contra CA (com Evasão e cobertura cabíveis). Total causa <strong><code>1d8</code> de dano Divino</strong> (evolui para <strong><code>1d10</code></strong> na Etapa III e <strong><code>2d6</code></strong> na Etapa V); Parcial causa metade; Falha nada. <strong>Oferenda (<code>+1 PD</code>):</strong> o golpe ignora <code>Resistência Média (2)</code> e, em Acerto Total, marca o alvo concedendo <code>+2</code> no próximo ataque direto de um aliado contra ele até o início do próximo turno do celebrante.</p>\n"
+    },
+    {
+      "id": "liturgia-vaso-de-graca",
+      "name": "Vaso de Graça",
+      "html": "<p><strong>Acesso -</strong> Grau II · Etapa II e Comunhão 1.</p>\n<p><code>Ação Principal</code>, <code>4 Karma</code> (ou <code>2 PD</code>), <code>5m</code>, 1 criatura voluntária ou Inconsciente, automático. Restaura <strong><code>1d10 + Presença</code> de Vida</strong> e encerra <code>Sangramento</code> comum ou <code>Abalado</code>. <strong>Oferenda (<code>+1 PD</code>):</strong> em vez de curar na hora, suspende a graça como uma <em>Vigília</em> por <code>2 rodadas</code>, disparando automaticamente se o alvo cair abaixo de <code>50% PV</code> ou a <code>0 PV</code>.</p>\n"
+    },
+    {
+      "id": "liturgia-intercessao",
+      "name": "Intercessão",
+      "html": "<p><strong>Acesso -</strong> Grau II · Etapa II e Comunhão 1.</p>\n<p><code>Reação</code>, <code>5 Karma</code> (ou <code>2 PD</code>), <code>15m</code>, automático. Concede <code>+1d20</code> em teste defensivo <strong>ou</strong> <code>+2 CA</code> contra um ataque sobrenatural/direto antes da comparação final. <strong>Oferenda (<code>+1 PD</code>):</strong> eleva o bônus de defesa para <strong><code>+4 CA</code></strong> contra aquele ataque <strong>ou</strong>, se o ataque falhar, devolve <strong><code>1d8</code> de dano Divino</strong> automático ao agressor.</p>\n"
+    },
+    {
+      "id": "liturgia-testemunho-sagrado",
+      "name": "Testemunho Sagrado",
+      "html": "<p><strong>Acesso -</strong> Grau II · Etapa II e Comunhão 1.</p>\n<p><code>Ritual de 1 TE</code>, <code>3 Karma</code> (ou <code>1 PD</code>), até <code>6 voluntários</code> a <code>5m</code>. Todos percebem quebra deliberada do juramento até o amanhecer. <strong>Oferenda (<code>+2 PD</code>):</strong> converte o pacto em <strong>Cláusula Viva</strong> — quebrar deliberadamente a promessa causa <strong><code>2d8</code> de dano Divino</strong> imediato e aplica <em>Abalado</em> na cena ao infrator.</p>\n"
+    },
+    {
+      "id": "liturgia-purificacao-liturgica",
+      "name": "Purificação Litúrgica",
+      "html": "<p><strong>Acesso -</strong> Grau III · Etapa III e Comunhão 1.</p>\n<p><code>Ritual de 1 TE</code>, <code>6 Karma</code> (ou <code>3 PD</code>), toque ou raio <code>2m</code>, <code>Presença + Comunhão CD 18</code>. Remove até <code>3 Cargas</code> de Corrupção, 1 condição de até Grau II, 1 maldição II ou suprime contaminação de objeto. <strong>Modo Rápido de Combate (<code>3 PD</code>, <code>0 Karma</code>):</strong> executada como <strong><code>Ação Principal</code></strong> em toque sobre 1 criatura, removendo <code>1 condição grave</code> ou <code>2 Cargas efetivas</code> de Corrupção (<code>CD 18</code>).</p>\n"
+    },
+    {
+      "id": "liturgia-expulsao",
+      "name": "Expulsão",
+      "html": "<p><strong>Acesso -</strong> Grau III · Etapa III e Comunhão 1.</p>\n<p><code>Ação Principal</code>, <code>7 Karma</code> (ou <code>3 PD</code>), <code>15m</code>. Mantém a dispensa/supressão de invocações, possessores, seres incorpóreos e vínculos. <strong>Oferenda (<code>+2 PD</code>):</strong> pode atingir <strong>qualquer criatura hostil</strong> (mesmo sem invocação/possessão), causando <strong><code>2d6</code> de dano Divino</strong> (metade no parcial) e, em Acerto Total, suprimindo <code>1 efeito sustentado</code> (Domínio, Forma ou técnica sustentada) até o início do próximo turno do celebrante.</p>\n"
+    }
+  ],
+  "pantheons": [
+    {
+      "id": "panteao-grego-asa-da-gloria",
+      "name": "Panteão Grego — Asa da Glória",
+      "entries": [
+        {
+          "id": "panteao-grego-asa-da-gloria-lei-de-oferenda",
+          "name": "Lei de Oferenda — Façanha",
+          "html": "<p>Vencer oposição de ranque igual ou maior, superar <code>CD 15+</code> ou proteger alguém sob risco real diante de testemunha - <strong><code>+2 PD</code></strong>.</p>\n"
+        },
+        {
+          "id": "panteao-grego-asa-da-gloria-vinculo",
+          "name": "Vínculo — Kleos",
+          "html": "<p><code>1x/cena</code>, ao concluir a Façanha, escolhe você ou testemunha voluntária (<code>15m</code>): concede <code>+1d20</code> no próximo teste para continuar o objetivo <strong>e</strong> entrega <strong><code>1 Centelha Divina</code></strong> (<code>−2 Karma</code> na próxima técnica/habilidade até o fim da cena).</p>\n"
+        },
+        {
+          "id": "panteao-grego-asa-da-gloria-resposta",
+          "name": "Resposta — Desafio Heroico",
+          "html": "<p><code>Movimento</code>, <code>4 Karma</code> (ou <code>2 PD</code>), inimigo a <code>15m</code>. Até o fim do próximo turno, o 1º ataque direto seu contra ele e dele contra você ganham <code>+1d20</code>. <strong>Cláusula:</strong> se o desafiado atacar outra pessoa que não inclua você, sofre <strong><code>1d8</code> de dano Divino</strong> automático.</p>\n"
+        },
+        {
+          "id": "panteao-grego-asa-da-gloria-autoridade",
+          "name": "Autoridade — Virada Trágica",
+          "html": "<p><code>Reação</code>, <code>4 Karma</code> (ou <code>2 PD</code>), <code>1x/cena</code>. Rerrola um teste próprio falho antes das consequências: se pago em Karma, rola com 1 dado a menos (mín. <code>1d20</code>); <strong>se pago em <code>2 PD</code>, mantém a reserva inteira e, se obtiver sucesso, recupera <code>1 PD</code></strong>.</p>\n"
+        },
+        {
+          "id": "panteao-grego-asa-da-gloria-asa",
+          "name": "Asa — Asa da Glória",
+          "html": "<p><code>Principal</code>, <code>5 PD</code> (ou <code>8 Karma</code>), <code>3 rodadas</code>, você + até <code>3 aliados</code> (<code>15m</code>). Primeira ação por rodada de cada beneficiário contra a ameaça declarada recebe <code>+1d20</code>. <strong>Cláusula Viva:</strong> sempre que um beneficiário obtiver Acerto Total contra a ameaça, causa <strong><code>+1d8</code> de dano Divino</strong> adicional e reduz em <code>3 Karma</code> sua próxima técnica até o fim do turno seguinte.</p>\n"
+        },
+        {
+          "id": "panteao-grego-asa-da-gloria-intervencao",
+          "name": "Intervenção — Apoteose da Façanha",
+          "html": "<p><code>Principal</code>, <code>8 PD</code>, <code>1x/aventura</code>. Mantém os 3 modos (escudo <code>5d10</code> em estrutura por 3 rodadas; ataque de técnica conhecida contra alvo intocável a <code>15m</code>; ou travessia de <code>15m</code> para 6 voluntários superando 1 barreira). <strong>Oferenda Plena (<code>10 PD</code>):</strong> no modo de ataque, a técnica executada junto não consome Karma; nos demais modos, recebe <code>+1d20</code> na oposição.</p>\n"
+        }
+      ]
+    },
+    {
+      "id": "panteao-romano-asa-da-autoridade",
+      "name": "Panteão Romano — Asa da Autoridade",
+      "entries": [
+        {
+          "id": "panteao-romano-asa-da-autoridade-lei-de-oferenda",
+          "name": "Lei de Oferenda — Dever Cumprido",
+          "html": "<p>Cumprir responsabilidade declarada apesar de custo pessoal - <strong><code>+2 PD</code></strong>.</p>\n"
+        },
+        {
+          "id": "panteao-romano-asa-da-autoridade-vinculo",
+          "name": "Vínculo — Auctoritas",
+          "html": "<p><code>Reação</code>, <code>0 Karma</code>, <code>1x/cena</code>, aliado a <code>15m</code>. Concede <code>+1d20</code> (sem exigir a Perícia usada). <strong>Oferenda (<code>+1 PD</code>):</strong> soma também <strong><code>+2</code></strong> ao resultado final daquela rolagem.</p>\n"
+        },
+        {
+          "id": "panteao-romano-asa-da-autoridade-resposta",
+          "name": "Resposta — Formação Fechada",
+          "html": "<p><code>Movimento</code>, <code>4 Karma</code> (ou <code>2 PD</code>), até <code>3 voluntários</code> a <code>5m</code>. Até o início do próximo turno, cada um recebe <code>+2 CA</code> e <strong><code>Resistência Leve (1)</code></strong> enquanto estiver a até <code>5m</code> de outra beneficiária.</p>\n"
+        },
+        {
+          "id": "panteao-romano-asa-da-autoridade-autoridade",
+          "name": "Autoridade — Lex Sacra",
+          "html": "<p><code>Principal</code>, <code>6 Karma</code> (ou <code>3 PD</code>), <code>1x/cena</code>, raio <code>5m</code> pela cena. Declara regra observável: 1ª ação hostil infratora por rodada sofre Desvantagem e 1ª ação aliada fiel ganha <code>+1d20</code>. <strong>Cláusula Viva:</strong> a primeira violação hostil de cada rodada dispara descarga automática de <strong><code>1d10</code> de dano Divino</strong> no infrator.</p>\n"
+        },
+        {
+          "id": "panteao-romano-asa-da-autoridade-asa",
+          "name": "Asa — Asa da Autoridade",
+          "html": "<p><code>Principal</code>, <code>5 PD</code> (ou <code>8 Karma</code>), <code>3 rodadas</code>, até <code>3 aliados</code> a <code>5m</code>. Na ativação e início dos 2 turnos seguintes, escolhe 1 ordem: <em>Avançar</em> (<code>+2m</code> Deslocamento), <em>Sustentar</em> (<code>+2 CA</code>), <em>Retirar</em> (mover até o Deslocamento sem ação) ou <strong>Investir</strong> (próximo ataque do aliado causa <strong><code>+1d8</code> Divino</strong> e ignora <code>Resistência Média (2)</code>).</p>\n"
+        },
+        {
+          "id": "panteao-romano-asa-da-autoridade-intervencao",
+          "name": "Intervenção — Pax Juramentada",
+          "html": "<p><code>Ritual 3 rodadas</code>, <code>8 PD</code>, <code>1x/aventura</code>, raio <code>10m</code> ou corredor <code>30×5m</code>. Signatários comprometem-se a não atacar durante a finalidade; violação deliberada zera PD/Comunhão do infrator na cena, aplica <strong><code>3d8</code> de dano Divino</strong> automático e retira sua Reação até o fim da rodada. <strong>Oferenda Plena (<code>10 PD</code>):</strong> rito concluído em <code>1 Ação Principal</code>.</p>\n"
+        }
+      ]
+    },
+    {
+      "id": "panteao-nordico-asa-do-destino",
+      "name": "Panteão Nórdico — Asa do Destino",
+      "entries": [
+        {
+          "id": "panteao-nordico-asa-do-destino-lei-de-oferenda",
+          "name": "Lei de Oferenda — Preço Aceito",
+          "html": "<p>Declarar consequência real antes de teste perigoso e aceitá-la - <strong><code>+2 PD</code></strong>.</p>\n"
+        },
+        {
+          "id": "panteao-nordico-asa-do-destino-vinculo",
+          "name": "Vínculo — Sangue na Runa",
+          "html": "<p><code>0 Karma</code>, <code>1x/rodada</code>. Sofre <code>1d4</code> de perda direta de Vida (irredutível) para somar <code>+2</code> a um teste próprio <strong>OU</strong> (<code>1x/cena</code>) converte <code>1d4</code> de perda direta de Vida em <strong><code>+1 PD</code></strong> imediato.</p>\n"
+        },
+        {
+          "id": "panteao-nordico-asa-do-destino-resposta",
+          "name": "Resposta — Runa Preparada",
+          "html": "<p><code>1 TE</code>, <code>4 Karma</code> (ou <code>2 PD</code>), toque. Grava runa de <code>+1d20</code> em criatura/objeto até o próximo descanso longo seguro. <strong>Se inscrita com <code>2 PD</code>:</strong> ao apagá-la, além de <code>+1d20</code>, reduz em <strong><code>3 Karma</code></strong> o custo da ação favorecida.</p>\n"
+        },
+        {
+          "id": "panteao-nordico-asa-do-destino-autoridade",
+          "name": "Autoridade — Último Fôlego",
+          "html": "<p><code>Reação</code>, <code>6 Karma</code> (ou <code>3 PD</code>), <code>1x/cena</code>, <code>15m</code>. Mantém criatura que cairia a 0 com <code>1 Vida</code> (Exausta) até receber cura antes do próximo turno do celebrante. <strong>Se paga em <code>3 PD</code>:</strong> concede também <strong><code>1d8 + Presença</code> de Escudo Temporário</strong> imediato para protegê-la até a cura.</p>\n"
+        },
+        {
+          "id": "panteao-nordico-asa-do-destino-asa",
+          "name": "Asa — Asa do Destino",
+          "html": "<p><code>Principal</code>, <code>5 PD</code> (ou <code>8 Karma</code>), <code>3 rodadas</code>, você + até <code>3 aliados</code> (<code>15m</code>). Cada beneficiário pode rerrolar 1 teste falho sofrendo <code>1d6</code> de perda direta de Vida. <strong>Cláusula Viva:</strong> sempre que um beneficiário pagar perda de Vida por esta Asa ou por <em>Sangue na Runa</em>, seu próximo ataque ou técnica ofensiva soma <strong><code>+2d6</code> de dano Divino</strong>.</p>\n"
+        },
+        {
+          "id": "panteao-nordico-asa-do-destino-intervencao",
+          "name": "Intervenção — Ponte sobre o Fim",
+          "html": "<p><code>Ritual 3 rodadas</code>, <code>8 PD</code>, <code>1x/aventura</code>, até <code>6 voluntários</code> a <code>5m</code>, destino conhecido a até <code>60m</code> atravessando 1 barreira/cerco. Viajantes ficam Exaustos e perdem 1 suprimento. <strong>Oferenda Plena (<code>10 PD</code>):</strong> sem perda de suprimentos e os viajantes sofrem apenas <em>Abalado</em> em vez de <em>Exausto</em>.</p>\n"
+        }
+      ]
+    },
+    {
+      "id": "panteao-egipcio-asa-da-balanca",
+      "name": "Panteão Egípcio — Asa da Balança",
+      "entries": [
+        {
+          "id": "panteao-egipcio-asa-da-balanca-lei-de-oferenda",
+          "name": "Lei de Oferenda — Nome Preservado",
+          "html": "<p>Restaurar registro apagado, proteger um morto, cumprir rito de passagem ou defender verdade sob risco - <strong><code>+2 PD</code></strong>.</p>\n"
+        },
+        {
+          "id": "panteao-egipcio-asa-da-balanca-vinculo",
+          "name": "Vínculo — Olho da Balança",
+          "html": "<p><code>1 TE</code>, <code>0 Karma</code>, <code>1x/cena</code>, toque/raio <code>5m</code> (detecta consagração, maldição, possessão ou alteração de identidade). <strong>Modo Combate (<code>Ação Extra</code>, <code>1 PD</code>):</strong> realiza a mesma detecção imediatamente sobre <code>1 alvo</code> percebido a até <code>10m</code>.</p>\n"
+        },
+        {
+          "id": "panteao-egipcio-asa-da-balanca-resposta",
+          "name": "Resposta — Nome que Desnuda",
+          "html": "<p><code>Principal</code>, <code>4 Karma</code> (ou <code>2 PD</code>), <code>15m</code>. Revela forma real, suspende invisibilidade/disfarce e retira Reação de possessor até o próximo turno. <strong>Oferenda (<code>+1 PD</code>):</strong> impõe <strong><code>−2 na CA Total</code></strong> do alvo revelado durante esse intervalo.</p>\n"
+        },
+        {
+          "id": "panteao-egipcio-asa-da-balanca-autoridade",
+          "name": "Autoridade — Pesagem de Ma’at",
+          "html": "<p><code>1 TE</code>, <code>6 Karma</code> (ou <code>3 PD</code>), <code>CD 18</code> (julga até 3 afirmações factuais). <strong>Modo Combate (<code>Principal</code>, <code>3 PD</code>, <code>15m</code>):</strong> julga um inimigo por transgressão testemunhada em teste oposto (<code>Presença + Comunhão</code> contra <code>Presença + Enganação</code> ou <code>Espírito + Ocultismo</code>); vitória causa <strong><code>2d6</code> de dano Divino</strong> e aplica <strong><code>Enfraquecido</code></strong> por 1 rodada.</p>\n"
+        },
+        {
+          "id": "panteao-egipcio-asa-da-balanca-asa",
+          "name": "Asa — Asa da Balança",
+          "html": "<p><code>Principal</code>, <code>5 PD</code> (ou <code>8 Karma</code>), aura <code>5m</code>, <code>3 rodadas</code>. Revela marcas ocultas, impõe Desvantagem a Corrupção/possessão/invocação hostil e impede reanimação. <strong>Cláusula Viva:</strong> qualquer inimigo que inicie ação de Corrupção, disfarce ou possessão dentro da aura sofre <strong><code>1d8</code> de dano Divino</strong> automático.</p>\n"
+        },
+        {
+          "id": "panteao-egipcio-asa-da-balanca-intervencao",
+          "name": "Intervenção — Julgamento do Coração",
+          "html": "<p><code>1 TE</code>, <code>8 PD</code>, <code>1x/aventura</code>, <code>15m</code>. Encerra maldição até Grau V, liberta identidade, sela presença na cena ou restitui nome apagado. <strong>Oferenda Plena (<code>10 PD</code>):</strong> recebe <code>+1d20</code> na oposição e pode ser proferido em <code>3 rodadas</code> de combate.</p>\n"
+        }
+      ]
+    },
+    {
+      "id": "panteao-hindu-asa-do-dharma",
+      "name": "Panteão Hindu — Asa do Dharma",
+      "entries": [
+        {
+          "id": "panteao-hindu-asa-do-dharma-lei-de-oferenda",
+          "name": "Lei de Oferenda — Dharma Assumido",
+          "html": "<p>Cumprir <em>Preservar</em>, <em>Transformar</em> ou <em>Encerrar</em> sob risco real - <strong><code>+2 PD</code></strong>.</p>\n"
+        },
+        {
+          "id": "panteao-hindu-asa-do-dharma-vinculo",
+          "name": "Vínculo — Três Aspectos",
+          "html": "<p>Passivo, <code>0 Karma</code>. Primeira rolagem de Comunhão alinhada ao aspecto recebe <code>+1d20</code>; <strong>se essa rolagem obtiver sucesso, recupera <code>+1 PD</code></strong> (<code>1x/cena</code>).</p>\n"
+        },
+        {
+          "id": "panteao-hindu-asa-do-dharma-resposta",
+          "name": "Resposta — Mudança de Aspecto",
+          "html": "<p><code>Movimento</code>, <code>4 Karma</code> (ou <code>2 PD</code>), voluntário a <code>5m</code>. Troca o aspecto: <em>Preservar</em> (<code>+2 CA</code>); <em>Transformar</em> (<code>2m</code> ignorando terreno difícil); <em>Encerrar</em> (<code>+1d20</code> em resistência <strong>ou</strong> <strong><code>+1d8</code> de dano Divino</strong> no próximo ataque contra alvo que encarne injustiça na cena).</p>\n"
+        },
+        {
+          "id": "panteao-hindu-asa-do-dharma-autoridade",
+          "name": "Autoridade — Roda do Retorno",
+          "html": "<p><code>Reação</code>, <code>6 Karma</code> (ou <code>3 PD</code>), <code>1x/cena por alvo</code>, <code>15m</code>. Adia metade do dano e 1 condição até o fim do próximo turno do alvo; sucesso em ação do aspecto anula o débito. <strong>Oferenda (<code>+1 PD</code>):</strong> se o débito for anulado, o aliado recebe <strong><code>+1d8</code> de dano Divino</strong> no próximo ataque ou técnica ofensiva.</p>\n"
+        },
+        {
+          "id": "panteao-hindu-asa-do-dharma-asa",
+          "name": "Asa — Asa do Dharma",
+          "html": "<p><code>Principal</code>, <code>5 PD</code> (ou <code>8 Karma</code>), <code>3 rodadas</code>, até <code>3 aliados</code> a <code>5m</code>. Em cada pulso escolhe 1 aspecto com <strong>Cláusula Viva</strong>:</p>\n<ul>\n<li><p><em>Preservar:</em> <code>+2 CA</code> e a primeira vez na rodada que um beneficiário sofrer dano, recupera <code>1d8</code> de Vida automaticamente.</p></li>\n<li><p><em>Transformar:</em> <code>+1d20</code> em técnica/deslocamento contestado e reduz em <code>3 Karma</code> a próxima técnica do beneficiário na rodada.</p></li>\n<li><p><em>Encerrar:</em> <code>+1d20</code> em resistência e ataques dos beneficiários ignoram <code>Resistência Alta (3)</code> até o próximo turno.</p></li>\n</ul>\n"
+        },
+        {
+          "id": "panteao-hindu-asa-do-dharma-intervencao",
+          "name": "Intervenção — Restauração do Ciclo",
+          "html": "<p><code>1 TE</code>, <code>8 PD</code>, <code>1x/aventura</code>. Estabiliza e cura <code>3d10</code> de Vida em até 6 voluntários (<code>15m</code>), restaura terreno (<code>10m</code>) ou encerra transformação Grau V. <strong>Oferenda Plena (<code>10 PD</code>):</strong> pode ser executada como <strong><code>Ação Principal</code></strong> no meio do combate.</p>\n"
+        }
+      ]
+    },
+    {
+      "id": "panteao-xintoista-asa-da-pureza",
+      "name": "Panteão Xintoísta — Asa da Pureza",
+      "entries": [
+        {
+          "id": "panteao-xintoista-asa-da-pureza-lei-de-oferenda",
+          "name": "Lei de Oferenda — Misogi",
+          "html": "<p>Limpar contaminação, reparar limiar profanado ou barrar intrusão sob risco real - <strong><code>+2 PD</code></strong>.</p>\n"
+        },
+        {
+          "id": "panteao-xintoista-asa-da-pureza-vinculo",
+          "name": "Vínculo — Olhar do Limiar",
+          "html": "<p><code>1 TE</code>, <code>0 Karma</code>, marca passagem (<code>5m</code>) ou círculo (<code>2m</code>) até descanso longo seguro (detecta travessia a <code>100m</code>). A primeira vez na cena que o limiar detectar uma intrusão hostil real, o celebrante ganha <strong><code>+1 PD</code></strong>.</p>\n"
+        },
+        {
+          "id": "panteao-xintoista-asa-da-pureza-resposta",
+          "name": "Resposta — Ofuda de Contenção",
+          "html": "<p><code>Principal</code>, <code>4 Karma</code> (ou <code>2 PD</code>), <code>5m</code>, selo (<code>CA 12, 4 Vida</code>). Impede teleporte, mudança de forma, possessão e travessia imaterial (vitória por 5 dura a cena). <strong>Oferenda (<code>+1 PD</code>):</strong> enquanto o <em>Ofuda</em> estiver intacto no alvo, ele também não pode recuperar Vida ou Karma.</p>\n"
+        },
+        {
+          "id": "panteao-xintoista-asa-da-pureza-autoridade",
+          "name": "Autoridade — Corte do Impuro",
+          "html": "<p><code>Principal</code>, <code>6 Karma</code> (ou <code>3 PD</code>), <code>15m</code>, ataque de <code>Presença + Comunhão</code> contra CA. <strong>Agora atinge qualquer inimigo hostil:</strong> causa <strong><code>2d8</code> de dano Divino</strong> contra alvos comuns, ou <strong><code>3d8</code> de dano Divino + suspensão</strong> de 1 habilidade de Corrupção, possessão ou invocação até o próximo turno contra criaturas corrompidas, invocadas ou possuídas.</p>\n"
+        },
+        {
+          "id": "panteao-xintoista-asa-da-pureza-asa",
+          "name": "Asa — Asa da Pureza",
+          "html": "<p><code>Principal</code>, <code>5 PD</code> (ou <code>8 Karma</code>), aura <code>5m</code>, <code>3 rodadas</code>. Percebe travessias, concede <code>+1d20</code> em resistências e impõe Desvantagem a Corrupção/possessão/invocação hostil na aura. <strong>Cláusula Viva:</strong> no início de cada turno do celebrante, limpa automaticamente <code>1 condição simples negativa</code> ou <code>1 Carga Temporária de Corrupção</code> de cada aliado dentro da aura.</p>\n"
+        },
+        {
+          "id": "panteao-xintoista-asa-da-pureza-intervencao",
+          "name": "Intervenção — Santuário dos Dois Mundos",
+          "html": "<p><code>Ritual 3 rodadas</code>, <code>8 PD</code>, <code>1x/aventura</code>, raio <code>10m</code> a <code>15m</code>. Expulsa possessores e fecha travessias vencidas pela cena; em combate, aliados dentro do santuário recuperam <strong><code>1d8</code> de Vida</strong> no início do turno do celebrante (por até 3 rodadas). <strong>Oferenda Plena (<code>10 PD</code>):</strong> <code>+1d20</code> na rolagem de oposição contra todas as fontes presentes.</p>\n"
+        }
+      ]
+    },
+    {
+      "id": "panteao-taoista-asa-do-mandato",
+      "name": "Panteão Taoísta — Asa do Mandato",
+      "entries": [
+        {
+          "id": "panteao-taoista-asa-do-mandato-lei-de-oferenda",
+          "name": "Lei de Oferenda — Responsabilidade Registrada",
+          "html": "<p>Cumprir dever registrado em selo/escrita, restaurar harmonia ou honrar conselho ancestral sob custo - <strong><code>+2 PD</code></strong>.</p>\n"
+        },
+        {
+          "id": "panteao-taoista-asa-do-mandato-vinculo",
+          "name": "Vínculo — Registro Celeste",
+          "html": "<p><code>1 TE</code>, <code>0 Karma</code> (ou <strong><code>Movimento</code>, <code>1 PD</code></strong> em combate), <code>15m</code>. Cria sinal rastreável a <code>100m</code> (direção e mudança de estado/forma) até o fim da cena.</p>\n"
+        },
+        {
+          "id": "panteao-taoista-asa-do-mandato-resposta",
+          "name": "Resposta — Selo de Nomeação",
+          "html": "<p><code>Principal</code>, <code>4 Karma</code> (ou <code>2 PD</code>), <code>5m</code> (até 3 ativos). Concede papel (<em>Guardião, Mensageiro ou Juiz</em>) com <code>+1d20</code> no 1º teste do papel por turno. <strong>Fluência do Mandato:</strong> <code>1x por turno como Ação Livre</code>, o celebrante pode enviar <code>1 PD</code> da própria reserva ao portador de um Selo de Nomeação (como Centelha Divina de <code>−2 Karma</code> para a próxima ação do papel).</p>\n"
+        },
+        {
+          "id": "panteao-taoista-asa-do-mandato-autoridade",
+          "name": "Autoridade — Petição aos Ancestrais",
+          "html": "<p><code>3 rodadas</code> ou <code>1 TE</code>, <code>6 Karma</code> (ou <code>3 PD</code>), <code>CD 20</code>. Três perguntas factuais sobre evidência/lugar + <code>+1d20</code> no próximo teste com a informação. <strong>Oferenda (<code>+1 PD</code>):</strong> um participante adquire treinamento temporário Nível 1 (<code>+2</code>) na Perícia pertinente à memória ancestral até o fim da cena.</p>\n"
+        },
+        {
+          "id": "panteao-taoista-asa-do-mandato-asa",
+          "name": "Asa — Asa do Mandato",
+          "html": "<p><code>Principal</code>, <code>5 PD</code> (ou <code>8 Karma</code>), aura <code>5m</code>, <code>3 rodadas</code>. Atribui os selos <em>Protegido</em> (<code>+2 CA</code>), <em>Vigiado</em> e <em>Banido</em>. <strong>Cláusula Viva:</strong> se o alvo <em>Banido</em> atacar o <em>Protegido</em> (ou forçar entrada a <code>2m</code> do celebrante), o selo detona causando <strong><code>2d6</code> de dano Divino</strong> e empurrando-o <code>3m</code> para trás.</p>\n"
+        },
+        {
+          "id": "panteao-taoista-asa-do-mandato-intervencao",
+          "name": "Intervenção — Revisão do Céu",
+          "html": "<p><code>1 TE</code>, <code>8 PD</code>, <code>1x/aventura</code>, raio <code>10m</code> a <code>15m</code>. Suspende regra divina, maldição institucional ou autoridade ilegítima na área pela cena. <strong>Oferenda Plena (<code>10 PD</code>):</strong> proclamada em <strong><code>1 Ação Principal</code></strong> durante um confronto.</p>\n"
+        }
+      ]
+    },
+    {
+      "id": "panteao-das-lendas-tupi-guarani-asa-do-assombro",
+      "name": "Panteão das Lendas Tupi-Guarani — Asa do Assombro",
+      "entries": [
+        {
+          "id": "panteao-das-lendas-tupi-guarani-asa-do-assombro-lei-de-oferenda",
+          "name": "Lei de Oferenda — História que Não Some",
+          "html": "<p>Recuperar história apagada, proteger comunidade ignorada, dar testemunho verdadeiro ou enfrentar perigo de aviso popular sob risco - <strong><code>+2 PD</code></strong>.</p>\n"
+        },
+        {
+          "id": "panteao-das-lendas-tupi-guarani-asa-do-assombro-vinculo",
+          "name": "Vínculo — Ouvido do Assombro",
+          "html": "<p><code>1 TE</code>, <code>0 Karma</code>, <code>1x/cena</code> por rumor (<code>5m</code>). Obtém pista verdadeira sobre gatilho, território ou vítima; <strong>na primeira vez na cena em que agir diretamente guiado por essa pista, ganha <code>+1 PD</code></strong>.</p>\n"
+        },
+        {
+          "id": "panteao-das-lendas-tupi-guarani-asa-do-assombro-resposta",
+          "name": "Resposta — Quem Conta, Chama",
+          "html": "<p><code>Principal</code>, <code>4 Karma</code> (ou <code>2 PD</code>), até <code>3 aliados</code> (<code>15m</code>). Cada beneficiário ganha <code>+1d20</code> no próximo teste para localizar, resistir ou atacar a ameaça testemunhada. <strong>Oferenda (<code>+1 PD</code>):</strong> o primeiro ataque de cada beneficiário que acertar essa ameaça até o próximo turno causa <strong><code>+1d6</code> de dano Divino/Mental</strong>.</p>\n"
+        },
+        {
+          "id": "panteao-das-lendas-tupi-guarani-asa-do-assombro-autoridade",
+          "name": "Autoridade — Assombro de Esquina",
+          "html": "<p><code>Reação</code>, <code>6 Karma</code> (ou <code>3 PD</code>), <code>15m</code>. Impõe Desvantagem a ataque hostil contra criatura isolada (<code>5m</code>), Caída, Imobilizada ou Morrendo (e retira a Reação do agressor em acerto total). <strong>Contra-assombro:</strong> se o ataque hostil <strong>falhar</strong> após a Desvantagem, o agressor sofre <strong><code>2d6</code> de dano Divino/Mental</strong> e fica <em>Amedrontado</em> até o fim do próximo turno dele.</p>\n"
+        },
+        {
+          "id": "panteao-das-lendas-tupi-guarani-asa-do-assombro-asa",
+          "name": "Asa — Asa do Assombro",
+          "html": "<p><code>Principal</code>, <code>5 PD</code> (ou <code>8 Karma</code>), aura <code>5m</code>, <code>3 rodadas</code>. Revela ameaças ocultas/invisíveis e impõe Desvantagem ao 1º ataque hostil por rodada contra vulnerável. <strong>Cláusula Viva:</strong> sempre que um inimigo errar um ataque dentro da aura ou tentar fugir dela, sofre <strong><code>1d8</code> de dano Divino</strong> e tem o Deslocamento reduzido à metade até o fim do turno dele.</p>\n"
+        },
+        {
+          "id": "panteao-das-lendas-tupi-guarani-asa-do-assombro-intervencao",
+          "name": "Intervenção — A Cidade se Lembra",
+          "html": "<p><code>1 TE</code>, <code>8 PD</code>, <code>1x/aventura</code>, raio <code>10m</code>. Restitui memórias verdadeiras, aponta rotas de abrigo (<code>+1d20</code> na retirada) e impõe <strong><code>Vulnerável</code> e <code>−2 CA</code></strong> à fonte do apagamento até o fim da cena. <strong>Oferenda Plena (<code>10 PD</code>):</strong> <code>+1d20</code> na oposição contra a fonte.</p>\n"
+        }
+      ]
+    },
+    {
+      "id": "panteao-ioruba-asa-do-axe",
+      "name": "Panteão Iorubá — Asa do Axé",
+      "entries": [
+        {
+          "id": "panteao-ioruba-asa-do-axe-lei-de-oferenda",
+          "name": "Lei de Oferenda — Reciprocidade",
+          "html": "<p>Fazer oferenda real, devolver ajuda recebida, abrir caminho para a comunidade ou circular recursos sob custo - <strong><code>+2 PD</code></strong>.</p>\n"
+        },
+        {
+          "id": "panteao-ioruba-asa-do-axe-vinculo",
+          "name": "Vínculo — Axé Compartilhado",
+          "html": "<p>Passivo, <code>0 Karma</code>. Sempre que ganhar PD em cena, pode converter <code>1 PD</code> em <strong>Impulso de Axé</strong> para um aliado voluntário a <code>5m</code>: o aliado consome o Impulso antes de uma rolagem para receber <strong><code>+1d20</code> e <code>−2 Karma</code></strong> no custo daquela ação.</p>\n"
+        },
+        {
+          "id": "panteao-ioruba-asa-do-axe-resposta",
+          "name": "Resposta — Oferenda Recíproca",
+          "html": "<p><code>Principal</code>, <code>4 Karma</code> (ou <code>2 PD</code>), até <code>3 voluntários</code> a <code>5m</code>. cada aliado participante paga apenas <strong><code>2 Karma</code></strong> — ou o celebrante paga <strong><code>+1 PD</code></strong> por todos — para que cada contribuinte receba <strong><code>+1d20</code> e <code>+1d6</code> de dano ou cura</strong> na próxima ação voltada ao objetivo comum na cena.</p>\n"
+        },
+        {
+          "id": "panteao-ioruba-asa-do-axe-autoridade",
+          "name": "Autoridade — Caminho de Encruzilhada",
+          "html": "<p><code>Movimento</code>, <code>4 Karma</code> (ou <code>2 PD</code>), você + até <code>3 aliados</code> (<code>5m</code>). Movem até <code>10m</code> ignorando terreno difícil e reações de movimento. <strong>Oferenda (<code>+1 PD</code>):</strong> ao concluir o trajeto, cada beneficiário recebe <strong><code>+2</code></strong> no próximo ataque ou teste defensivo até o fim do turno.</p>\n"
+        },
+        {
+          "id": "panteao-ioruba-asa-do-axe-asa",
+          "name": "Asa — Asa do Axé",
+          "html": "<p><code>Principal</code>, <code>5 PD</code> (ou <code>8 Karma</code>), <code>3 rodadas</code>, até <code>4 voluntários</code> a <code>5m</code>. <strong>Cláusula Viva:</strong> a primeira vez por rodada que um marcado obtiver sucesso em teste real, repassa <strong><code>+1d20</code></strong> ao próximo teste de outro marcado a <code>5m</code> <strong>e restaura <code>2 Karma</code></strong> na reserva de quem recebeu o passe (1x/rodada por criatura).</p>\n"
+        },
+        {
+          "id": "panteao-ioruba-asa-do-axe-intervencao",
+          "name": "Intervenção — Roda dos Vivos",
+          "html": "<p><code>Principal</code>, <code>8 PD</code>, <code>1x/aventura</code>, até <code>9 voluntários</code> (<code>15m</code>). Estabiliza Morrendo, distribui reserva compartilhada de <code>5d8</code> de cura e permite transferir condição removível. <strong>Oferenda Plena (<code>10 PD</code>):</strong> eleva a cura compartilhada para <strong><code>7d8</code></strong> e remove até <code>2 condições graves</code> diretamente sem precisar transferi-las.</p>\n"
+        }
+      ]
+    }
+  ]
+}

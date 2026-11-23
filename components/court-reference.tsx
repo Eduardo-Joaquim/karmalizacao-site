@@ -108,8 +108,8 @@ export function CourtReference() {
               </h5>
               <p>
                 Grau {s.grade} · Vida {s.life} · CA {s.ca} · Deslocamento{" "}
-                {s.movement} m · Chamada {s.call} Karma · Manutenção{" "}
-                {s.maintenance} Karma de Geppeto
+                {s.movement} m · Chamada {s.call} Karma · Manutenção (a cada 5
+                rodadas / entre cenas) {s.maintenance} Karma de Geppeto
               </p>
               <p>
                 {s.attributes.map((v, i) => `${attrs[i]} ${v}`).join(" · ")}

@@ -39,7 +39,7 @@
     "id": 7,
     "name": "Regência de Comando Neural",
     "focus": "Invocador / Criador de Constructos",
-    "effect": "Reduz em -1 de Karma (mínimo 1) o custo de Manutenção de todas as suas Invocações e dispositivos ativos. Suas invocações somam +2 na CA e nos testes de ataque, e uma delas pode receber ordens por turno mesmo sem linha de visão direta."
+    "effect": "Reduz em 1 Karma a Manutenção das suas Invocações e autômatos ativos a cada ciclo de cinco rodadas ou entre cenas substanciais. A manutenção positiva custa no mínimo 1 Karma e a manutenção-base 0 permanece gratuita. Suas invocações somam +2 na CA e nos testes de ataque, e uma delas pode receber ordens por turno mesmo sem linha de visão direta."
   },
   {
     "id": 8,

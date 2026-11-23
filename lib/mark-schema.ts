@@ -1,0 +1,56 @@
+import { z } from "zod";
+const count = z.number().int().min(0).max(99999);
+export const markRuntimeSchema = z.object({
+  grafts: count.max(6).optional(),
+  returnDamage: count.max(2).optional(),
+  destroyed: count.max(6).optional(),
+  fullUsed: z.boolean().optional(),
+  promiseUsed: z.boolean().optional(),
+  intrinsicShield: count.optional(),
+  shieldExpiry: count.optional(),
+  matrixTemporary: count.max(10).optional(),
+  demonDebtRound: count.optional(),
+  profetisaRound: count.optional(),
+  bonusDieRound: count.optional(),
+  predatorRound: count.optional(),
+  siphonRound: count.optional(),
+  transferRound: count.optional(),
+  absorbRound: count.optional(),
+  nextTestThrough: count.optional(),
+  mourningTarget: z.string().max(100).optional(),
+  focusTechnique: z.string().max(100).optional(),
+});
+export type MarkRuntime = z.infer<typeof markRuntimeSchema>;
+export const markActionShape = {
+  type: z.literal("mark"),
+  operation: z.enum([
+    "activatePartial",
+    "activateFull",
+    "endForm",
+    "extend",
+    "destroy",
+    "retract",
+    "promise",
+    "mourningHealed",
+    "absorb",
+    "siphon",
+    "transfer",
+    "predator",
+    "bonusDie",
+    "focus",
+    "breakControl",
+  ]),
+  payment: z.enum(["karma", "temporary"]).optional(),
+  controlTotal: z.number().int().min(-50).max(99999).optional(),
+  count: count.max(999).optional(),
+  distance: z.number().finite().min(0).max(15).optional(),
+  target: z.string().trim().max(100).optional(),
+  condition: z.string().trim().max(100).optional(),
+  reducedCondition: z.string().trim().max(100).optional(),
+  reaction: z.boolean().optional(),
+  dice: z.array(z.number().int().min(1).max(100)).max(4).optional(),
+  tissueDice: z.array(z.number().int().min(1).max(6)).length(2).optional(),
+  sides: z.enum(["d4", "d6", "d8", "d10", "d12", "d20"]).optional(),
+};
+const markActionSchema = z.object(markActionShape);
+export type MarkAction = z.infer<typeof markActionSchema>;

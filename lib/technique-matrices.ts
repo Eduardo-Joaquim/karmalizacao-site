@@ -72,7 +72,7 @@ export function techniqueProfile(
   discount = 0,
 ) {
   const i = Math.max(0, Math.min(4, Math.trunc(grade)));
-  const base = MATRIX_BASE[i],
+  const base = MATRIX_BASE[i] + Number(matrix === "Divino"),
     cap = Math.min(3, Math.floor(base / 2));
   return {
     damage: MATRIX_DAMAGE[matrix][i],
@@ -132,7 +132,7 @@ export function calculateElementalDefense(
       ? defense(element)
       : 0;
 }
-export const CORRUPT_CONTROL_BASE = 16;
+export const CORRUPT_CONTROL_BASE = 14;
 export function corruptionMatrixRisk(
   grade: number,
   success: boolean,

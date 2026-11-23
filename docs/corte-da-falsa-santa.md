@@ -141,11 +141,11 @@ Pinóquio, o Grilo Falante, a Fada Azul, o Gato, a Raposa, a Baleia e Pavio repr
 
 <!-- summons:start -->
 
-**Invocações detalhadas:** cada peça usa os próprios atributos e uma Reação por rodada, recuperada no início do turno de Geppeto. Chamadas, técnicas e manutenção são pagas com o Karma de Geppeto. Atacar permite deslocamento completo e um ataque básico; Manifestar permite metade do deslocamento e uma habilidade. Uma peça não recebe um segundo comando no mesmo turno. Uma reação de controle exige uma ordem previamente reservada.
+**Invocações detalhadas:** cada peça usa os próprios atributos e uma Reação por rodada, recuperada no início do turno de Geppeto. A chamada cobre as cinco primeiras rodadas da peça. No início da sexta e a cada cinco rodadas seguintes, Geppeto paga a manutenção ou recolhe a peça sem Fratura. Fora de combate, a decisão ocorre entre cenas substanciais, conforme o pacto. Chamadas, técnicas e manutenção usam o Karma de Geppeto. Atacar permite deslocamento completo e um ataque básico; Manifestar permite metade do deslocamento e uma habilidade. Uma peça não recebe um segundo comando no mesmo turno. Uma reação de controle exige uma ordem previamente reservada.
 
 ##### Pinóquio · O Menino de Madeira
 
-**Ficha da invocação:** Grau IV; Vida 45; CA 25; parcial 12–24; em 25, Atributo do ataque menor ou igual ao regente da CA; total 26+; em 25, Atributo do ataque maior que o regente da CA; deslocamento 11 m; chamada 8 Karma; manutenção entre cenas 3 Karma.
+**Ficha da invocação:** Grau IV; Vida 45; CA 25; parcial 12–24; em 25, Atributo do ataque menor ou igual ao regente da CA; total 26+; em 25, Atributo do ataque maior que o regente da CA; deslocamento 11 m; chamada 8 Karma; Manutenção (a cada 5 rodadas / entre cenas) 3 Karma.
 
 **Atributos:** FOR 2 · AGI 10 · CON 2 · INT 2 · PRE 12 · ESP 2.
 
@@ -165,7 +165,7 @@ Pinóquio, o Grilo Falante, a Fada Azul, o Gato, a Raposa, a Baleia e Pavio repr
 
 ##### Grilo Falante · A Consciência
 
-**Ficha da invocação:** Grau II; Vida 17; CA 19; parcial 9–18; em 19, Atributo do ataque menor ou igual ao regente da CA; total 20+; em 19, Atributo do ataque maior que o regente da CA; deslocamento 15 m; chamada 3 Karma; manutenção entre cenas 1 Karma.
+**Ficha da invocação:** Grau II; Vida 17; CA 19; parcial 9–18; em 19, Atributo do ataque menor ou igual ao regente da CA; total 20+; em 19, Atributo do ataque maior que o regente da CA; deslocamento 15 m; chamada 3 Karma; Manutenção (a cada 5 rodadas / entre cenas) 1 Karma.
 
 **Atributos:** FOR 2 · AGI 2 · CON 2 · INT 7 · PRE 4 · ESP 2.
 
@@ -185,7 +185,7 @@ Pinóquio, o Grilo Falante, a Fada Azul, o Gato, a Raposa, a Baleia e Pavio repr
 
 ##### Fada Azul · A Promessa
 
-**Ficha da invocação:** Grau III; Vida 29; CA 21; parcial 10–20; em 21, Atributo do ataque menor ou igual ao regente da CA; total 22+; em 21, Atributo do ataque maior que o regente da CA; deslocamento 11 m; chamada 5 Karma; manutenção entre cenas 2 Karma.
+**Ficha da invocação:** Grau III; Vida 29; CA 21; parcial 10–20; em 21, Atributo do ataque menor ou igual ao regente da CA; total 22+; em 21, Atributo do ataque maior que o regente da CA; deslocamento 11 m; chamada 5 Karma; Manutenção (a cada 5 rodadas / entre cenas) 2 Karma.
 
 **Atributos:** FOR 2 · AGI 2 · CON 2 · INT 2 · PRE 10 · ESP 7.
 
@@ -203,7 +203,7 @@ Pinóquio, o Grilo Falante, a Fada Azul, o Gato, a Raposa, a Baleia e Pavio repr
 
 ##### Gato · O Ladrão de Voz
 
-**Ficha da invocação:** Grau II; Vida 24; CA 19; parcial 9–18; em 19, Atributo do ataque menor ou igual ao regente da CA; total 20+; em 19, Atributo do ataque maior que o regente da CA; deslocamento 11 m; chamada 3 Karma; manutenção entre cenas 1 Karma.
+**Ficha da invocação:** Grau II; Vida 24; CA 19; parcial 9–18; em 19, Atributo do ataque menor ou igual ao regente da CA; total 20+; em 19, Atributo do ataque maior que o regente da CA; deslocamento 11 m; chamada 3 Karma; Manutenção (a cada 5 rodadas / entre cenas) 1 Karma.
 
 **Atributos:** FOR 2 · AGI 7 · CON 2 · INT 4 · PRE 2 · ESP 2.
 
@@ -223,7 +223,7 @@ Pinóquio, o Grilo Falante, a Fada Azul, o Gato, a Raposa, a Baleia e Pavio repr
 
 ##### Raposa · A Negociadora
 
-**Ficha da invocação:** Grau II; Vida 24; CA 19; parcial 9–18; em 19, Atributo do ataque menor ou igual ao regente da CA; total 20+; em 19, Atributo do ataque maior que o regente da CA; deslocamento 11 m; chamada 3 Karma; manutenção entre cenas 1 Karma.
+**Ficha da invocação:** Grau II; Vida 24; CA 19; parcial 9–18; em 19, Atributo do ataque menor ou igual ao regente da CA; total 20+; em 19, Atributo do ataque maior que o regente da CA; deslocamento 11 m; chamada 3 Karma; Manutenção (a cada 5 rodadas / entre cenas) 1 Karma.
 
 **Atributos:** FOR 2 · AGI 2 · CON 2 · INT 4 · PRE 7 · ESP 2.
 
@@ -243,7 +243,7 @@ Pinóquio, o Grilo Falante, a Fada Azul, o Gato, a Raposa, a Baleia e Pavio repr
 
 ##### Baleia · O Ventre do Mundo
 
-**Ficha da invocação:** Grau IV; Vida 56; CA 23; parcial 11–22; em 23, Atributo do ataque menor ou igual ao regente da CA; total 24+; em 23, Atributo do ataque maior que o regente da CA; deslocamento 11 m; chamada 8 Karma; manutenção entre cenas 3 Karma.
+**Ficha da invocação:** Grau IV; Vida 56; CA 23; parcial 11–22; em 23, Atributo do ataque menor ou igual ao regente da CA; total 24+; em 23, Atributo do ataque maior que o regente da CA; deslocamento 11 m; chamada 8 Karma; Manutenção (a cada 5 rodadas / entre cenas) 3 Karma.
 
 **Atributos:** FOR 10 · AGI 2 · CON 12 · INT 2 · PRE 2 · ESP 2.
 
@@ -263,7 +263,7 @@ Pinóquio, o Grilo Falante, a Fada Azul, o Gato, a Raposa, a Baleia e Pavio repr
 
 ##### Pavio · O Convite ao Abandono
 
-**Ficha da invocação:** Grau III; Vida 29; CA 21; parcial 10–20; em 21, Atributo do ataque menor ou igual ao regente da CA; total 22+; em 21, Atributo do ataque maior que o regente da CA; deslocamento 11 m; chamada 5 Karma; manutenção entre cenas 2 Karma.
+**Ficha da invocação:** Grau III; Vida 29; CA 21; parcial 10–20; em 21, Atributo do ataque menor ou igual ao regente da CA; total 22+; em 21, Atributo do ataque maior que o regente da CA; deslocamento 11 m; chamada 5 Karma; Manutenção (a cada 5 rodadas / entre cenas) 2 Karma.
 
 **Atributos:** FOR 2 · AGI 7 · CON 2 · INT 2 · PRE 10 · ESP 2.
 

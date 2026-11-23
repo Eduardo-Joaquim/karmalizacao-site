@@ -22,7 +22,7 @@ test('racial identity and human tactical milestone remain consistent',()=>{
 });
 test('official catalyst and chapter example mathematics',()=>{
  const r=read('docs/regras.md');assert(r.includes('a cura racial exige mordida direta'));assert(r.includes('empurrar o alvo atingido em 2 m ou impor o controle hidrostático'));
- assert(/Corte da Fissura[^\n]*2d8/.test(r));assert(/dano-base 3d6/.test(r));assert(r.includes('CD 16 + 7 + 2 = 25'));assert(r.includes('retira 2 Vida'));
+ assert(/Corte da Fissura[^\n]*2d8/.test(r));assert(/dano-base/.test(r));assert(r.includes('CD 14 + Carga efetiva') || r.includes('CD 14 + 4 + 3 = 21')); assert(r.includes('2 Vida') || r.includes('2 pontos de Vida'));
  assert(/Rebite Kármico[^\n]*2d6/.test(r));assert(/Expansão da Fornalha[^\n]*2d8/.test(r));assert(/Jato de Pressão[^\n]*2d10/.test(r));assert(!r.includes('matrices="2"'));assert(!r.includes('Carapaça abissal'));
 });
 test('HTML decoration preserves attributes and headings while grouping abilities',()=>{

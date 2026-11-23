@@ -116,7 +116,7 @@
       {
         "stage": "VI",
         "name": "Zênite Astral",
-        "description": "Você recebe +1 ponto em Agilidade, Intelecto ou Espírito. Uma vez por cena, como Ação Livre, você pode entrar em Zênite Astral por 3 rodadas: durante essas três rodadas, enquanto estiver em Harmonia, recebe +1d20 em testes de Canalização de Karma, Controles elementais e Pontaria; suas técnicas custam 2 Karma a menos, até o mínimo de 1, e deixam um rastro luminoso. Um aliado que atravesse esse rastro recebe Vantagem (+1d20) no próximo teste de ataque, Reflexos ou Acrobacia que realizar até o fim do próximo turno dele.",
+        "description": "Você recebe +1 ponto em Agilidade, Intelecto ou Espírito. Uma vez por cena, pagando 1 Karma, como Ação Livre, você pode entrar em Zênite Astral por 3 rodadas: durante essas três rodadas, enquanto estiver em Harmonia, recebe +1d20 em testes de Canalização de Karma, Controles elementais e Pontaria; suas técnicas custam 2 Karma a menos, até o mínimo de 1, e deixam um rastro luminoso. Um aliado que atravesse esse rastro recebe Vantagem (+1d20) no próximo teste de ataque, Reflexos ou Acrobacia que realizar até o fim do próximo turno dele.",
         "kind": "Habilidade",
         "activationKarma": 0
       }
@@ -135,7 +135,7 @@
       {
         "stage": "VI",
         "name": "Zênite Astral",
-        "description": "Você recebe +1 ponto em Agilidade, Intelecto ou Espírito. Uma vez por cena, como Ação Livre, você pode entrar em Zênite Astral por 3 rodadas: durante essas três rodadas, enquanto estiver em Harmonia, recebe +1d20 em testes de Canalização de Karma, Controles elementais e Pontaria; suas técnicas custam 2 Karma a menos, até o mínimo de 1, e deixam um rastro luminoso. Um aliado que atravesse esse rastro recebe Vantagem (+1d20) no próximo teste de ataque, Reflexos ou Acrobacia que realizar até o fim do próximo turno dele."
+        "description": "Você recebe +1 ponto em Agilidade, Intelecto ou Espírito. Uma vez por cena, pagando 1 Karma, como Ação Livre, você pode entrar em Zênite Astral por 3 rodadas: durante essas três rodadas, enquanto estiver em Harmonia, recebe +1d20 em testes de Canalização de Karma, Controles elementais e Pontaria; suas técnicas custam 2 Karma a menos, até o mínimo de 1, e deixam um rastro luminoso. Um aliado que atravesse esse rastro recebe Vantagem (+1d20) no próximo teste de ataque, Reflexos ou Acrobacia que realizar até o fim do próximo turno dele."
       }
     ]
   },
@@ -182,7 +182,7 @@
       {
         "stage": "VI",
         "name": "Monólito de Ferro",
-        "description": "Você recebe +1 ponto em Constituição ou Força, e seu limite máximo de Cargas de Bigorna sobe para 4; a Resistência concedida pelas cargas continua limitada a 3 pontos (Resistência Alta). Uma vez por cena, como Ação Livre ou Reação ao sofrer um Acerto Total, você assume o Monólito de Ferro por 3 rodadas. Nesse período, reduz à metade todo dano sofrido e fica imune a movimento forçado, Caído e Atordoado. O solo a até 4 m de você torna-se terreno difícil apenas para inimigos.",
+        "description": "Você recebe +1 ponto em Constituição ou Força, e seu limite máximo de Cargas de Bigorna sobe para 4; a Resistência concedida pelas cargas continua limitada a 3 pontos (Resistência Alta). Uma vez por cena, pagando 1 Karma, como Ação Livre ou Reação ao sofrer um Acerto Total, você assume o Monólito de Ferro por 3 rodadas. Nesse período, reduz à metade todo dano sofrido e fica imune a movimento forçado, Caído e Atordoado. O solo a até 4 m de você torna-se terreno difícil apenas para inimigos.",
         "kind": "Habilidade"
       }
     ],
@@ -200,7 +200,7 @@
       {
         "stage": "VI",
         "name": "Monólito de Ferro",
-        "description": "Você recebe +1 ponto em Constituição ou Força, e seu limite máximo de Cargas de Bigorna sobe para 4; a Resistência concedida pelas cargas continua limitada a 3 pontos (Resistência Alta). Uma vez por cena, como Ação Livre ou Reação ao sofrer um Acerto Total, você assume o Monólito de Ferro por 3 rodadas. Nesse período, reduz à metade todo dano sofrido e fica imune a movimento forçado, Caído e Atordoado. O solo a até 4 m de você torna-se terreno difícil apenas para inimigos."
+        "description": "Você recebe +1 ponto em Constituição ou Força, e seu limite máximo de Cargas de Bigorna sobe para 4; a Resistência concedida pelas cargas continua limitada a 3 pontos (Resistência Alta). Uma vez por cena, pagando 1 Karma, como Ação Livre ou Reação ao sofrer um Acerto Total, você assume o Monólito de Ferro por 3 rodadas. Nesse período, reduz à metade todo dano sofrido e fica imune a movimento forçado, Caído e Atordoado. O solo a até 4 m de você torna-se terreno difícil apenas para inimigos."
       }
     ]
   },

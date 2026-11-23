@@ -12,7 +12,7 @@ import { alchemyState } from "@/lib/alchemy";
 import { ATTRIBUTES, createBlankCharacter } from "@/lib/character-data";
 import type { NpcTemplate } from "@/lib/combat-catalog";
 import { combatId } from "@/lib/combat-id";
-import { corruptedFormState, corruptionControlDC } from "@/lib/corrupted-form";
+import { corruptedFormState, characterControlDC } from "@/lib/corrupted-form";
 import {
   addToForgeLibrary,
   FORGE_LIBRARY_KEY,
@@ -750,15 +750,15 @@ export function GmPage() {
               </select>
             </label>
             <p>
-              Controle da Forma CD {corruptionControlDC(corruptionDraft)}.
-              Técnicas corruptas CD {corruptionControlDC(corruptionDraft, 16)}.
-              Rede: {form.grafts} enxertos. Mutações:{" "}
+              Controle da Forma CD {characterControlDC(corruptionDraft)}.
+              Técnicas corruptas CD {characterControlDC(corruptionDraft, true)}.
+              Rede: até {form.graftCount} Enxertos a 15 m. Mutações:{" "}
               {control < 1 ? 0 : form.slots} espaços se houver 7–9 Cargas.
             </p>
             {charge === 10 && (
               <strong className="combat-warning">
-                Ruptura: CD 24. Ao terminar: Carga 7, Exausto e Forma bloqueada
-                até descanso longo seguro.
+                Ruptura: CD 24. Ao terminar: Carga 7, Exausto e Forma Completa
+                bloqueada até descanso longo seguro.
               </strong>
             )}
           </article>

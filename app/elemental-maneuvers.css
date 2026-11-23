@@ -1,0 +1,75 @@
+.elemental-training {
+  display: grid;
+  gap: 0.65rem;
+  margin-block: 1rem;
+  padding: 1rem;
+  border: 1px solid #746242;
+  border-radius: 0.5rem;
+  background: #18171e;
+  color: #e8e2d8;
+}
+.elemental-training header,
+.elemental-controls,
+.elemental-scale {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.15rem;
+  align-items: center;
+}
+.elemental-training header {
+  justify-content: space-between;
+}
+.elemental-training p,
+.elemental-training dl {
+  margin: 0;
+}
+.elemental-training summary {
+  cursor: pointer;
+  color: #e9ce96;
+  padding-block: 0.4rem;
+}
+.elemental-training summary span,
+.elemental-scale dt {
+  font-size: 0.83em;
+  color: #c5bda9;
+}
+.elemental-training summary span {
+  margin-left: 0.4em;
+}
+.elemental-training details {
+  border-top: 1px solid #50473b;
+  padding-block: 0.2rem;
+}
+.elemental-training details[open] > :is(p, form, div),
+details.elemental-training[open] > p {
+  margin-block: 0.55rem;
+}
+.elemental-scale dd {
+  margin: 0;
+  font-weight: 600;
+}
+.elemental-training button,
+.elemental-training select,
+.elemental-training input:not([type="checkbox"]) {
+  background: #25232a;
+  color: inherit;
+  border: 1px solid #726750;
+  border-radius: 0.25rem;
+  padding: 0.38rem 0.55rem;
+}
+.elemental-training input[type="number"] {
+  max-width: 6rem;
+}
+.elemental-training label {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+.elemental-training button,
+.elemental-training a {
+  color: #f3d392;
+}
+.elemental-training button:disabled {
+  opacity: 0.55;
+}

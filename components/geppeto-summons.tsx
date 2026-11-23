@@ -92,7 +92,7 @@ export function GeppetoSummons({ summons }: { summons: Summon[] }) {
                   "Movimento",
                   "Ataque básico",
                   "Habilidade principal",
-                  "Chamado / entre cenas",
+                  "Chamada / Manutenção (a cada 5 rodadas / entre cenas)",
                 ].map((n) => (
                   <th key={n}>{n}</th>
                 ))}
@@ -174,7 +174,8 @@ export function GeppetoSummons({ summons }: { summons: Summon[] }) {
               CHAMADA · PRINCIPAL <strong>{member.call} K</strong>
             </span>
             <span>
-              ENTRE CENAS <strong>{member.maintenance} K</strong>
+              Manutenção (a cada 5 rodadas / entre cenas){" "}
+              <strong>{member.maintenance} K</strong>
             </span>
           </div>
         </header>

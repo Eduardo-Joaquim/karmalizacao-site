@@ -288,6 +288,11 @@ export type PersonalPathState = {
 };
 
 export type CorruptionState = {
+  formStage?: "none" | "partial" | "full";
+  formArchetype?: "predatorio" | "profetisa" | "simbiotico";
+  promiseClause?: "" | "ruptura_julgo" | "obra_ininterrupta" | "recusa_luto";
+  promiseText?: string;
+  signatureTechnique?: string;
   formName?: string;
   formTraits?: string[];
   formActive?: boolean;
@@ -308,6 +313,7 @@ export type CorruptionState = {
 };
 
 export type BlessingGrant = {
+  dormant?: boolean;
   matrices?: string[];
   id: string;
   name: string;
@@ -345,7 +351,9 @@ export type DivineState = {
   jurisdictions: string;
   precept: string;
   profanation: string;
-  favor: number;
+  divinePoints: number;
+  favor?: number;
+  runtime?: import("@/lib/divine-points").DivineRuntime;
   powerLevel: number;
   liturgies: string;
   miracles: string;
@@ -648,7 +656,8 @@ export function createBlankCharacter(): CharacterPayload {
       jurisdictions: "",
       precept: "",
       profanation: "",
-      favor: 0,
+      divinePoints: 0,
+      runtime: { initiated: false },
       powerLevel: 0,
       liturgies: "",
       miracles: "",

@@ -1,7 +1,9 @@
+import { markRuntimeSchema } from "@/lib/mark-schema";
 import {
   combatVisualSchema,
   phaseNoticeSchema,
 } from "@/lib/combat-visual-schema";
+import { divineRuntimeSchema } from "@/lib/divine-points";
 import { divineBlessingError } from "@/lib/divine-blessings";
 import { invocationAbilityDamageError } from "@/lib/invocation-rules";
 import { workshopProfile } from "@/lib/workshop-rules";
@@ -93,10 +95,21 @@ const corruptionSchema = z.object({
         "tecido",
         "instinto",
         "pele",
+        "sifao",
+        "foco_parasita",
+        "vascularizacao",
+        "eco_maldito",
       ]),
     )
-    .max(3)
+    .max(4)
     .optional(),
+  formStage: z.enum(["none", "partial", "full"]).optional(),
+  formArchetype: z.enum(["predatorio", "profetisa", "simbiotico"]).optional(),
+  promiseClause: z
+    .enum(["", "ruptura_julgo", "obra_ininterrupta", "recusa_luto"])
+    .optional(),
+  promiseText: longText(300).optional(),
+  signatureTechnique: longText(180).optional(),
   formActive: z.boolean().optional(),
   formBlocked: z.boolean().optional(),
   formTurns: z.number().int().min(0).max(999).optional(),
@@ -115,6 +128,7 @@ const corruptionSchema = z.object({
 });
 
 const blessingGrantSchema = z.object({
+  dormant: z.boolean().optional(),
   matrices: z
     .array(z.enum(["Kármico", "Elemental", "Divino", "Marcial", "Corrupto"]))
     .max(5)
@@ -136,30 +150,37 @@ const blessingGrantSchema = z.object({
   precept: longText(600).optional(),
   profanation: longText(600).optional(),
 });
-const divineSchema = z.object({
-  deityId: shortText.optional(),
-  deityEpithet: shortText.optional(),
-  grantOrigin: shortText.optional(),
-  grantReason: longText(1000).optional(),
-  activeManifestation: longText(2500).optional(),
-  blessings: z.array(blessingGrantSchema).max(8).optional(),
-  enabled: z.boolean().default(false),
-  expression: shortText.default("Bênção"),
-  blessingName: shortText.default(""),
-  regentAttribute: shortText.default(""),
-  core: longText(800).default(""),
-  initialGift: longText(1000).default(""),
-  essentialLimits: longText(1000).default(""),
-  pantheon: shortText.default(""),
-  deity: shortText.default(""),
-  jurisdictions: longText(600).default(""),
-  precept: longText(600).default(""),
-  profanation: longText(600).default(""),
-  favor: z.number().int().min(0).max(3).default(0),
-  powerLevel: z.number().int().min(0).max(5).default(0),
-  liturgies: longText(2500).default(""),
-  miracles: longText(2500).default(""),
-});
+const divineSchema = z
+  .object({
+    deityId: shortText.optional(),
+    deityEpithet: shortText.optional(),
+    grantOrigin: shortText.optional(),
+    grantReason: longText(1000).optional(),
+    activeManifestation: longText(2500).optional(),
+    blessings: z.array(blessingGrantSchema).max(8).optional(),
+    enabled: z.boolean().default(false),
+    expression: shortText.default("Bênção"),
+    blessingName: shortText.default(""),
+    regentAttribute: shortText.default(""),
+    core: longText(800).default(""),
+    initialGift: longText(1000).default(""),
+    essentialLimits: longText(1000).default(""),
+    pantheon: shortText.default(""),
+    deity: shortText.default(""),
+    jurisdictions: longText(600).default(""),
+    precept: longText(600).default(""),
+    profanation: longText(600).default(""),
+    divinePoints: z.number().int().min(0).max(10).optional(),
+    favor: z.number().int().min(0).max(10).optional(),
+    runtime: divineRuntimeSchema.optional(),
+    powerLevel: z.number().int().min(0).max(5).default(0),
+    liturgies: longText(2500).default(""),
+    miracles: longText(2500).default(""),
+  })
+  .transform(({ favor, ...divine }) => ({
+    ...divine,
+    divinePoints: divine.divinePoints ?? favor ?? 0,
+  }));
 
 const subBendingSchema = z.object({
   id: shortText,
@@ -488,6 +509,8 @@ export const combatLogSchema = z.object({
   details: longText(2000).optional(),
 });
 export const liveCombatSchema = z.object({
+  mark: markRuntimeSchema.optional(),
+  currentDivinePoints: z.number().int().min(0).max(10).optional(),
   session: z
     .object({
       id: z.string().min(1).max(80),
@@ -568,6 +591,14 @@ export const liveCombatSchema = z.object({
         active: z.boolean(),
         fractures: z.number().int().min(0).max(3).optional(),
         maintainedThroughRound: z.number().int().min(1).max(99999).optional(),
+        callOrder: z.number().int().min(0).max(10).optional(),
+        activeRounds: z.number().int().min(0).max(99999).optional(),
+        maintenanceCoveredThrough: z
+          .number()
+          .int()
+          .min(0)
+          .max(100004)
+          .optional(),
         explorationPaid: z.boolean().optional(),
       }),
     )

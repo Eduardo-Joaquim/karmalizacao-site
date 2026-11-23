@@ -20,7 +20,15 @@ test('initial grants match Inventor and Bardo text, and Samaritano gets three co
 test('barrier charges resources atomically, refuses unavailable reactions and is idempotent',()=>{
  const d=model.normalizeCharacterPayload({...model.createBlankCharacter(),name:'Mara',className:'Conjurador'}),op=action({type:'barrier',reinforced:true});const before=engine.liveState(d),next=engine.applyCombatAction(d,op);assert.equal(next.combatState.currentKarma,before.currentKarma-5);assert.equal(next.combatState.reactions,0);assert.equal(engine.characterMax(next).armor,engine.characterMax(d).armor);assert.equal(engine.applyCombatAction(next,op),next);assert.throws(()=>engine.applyCombatAction(next,action({type:'barrier',reinforced:false})),/Reação/);assert(schema.characterPayloadSchema.safeParse(next).success);
 });
-test('body activation pays six, preserves scene counter and never grants a free restart',()=>{
- let d=model.createBlankCharacter();d.name='Mara';d.stage='Etapa IV';d.corruption={...d.corruption,enabled:true,charge:7,formTraits:['carapaca'],formTurns:4};d.skills['Controle da Corrupção'].base=1;d=model.normalizeCharacterPayload(d);const before=engine.liveState(d).currentKarma;let next=engine.applyCombatAction(d,action({type:'form',active:true}));assert.equal(next.combatState.currentKarma,before-6);assert.equal(next.corruption.formTurns,4);next=engine.applyCombatAction(next,action({type:'form',active:false}));assert.equal(next.corruption.formTurns,4);next.combatState.currentKarma=5;assert.throws(()=>engine.applyCombatAction(next,action({type:'form',active:true})),/Karma insuficiente/);
+test('full form costs four Karma once per scene; the partial form may restart for two',()=>{
+ let d=model.createBlankCharacter(); d.name='Mara'; d.stage='Etapa IV'; d.corruption={...d.corruption,enabled:true,charge:7,formTraits:['carapaca']};d.skills['Controle da Corrupção'].base=1;
+ d=model.normalizeCharacterPayload(d);
+ const before=engine.liveState(d).currentKarma;
+ const apply=(state,operation)=>engine.applyCombatAction(state,action({type:'mark',operation,controlTotal:30}));
+ let next=apply(d,'activateFull');assert.equal(next.combatState.currentKarma,before-4);
+ next=apply(next,'endForm');assert.equal(next.corruption.formTurns,0);
+ assert.throws(()=>apply(next,'activateFull'),/indisponível/);
+ next=apply(next,'activatePartial');assert.equal(next.combatState.currentKarma,before-6);
+ next=apply(next,'endForm');next=apply(next,'activatePartial');assert.equal(next.combatState.currentKarma,before-8);
 });
 test('published Karma removes both universal cancellation maneuvers and retains reactive barrier',()=>{const c=json('data/rules.json').chapters.find(c=>c.number===9);assert(!c.sections.some(s=>['Dissipação','Contrafluxo'].includes(s.title)));assert(c.sections.some(s=>s.title==='Barreira Kármica'));assert(c.searchableText.includes('5 Karma no total'));const body=json('data/rules.json').chapters.find(c=>c.number===6);assert(body.sections.some(s=>s.title==='Conjurador'));assert(body.searchableText.includes('Punho em Suspenso'));assert(!body.searchableText.includes('Margem de Sobrevivência'));});

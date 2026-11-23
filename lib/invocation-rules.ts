@@ -1,4 +1,10 @@
-import type { InvocationGrade, InvocationRecord } from "@/lib/character-data";
+import type {
+  CharacterPayload,
+  InvocationGrade,
+  InvocationRecord,
+} from "@/lib/character-model";
+import type { LiveCombatState } from "@/lib/combat-types";
+import { hasAxiom } from "@/lib/personal-path";
 import { extractDiceExpression } from "@/lib/dice-expression";
 
 export const INVOCATION_GRADE_RULES: Record<
@@ -59,6 +65,58 @@ export const INVOCATION_GRADE_RULES: Record<
     maintenance: 5,
   },
 };
+
+export const INVOCATION_MAINTENANCE_LABEL =
+  "Manutenção (5 rodadas / entre cenas)";
+export const INVOCATION_CYCLE_LENGTH = 5;
+
+type SummonState = NonNullable<LiveCombatState["summons"]>[string];
+
+export function activeInvocations(
+  draft: CharacterPayload,
+  summons: LiveCombatState["summons"],
+) {
+  return draft.invocations
+    .filter((invocation) => summons?.[invocation.id]?.active)
+    .sort(
+      (a, b) =>
+        (summons?.[a.id]?.callOrder ?? 0) - (summons?.[b.id]?.callOrder ?? 0),
+    );
+}
+
+export function invocationMaintenance(
+  draft: CharacterPayload,
+  invocation: InvocationRecord,
+  firstId?: string,
+) {
+  const base = INVOCATION_GRADE_RULES[invocation.grade].maintenance;
+  if (!base) return 0;
+  const surcharge = Number(firstId !== undefined && firstId !== invocation.id);
+  return Math.max(1, base + surcharge - Number(hasAxiom(draft, 7)));
+}
+
+export function invocationSceneDue(
+  unit: Pick<SummonState, "activeRounds" | "explorationPaid">,
+) {
+  // Older sheets used this flag for a first effort rather than a scene transition.
+  return (unit.activeRounds ?? 0) > 0 && unit.explorationPaid === false;
+}
+
+export function invocationCycle(
+  unit: Pick<SummonState, "activeRounds" | "maintenanceCoveredThrough">,
+) {
+  const round = Math.max(1, unit.activeRounds ?? 1);
+  const covered = Math.max(
+    INVOCATION_CYCLE_LENGTH,
+    unit.maintenanceCoveredThrough ?? INVOCATION_CYCLE_LENGTH,
+  );
+  return {
+    round,
+    covered,
+    due: round > covered,
+    position: ((round - 1) % INVOCATION_CYCLE_LENGTH) + 1,
+  };
+}
 
 const GRADE_INDEX: Record<InvocationGrade, number> = {
   I: 1,

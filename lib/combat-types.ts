@@ -1,3 +1,9 @@
+import type { MarkAction, MarkRuntime } from "@/lib/mark-schema";
+import type {
+  ElementalMove,
+  SpontaneousBlessing,
+} from "@/lib/elemental-maneuvers";
+import type { DivineAction } from "@/lib/divine-points";
 import type {
   CombatVisual,
   DiceSelection,
@@ -45,6 +51,8 @@ export type CursedWeaponState = {
   combatScene?: boolean;
 };
 export type LiveCombatState = {
+  mark?: MarkRuntime;
+  currentDivinePoints?: number;
   cursedWeapons?: Record<string, CursedWeaponState>;
   cursedTurnClosed?: boolean;
   session?: CombatSessionState;
@@ -75,6 +83,9 @@ export type LiveCombatState = {
       active: boolean;
       fractures?: number;
       maintainedThroughRound?: number;
+      callOrder?: number;
+      activeRounds?: number;
+      maintenanceCoveredThrough?: number;
       explorationPaid?: boolean;
     }
   >;
@@ -98,7 +109,10 @@ export type CombatAction = {
   actorName: string;
   title: string;
   combatSessionId?: string;
+  explorationAfterSessionId?: string;
 } & (
+  | MarkAction
+  | DivineAction
   | {
       type: "damage";
       amount: number;
@@ -149,6 +163,10 @@ export type CombatAction = {
     }
   | {
       type: "execute";
+      debtKarma?: number;
+      debtShield?: number;
+      divineSpend?: number;
+      devotionCompatible?: boolean;
       invocationId?: string;
       techniqueId?: string;
       succeeded?: boolean;
@@ -219,6 +237,8 @@ export type CombatAction = {
     }
   | { type: "burstRune"; inscriptionId: string; disarm?: boolean }
   | { type: "form"; active: boolean }
+  | ElementalMove
+  | SpontaneousBlessing
   | { type: "indomitableSurvival" }
   | { type: "barrier"; reinforced: boolean }
   | { type: "round"; targetRound?: number; transitionId?: string }
