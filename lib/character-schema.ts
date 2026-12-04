@@ -56,6 +56,7 @@ const allocationsSchema = z.object({
 
 const domainSchema = z.object({
   name: z.enum(DOMAIN_NAMES),
+  spiritBranch: z.enum(["Onisciência", "Onipotência"]).optional(),
   enabled: z.boolean().default(false),
   marks: z.number().int().min(0).max(3).default(0),
   awakened: z.boolean().default(false),
@@ -671,7 +672,7 @@ export const characterPayloadSchema = z.object({
   racialCustomization: longText(1000).optional(),
   classAbilities: z.array(shortText).max(3).optional(),
   classAmplifications: z.array(shortText).max(2).optional(),
-  domains: z.array(domainSchema).max(5).optional(),
+  domains: z.array(domainSchema).max(6).optional(),
   personalPath: personalPathSchema.optional(),
   corruption: corruptionSchema.optional(),
   divine: divineSchema.optional(),

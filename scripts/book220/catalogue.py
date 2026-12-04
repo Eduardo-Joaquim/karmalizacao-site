@@ -41,7 +41,7 @@ def build():
     assert len(liturgies) == 8, len(liturgies)
     assert len(pantheons) == 9, len(pantheons)
     assert [len(p['entries']) for p in pantheons] == [6] * 9
-    data = {'version': '2.2.0', 'liturgies': liturgies, 'pantheons': pantheons}
+    data = {'version': '2.3.0', 'liturgies': liturgies, 'pantheons': []}
     (ROOT / 'data/divine-communion-220.json').write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n')
     return data
 

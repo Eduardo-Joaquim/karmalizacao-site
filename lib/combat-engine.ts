@@ -1183,6 +1183,7 @@ export function applyCombatAction(
     if (availableKarma(s) < activation.cost) throw Error("Karma insuficiente.");
     s.currentKarma -= activation.cost;
     s.domainRounds = { ...s.domainRounds, [op.name]: activation.rounds };
+    if (op.name === "Velocidade") s.reactions += 1;
     event.karmaSpent = activation.cost;
     event.kind = "ability";
   }
@@ -1266,7 +1267,7 @@ export function applyCombatAction(
     s.runes = s.runes?.filter(
       (rune) => rune.releaseRound === undefined || rune.releaseRound > s.round,
     );
-    s.reactions = 1;
+    s.reactions = (s.domainRounds["Velocidade"] ?? 0) > 1 ? 2 : 1;
     s.domainRounds = Object.fromEntries(
       Object.entries(s.domainRounds).map(([name, rounds]) => [
         name,

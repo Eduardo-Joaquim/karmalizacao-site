@@ -12,11 +12,11 @@ export function CatalogBlessingDetails({
   return (
     <div className="catalog-blessing-details">
       <section>
-        <h5>Fenômeno base</h5>
+        <h5>Conceito Inato</h5>
         <p>{blessing.phenomenon}</p>
       </section>
       <section>
-        <h5>Extensões de combate</h5>
+        <h5>Técnica de Grau I</h5>
         <ol>
           {blessing.extensions.map((text) => {
             const { nome, acaoECusto, efeito } = lerExtensaoBencao(text);
@@ -30,10 +30,12 @@ export function CatalogBlessingDetails({
           })}
         </ol>
       </section>
-      <section>
-        <h5>Safra na Morte</h5>
-        <p>{blessing.harvest}</p>
-      </section>
+      {blessing.harvest && (
+        <section>
+          <h5>Safra na Morte</h5>
+          <p>{blessing.harvest}</p>
+        </section>
+      )}
     </div>
   );
 }

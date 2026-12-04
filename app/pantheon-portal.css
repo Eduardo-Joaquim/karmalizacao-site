@@ -252,3 +252,28 @@
     color: #111;
   }
 }
+
+/* Paleta do capítulo da Comunhão Divina. */
+.rule-reader-page[data-chapter="13"] .rule-article {
+  --divine-ink: #eadff1;
+  --divine-gold: #d8bd87;
+  background: linear-gradient(150deg, #241a2a, #181420 55%, #211824);
+  color: var(--divine-ink);
+}
+.rule-reader-page[data-chapter="13"] .rule-article-header {
+  border-bottom: 1px solid #806684;
+  background: radial-gradient(ellipse at top right, #46324f, transparent 70%);
+}
+.rule-reader-page[data-chapter="13"] .rule-article h2 {
+  color: var(--divine-gold);
+}
+.rule-reader-page[data-chapter="13"] .rule-content h2::before {
+  content: "";
+  display: inline-block;
+  width: 0.55em;
+  height: 0.55em;
+  margin-inline-end: 0.6em;
+  border: 3px double #c09dcc;
+  border-radius: 50%;
+  vertical-align: 0.08em;
+}

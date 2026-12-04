@@ -9,6 +9,16 @@ export type PatchNote = {
 // Mais recente primeiro. Não inventar datas ou versões para registros históricos.
 export const PATCH_NOTES: readonly PatchNote[] = [
   {
+    id: "patch-2-3-0-asas",
+    version: "2.3.0",
+    label: "Patch 2.3.0 - 04/12/2026",
+    title: "As Nove Asas e o Domínio do Espírito",
+    highlights: [
+      "Capítulo 11 — Força, Velocidade, Técnica e Superação ganham benefícios durante a Manifestação. O Domínio do Espírito desperta em Onisciência ou Onipotência.",
+      "Capítulo 13 — Conheça as histórias de 45 divindades, aprenda as regras da Comunhão e consulte 45 Runas Divinas em três Graus. Cada pacto concede as duas Bênçãos Inatas do patrono.",
+    ],
+  },
+  {
     id: "patch-2-2-0-2026-11-22-fontes-de-poder",
     version: "2.2.0",
     label: "Patch 2.2.0 - 22/11/2026",

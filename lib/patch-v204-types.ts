@@ -40,6 +40,13 @@ export interface PanteaoCardData {
 }
 
 export function lerExtensaoBencao(texto: string): ExtensaoBencao {
+  const separator = texto.indexOf(" — ");
+  if (separator > 0)
+    return {
+      nome: texto.slice(0, separator),
+      acaoECusto: "",
+      efeito: texto.slice(separator + 3),
+    };
   const partes = texto.match(/^(.*?)\s+\(([^()]+)\):\s*([\s\S]+)$/);
   return partes
     ? { nome: partes[1], acaoECusto: partes[2], efeito: partes[3] }

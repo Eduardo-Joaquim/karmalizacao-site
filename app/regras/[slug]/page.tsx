@@ -86,7 +86,7 @@ export default async function RuleChapterPage({
   const next = chapters[chapterIndex + 1];
 
   return (
-    <div className="site-page rule-reader-page">
+    <div className="site-page rule-reader-page" data-chapter={chapter.number}>
       {chapter.number === 9 && <CursedRuneLocation />}
       <SiteHeader user={user} />
       <main className="rules-reader-shell">

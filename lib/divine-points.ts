@@ -343,43 +343,8 @@ export function applyDivineAction(
       details: `${rite.name} · ${cost} Karma e ${payment} PD${op.enhanced ? " · com oferenda" : ""}.`,
     };
   }
-  if (op.operation === "wing" || op.operation === "concordat") {
-    const wing = op.operation === "wing";
-    if (
-      stage < (wing ? 5 : 7) ||
-      level < (wing ? 2 : 3) ||
-      !divine.pantheon.trim()
-    )
-      throw Error("Etapa, Comunhão ou panteão insuficiente.");
-    if (wing ? runtime.wingUsed : runtime.concordatUsed)
-      throw Error(
-        wing
-          ? "Asa já utilizada nesta cena."
-          : "Concordato já utilizado nesta aventura.",
-      );
-    if (wing && op.karmaPayment) {
-      if (availableKarma(s) < 8) throw Error("A Asa exige 8 Karma livres.");
-      s.currentKarma -= 8;
-    } else debit(divine, wing ? 5 : op.enhanced ? 10 : 8);
-    if (wing) {
-      runtime.wingUsed = true;
-      runtime.wingEnds = s.round + 3;
-    } else {
-      if (s.gradeVApex) throw Error("O Ápice da cena já foi usado.");
-      s.gradeVApex = {
-        kind: "other",
-        sourceId: "concordato",
-        label: "Intervenção do Concordato",
-      };
-      runtime.concordatUsed = true;
-    }
-    return {
-      divine,
-      details: wing
-        ? `Manifestação da Asa por três rodadas · ${op.karmaPayment ? "8 Karma" : "5 PD"}.`
-        : `Intervenção do Concordato · ${op.enhanced ? 10 : 8} PD · Ápice de Grau V.`,
-    };
-  }
+  if (op.operation === "wing" || op.operation === "concordat")
+    throw Error("Poder de panteão retirado no Patch 2.3.0.");
   if (op.operation === "end") {
     runtime.ritual = undefined;
     return { divine, details: "Ritual encerrado." };

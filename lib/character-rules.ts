@@ -400,7 +400,7 @@ export const DOMAIN_RULES: Record<
     essence:
       "uma vez por rodada, seu primeiro acerto total corpo a corpo regido por Força ignora 1 ponto de Resistência física. Sua manobra Empurrar começa em 3 metros, em vez de 2.",
     manifestation:
-      "acrescente +1d20 aos testes de Força com Luta ou Atletismo. Uma vez por rodada, depois de um acerto total regido por Força, escolha acrescentar um dado do dano-base, rolado como dado adicional depois do crítico, ou empurrar o alvo 4 metros por uma trajetória possível. Esse empurrão não atravessa obstáculos sólidos.",
+      "acrescente +1d20 aos testes de Força com Luta ou Atletismo. Uma vez por rodada, depois de um acerto total regido por Força, escolha acrescentar um dado do dano-base, rolado como dado adicional depois do crítico, ou empurrar o alvo 4 metros por uma trajetória possível. Esse empurrão não atravessa obstáculos sólidos. Ataques físicos e manobras ignoram Resistência natural Leve, Média ou Alta.",
     fissure:
       "Alcance e apoio físico continuam obrigatórios; alvos fixados ou muito maiores resistem ao deslocamento gratuito.",
   },
@@ -409,7 +409,7 @@ export const DOMAIN_RULES: Record<
     essence:
       "+3 metros de Deslocamento, +1 CA e prioridade em empates de iniciativa contra quem não possuir a mesma Essência. Entre portadores, use o desempate normal.",
     manifestation:
-      "acrescente +1d20 aos ataques regidos por Agilidade e aos testes de Reflexos e Acrobacia regidos por Agilidade. Uma vez por rodada, após um acerto total ou uma Evasão bem-sucedida, mova-se 2 metros por um trajeto possível. O movimento não concede outro ataque e continua sujeito a gatilhos explícitos.",
+      "acrescente +1d20 aos ataques regidos por Agilidade e aos testes de Reflexos e Acrobacia regidos por Agilidade. Uma vez por rodada, após um acerto total ou uma Evasão bem-sucedida, mova-se 2 metros por um trajeto possível. O movimento não concede outro ataque e continua sujeito a gatilhos explícitos. Receba uma Reação adicional por rodada.",
     fissure:
       "Imobilizado e Deslocamento 0 suspendem os metros adicionais; ataque imperceptível ainda impede Evasão.",
   },
@@ -426,16 +426,24 @@ export const DOMAIN_RULES: Record<
     essence:
       "+1 no resultado de testes mentais treinados regidos por Intelecto. Esse bônus é separado do bônus Analítico.",
     manifestation:
-      "acrescente +1d20 ao teste principal de qualquer técnica utilizada, qualquer que seja seu Atributo regente, desde que o alvo ou a situação seja percebido. Intelecto é o regente de acesso ao Domínio; uma técnica de Presença, Espírito, Força ou Agilidade também recebe o dado. Uma vez por turno, após o acerto total de uma técnica, realize Derrubar, Empurrar ou Desarmar contra um alvo atingido sem gastar outra ação, com o teste oposto normal e um meio coerente para executá-la.",
+      "acrescente +1d20 ao teste principal de qualquer técnica utilizada, qualquer que seja seu Atributo regente, desde que o alvo ou a situação seja percebido. Intelecto é o regente de acesso ao Domínio; uma técnica de Presença, Espírito, Força ou Agilidade também recebe o dado. Uma vez por turno, após o acerto total de uma técnica, realize Derrubar, Empurrar ou Desarmar contra um alvo atingido sem gastar outra ação, com o teste oposto normal e um meio coerente para executá-la. Sustente duas concentrações simultâneas.",
     fissure:
       "Alvos não percebidos, múltiplas fontes ocultas, cobertura total e mudança de padrão preservam seus efeitos.",
+  },
+  Espírito: {
+    regent: "Espírito",
+    essence:
+      "Vontade Soberana — escolha permanentemente a sua vertente ao despertar.",
+    manifestation:
+      "Onisciência antecipa as ações inimigas e estende o alcance à Linha de Visão. Onipotência protege a primeira técnica sobrenatural e permite, uma vez por turno, conjurar como Ação Livre ou zerar o custo em Karma.",
+    fissure: "Escolha uma vertente ao despertar.",
   },
   Superação: {
     regent: "Presença 5+ ou Espírito 5+",
     essence:
       "acrescente +2d20 aos testes contra medo, desespero, coerção, possessão e controle que ameacem diretamente um vínculo registrado ou a integridade de sua identidade. Uma ameaça inventada para justificar qualquer teste não atende ao requisito.",
     manifestation:
-      "acrescente +1d20 aos testes de fontes de poder regidos por Presença ou Espírito. Enquanto sua Vida atual estiver em até 75% do máximo, receba +1 de dano e +1 de Resistência; em até 50%, +2; em até 25%, +3. Use apenas a maior faixa alcançada. Cura pode reduzir o benefício imediatamente. O dano fixo entra uma vez por resolução, depois do crítico e antes de divisão parcial ou distribuição entre Enxertos. A Resistência segue a ordem normal de redução.",
+      "acrescente +1d20 aos testes de fontes de poder regidos por Presença ou Espírito. Enquanto sua Vida atual estiver em até 75% do máximo, receba +1 de dano e +1 de Resistência; em até 50%, +2; em até 25%, +3. Use apenas a maior faixa alcançada. Cura pode reduzir o benefício imediatamente. O dano fixo entra uma vez por resolução, depois do crítico e antes de divisão parcial ou distribuição entre Enxertos. A Resistência segue a ordem normal de redução. Ignore estados leves e o primeiro estado grave aplicado durante esta Manifestação.",
     fissure: "Exige Vínculo, Atributo e Perícia fixados na primeira Marca.",
   },
 };
@@ -456,15 +464,15 @@ export const PATH_PRICES = [
 ] as const;
 
 export const PANTHEONS = [
-  "Grego — Asa da Glória",
-  "Romano — Asa da Autoridade",
-  "Nórdico — Asa do Destino",
-  "Egípcio — Asa da Balança",
-  "Hindu — Asa do Dharma",
-  "Xintoísta — Asa da Pureza",
-  "Taoísta — Asa do Mandato",
-  "Lendas Tupi-Guarani — Asa do Assombro",
-  "Iorubá — Asa do Axé",
+  "Asa da Glória",
+  "Asa da Autoridade",
+  "Asa do Destino",
+  "Asa da Balança",
+  "Asa do Ciclo",
+  "Asa da Pureza",
+  "Asa do Mandato",
+  "Asa do Assombro",
+  "Asa da Reciprocidade",
   "Outro panteão",
 ] as const;
 
@@ -1127,6 +1135,7 @@ export function getDomainRegentAttribute(
     Resistência: "Constituição",
     Técnica: "Intelecto",
     Superação: null,
+    Espírito: "Espírito",
   };
   return mapping[name];
 }

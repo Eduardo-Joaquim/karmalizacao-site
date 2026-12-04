@@ -1,4 +1,5 @@
 "use client";
+import runes from "@/data/divine-runes.json";
 import { useState } from "react";
 import type { CharacterPayload } from "@/lib/character-model";
 import type { CombatAction } from "@/lib/combat-types";
@@ -462,7 +463,7 @@ export function DivineCommunionPanel({
       )}
       {send && (
         <details>
-          <summary>Liturgias e poderes do panteão</summary>
+          <summary>Liturgias universais</summary>
           <fieldset disabled={!usable || rt.profaned}>
             <label>
               Liturgia
@@ -524,72 +525,39 @@ export function DivineCommunionPanel({
             >
               Executar liturgia
             </button>
-            {stage >= 5 && level >= 2 && (
-              <div>
-                <button
-                  type="button"
-                  disabled={rt.wingUsed}
-                  onClick={() =>
-                    void dispatch(
-                      { type: "divineRitual", operation: "wing" },
-                      "Manifestação da Asa",
-                    )
-                  }
-                >
-                  Asa · 5 PD
-                </button>
-                <button
-                  type="button"
-                  disabled={rt.wingUsed}
-                  onClick={() =>
-                    void dispatch(
-                      {
-                        type: "divineRitual",
-                        operation: "wing",
-                        karmaPayment: true,
-                      },
-                      "Manifestação da Asa",
-                    )
-                  }
-                >
-                  Asa · 8 Karma
-                </button>
-              </div>
-            )}
-            {stage >= 7 && level >= 3 && (
-              <div>
-                {[false, true].map((full) => (
-                  <button
-                    type="button"
-                    key={String(full)}
-                    disabled={rt.concordatUsed}
-                    onClick={() =>
-                      void dispatch(
-                        {
-                          type: "divineRitual",
-                          operation: "concordat",
-                          enhanced: full,
-                        },
-                        "Intervenção do Concordato",
-                      )
-                    }
-                  >
-                    Concordato · {full ? 10 : 8} PD
-                  </button>
-                ))}
-                {rt.concordatUsed && (
-                  <button
-                    type="button"
-                    onClick={() => void change("adventure", "Nova aventura")}
-                  >
-                    Iniciar nova aventura
-                  </button>
-                )}
-              </div>
-            )}
           </fieldset>
         </details>
       )}
+      {runes
+        .filter((rune) => rune.deity === d.deity)
+        .map((rune) => (
+          <fieldset key={rune.deity}>
+            <legend>Runa Divina — {rune.name}</legend>
+            {rune.grades.map(({ pd, text }) => (
+              <section key={pd}>
+                <strong>
+                  Grau {["I", "II", "III"][pd - 1]} — {pd} PD
+                </strong>
+                <p>{text}</p>
+                {send && (
+                  <button
+                    type="button"
+                    disabled={
+                      working || disabled || rt.profaned || d.divinePoints < pd
+                    }
+                    onClick={() =>
+                      void change("adjust", rune.name + " — Grau " + pd, {
+                        delta: -pd,
+                      })
+                    }
+                  >
+                    Declarar gatilho · {pd} PD
+                  </button>
+                )}
+              </section>
+            ))}
+          </fieldset>
+        ))}
       {notice && <p role="status">{notice}</p>}
     </div>
   );

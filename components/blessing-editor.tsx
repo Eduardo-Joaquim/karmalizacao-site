@@ -141,25 +141,25 @@ export function BlessingEditor({
             selected={grants.map((grant) =>
               Number(grant.id.replace("catalog-blessing-", "")),
             )}
-            onSelect={(blessing, deity, pantheon) => {
-              if (grants.length >= 8) {
-                setCatalogNotice("A ficha aceita até oito Bênçãos.");
+            onSelect={(_blessing, deity, pantheon) => {
+              const additions = deity.blessings
+                .filter(
+                  (item) =>
+                    !grants.some(
+                      (grant) => grant.id === `catalog-blessing-${item.id}`,
+                    ),
+                )
+                .map((item) => catalogBlessingGrant(item, deity, pantheon));
+              if (!additions.length) return;
+              if (grants.length + additions.length > 8) {
+                setCatalogNotice(
+                  "O pacto precisa de espaço para as duas Bênçãos da divindade.",
+                );
                 return;
               }
-              if (
-                grants.some(
-                  (grant) => grant.id === `catalog-blessing-${blessing.id}`,
-                )
-              )
-                return;
-              onChange(
-                withBlessings(d, [
-                  ...grants,
-                  catalogBlessingGrant(blessing, deity, pantheon),
-                ]),
-              );
+              onChange(withBlessings(d, [...grants, ...additions]));
               setCatalogNotice(
-                `${blessing.title} registrada. Escolha o atributo regente nos dados da Bênção.`,
+                `Pacto com ${deity.name} — as duas Bênçãos estão registradas.`,
               );
             }}
             onAuthor={() => {

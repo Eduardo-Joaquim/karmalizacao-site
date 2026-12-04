@@ -1,785 +1,587 @@
 [
   {
-    "id": "apolo",
-    "name": "Apolo",
-    "epithet": "Senhor da Luz e da Harmonia",
-    "pantheon": "Grego — Asa da Glória",
+    "id": "valyan",
+    "name": "Valyan",
+    "epithet": "O Primeiro Campeão",
+    "pantheon": "Asa da Glória",
     "spheres": [
-      "Luz",
-      "Profecia",
-      "Harmonia Solar"
+      "Carne Insubordinada",
+      "Negação do Impacto"
     ],
-    "typicalBlessing": "Uma luz que revela o caminho oculto sem apagar a sombra de quem procura abrigo.",
-    "precept": "Diga em voz alta a verdade que só você teve coragem de ver.",
-    "profanation": "É profanação torcer uma profecia para conduzir um inocente à ruína."
+    "typicalBlessing": "Carne Insubordinada",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "atena",
-    "name": "Atena",
-    "epithet": "Guardiã da Égide e dos Seis Ângulos",
-    "pantheon": "Grego — Asa da Glória",
+    "id": "kaelen",
+    "name": "Kaelen",
+    "epithet": "O Conquistador do Fim",
+    "pantheon": "Asa da Glória",
     "spheres": [
-      "Estratégia",
-      "Égide",
-      "Geometria Bélica"
+      "Espaço Subjugado",
+      "Gravidade Conquistadora"
     ],
-    "typicalBlessing": "Uma égide cujo ângulo nasce da leitura precisa da ameaça.",
-    "precept": "Antes de erguer a lança, procure a vitória que poupa quem não empunha armas.",
-    "profanation": "A vitória comprada pela traição dos que confiaram no seu plano não honra a deusa."
+    "typicalBlessing": "Espaço Subjugado",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "hefesto",
-    "name": "Hefesto",
-    "epithet": "Artífice das Forjas Imortais",
-    "pantheon": "Grego — Asa da Glória",
+    "id": "aurelius",
+    "name": "Aurelius",
+    "epithet": "O Soberano da Lâmina",
+    "pantheon": "Asa da Glória",
     "spheres": [
-      "Forja",
-      "Autômatos",
-      "Fogo Industrial"
+      "Malha da Dor Compartilhada",
+      "Fardo Acumulado"
     ],
-    "typicalBlessing": "A matéria atende ao desenho de quem conhece o peso de cada peça.",
-    "precept": "Deixe em cada obra a medida do cuidado que teria se sua própria vida dependesse dela.",
-    "profanation": "Quebrar o sustento de um artesão por inveja do seu ofício é insultar a forja."
+    "typicalBlessing": "Malha da Dor Compartilhada",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "artemis",
-    "name": "Ártemis",
-    "epithet": "Vigia das Fronteiras Selvagens",
-    "pantheon": "Grego — Asa da Glória",
+    "id": "kravak",
+    "name": "Kravak",
+    "epithet": "O Nascido da Batalha",
+    "pantheon": "Asa da Glória",
     "spheres": [
-      "Caça",
-      "Lua",
-      "Fronteiras Selvagens"
+      "Estética da Decadência",
+      "Voracidade do Fim"
     ],
-    "typicalBlessing": "A flecha encontra a presa pelo rastro que ela deixa no mundo.",
-    "precept": "Na mata, tome apenas o que a fome ou a defesa exigir.",
-    "profanation": "Caçar pelo prazer de prolongar a agonia macula a flecha."
+    "typicalBlessing": "Estética da Decadência",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "hades",
-    "name": "Hades",
-    "epithet": "Custódio dos Juramentos dos Mortos",
-    "pantheon": "Grego — Asa da Glória",
+    "id": "lumina",
+    "name": "Lumina",
+    "epithet": "A Mártir da Vanguarda",
+    "pantheon": "Asa da Glória",
     "spheres": [
-      "Submundo",
-      "Riqueza Mineral",
-      "Juramentos dos Mortos"
+      "Interceptação Mutiladora",
+      "Iluminação pela Agonia"
     ],
-    "typicalBlessing": "Um juramento dos mortos sustenta a guarda de um nome que ainda importa.",
-    "precept": "Guarde o nome e o repouso de quem já cruzou o limiar.",
-    "profanation": "Roubar dos mortos seu descanso por lucro é abrir uma dívida que o ouro não paga."
+    "typicalBlessing": "Interceptação Mutiladora",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "nix",
-    "name": "Nix",
-    "epithet": "Manto da Noite Primeira",
-    "pantheon": "Grego — Asa da Glória",
+    "id": "tiberius",
+    "name": "Tiberius",
+    "epithet": "O Punho da Legião",
+    "pantheon": "Asa da Autoridade",
     "spheres": [
-      "Noite Primordial",
-      "Véu",
-      "Sombras"
+      "Subjugação Marcial",
+      "Avanço Sincronizado"
     ],
-    "typicalBlessing": "A noite se dobra em véu para acolher quem escolhe permanecer despercebido.",
-    "precept": "Proteja sob a noite os que não podem se mostrar à luz.",
-    "profanation": "Vender o esconderijo de quem se refugiou em sua sombra profana a vigília."
+    "typicalBlessing": "Subjugação Marcial",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "jupiter",
-    "name": "Júpiter",
-    "epithet": "Voz do Decreto Celeste",
-    "pantheon": "Romano — Asa da Autoridade",
+    "id": "zalmon",
+    "name": "Zalmon",
+    "epithet": "O Arquiteto das Correntes",
+    "pantheon": "Asa da Autoridade",
     "spheres": [
-      "Soberania",
-      "Decreto",
-      "Céu Imperial"
+      "Servidão Ontológica",
+      "Cláusulas Sangrentas"
     ],
-    "typicalBlessing": "A palavra empenhada recebe a força de um decreto sob o céu.",
-    "precept": "Responda pelos juramentos feitos sob o céu aberto.",
-    "profanation": "Invocar a justiça do raio para acobertar sua própria quebra de palavra é sacrilégio."
+    "typicalBlessing": "Servidão Ontológica",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "marte",
-    "name": "Marte",
-    "epithet": "Guardião da Vanguarda",
-    "pantheon": "Romano — Asa da Autoridade",
+    "id": "gao-zhan",
+    "name": "Gao-Zhan",
+    "epithet": "O Juiz da Guerra",
+    "pantheon": "Asa da Autoridade",
     "spheres": [
-      "Ordem Militar",
-      "Muralhas",
-      "Vanguarda"
+      "Punição da Covardia",
+      "Trilha do Duelo"
     ],
-    "typicalBlessing": "Uma linha de batalha se fecha ao redor de quem não abandona seus companheiros.",
-    "precept": "Comande de frente e partilhe o risco que ordena aos seus.",
-    "profanation": "Abandonar quem manteve a linha sob suas ordens mancha a insígnia."
+    "typicalBlessing": "Punição da Covardia",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "minerva",
-    "name": "Minerva",
-    "epithet": "Arquiteta da Cidade Justa",
-    "pantheon": "Romano — Asa da Autoridade",
+    "id": "cydar",
+    "name": "Cydar",
+    "epithet": "O Estandarte Imortal",
+    "pantheon": "Asa da Autoridade",
     "spheres": [
-      "Arquitetura",
-      "Lei",
-      "Ofício Cívico"
+      "Marcha Póstuma",
+      "Moral Infecciosa"
     ],
-    "typicalBlessing": "Muralhas e escudos recebem uma geometria capaz de repartir o impacto.",
-    "precept": "Escolha a obra que permanecerá útil quando o louvor tiver acabado.",
-    "profanation": "Fazer da sabedoria uma armadilha para impedir que outros aprendam ofende a mestra."
+    "typicalBlessing": "Marcha Póstuma",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "jano",
-    "name": "Jano",
-    "epithet": "Senhor das Duas Passagens",
-    "pantheon": "Romano — Asa da Autoridade",
+    "id": "kusanagi",
+    "name": "Kusanagi",
+    "epithet": "O Ceifeiro de Fronteiras",
+    "pantheon": "Asa da Autoridade",
     "spheres": [
-      "Portões",
-      "Passagens",
-      "Transições"
+      "Fronteira Intransponível",
+      "Duelo Limítrofe"
     ],
-    "typicalBlessing": "A soleira reconhece um pacto e oferece passagem apenas nas condições aceitas.",
-    "precept": "Abra a passagem com a mesma honestidade com que a fecharia.",
-    "profanation": "Prometer abrigo para capturar quem cruza a soleira viola as duas faces do pacto."
+    "typicalBlessing": "Fronteira Intransponível",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "vesta",
-    "name": "Vesta",
-    "epithet": "Chama do Santuário",
-    "pantheon": "Romano — Asa da Autoridade",
+    "id": "iscariot",
+    "name": "Iscariot",
+    "epithet": "O Mártir da Culpa",
+    "pantheon": "Asa do Destino",
     "spheres": [
-      "Lareira Cívica",
-      "Santuário Inviolável"
+      "Lâmina da Inevitabilidade",
+      "Escolha Sombria"
     ],
-    "typicalBlessing": "O fogo da casa preserva um abrigo onde a violência precisa pedir licença.",
-    "precept": "Mantenha um lugar à mesa para quem chega sem ter aonde ir.",
-    "profanation": "Usar o fogo da casa para ferir um hóspede desarmado apaga a chama do altar."
+    "typicalBlessing": "Lâmina da Inevitabilidade",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "odin",
-    "name": "Odin",
-    "epithet": "Vigia das Runas e do Sacrifício",
-    "pantheon": "Nórdico — Asa do Destino",
+    "id": "vorax",
+    "name": "Vorax",
+    "epithet": "O Fim Desacorrentado",
+    "pantheon": "Asa do Destino",
     "spheres": [
-      "Runas",
-      "Sacrifício por Sabedoria",
-      "Vigília"
+      "Ruptura Absoluta",
+      "Fome do Cárcere"
     ],
-    "typicalBlessing": "Uma runa desperta quando seu portador aceita pagar o preço do conhecimento.",
-    "precept": "Pague com o próprio esforço pelo conhecimento que busca.",
-    "profanation": "Tomar de outro o sacrifício que jurou oferecer por si mesmo falseia a runa."
+    "typicalBlessing": "Ruptura Absoluta",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "thor",
-    "name": "Thor",
-    "epithet": "Escudo das Rotas sob a Tempestade",
-    "pantheon": "Nórdico — Asa do Destino",
+    "id": "ouroboros",
+    "name": "Ouroboros",
+    "epithet": "O Cerco do Abismo",
+    "pantheon": "Asa do Destino",
     "spheres": [
-      "Tempestade",
-      "Força Bruta",
-      "Proteção das Rotas"
+      "Aura da Degradação",
+      "Fome Cíclica"
     ],
-    "typicalBlessing": "O trovão se reúne no golpe que protege uma rota ameaçada.",
-    "precept": "Fique entre o perigo e os que não podem sustentar seu peso.",
-    "profanation": "Voltar a força da tempestade contra quem pediu proteção desonra o trovão."
+    "typicalBlessing": "Aura da Degradação",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "freya",
-    "name": "Freya",
-    "epithet": "Senhora do Seidr e das Valquírias",
-    "pantheon": "Nórdico — Asa do Destino",
+    "id": "avaris",
+    "name": "Avaris",
+    "epithet": "A Escama Escarlate",
+    "pantheon": "Asa do Destino",
     "spheres": [
-      "Seidr",
-      "Vida",
-      "Guerra"
+      "Fardo da Cobiça",
+      "Cofre Pesado"
     ],
-    "typicalBlessing": "Os fios do seidr unem coragem, desejo e o cuidado devido aos vivos.",
-    "precept": "Trate como sagrada a liberdade de quem lhe oferece amor ou lealdade.",
-    "profanation": "Forçar devoção por encanto transforma uma dádiva em corrente."
+    "typicalBlessing": "Fardo da Cobiça",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "tyr",
-    "name": "Tyr",
-    "epithet": "Fiador do Pacto Custoso",
-    "pantheon": "Nórdico — Asa do Destino",
+    "id": "somnia",
+    "name": "Somnia",
+    "epithet": "A Tecelã do Sono Eterno",
+    "pantheon": "Asa do Destino",
     "spheres": [
-      "Pacto",
-      "Justiça",
-      "Coragem"
+      "Estase do Limiar",
+      "Relógio de Areia"
     ],
-    "typicalBlessing": "A força de um pacto cresce com o risco que seu portador assume ao cumpri-lo.",
-    "precept": "Cumpra o pacto justo mesmo quando o preço recair sobre sua própria mão.",
-    "profanation": "Exigir que o outro se exponha a um risco que você secretamente evitou corrompe o juramento."
+    "typicalBlessing": "Estase do Limiar",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "ivaldi",
-    "name": "Ivaldi",
-    "epithet": "Mestre da Matéria Forjada",
-    "pantheon": "Nórdico — Asa do Destino",
+    "id": "phix",
+    "name": "Phix",
+    "epithet": "A Devoradora de Segredos",
+    "pantheon": "Asa da Balança",
     "spheres": [
-      "Engenharia Rúnica",
-      "Matéria Forjada",
-      "Liga Metálica"
+      "Enigma da Agonia",
+      "Fome Investigativa"
     ],
-    "typicalBlessing": "Ferramentas respondem à mão que sabe reparar aquilo que cria.",
-    "precept": "Entregue uma ferramenta que seu aprendiz possa um dia reparar sozinho.",
-    "profanation": "Tornar uma oficina dependente de uma falha que você escondeu é indigno do ofício."
+    "typicalBlessing": "Enigma da Agonia",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "sindri",
-    "name": "Sindri",
-    "epithet": "Artífice do Ouro Vivo",
-    "pantheon": "Nórdico — Asa do Destino",
+    "id": "euryale",
+    "name": "Euryale",
+    "epithet": "A Sentença de Pedra",
+    "pantheon": "Asa da Balança",
     "spheres": [
-      "Engenharia Rúnica",
-      "Forja",
-      "Liga Metálica"
+      "Inércia contra Injustiça",
+      "Medusa Desperta"
     ],
-    "typicalBlessing": "Uma liga impossível conserva o esforço e o nome de quem a forjou.",
-    "precept": "Dê à última junta o mesmo cuidado dado à primeira.",
-    "profanation": "Assinar como sua a obra de outra mão rouba o fogo que a tornou possível."
+    "typicalBlessing": "Inércia contra Injustiça",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "thoth",
-    "name": "Thoth",
-    "epithet": "Escriba da Medida Sagrada",
-    "pantheon": "Egípcio — Asa da Balança",
+    "id": "nefera",
+    "name": "Nefera",
+    "epithet": "A Víbora dos Impérios",
+    "pantheon": "Asa da Balança",
     "spheres": [
-      "Registro",
-      "Geometria Sagrada",
-      "Palavra Escrita"
+      "Equalização da Arrogância",
+      "Acordo Fatal"
     ],
-    "typicalBlessing": "O registro de uma promessa dá forma e medida à obrigação assumida.",
-    "precept": "Registre o que aconteceu, inclusive a linha que pesa contra você.",
-    "profanation": "Apagar o testemunho de quem não pode contestá-lo falsifica a balança."
+    "typicalBlessing": "Equalização da Arrogância",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "anubis",
-    "name": "Anúbis",
-    "epithet": "Guardião dos Nomes na Travessia",
-    "pantheon": "Egípcio — Asa da Balança",
+    "id": "tartaros",
+    "name": "Tartaros",
+    "epithet": "O Cão da Fronteira",
+    "pantheon": "Asa da Balança",
     "spheres": [
-      "Travessia",
-      "Embalsamamento",
-      "Guarda dos Nomes"
+      "Portão Fechado",
+      "Mandíbulas do Limiar"
     ],
-    "typicalBlessing": "Uma passagem segura preserva o nome da alma que atravessa o limiar.",
-    "precept": "Conduza cada morto pelo nome com que desejava ser lembrado.",
-    "profanation": "Trocar os restos de alguém por proveito próprio é profanar a travessia."
+    "typicalBlessing": "Portão Fechado",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "isis",
-    "name": "Ísis",
-    "epithet": "Senhora dos Nomes que Restauram",
-    "pantheon": "Egípcio — Asa da Balança",
+    "id": "pyra",
+    "name": "Pyra",
+    "epithet": "A Centelha do Renascimento",
+    "pantheon": "Asa do Ciclo",
     "spheres": [
-      "Restauração",
-      "Nomes Verdadeiros",
-      "Devoção"
+      "Purgação pelas Cinzas",
+      "Fogueira Contagiante"
     ],
-    "typicalBlessing": "A restauração recompõe o que ainda pode viver sem apagar suas cicatrizes.",
-    "precept": "Use o que sabe dos nomes secretos para restituir dignidade aos feridos.",
-    "profanation": "Expor um nome confiado em cura para dominar seu portador quebra o amparo."
+    "typicalBlessing": "Purgação pelas Cinzas",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "ra",
-    "name": "Rá",
-    "epithet": "Coroa do Zênite",
-    "pantheon": "Egípcio — Asa da Balança",
+    "id": "boiuna",
+    "name": "Boiuna",
+    "epithet": "A Fenda das Águas",
+    "pantheon": "Asa do Ciclo",
     "spheres": [
-      "Zênite Solar",
-      "Soberania da Luz"
+      "Transmutação pelo Abismo",
+      "Dilúvio Tático"
     ],
-    "typicalBlessing": "O zênite faz da luz uma presença que não se curva ao medo.",
-    "precept": "Ao nascer do dia, encare as consequências do que fez na escuridão.",
-    "profanation": "Acender a luz para entregar ao algoz quem procurou refúgio deturpa o sol."
+    "typicalBlessing": "Transmutação pelo Abismo",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "sekhmet",
-    "name": "Sekhmet",
-    "epithet": "Leoa da Retribuição e da Cura",
-    "pantheon": "Egípcio — Asa da Balança",
+    "id": "ignis-tata",
+    "name": "Ignis-Tatá",
+    "epithet": "A Sentinela Cega",
+    "pantheon": "Asa do Ciclo",
     "spheres": [
-      "Sangue",
-      "Retribuição Ardente",
-      "Cura após Praga"
+      "Percepção do Espectro Ardente",
+      "Passos de Carvão"
     ],
-    "typicalBlessing": "A mesma chama que pune a crueldade estanca a ferida de quem sobrevive.",
-    "precept": "Contenha sua fúria quando o último agressor já tiver caído.",
-    "profanation": "Fingir que a carnificina é cura é desprezar ambas as faces da leoa."
+    "typicalBlessing": "Percepção do Espectro Ardente",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "ptah",
-    "name": "Ptah",
-    "epithet": "Voz que Ergue a Matéria",
-    "pantheon": "Egípcio — Asa da Balança",
+    "id": "abissal",
+    "name": "Abissal",
+    "epithet": "A Fome do Oceano",
+    "pantheon": "Asa do Ciclo",
     "spheres": [
-      "Criação de Matéria",
-      "Palavra",
-      "Alvenaria do Mundo"
+      "Vazio Insaciável",
+      "Digestão Kármica"
     ],
-    "typicalBlessing": "Uma palavra bem medida veste a ideia com pedra, metal e proporção.",
-    "precept": "Antes de falar a obra ao mundo, dê nome à sua finalidade e ao seu limite.",
-    "profanation": "Criar por vaidade algo que outros terão de sustentar com sofrimento corrompe a palavra."
+    "typicalBlessing": "Vazio Insaciável",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "shiva",
-    "name": "Shiva",
-    "epithet": "Senhor do Ritmo que Transforma",
-    "pantheon": "Hindu — Asa do Dharma",
+    "id": "chakra",
+    "name": "Chakra",
+    "epithet": "O Arrependido",
+    "pantheon": "Asa do Ciclo",
     "spheres": [
-      "Transformação",
-      "Destruição do Ilusório",
-      "Ritmo Cósmico"
+      "Arrependimento Esmagador",
+      "Cura pela Não-Agressão"
     ],
-    "typicalBlessing": "O ritmo da transformação desfaz uma forma sem extinguir tudo que ela sustentava.",
-    "precept": "Desfaça o que aprisiona a vida, inclusive o orgulho de ter construído a prisão.",
-    "profanation": "Confundir transformação com destruir tudo que resiste à sua vontade macula a dança."
+    "typicalBlessing": "Arrependimento Esmagador",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "vishnu",
-    "name": "Vishnu",
-    "epithet": "Amparo do Mundo",
-    "pantheon": "Hindu — Asa do Dharma",
+    "id": "alicea",
+    "name": "Alícea",
+    "epithet": "A Caminhante do Espelho",
+    "pantheon": "Asa da Pureza",
     "spheres": [
-      "Preservação",
-      "Equilíbrio",
-      "Amparo"
+      "Lógica Reversa",
+      "Sorriso do Absurdo"
     ],
-    "typicalBlessing": "Um amparo duradouro impede que o desequilíbrio de um só destrua muitos.",
-    "precept": "Sustente o equilíbrio onde o poder de um só ameaça a vida de muitos.",
-    "profanation": "Preservar a própria posição à custa daqueles que jurou defender é trair a guarda."
+    "typicalBlessing": "Lógica Reversa",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "kali",
-    "name": "Kali",
-    "epithet": "Tempo que Rompe a Tirania",
-    "pantheon": "Hindu — Asa do Dharma",
+    "id": "aethel",
+    "name": "Aethel",
+    "epithet": "O Voo da Recusa",
+    "pantheon": "Asa da Pureza",
     "spheres": [
-      "Tempo",
-      "Sangue",
-      "Fim da Tirania"
+      "Voo da Recusa",
+      "Passo Intangível"
     ],
-    "typicalBlessing": "A dádiva rompe o jugo e devolve ao oprimido a possibilidade de recusar.",
-    "precept": "Rompa a tirania antes que ela ensine os oprimidos a amar as correntes.",
-    "profanation": "Tomar o lugar do tirano e exigir a mesma submissão profana a libertação."
+    "typicalBlessing": "Voo da Recusa",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "agni",
-    "name": "Agni",
-    "epithet": "Chama da Oferenda",
-    "pantheon": "Hindu — Asa do Dharma",
+    "id": "galea",
+    "name": "Galea",
+    "epithet": "A Andarilha do Vento",
+    "pantheon": "Asa da Pureza",
     "spheres": [
-      "Fogo Sacrificial",
-      "Purificação",
-      "Combustão"
+      "Coesão no Furacão",
+      "Costura de Vento"
     ],
-    "typicalBlessing": "O fogo sacrificial consome a impureza cujo preço foi assumido pelo portador.",
-    "precept": "Ofereça ao fogo algo seu antes de pedir que ele purifique o alheio.",
-    "profanation": "Queimar uma oferenda roubada e chamá-la de sacrifício alimenta apenas a mentira."
+    "typicalBlessing": "Coesão no Furacão",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "surya",
-    "name": "Surya",
-    "epithet": "Olhar do Zênite",
-    "pantheon": "Hindu — Asa do Dharma",
+    "id": "rubi",
+    "name": "Rubi",
+    "epithet": "A Caçadora Oculta",
+    "pantheon": "Asa da Pureza",
     "spheres": [
-      "Claridade Solar",
-      "Visão"
+      "Instinto do Predador Oculto",
+      "Passo de Sangue"
     ],
-    "typicalBlessing": "A claridade solar alcança o alvo e revela o percurso de sua própria chegada.",
-    "precept": "Ilumine o caminho inteiro, não só o trecho que lhe convém mostrar.",
-    "profanation": "Cegar deliberadamente quem procura a verdade é ofender a claridade."
+    "typicalBlessing": "Instinto do Predador Oculto",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "vishvakarma",
-    "name": "Vishvakarma",
-    "epithet": "Arquiteto das Cidades Divinas",
-    "pantheon": "Hindu — Asa do Dharma",
+    "id": "magnolia",
+    "name": "Magnólia",
+    "epithet": "A Espada Sem Nome",
+    "pantheon": "Asa da Pureza",
     "spheres": [
-      "Arquitetura",
-      "Máquinas",
-      "Cidades"
+      "Anonimato Letal",
+      "Golpe Sem Nome"
     ],
-    "typicalBlessing": "Máquinas e cidades nascem de um traçado que prevê também quem as habitará.",
-    "precept": "Construa à medida de quem habitará a obra depois de você.",
-    "profanation": "Poupar esforço na fundação sabendo que outros morrerão sob ela é trair a arquitetura."
+    "typicalBlessing": "Anonimato Letal",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "amaterasu",
-    "name": "Amaterasu",
-    "epithet": "Luz do Espelho Sagrado",
-    "pantheon": "Xintoísta — Asa da Pureza",
+    "id": "zamby",
+    "name": "Zamby",
+    "epithet": "O Rei Sem Correntes",
+    "pantheon": "Asa do Mandato",
     "spheres": [
-      "Sol Imperial",
-      "Espelho Sagrado",
-      "Luz"
+      "Soberania do Corpo",
+      "Corrente Reversa"
     ],
-    "typicalBlessing": "Um espelho sagrado devolve à luz aquilo que foi escondido sob uma autoridade falsa.",
-    "precept": "Faça de sua presença uma luz sob a qual os outros possam agir sem medo.",
-    "profanation": "Ocultar a injustiça atrás do brilho de uma posição sagrada escurece o espelho."
+    "typicalBlessing": "Soberania do Corpo",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "tsukuyomi",
-    "name": "Tsukuyomi",
-    "epithet": "Senhor da Lua Silenciosa",
-    "pantheon": "Xintoísta — Asa da Pureza",
+    "id": "loxley",
+    "name": "Loxley",
+    "epithet": "O Ladrão de Vantagens",
+    "pantheon": "Asa do Mandato",
     "spheres": [
-      "Lua",
-      "Ordem Noturna",
-      "Lâmina Fria"
+      "Redistribuição da Fortuna",
+      "Confisco de Magia"
     ],
-    "typicalBlessing": "O luar encontra na lâmina e no silêncio a mesma medida de precisão.",
-    "precept": "Mantenha a medida da noite e respeite os silêncios que foram confiados a você.",
-    "profanation": "Fazer do segredo alheio uma moeda de domínio quebra a ordem lunar."
+    "typicalBlessing": "Redistribuição da Fortuna",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "susanoo",
-    "name": "Susanoo",
-    "epithet": "Lâmina do Mar Revolto",
-    "pantheon": "Xintoísta — Asa da Pureza",
+    "id": "tupa-curu",
+    "name": "Tupã-Curu",
+    "epithet": "O Inversor de Caminhos",
+    "pantheon": "Asa do Mandato",
     "spheres": [
-      "Vendaval",
-      "Mar",
-      "Caça às Serpentes"
+      "Rastro Falso",
+      "Ilusão Reativa"
     ],
-    "typicalBlessing": "O vendaval abre uma rota onde a força bruta só encontraria resistência.",
-    "precept": "Enfrente de peito aberto a tempestade que sua própria ação despertou.",
-    "profanation": "Provocar a tormenta e fugir antes que ela caia sobre os indefesos é indigno do vento."
+    "typicalBlessing": "Rastro Falso",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "inari",
-    "name": "Inari",
-    "epithet": "Guardião das Forjas e da Prosperidade",
-    "pantheon": "Xintoísta — Asa da Pureza",
+    "id": "caa-pora",
+    "name": "Caa-Pora",
+    "epithet": "O Agiota das Feras",
+    "pantheon": "Asa do Mandato",
     "spheres": [
-      "Prosperidade",
-      "Raposas Mensageiras",
-      "Forja de Espadas"
+      "Pedágio do Ermo",
+      "Atrito Sangrento"
     ],
-    "typicalBlessing": "A abundância circula por celeiros, oficinas e mensageiros de olhos atentos.",
-    "precept": "Devolva à comunidade parte do fruto que recebeu da terra.",
-    "profanation": "Deixar o celeiro cheio enquanto o vizinho morre de fome profana a colheita."
+    "typicalBlessing": "Pedágio do Ermo",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "raijin",
-    "name": "Raijin",
-    "epithet": "Tambor do Impulso Celeste",
-    "pantheon": "Xintoísta — Asa da Pureza",
+    "id": "perere",
+    "name": "Pererê",
+    "epithet": "O Arauto do Caos Local",
+    "pantheon": "Asa do Mandato",
     "spheres": [
-      "Trovão",
-      "Magnetismo",
-      "Impulso Elétrico"
+      "Entropia do Acaso",
+      "Zombaria Burocrática"
     ],
-    "typicalBlessing": "O impulso elétrico desperta o metal e marca o ar com a promessa do trovão.",
-    "precept": "Antes do trovão, dê ao menos um aviso àqueles que ainda podem recuar.",
-    "profanation": "Golpear de surpresa quem já se rendeu transforma o estrondo em covardia."
+    "typicalBlessing": "Entropia do Acaso",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "yuanshi-tianzun",
-    "name": "Yuanshi Tianzun",
-    "epithet": "Princípio do Mandato Celeste",
-    "pantheon": "Taoísta — Asa do Mandato",
+    "id": "anhangu",
+    "name": "Anhangú",
+    "epithet": "O Juiz da Caçada",
+    "pantheon": "Asa do Mandato",
     "spheres": [
-      "Mandato Celeste",
-      "Lei Natural",
-      "Origem"
+      "Punição da Desproporção",
+      "Fúria do Incendiário"
     ],
-    "typicalBlessing": "Uma mudança recebe lugar no mundo quando respeita a lei que a torna possível.",
-    "precept": "Ao alterar o curso de uma coisa, considere aquilo que cresce graças ao seu curso natural.",
-    "profanation": "Impor sua conveniência como se fosse lei do universo falseia o Mandato."
+    "typicalBlessing": "Punição da Desproporção",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "imperador-de-jade",
-    "name": "Imperador de Jade",
-    "epithet": "Soberano da Corte Celeste",
-    "pantheon": "Taoísta — Asa do Mandato",
+    "id": "gorja",
+    "name": "Gorja",
+    "epithet": "O Titã Colossal",
+    "pantheon": "Asa do Assombro",
     "spheres": [
-      "Mandato Celeste",
-      "Lei",
-      "Decreto"
+      "Horror Anatômico",
+      "Grito Sísmico"
     ],
-    "typicalBlessing": "O Mandato confere peso a uma ordem cujas consequências seu portador aceita responder.",
-    "precept": "Preste contas do menor decreto com a mesma atenção devida ao maior.",
-    "profanation": "Vender uma sentença celestial por favores terrenos avilta o tribunal."
+    "typicalBlessing": "Horror Anatômico",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "xuanwu",
-    "name": "Xuanwu",
-    "epithet": "Guardião Inabalável do Norte",
-    "pantheon": "Taoísta — Asa do Mandato",
+    "id": "chama-sem-rosto",
+    "name": "Chama Sem Rosto",
+    "epithet": "",
+    "pantheon": "Asa do Assombro",
     "spheres": [
-      "Defesa",
-      "Água",
-      "Tartaruga Negra"
+      "Vingança Furtiva",
+      "Brasa do Juiz"
     ],
-    "typicalBlessing": "Uma guarda paciente recebe o golpe sem entregar a passagem atrás de si.",
-    "precept": "Não abandone o posto enquanto houver alguém atrás da sua guarda.",
-    "profanation": "Fingir firmeza para atrair os protegidos a uma emboscada rompe o escudo."
+    "typicalBlessing": "Vingança Furtiva",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "nezha",
-    "name": "Nezha",
-    "epithet": "Chama Rebelde do Lótus",
-    "pantheon": "Taoísta — Asa do Mandato",
+    "id": "ocas",
+    "name": "Ocas",
+    "epithet": "O Homem de Casca",
+    "pantheon": "Asa do Assombro",
     "spheres": [
-      "Chama de Lótus",
-      "Velocidade",
-      "Armas Celestes"
+      "Rejeição da Salvação",
+      "Lama Necrótica"
     ],
-    "typicalBlessing": "A chama de lótus transforma o movimento rebelde em arma de libertação.",
-    "precept": "Desafie a autoridade que fere os pequenos, mesmo quando ela fala com voz familiar.",
-    "profanation": "Usar a rebeldia como desculpa para humilhar quem não pode responder macula a chama."
+    "typicalBlessing": "Rejeição da Salvação",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "erlang-shen",
-    "name": "Erlang Shen",
-    "epithet": "Olho que Discerni o Oculto",
-    "pantheon": "Taoísta — Asa do Mandato",
+    "id": "cuco",
+    "name": "Cuco",
+    "epithet": "A Devoradora de Sonhos",
+    "pantheon": "Asa do Assombro",
     "spheres": [
-      "Verdade",
-      "Terceiro Olho",
-      "Contenção de Monstros"
+      "Sequestro da Vontade",
+      "Digestão de Trauma"
     ],
-    "typicalBlessing": "O terceiro olhar distingue a aparência do vínculo que mantém um monstro oculto.",
-    "precept": "Veja o que está oculto antes de decidir quem deve ser contido.",
-    "profanation": "Condenar alguém pela aparência enquanto ignora a prova desonra o terceiro olho."
+    "typicalBlessing": "Sequestro da Vontade",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "doumu",
-    "name": "Doumu",
-    "epithet": "Mãe da Medida das Estrelas",
-    "pantheon": "Taoísta — Asa do Mandato",
+    "id": "homem-estatica",
+    "name": "Homem-Estática",
+    "epithet": "",
+    "pantheon": "Asa do Assombro",
     "spheres": [
-      "Estrelas",
-      "Compaixão",
-      "Medida da Vida"
+      "Perseguição do Silêncio",
+      "Chiado Paralisante"
     ],
-    "typicalBlessing": "Uma estrela guia o cuidado para uma vida que parecia ter perdido sua medida.",
-    "precept": "Conte entre as vidas dignas de cuidado também aquelas que o mundo esqueceu.",
-    "profanation": "Trocar o destino de muitos pela vaidade de um só obscurece a constelação."
+    "typicalBlessing": "Perseguição do Silêncio",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "tupa",
-    "name": "Tupã",
-    "epithet": "Voz do Trovão Criador",
-    "pantheon": "Lendas Tupi-Guarani — Asa do Assombro",
+    "id": "uyara",
+    "name": "Uyara",
+    "epithet": "A Sereia do Canto Letal",
+    "pantheon": "Asa da Reciprocidade",
     "spheres": [
-      "Trovão",
-      "Criação",
-      "Tempestade"
+      "Afogamento Voluntário",
+      "Canto Pesado"
     ],
-    "typicalBlessing": "A voz da tempestade atravessa o medo e reúne quem precisa ser ouvido.",
-    "precept": "Faça sua voz servir aos que nunca foram ouvidos sob a tempestade.",
-    "profanation": "Imitar a voz do céu para arrancar obediência pelo medo profana o trovão."
+    "typicalBlessing": "Afogamento Voluntário",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "guaraci",
-    "name": "Guaraci",
-    "epithet": "Calor que Desperta a Mata",
-    "pantheon": "Lendas Tupi-Guarani — Asa do Assombro",
+    "id": "o-dancarino-oculto",
+    "name": "O Dançarino Oculto",
+    "epithet": "",
+    "pantheon": "Asa da Reciprocidade",
     "spheres": [
-      "Sol",
-      "Vida",
-      "Mata"
+      "Permuta de Máscaras",
+      "Fogo Amigo"
     ],
-    "typicalBlessing": "O calor vivificante desperta a força que a mata guardava na semente.",
-    "precept": "Partilhe o calor que permite à mata e às pessoas atravessarem a estação fria.",
-    "profanation": "Tomar para si toda a luz e deixar morrer aquilo que dela depende quebra o sustento."
+    "typicalBlessing": "Permuta de Máscaras",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "jaci",
-    "name": "Jaci",
-    "epithet": "Guardiã da Semente e da Noite",
-    "pantheon": "Lendas Tupi-Guarani — Asa do Assombro",
+    "id": "o-mercador-de-couro",
+    "name": "O Mercador de Couro",
+    "epithet": "",
+    "pantheon": "Asa da Reciprocidade",
     "spheres": [
-      "Lua",
-      "Semente",
-      "Noite"
+      "Crédito do Inferno",
+      "Dívida Compartilhada"
     ],
-    "typicalBlessing": "A lua vela o crescimento que ainda não pode suportar o olhar do dia.",
-    "precept": "Guarde as sementes e as promessas que amadurecem longe dos olhos.",
-    "profanation": "Arrancar um fruto antes do tempo só para impedir que outro o colha trai a lua."
+    "typicalBlessing": "Crédito do Inferno",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "boitata",
-    "name": "Boitatá",
-    "epithet": "Olhos de Chama da Terra",
-    "pantheon": "Lendas Tupi-Guarani — Asa do Assombro",
+    "id": "beliar",
+    "name": "Beliar",
+    "epithet": "O Contador das Almas",
+    "pantheon": "Asa da Reciprocidade",
     "spheres": [
-      "Fogo Fátuo",
-      "Terra",
-      "Proteção"
+      "Matemática da Dor",
+      "Extrato de Sangue"
     ],
-    "typicalBlessing": "Olhos de chama seguem o rastro de quem feriu a terra sob sua guarda.",
-    "precept": "Faça arder o olhar contra quem queima a terra por cobiça.",
-    "profanation": "Voltar a chama contra o que jurou guardar trai os olhos da mata."
+    "typicalBlessing": "Matemática da Dor",
+    "precept": "",
+    "profanation": ""
   },
   {
-    "id": "anhanga",
-    "name": "Anhangá",
-    "epithet": "Vigia da Caça Justa",
-    "pantheon": "Lendas Tupi-Guarani — Asa do Assombro",
+    "id": "quasimo",
+    "name": "Quasimo",
+    "epithet": "A Gárgula Leal",
+    "pantheon": "Asa da Reciprocidade",
     "spheres": [
-      "Floresta",
-      "Caça Justa",
-      "Assombro"
+      "Santuário de Carne",
+      "Pranto da Rocha"
     ],
-    "typicalBlessing": "O assombro devolve ao caçador a medida do perigo que impôs à mata.",
-    "precept": "Ao seguir uma presa, lembre-se de que a floresta também segue você.",
-    "profanation": "Matar o animal que ampara os filhotes apenas para provar destreza chama o castigo."
-  },
-  {
-    "id": "caipora",
-    "name": "Caipora",
-    "epithet": "Senhora das Trilhas e das Feras",
-    "pantheon": "Lendas Tupi-Guarani — Asa do Assombro",
-    "spheres": [
-      "Trilhas",
-      "Feras",
-      "Floresta"
-    ],
-    "typicalBlessing": "As trilhas se oferecem àqueles que aprendem a passar sem tomar tudo para si.",
-    "precept": "Peça licença à trilha e saia dela levando apenas o necessário.",
-    "profanation": "Guiar caçadores até um abrigo de feras por pagamento trai a guardiã."
-  },
-  {
-    "id": "ogum",
-    "name": "Ogum",
-    "epithet": "Senhor da Forja e dos Caminhos de Ferro",
-    "pantheon": "Iorubá — Asa do Axé",
-    "spheres": [
-      "Ferro",
-      "Forja",
-      "Tecnologia",
-      "Lâmina"
-    ],
-    "typicalBlessing": "O ferro abre caminhos e obedece ao trabalho de quem sabe para onde os conduz.",
-    "precept": "Abra o caminho e deixe que os próximos também o atravessem.",
-    "profanation": "Forjar grilhões para aqueles que ajudaram a erguer sua oficina mancha o ferro."
-  },
-  {
-    "id": "xango",
-    "name": "Xangô",
-    "epithet": "Machado da Justiça Real",
-    "pantheon": "Iorubá — Asa do Axé",
-    "spheres": [
-      "Justiça",
-      "Trovão",
-      "Fogo Real"
-    ],
-    "typicalBlessing": "A justiça encontra no trovão e no machado a força de uma sentença assumida.",
-    "precept": "Ouça os dois lados antes que o peso do seu machado decida a disputa.",
-    "profanation": "Proferir sentença por vingança pessoal rouba a justiça do fogo."
-  },
-  {
-    "id": "iansa-oya",
-    "name": "Iansã / Oyá",
-    "epithet": "Senhora dos Ventos e das Travessias",
-    "pantheon": "Iorubá — Asa do Axé",
-    "spheres": [
-      "Ventos",
-      "Raios",
-      "Travessia de Espíritos"
-    ],
-    "typicalBlessing": "Os ventos soltam os vínculos que impedem os espíritos de seguir.",
-    "precept": "Deixe que os mortos sigam e que os vivos tenham coragem de dizer adeus.",
-    "profanation": "Prender um espírito por posse ou vingança é afrontar o vento da travessia."
-  },
-  {
-    "id": "oxossi",
-    "name": "Oxóssi",
-    "epithet": "Guardião da Flecha Única",
-    "pantheon": "Iorubá — Asa do Axé",
-    "spheres": [
-      "Caça",
-      "Fartura",
-      "Conhecimento da Mata"
-    ],
-    "typicalBlessing": "Uma flecha basta quando o conhecimento da mata precede o disparo.",
-    "precept": "Faça cada flecha contar e partilhe a caça com quem não pôde seguir a trilha.",
-    "profanation": "Abater mais do que pode repartir fere a fartura que pediu."
-  },
-  {
-    "id": "oxum",
-    "name": "Oxum",
-    "epithet": "Senhora do Ouro e do Cuidado",
-    "pantheon": "Iorubá — Asa do Axé",
-    "spheres": [
-      "Águas Doces",
-      "Ouro",
-      "Diplomacia",
-      "Cuidado"
-    ],
-    "typicalBlessing": "A água doce converte o cuidado e a diplomacia em uma força que preserva a vida.",
-    "precept": "Defenda a água que alimenta a aldeia antes de adornar a própria margem.",
-    "profanation": "Usar afeto como isca para retirar de alguém sua liberdade turva o rio."
-  },
-  {
-    "id": "obaluaie-omolu",
-    "name": "Obaluaiê / Omolu",
-    "epithet": "Guardião da Terra e das Chagas",
-    "pantheon": "Iorubá — Asa do Axé",
-    "spheres": [
-      "Terra",
-      "Cura",
-      "Vida e Morte"
-    ],
-    "typicalBlessing": "A terra acolhe a dor e oferece ao ferido uma passagem de volta ao convívio.",
-    "precept": "Aproxime-se de quem todos evitam e cuide sem cobrar humilhação.",
-    "profanation": "Espalhar enfermidade para vender alívio profana o remédio."
-  },
-  {
-    "id": "oxala",
-    "name": "Oxalá",
-    "epithet": "Manto Branco da Criação",
-    "pantheon": "Iorubá — Asa do Axé",
-    "spheres": [
-      "Paz",
-      "Criação",
-      "Paciência"
-    ],
-    "typicalBlessing": "O pano branco dá ao portador a paciência de sustentar uma paz que ainda se constrói.",
-    "precept": "Tenha a paciência de reconstruir a paz sem exigir silêncio dos feridos.",
-    "profanation": "Pintar de branco a violência para que pareça concórdia é ultrajar o pano sagrado."
-  },
-  {
-    "id": "tiamat",
-    "name": "Tiamat",
-    "epithet": "Mãe Ancestral dos Dragões",
-    "pantheon": "Entidade Primordial",
-    "spheres": [
-      "Ancestralidade dracônica",
-      "Proteção",
-      "Sangue de linhagem"
-    ],
-    "typicalBlessing": "O sangue dracônico desperta em formas distintas sem perder a memória de sua origem.",
-    "precept": "Honre o sangue antigo sem negar aos descendentes o direito de escolher seu caminho.",
-    "profanation": "Oferecer a própria linhagem em troca de uma vitória profana a origem."
-  },
-  {
-    "id": "boreas",
-    "name": "Bóreas",
-    "epithet": "Guardião dos Ventos do Norte",
-    "pantheon": "Grego — Asa da Glória",
-    "spheres": [
-      "Ventos",
-      "Passagens",
-      "Resgate"
-    ],
-    "typicalBlessing": "O vento do Norte endurece a guarda e conduz a força pela rota menos esperada.",
-    "precept": "Faça do vento um aviso antes de fazê-lo uma lâmina.",
-    "profanation": "Quebrar as rotas de quem confiou em sua escolta afronta o Norte."
-  },
-  {
-    "id": "tecela-exterior",
-    "name": "A Tecelã Exterior",
-    "epithet": "Aquela que Une as Bordas da Vida",
-    "pantheon": "Entidade Exterior",
-    "spheres": [
-      "Fios",
-      "Continuidade",
-      "Vínculos"
-    ],
-    "typicalBlessing": "A trama acolhe aquilo que deveria ter terminado e cobra de outro fio a continuidade.",
-    "precept": "Reconheça o peso de todo fio que escolher sustentar.",
-    "profanation": "Atar uma vida a um destino que ela jamais pôde recusar trai a própria trama."
+    "typicalBlessing": "Santuário de Carne",
+    "precept": "",
+    "profanation": ""
   }
 ]

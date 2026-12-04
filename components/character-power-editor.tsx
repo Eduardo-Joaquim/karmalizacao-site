@@ -560,6 +560,28 @@ export function CharacterPowerEditor({
                           <small>{rule.essence}</small>
                         </span>
                       </label>
+                      {domain.name === "Espírito" && domain.awakened && (
+                        <label>
+                          Vertente permanente
+                          <select
+                            value={domain.spiritBranch ?? ""}
+                            disabled={!!domain.spiritBranch}
+                            onChange={(e) =>
+                              updateDomain(domain.name, {
+                                spiritBranch: e.target.value as
+                                  | "Onisciência"
+                                  | "Onipotência",
+                              })
+                            }
+                          >
+                            <option value="" disabled>
+                              Escolha sua vertente
+                            </option>
+                            <option>Onisciência</option>
+                            <option>Onipotência</option>
+                          </select>
+                        </label>
+                      )}
                       <div className="domain-rules">
                         <p>
                           <strong>Manifestação:</strong> {rule.manifestation}

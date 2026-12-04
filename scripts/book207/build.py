@@ -49,6 +49,11 @@ def main():
     importlib.import_module('book209.elemental').apply(book)
     importlib.import_module('book210.revision').apply(book)
     importlib.import_module('book220.revision').apply(book)
+    for number in (11, 13):
+        chapter = next(item for item in book['chapters'] if item['number'] == number)
+        source = ROOT / 'docs/fontes-230' / f'capitulo-{number}.md'
+        chapter['html'] = subprocess.check_output(
+            ['pandoc', '-f', 'gfm', '-t', 'html5', '--wrap=none', str(source)], text=True)
     for item in book['chapters']:
         normalize_chapter(item)
         index_chapter(item)

@@ -98,6 +98,7 @@ export const DOMAIN_NAMES = [
   "Resistência",
   "Técnica",
   "Superação",
+  "Espírito",
 ] as const;
 
 export type DomainName = (typeof DOMAIN_NAMES)[number];
@@ -265,6 +266,7 @@ export type BonusAllocations = {
 
 export type DomainState = {
   name: DomainName;
+  spiritBranch?: "Onisciência" | "Onipotência";
   enabled: boolean;
   marks: number;
   awakened: boolean;

@@ -1,0 +1,857 @@
+[
+  {
+    "pantheon": "Glória",
+    "deity": "Valyan",
+    "name": "Monumento Intransigente",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Ao sofrer um crítico de arma, converta-o no menor dano possível da arma. Uma arma de 1d8+2 causa 3 antes das proteções."
+      },
+      {
+        "pd": 2,
+        "text": "Reação após um ataque seu ser defendido por esquiva, escudo ou magia. Repita o ataque contra a defesa. Se acertar, o alvo perde 2 de CA pelo resto da cena."
+      },
+      {
+        "pd": 3,
+        "text": "Ao chegar a 0 PV, permaneça consciente e capaz de agir por uma rodada completa. Seus PV continuam em zero e você fica imune a dano e controle nesse intervalo."
+      }
+    ]
+  },
+  {
+    "pantheon": "Glória",
+    "deity": "Kaelen",
+    "name": "Espaço Estrangulado",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Livre ao declarar um ataque corpo a corpo. Some 6 m ao alcance do golpe. O corte atravessa os obstáculos entre você e o alvo."
+      },
+      {
+        "pd": 2,
+        "text": "Reação quando um oponente visível recuar usando Movimento ou tentar se teleportar. Ele sofre 1d8 contundente e retorna ao espaço que ocupava antes de partir."
+      },
+      {
+        "pd": 3,
+        "text": "Principal. Trace uma linha reta de 15 m. Faça um único ataque e aplique seu dano a todas as criaturas nessa linha, inclusive aliados."
+      }
+    ]
+  },
+  {
+    "pantheon": "Glória",
+    "deity": "Aurelius",
+    "name": "Coroa de Trincheira",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Reação quando um aliado a até 10 m sofrer dano severo ou letal. Assuma todo o dano. No turno seguinte, recupere Karma igual à metade do dano que você efetivamente recebeu."
+      },
+      {
+        "pd": 2,
+        "text": "Livre antes de atacar. Conte aliados e lacaios aliados abaixo de metade da Vida máxima na cena. O golpe ganha 3 de Dano Verdadeiro por criatura contada."
+      },
+      {
+        "pd": 3,
+        "text": "Principal. Por duas rodadas, cada ataque seu causa dano adicional automático. Multiplique o resultado do dado base da arma pelo número de aliados mortos presentes."
+      }
+    ]
+  },
+  {
+    "pantheon": "Glória",
+    "deity": "Kravak",
+    "name": "Ruína Fervente",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Livre no seu turno. Pague também 1d6 PV. Até o fim da rodada, seus ataques físicos atravessam toda a CA e os escudos mágicos do alvo."
+      },
+      {
+        "pd": 2,
+        "text": "Ao sofrer condição grave que cause dano contínuo, vincule-a à Runa. Enquanto durar, cada acerto seu inflige ao alvo o dobro do dano periódico da condição."
+      },
+      {
+        "pd": 3,
+        "text": "Ao cair abaixo de 20% da Vida máxima, ganhe Vantagem Absoluta por três rodadas. Role três dados de ataque e conserve o maior. Use o valor máximo nas rolagens de dano."
+      }
+    ]
+  },
+  {
+    "pantheon": "Glória",
+    "deity": "Lumina",
+    "name": "Cinza Punitiva",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Reação quando um oponente atacar um aliado gravemente ferido. Marque o agressor. Até o fim da cena, cada cura destinada a ele se converte em igual quantidade de Dano Kármico de Fogo."
+      },
+      {
+        "pd": 2,
+        "text": "Reação quando a assinatura ou magia mais poderosa do inimigo atingir você. Receba o dano integral. Até o fim do combate, o inimigo perde acesso àquela habilidade."
+      },
+      {
+        "pd": 3,
+        "text": "Principal. Gaste também todo o Karma restante e reduza sua Vida a 1. Dissipe as penalidades dos aliados na cena. Os oponentes na área têm CA zero e ficam Cegos por duas rodadas."
+      }
+    ]
+  },
+  {
+    "pantheon": "Autoridade",
+    "deity": "Tiberius",
+    "name": "Lex Sacra",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Após acertar um ataque físico com a Principal, declare ao alvo uma proibição, como recuar. Se ele a violar, a ação falha e ele sofre Dano Verdadeiro igual ao triplo do dano do golpe original."
+      },
+      {
+        "pd": 2,
+        "text": "Reação quando um aliado visível for alvo de ataque corpo a corpo. Redirecione o ataque para si e reduza seu dano a zero. No turno seguinte, o agressor perde a Ação de Movimento."
+      },
+      {
+        "pd": 3,
+        "text": "Reação quando um oponente declarar ação lendária ou gastar recurso fora do próprio turno. Cancele a ação, mantenha o recurso gasto e aplique Abalado."
+      }
+    ]
+  },
+  {
+    "pantheon": "Autoridade",
+    "deity": "Zalmon",
+    "name": "Selo de Salomão",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Reação à Ação Principal que invoca uma criatura ou construto. A criação usa seu primeiro turno e seus ataques contra quem a chamou."
+      },
+      {
+        "pd": 2,
+        "text": "Reação após um inimigo acertar uma magia de área. Por três rodadas, ele perde acesso à magia que acabou de usar."
+      },
+      {
+        "pd": 3,
+        "text": "Reação quando um oponente rolar uma cura para si. Ele recupera zero PV. Divida toda a cura rolada entre você e os aliados adjacentes em partes iguais."
+      }
+    ]
+  },
+  {
+    "pantheon": "Autoridade",
+    "deity": "Gao-Zhan",
+    "name": "Golpe do Justo",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Livre ao atacar um alvo sob cobertura ou escudo mágico. Desconsidere todos os bônus de CA dessas duas fontes apenas nessa rolagem."
+      },
+      {
+        "pd": 2,
+        "text": "Livre após um crítico no oponente principal. Durante duas rodadas, lacaios não podem curá-lo e ele só pode declarar ataques contra você."
+      },
+      {
+        "pd": 3,
+        "text": "Livre contra um lacaio ou inimigo de baixa escala abaixo de 20% da Vida máxima. Execute-o ignorando sobrevivência e ressurreição. Contra um chefe ou oponente principal no limiar de 20%, aplique ao ataque o multiplicador crítico como Dano Verdadeiro."
+      }
+    ]
+  },
+  {
+    "pantheon": "Autoridade",
+    "deity": "Cydar",
+    "name": "Estandarte Imortal",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Reação quando um aliado sofrer Medo ou Paralisia. Dissipe a condição. Seu próximo ataque com a Principal causa +1d8 de Dano Verdadeiro."
+      },
+      {
+        "pd": 2,
+        "text": "Reação quando um aliado na sua área de ameaça atingir 0 PV. Ele executa imediatamente um turno extra completo antes de cair inconsciente."
+      },
+      {
+        "pd": 3,
+        "text": "Ao chegar a 0 PV, torne-se uma barreira imóvel e perca suas ações. Na aura de 15 m, aliados recuperam metade da Vida máxima e ganham Vantagem nos ataques até o fim do combate."
+      }
+    ]
+  },
+  {
+    "pantheon": "Autoridade",
+    "deity": "Kusanagi",
+    "name": "Fronteira Selada",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Ao percorrer ao menos 3 m com Movimento, trace uma fronteira que dura duas rodadas. Quem a cruzar como inimigo perde o deslocamento restante e a Principal do turno."
+      },
+      {
+        "pd": 2,
+        "text": "Livre após acertar um ataque físico. Empurre o alvo 10 m. Por duas rodadas, ele não pode usar Movimento para se aproximar de você."
+      },
+      {
+        "pd": 3,
+        "text": "Reação quando o inimigo declarar oportunidade ou postura de bloqueio. Por três rodadas, sua área de ameaça fica reduzida a zero."
+      }
+    ]
+  },
+  {
+    "pantheon": "Destino",
+    "deity": "Iscariot",
+    "name": "Trinta Pratas",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Reação ao sofrer dano físico pesado. Desconte os PV normalmente e recupere a mesma quantidade em Karma."
+      },
+      {
+        "pd": 2,
+        "text": "Reação quando um inimigo gastar a Principal para reforçar dano ou defesa. Um bônus ofensivo reduz à metade o dano do alvo. Um bônus de Vida ou CA converte seu valor em Dano Kármico contra ele."
+      },
+      {
+        "pd": 3,
+        "text": "Ao acertar, ofereça metade dos seus PV atuais. O inimigo perde a assinatura ou ataque supremo pelo resto da cena."
+      }
+    ]
+  },
+  {
+    "pantheon": "Destino",
+    "deity": "Vorax",
+    "name": "Corrente Partida",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Reação quando uma magia tentar paralisar ou agarrar você. Desfaça a contenção. O conjurador sofre dano perfurante e fica Cego por uma rodada."
+      },
+      {
+        "pd": 2,
+        "text": "Durante seu Movimento, ignore terreno difícil e destrua coberturas totais ou parciais no trajeto, abrindo linha de visão."
+      },
+      {
+        "pd": 3,
+        "text": "Livre ao começar o turno com três ou mais oponentes na área de ameaça. Receba um ataque extra neste turno por inimigo adjacente além do primeiro. Três inimigos concedem dois ataques."
+      }
+    ]
+  },
+  {
+    "pantheon": "Destino",
+    "deity": "Ouroboros",
+    "name": "Fim Devorado",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Reação quando uma magia o atingir para roubar Vida. A cura do agressor cai a zero e ele sofre o próprio dano rolado como Dano Kármico."
+      },
+      {
+        "pd": 2,
+        "text": "Livre ao acertar quem sofre Sangramento ou Veneno. Reinicie a duração da condição escolhida e dobre seu dano contínuo pelo resto da cena."
+      },
+      {
+        "pd": 3,
+        "text": "Reação quando um golpe fatal levar você ou um aliado a 0 PV. Recue uma rodada completa e restaure Vida, condições, Karma e posições daquele instante. Os 3 PD pagos pela reversão continuam gastos."
+      }
+    ]
+  },
+  {
+    "pantheon": "Destino",
+    "deity": "Avaris",
+    "name": "Tesouro Amaldiçoado",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Quando o mesmo inimigo lhe causar dano em dois turnos seguidos, transfira 2 de CA dele para você até o fim da cena."
+      },
+      {
+        "pd": 2,
+        "text": "Movimento. Abra um cone de 10 m e atraia os inimigos alcançados até sua área de ameaça. O impacto causa dano contundente."
+      },
+      {
+        "pd": 3,
+        "text": "Reação quando o adversário principal receber cura. Por três rodadas, toda cura que lacaios ou suportes lhe destinarem vai para você."
+      }
+    ]
+  },
+  {
+    "pantheon": "Destino",
+    "deity": "Somnia",
+    "name": "Sono Profundo",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Livre na última rodada de um benefício aliado. Adie a expiração por duas rodadas completas."
+      },
+      {
+        "pd": 2,
+        "text": "Livre após um crítico. Durante o próximo turno do alvo, ele não pode usar Reações, incluindo oportunidade e bloqueio."
+      },
+      {
+        "pd": 3,
+        "text": "Livre ao iniciar rodada em que um aliado tenha iniciativa inferior à ameaça principal. Troque os lugares dos dois na ordem pelo restante da cena."
+      }
+    ]
+  },
+  {
+    "pantheon": "Balança",
+    "deity": "Phix",
+    "name": "Enigma Imposto",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Livre ao atacar um alvo protegido por ilusão, clone ou escudo mágico. O acerto é automático e a proteção que acionou a Runa se dissipa."
+      },
+      {
+        "pd": 2,
+        "text": "Livre no início do seu turno. Marque um oponente. Se usar a Principal para atacar outra pessoa, ele sofre 3d8 de Dano Kármico."
+      },
+      {
+        "pd": 3,
+        "text": "Livre ao superar a CA do oponente principal e causar dano. Remova a imunidade primária declarada. Contra o elemento correspondente, ele passa a sofrer dano dobrado."
+      }
+    ]
+  },
+  {
+    "pantheon": "Balança",
+    "deity": "Euryale",
+    "name": "Olhar Petrificante",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Reação quando um aliado visível sofrer crítico. O agressor perde a Ação de Movimento e sofre −3 na CA por duas rodadas."
+      },
+      {
+        "pd": 2,
+        "text": "Reação quando o inimigo investir contra você. Coloque-o em último na iniciativa pelo resto da cena."
+      },
+      {
+        "pd": 3,
+        "text": "Livre ao atacar alvo com 20% ou menos de Vida. A petrificação o executa e impede tanto a ressurreição passiva quanto a explosão póstuma."
+      }
+    ]
+  },
+  {
+    "pantheon": "Balança",
+    "deity": "Nefera",
+    "name": "Tratado Venenoso",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Reação à conjuração de magia de área. Escolha anular a magia inteira ou deixá-la resolver e causar ao conjurador metade do dano rolado como Dano Verdadeiro."
+      },
+      {
+        "pd": 2,
+        "text": "Reação a regeneração passiva ou roubo de Vida do inimigo. Ele recebe sua cura e você recupera Vida na mesma proporção."
+      },
+      {
+        "pd": 3,
+        "text": "Principal quando você estiver abaixo de 20% e a ameaça principal acima de 80%. Iguale a porcentagem de Vida dela à sua. Um portador a 15% reduz uma ameaça de 200 PV máximos a 30 PV."
+      }
+    ]
+  },
+  {
+    "pantheon": "Balança",
+    "deity": "Tartaros",
+    "name": "Limiar Trancado",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Livre após reduzir um lacaio a 0 PV com a Principal. O corpo se calcifica no espaço ocupado e passa a fornecer Cobertura Total."
+      },
+      {
+        "pd": 2,
+        "text": "Ao iniciar o turno com dois ou mais inimigos na área de ameaça, obtenha três ataques de oportunidade por rodada. Oponentes que fugirem de um espaço adjacente sofrem dano dobrado."
+      },
+      {
+        "pd": 3,
+        "text": "Reação quando um inimigo declarar invocação de lacaios ou ressurreição. Cancele o efeito e cobre do conjurador a soma da Vida das criaturas que a ação traria como Dano Verdadeiro."
+      }
+    ]
+  },
+  {
+    "pantheon": "Ciclo",
+    "deity": "Pyra",
+    "name": "Purgação Cíclica",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Reação ao sofrer dano direto de fogo, frio ou ácido que tenha superado sua CA. Receba o dano e remova as condições mentais e maldições ativas sobre você."
+      },
+      {
+        "pd": 2,
+        "text": "Livre quando um inimigo cair a 0 PV em sua área de ameaça. Por duas rodadas, aliados que começarem o turno no espaço do corpo recuperam 1d4 PV."
+      },
+      {
+        "pd": 3,
+        "text": "Ao cair a 0 PV, libere Dano Kármico de Fogo num raio de 10 m. Renasça no seu espaço com metade da Vida e metade do Karma máximos."
+      }
+    ]
+  },
+  {
+    "pantheon": "Ciclo",
+    "deity": "Boiuna",
+    "name": "Peso Abissal",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Ao acertar usando a Principal, faça o peso das águas cair sobre o alvo. Por duas rodadas, suas rolagens de dano sofrem −2 e seus acertos não produzem críticos."
+      },
+      {
+        "pd": 2,
+        "text": "Livre ao acertar alvo envenenado, sangrando ou molhado. Metade do dano rolado propaga-se como Dano Verdadeiro aos inimigos adjacentes ao alvo primário."
+      },
+      {
+        "pd": 3,
+        "text": "Reação à conjuração de uma habilidade com a Principal. Cancele a técnica e consuma a ação do conjurador. Ele fica Silenciado por duas rodadas."
+      }
+    ]
+  },
+  {
+    "pantheon": "Ciclo",
+    "deity": "Ignis-Tatá",
+    "name": "Cinza Amarga",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Reação quando um inimigo tentar drenar sua Vida. A cura do dreno cai a zero. O agressor sofre Dano Kármico igual à Vida que roubaria."
+      },
+      {
+        "pd": 2,
+        "text": "Ao chegar a exatamente 1 PV, receba +5 na CA e ignore dano físico de armas não mágicas por uma rodada completa."
+      },
+      {
+        "pd": 3,
+        "text": "Reação a Execução ou Morte Súbita. Interrompa a letalidade e permaneça a 1 PV. O agressor sofre Lentidão Severa irremovível e perde a Ação de Movimento até o fim da cena."
+      }
+    ]
+  },
+  {
+    "pantheon": "Ciclo",
+    "deity": "Abissal",
+    "name": "Vazio Insaciável",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Livre se iniciar o turno dentro de uma magia de área inimiga. Dissipe a área e converta sua duração restante em Escudo Temporário."
+      },
+      {
+        "pd": 2,
+        "text": "Ao atacar com a Principal na rodada seguinte à absorção do Grau I, libere a energia armazenada. Acrescente 1d6 de Dano Kármico do elemento absorvido."
+      },
+      {
+        "pd": 3,
+        "text": "Principal. Dissipe simultaneamente barreiras, escudos adicionais e reforços de CA dos inimigos num raio de 15 m."
+      }
+    ]
+  },
+  {
+    "pantheon": "Ciclo",
+    "deity": "Chakra",
+    "name": "Paz Esmagadora",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Ao terminar seu turno sem atacar com a Principal, proteja os aliados por uma rodada. Críticos de inimigos na sua linha de visão contra esses aliados viram acertos comuns."
+      },
+      {
+        "pd": 2,
+        "text": "Livre ao declarar dano não letal e acertar fisicamente. Cure o aliado com menos PV na cena em valor igual ao dano aplicado."
+      },
+      {
+        "pd": 3,
+        "text": "Principal. Por duas rodadas, em toda a cena, um inimigo só pode usar a Principal para atacar quem já o tiver atacado."
+      }
+    ]
+  },
+  {
+    "pantheon": "Pureza",
+    "deity": "Alícea",
+    "name": "Lógica Invertida",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Reação ao receber Lentidão, Fraqueza ou Cegueira. Inverta a condição por uma rodada. Lentidão dobra o Deslocamento, Fraqueza dobra o dano base e Cegueira revela alvos ocultos."
+      },
+      {
+        "pd": 2,
+        "text": "Ao falhar na resistência mental contra Medo, faça o conjurador sofrer Dano Kármico e impeça seus ataques de oportunidade."
+      },
+      {
+        "pd": 3,
+        "text": "Reação ao sofrer um impacto elemental ou mágico maciço. Reduza o dano recebido a zero e devolva ao conjurador o mesmo dano e efeito, sem Evasão."
+      }
+    ]
+  },
+  {
+    "pantheon": "Pureza",
+    "deity": "Aethel",
+    "name": "Negação Atmosférica",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Reação quando uma magia de área incluir sua posição. Dispense o teste de resistência e receba zero dano daquela área."
+      },
+      {
+        "pd": 2,
+        "text": "Ao usar Movimento, atravesse barricada ou cobertura total sem penalidade de deslocamento e sem provocar oportunidade."
+      },
+      {
+        "pd": 3,
+        "text": "Livre ao acertar um oponente com a Principal. O alvo primário sofre o dano integral e o golpe perfura automaticamente um segundo inimigo alinhado atrás dele."
+      }
+    ]
+  },
+  {
+    "pantheon": "Pureza",
+    "deity": "Galea",
+    "name": "Vendaval Coeso",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Livre quando um aliado a até 10 m sofrer um ataque ou emboscada. Traga-o para junto de você. O trajeto ignora armadilhas de solo."
+      },
+      {
+        "pd": 2,
+        "text": "Movimento após a equipe sofrer ao menos dois ataques à distância na rodada. Por uma rodada, os atiradores sofrem −2 ao acertar o grupo."
+      },
+      {
+        "pd": 3,
+        "text": "Principal. Reúna todos os aliados presentes em espaços livres à sua escolha num raio de 10 m de você."
+      }
+    ]
+  },
+  {
+    "pantheon": "Pureza",
+    "deity": "Rubi",
+    "name": "Rastro Feroz",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Quando um oponente usar Movimento para se aproximar, prepare o bote. Seu primeiro ataque contra ele ignora CA base e bônus defensivos."
+      },
+      {
+        "pd": 2,
+        "text": "Quando um inimigo com Sangramento tentar Furtividade, ele não pode rolar. Seus ataques contra ele recebem +1d4 de Dano Verdadeiro."
+      },
+      {
+        "pd": 3,
+        "text": "Livre ao acertar quem estiver Caído ou sob Medo. Quadriplique o dano base da arma nessa rolagem."
+      }
+    ]
+  },
+  {
+    "pantheon": "Pureza",
+    "deity": "Magnólia",
+    "name": "Golpe sem Rosto",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Livre ao concluir o turno sem ter sofrido dano na rodada. Na rodada seguinte, os oponentes perdem sua fixação e não podem priorizar você com ataques e magias diretas."
+      },
+      {
+        "pd": 2,
+        "text": "Ao atacar em flanco um inimigo engajado com um aliado, silencie o abate. Sua morte não aciona explosão, alarme nem reforços adjacentes."
+      },
+      {
+        "pd": 3,
+        "text": "Principal ao atacar furtivamente. No início de cada um dos três próximos turnos do alvo, ele sofre Hemorragia Catastrófica como Dano Verdadeiro, sem identificar a origem."
+      }
+    ]
+  },
+  {
+    "pantheon": "Mandato",
+    "deity": "Zamby",
+    "name": "Soberania Física",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Quando um efeito tentar empurrar ou puxar você, permaneça no lugar. O agressor sofre 1d6 contundente pelo recuo."
+      },
+      {
+        "pd": 2,
+        "text": "Reação quando o Grau I frustrar o agressor. Puxe-o até sua área de ameaça e derrube-o."
+      },
+      {
+        "pd": 3,
+        "text": "Principal. Por duas rodadas, cada oponente num raio de 5 m que usar Movimento sofre Dano Verdadeiro no instante em que inicia o passo."
+      }
+    ]
+  },
+  {
+    "pantheon": "Mandato",
+    "deity": "Loxley",
+    "name": "Saque Kármico",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Reação quando um oponente ganhar reforço mágico ofensivo ou defensivo. Reduza a duração dele a uma rodada e entregue uma cópia do benefício ao aliado com menos PV."
+      },
+      {
+        "pd": 2,
+        "text": "Livre após evitar com Evasão uma magia dirigida a você. Cause 1d4 de Dano Kármico ao conjurador e restaure 1 Karma de um aliado adjacente."
+      },
+      {
+        "pd": 3,
+        "text": "Principal. Some os PV atuais de todos os oponentes num raio de 10 m e redistribua o total em partes iguais entre eles."
+      }
+    ]
+  },
+  {
+    "pantheon": "Mandato",
+    "deity": "Tupã-Curu",
+    "name": "Norte Falso",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Reação à conjuração de magia de área. Desloque toda a área em um espaço na direção escolhida. Use as novas posições para determinar os atingidos."
+      },
+      {
+        "pd": 2,
+        "text": "Reação quando dois ou mais oponentes flanquearem um aliado e um deles atacar. O atacante testa resistência. Em falha, atinge seu parceiro de flanco."
+      },
+      {
+        "pd": 3,
+        "text": "Reação quando um oponente usar a Principal para investir. A ação é consumida e ele reaparece no espaço em que começou o turno."
+      }
+    ]
+  },
+  {
+    "pantheon": "Mandato",
+    "deity": "Caa-Pora",
+    "name": "Pedágio Sangrento",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Quando um oponente gastar Movimento para sair de terreno difícil, cause 1d4 de Dano Verdadeiro antes que conclua a saída."
+      },
+      {
+        "pd": 2,
+        "text": "Quando um adversário investir mais de 6 m, cobre 1 PV por trecho de 1,5 m além dos primeiros 6 m. Uma investida de 9 m custa 2 PV."
+      },
+      {
+        "pd": 3,
+        "text": "Reação quando um oponente saltar com uma habilidade ou usar voo para saltar. Ele despenca, fica Caído e sofre o triplo do dano de queda."
+      }
+    ]
+  },
+  {
+    "pantheon": "Mandato",
+    "deity": "Pererê",
+    "name": "Acaso Entrópico",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Reação, também custa 1 PV. Quando o inimigo obtiver crítico com 20 natural, transforme-o em 1 natural. A falha crítica deixa sua arma temporariamente quebrada."
+      },
+      {
+        "pd": 2,
+        "text": "Ao resistir a controle mental, devolva a gargalhada ao conjurador. Ele sofre Surdez e Confusão na rodada seguinte."
+      },
+      {
+        "pd": 3,
+        "text": "Principal. No próximo turno do alvo, o Mestre sorteia qual das ações da ficha ele executará entre as disponíveis."
+      }
+    ]
+  },
+  {
+    "pantheon": "Mandato",
+    "deity": "Anhangú",
+    "name": "Fogo que Pune",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "No início do turno de quem mais causou dano na rodada anterior, marque o agressor. Seu próximo ataque de Principal contra ele ignora CA, cobertura e esquiva mágica."
+      },
+      {
+        "pd": 2,
+        "text": "Reação quando um inimigo destruir a cobertura do grupo. Ele fica Enraizado no espaço e sofre Queimadura Severa de 1d8 de Dano Kármico por turno."
+      },
+      {
+        "pd": 3,
+        "text": "Reação ao primeiro ataque que você sofrer na cena. O agressor perde sua Ação de Movimento e tem Deslocamento zero até a cena terminar."
+      }
+    ]
+  },
+  {
+    "pantheon": "Assombro",
+    "deity": "Gorja",
+    "name": "Bocarra de Juta",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Ao sofrer dano perfurante ou balístico, reduza o dano do impacto em 2 antes de descontar Vida."
+      },
+      {
+        "pd": 2,
+        "text": "Principal ao começar o turno com pelo menos três oponentes na área de ameaça. Cada inimigo adjacente testa resistência. Quem falhar perde a Principal do turno."
+      },
+      {
+        "pd": 3,
+        "text": "Livre após um crítico físico. O chão cede sob o adversário. Enterrado, ele precisa gastar as Principais dos dois próximos turnos para sair."
+      }
+    ]
+  },
+  {
+    "pantheon": "Assombro",
+    "deity": "Chama Sem Rosto",
+    "name": "Brasa Vigilante",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Ao sofrer disparo de atacante oculto ou invisível, revele sua posição. Ele perde a ocultação e sofre 1d6 de Fogo."
+      },
+      {
+        "pd": 2,
+        "text": "Movimento após um inimigo atacar à distância sob cobertura total. Seu próximo ataque ignora a barricada e o calor a inutiliza como proteção."
+      },
+      {
+        "pd": 3,
+        "text": "Movimento. Marque um atirador a mais de 15 m e inflija Dano Verdadeiro mesmo sem linha de visão."
+      }
+    ]
+  },
+  {
+    "pantheon": "Assombro",
+    "deity": "Ocas",
+    "name": "Húmus Podre",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Reação quando um inimigo curar um alvo à beira da morte. A cura entrega zero PV e seu destinatário sofre Dano Kármico igual ao valor que receberia."
+      },
+      {
+        "pd": 2,
+        "text": "Reação quando uma arma física não mágica acertar você corpo a corpo. A arma ou membro atacante perde um dado base de dano até a cena terminar."
+      },
+      {
+        "pd": 3,
+        "text": "Principal ao atacar um alvo com a Vida cheia. O golpe remove a principal imunidade a dano daquela criatura."
+      }
+    ]
+  },
+  {
+    "pantheon": "Assombro",
+    "deity": "Cuco",
+    "name": "Sequestro Onírico",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Reação quando um oponente declarar uma assinatura letal. Ela falha e fica indisponível por duas rodadas. A tentativa não consome a ação do adversário."
+      },
+      {
+        "pd": 2,
+        "text": "Reação quando um inimigo usar recurso lendário fora de turno. A ação falha e o ponto gasto só retorna na rodada seguinte."
+      },
+      {
+        "pd": 3,
+        "text": "Principal. Durante duas rodadas, os projéteis e ataques de área do alvo só alcançam a própria área de ameaça."
+      }
+    ]
+  },
+  {
+    "pantheon": "Assombro",
+    "deity": "Homem-Estática",
+    "name": "Ruído Branco",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Ao começar o turno oculto na área de ameaça de um oponente, imponha Dano Kármico contínuo e impeça as Reações dele no próprio turno."
+      },
+      {
+        "pd": 2,
+        "text": "Livre ao fim do turno enquanto furtivo. Escolha uma testemunha. Ela continua sem ver você. Até seu próximo turno, seus aliados recebem +2 para acertá-la."
+      },
+      {
+        "pd": 3,
+        "text": "Reação quando um oponente usar Movimento para sair da área de ameaça. Ele conclui o trajeto. No turno seguinte, perde a Principal e o Movimento."
+      }
+    ]
+  },
+  {
+    "pantheon": "Reciprocidade",
+    "deity": "Uyara",
+    "name": "Abismo Sedutor",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Reação quando um inimigo usar cobertura total no próprio turno. Ele abandona o abrigo e percorre uma linha reta em sua direção, provocando oportunidades no caminho."
+      },
+      {
+        "pd": 2,
+        "text": "Reação quando um inimigo sob Medo ou Veneno tentar fugir com Movimento. Interrompa o deslocamento e suspenda suas Reações até o fim do turno dele."
+      },
+      {
+        "pd": 3,
+        "text": "Principal. Silencie um oponente até o fim da cena, impedindo suas conjurações verbais."
+      }
+    ]
+  },
+  {
+    "pantheon": "Reciprocidade",
+    "deity": "O Dançarino Oculto",
+    "name": "Palco Ilusório",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Reação após a confirmação de um acerto letal contra você, antes de rolar dano. Troque de posição com um lacaio a até 10 m. Ele recebe o impacto inteiro."
+      },
+      {
+        "pd": 2,
+        "text": "Principal ao atacar furtivamente um lacaio. Por duas rodadas, ele usa suas Ações de Movimento para fugir da cena."
+      },
+      {
+        "pd": 3,
+        "text": "Livre. Troque os PV atuais e as condições de um aliado à beira da morte com os de um lacaio inimigo saudável."
+      }
+    ]
+  },
+  {
+    "pantheon": "Reciprocidade",
+    "deity": "O Mercador de Couro",
+    "name": "Moeda de Sangue",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Livre ao iniciar a rodada com zero Karma. Obtenha crédito ilimitado para um ataque até sua resolução. Se o adversário não cair nesse turno, seus PV vão incondicionalmente a zero por Morte Súbita."
+      },
+      {
+        "pd": 2,
+        "text": "Livre após um acerto corpo a corpo enquanto sofre uma condição negativa. Transfira a condição de si para o oponente e reinicie seu contador de duração."
+      },
+      {
+        "pd": 3,
+        "text": "Livre. Reduza sua Vida a exatamente 1 PV. Seu próximo ataque recebe como Dano Verdadeiro a quantidade de PV que você ofereceu."
+      }
+    ]
+  },
+  {
+    "pantheon": "Reciprocidade",
+    "deity": "Beliar",
+    "name": "Livro Fiscal",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Principal após o grupo sobreviver a múltiplos ataques numa rodada. Some o dano sofrido e devolva-o em uma rajada de Dano Verdadeiro contra o responsável. O total devolvido tem como teto o dobro da sua Vida máxima."
+      },
+      {
+        "pd": 2,
+        "text": "Livre fora do próprio turno quando um aliado começar o dele com zero Karma. Transfira 2 Karma seus. Ao fim da cena, o aliado sofre 1d8 de Dano Kármico por ponto emprestado."
+      },
+      {
+        "pd": 3,
+        "text": "Principal. Retenha toda cura e benefício de dano ou defesa que o alvo receber nas três próximas rodadas. Ao fim do prazo, libere tudo de uma só vez."
+      }
+    ]
+  },
+  {
+    "pantheon": "Reciprocidade",
+    "deity": "Quasimo",
+    "name": "Pedra-Sabão",
+    "grades": [
+      {
+        "pd": 1,
+        "text": "Reação quando um aliado adjacente for alvo de golpe corpo a corpo letal. Absorva o dano inteiro e devolva o triplo ao agressor. No seu próximo turno, perca a Principal e o Movimento."
+      },
+      {
+        "pd": 2,
+        "text": "Ao sofrer dano perfurante ou contundente de fonte não mágica, reduza-o pela metade. A arma mundana que acertou você se quebra."
+      },
+      {
+        "pd": 3,
+        "text": "Movimento. Erga um santuário de 10 m. A visão de atiradores externos é bloqueada, enquanto aliados podem mirar e disparar de dentro para fora."
+      }
+    ]
+  }
+]

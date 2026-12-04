@@ -1,0 +1,407 @@
+{
+  "Zeus": [
+    "Coroa de Ozônio Vivo",
+    "Voz de Trovão Capitolino",
+    "Passo de Fulgor Branco"
+  ],
+  "Apolo": [
+    "Harmonia de Ressonância Acústica",
+    "Fita de Futuro Previsto",
+    "Coroa de Radiação Febril"
+  ],
+  "Ares": [
+    "Cicatriz de Ressentimento Marcial",
+    "Vapor de Adrenalina Vermelha",
+    "Aura de Pânico de Batalha"
+  ],
+  "Hefesto": [
+    "Rede Invisível de Filigrana Térmica",
+    "Pulmão de Fole Incandescente",
+    "Olho de Fadiga da Matéria"
+  ],
+  "Atena": [
+    "Encarada Petrificante da Égide",
+    "Xadrez de Três Movimentos",
+    "Fio de Axioma Cortante"
+  ],
+  "Poseidon": [
+    "Hidrólise de Impacto",
+    "Galope de Crista Branca",
+    "Diapasão de Falha Tectônica"
+  ],
+  "Hades": [
+    "Manto de Ausência Estígia",
+    "Gravidade de Óbolo Funerário",
+    "Cristais de Obsidiana Plutônica"
+  ],
+  "Ártemis": [
+    "Vetor de Perseguição Lunar",
+    "Arco das Fases Prateadas",
+    "Sinapse de Predador Alfa"
+  ],
+  "Hermes": [
+    "Compressão em Fita Plana",
+    "Furto de Conceito Tático",
+    "Passo de Atrito Zero"
+  ],
+  "Júpiter": [
+    "Insígnia da Águia Dourada",
+    "Fulgor de Execução Sumária",
+    "Gravidade da Coroa de Louros"
+  ],
+  "Marte": [
+    "Falange de Espectros de Ferro",
+    "Marco de Terreno Tomado",
+    "Pilum de Ruptura de Guarda"
+  ],
+  "Janus": [
+    "Portais de Duas Faces",
+    "Rebobinamento do Primeiro Passo",
+    "Tranca de Conceito Fechado"
+  ],
+  "Saturno": [
+    "Quadros de Projeção (24fps)",
+    "Ferrugem de Entropia Acelerada",
+    "Empréstimo do Turno Futuro"
+  ],
+  "Minerva": [
+    "Sinapse de Coruja Branca",
+    "Tecelagem de Fios de Aço",
+    "Dissecação de Fórmula Hostil"
+  ],
+  "Vulcano": [
+    "Nuvem Piroclástica Sólida",
+    "Coração de Caldeira a Diesel",
+    "Soldagem de Carne e Liga"
+  ],
+  "Plutão": [
+    "Mandíbula Tripla da Fronteira",
+    "Transmutação em Chumbo Dourado",
+    "Sumidouro do Averno"
+  ],
+  "Netuno": [
+    "Pressão de Coluna Hidráulica",
+    "Miragem de Espuma e Nevoeiro",
+    "Turbilhão de Arrasto Centrípeto"
+  ],
+  "Vênus": [
+    "Gravidade de Estrela da Manhã",
+    "Vínculo de Dano Compartilhado",
+    "Perfume de Torpor Neural"
+  ],
+  "Odin": [
+    "Vetor que Não Conhece Desvio",
+    "Sabedoria pela Agonia",
+    "Corvos de Pensamento e Memória"
+  ],
+  "Thor": [
+    "Chamado de Inércia Reversa",
+    "Duplicação de Torque Muscular",
+    "Sobrecarga de Arco Voltaico"
+  ],
+  "Loki": [
+    "Silêncio de Fios de Couro",
+    "Dublê de Casca Ilusória",
+    "Anatomia de Fraude Biológica"
+  ],
+  "Freya": [
+    "Conversão de Dor em Fulgor",
+    "Plumas de Voo Cortante",
+    "Fios de Destino Entrelaçado"
+  ],
+  "Tyr": [
+    "Penhora de Membro em Aposta",
+    "Laço de Coisas Impossíveis",
+    "Arena de Paridade Absoluta"
+  ],
+  "Hel": [
+    "Dualidade de Carne e Cadáver",
+    "Névoa de Frio Necrótico",
+    "Mão que Puxa do Túmulo"
+  ],
+  "Heimdall": [
+    "Câmara de Vácuo Acústico",
+    "Trilho de Luz Prismática",
+    "Vigília do Horizonte Branco"
+  ],
+  "Skadi": [
+    "Patinação em Geada Espelhada",
+    "Zero Absoluto de Perseguição",
+    "Camuflagem de Nevasca Branca"
+  ],
+  "Baldur": [
+    "Invulnerabilidade de Exceção Única",
+    "Aura de Hesitação e Paz Forçada",
+    "Centelha de Renascimento Dourado"
+  ],
+  "Rá": [
+    "Esfera de Aurora Rolante",
+    "Convés de Travessia Celeste",
+    "Arpão da Serpente Solar"
+  ],
+  "Anúbis": [
+    "Sutura de Sombra e Anatomia",
+    "Veredito do Coração Pesado",
+    "Ataduras de Múmia de Ferro"
+  ],
+  "Thoth": [
+    "Arquivo de Fita Plana (2D)",
+    "Edição de Adjetivo Físico",
+    "Equação de Bico de Íbis"
+  ],
+  "Ísis": [
+    "Rastreio de Assinatura Ontológica",
+    "Fio de Ouro Restaurador",
+    "Rajada de Abrigo Dourado"
+  ],
+  "Hórus": [
+    "Visão das Seis Frações",
+    "Mergulho Estratosférico",
+    "Aura de Realeza Incontestável"
+  ],
+  "Set": [
+    "Abrasão de Areia de Quartzo",
+    "Roubo de Estado Positivo",
+    "Anatomia de Desordem Imprevisível"
+  ],
+  "Sekhmet": [
+    "Sopro da Leoa do Deserto",
+    "Miasma de Febre Escarlate",
+    "Cauterização de Choque"
+  ],
+  "Osíris": [
+    "Protocolo de Segunda Vida",
+    "Raízes do Submundo",
+    "Duplo Decreto de Pastoreio e Punição"
+  ],
+  "Sobek": [
+    "Torção Hidráulica de Mandíbula",
+    "Escamas de Couraça Ribeirinha",
+    "Emboscada de Águas Turvas"
+  ],
+  "Shiva": [
+    "Feixe de Desconstrução Atômica",
+    "Compasso de Ruína e Criação",
+    "Retenção de Veneno Cósmico"
+  ],
+  "Vishnu": [
+    "Anel de Serrilha Orbital",
+    "Adaptação Evolutiva Instantânea",
+    "Âncora de Estabilidade Cósmica"
+  ],
+  "Kali": [
+    "Sorvedouro de Regeneração Alheia",
+    "Membros Espectrais de Execução",
+    "Troféus de Momento Abatido"
+  ],
+  "Indra": [
+    "Fulminação de Diamante e Raio",
+    "Malha de Joias Reflexivas",
+    "Carga de Nuvem Branca"
+  ],
+  "Agni": [
+    "Combustão de Conversão Kármica",
+    "Fornalha Metabólica Interna",
+    "Dupla Natureza da Chama"
+  ],
+  "Ganesha": [
+    "Permissão de Passagem Absoluta",
+    "Imposição de Limiar Intransponível",
+    "Inscrição de Sabedoria Ininterrupta"
+  ],
+  "Durga": [
+    "Roda de Armas Celestiais",
+    "Alavanca Contra Superiores",
+    "Bastião da Deusa Leoa"
+  ],
+  "Surya": [
+    "Decomposição Espectral de Velocidade",
+    "Fotossíntese Kármica",
+    "Malha Solar Nata"
+  ],
+  "Yama": [
+    "Corda de Extração de Fôlego",
+    "Auditoria de Ações Passadas",
+    "Rastreio de Cheiro de Morte"
+  ],
+  "Amaterasu": [
+    "Reflexão de Verdade Nua",
+    "Retiro de Eclipse Total",
+    "Purificação de Sol Branco"
+  ],
+  "Susanoo": [
+    "Lâmina Cortadora de Relva e Vento",
+    "Destruidor de Múltiplas Cabeças",
+    "Olho do Ciclone Marítimo"
+  ],
+  "Tsukuyomi": [
+    "Decapitação de Luar Silencioso",
+    "Sincronia das Trinta Noites",
+    "Reflexo no Espelho d'Água"
+  ],
+  "Inari": [
+    "Lanternas de Raposa Branca",
+    "Corredor de Portais Vermelhos",
+    "Martelo da Raposa Auxiliar"
+  ],
+  "Raijin": [
+    "Percussão de Choque Eletroacústico",
+    "Disparo Neuromuscular Instantâneo",
+    "Para-Raios de Carne e Ferro"
+  ],
+  "Fujin": [
+    "Compressão e Soltura de Vendaval",
+    "Zona de Bolsões de Vácuo Cortante",
+    "Passo de Brisa Sem Peso"
+  ],
+  "Hachiman": [
+    "Certeza de Mente Vazia",
+    "Insígnia de Comando de Clã",
+    "Revoada de Aviso e Abertura"
+  ],
+  "Izanami": [
+    "Contagem Regressiva de Yomi",
+    "Cabos de Cabelo e Cinza Negra",
+    "Maturação de Miasma Elétrico"
+  ],
+  "Kagu-Tsuchi": [
+    "Ignição de Contato Incontrolável",
+    "Gotejamento de Magma na Lâmina",
+    "Fissura de Cratera Súbita"
+  ],
+  "Imperador De Jade — Yu Huang": [
+    "Carimbo de Decreto Físico",
+    "Requisição dos Quatro Departamentos",
+    "Contabilidade de Karma Celeste"
+  ],
+  "Nezha": [
+    "Anatomia Vegetal Sem Sangue",
+    "Propulsão Giroscópica Incandescente",
+    "Fita que Agita os Oceanos"
+  ],
+  "Erlang Shen": [
+    "Fenda que Desmascara Formas",
+    "Polimorfia Tática de Combate",
+    "Sombra do Mastim Caçador"
+  ],
+  "Laozi — Taishang Laojun": [
+    "Redirecionamento de Fluxo Vazio",
+    "Crisol de Refino Alquímico",
+    "Aro de Absorção de Armas"
+  ],
+  "Xi Wangmu": [
+    "Fruto de Longevidade Condensada",
+    "Traço que Rasga Rios no Chão",
+    "Vento de geada do Monte Kunlun"
+  ],
+  "Lei Gong": [
+    "Percussão de Duplo Impacto",
+    "Voo de Nuvem de Tempestade",
+    "Raio que Busca a Culpa"
+  ],
+  "Mazu — Tianhou": [
+    "Farol de Retorno Seguro",
+    "Olhos de Mil Milhas e Ouvidos no Vento",
+    "Zona de Maré Serena"
+  ],
+  "Zhong Kui": [
+    "Prisão de Bolso para Invocações",
+    "Semblante de Terror Justo",
+    "Fio Matador de Anomalias"
+  ],
+  "Guan Yu — Guandi": [
+    "Peso de Oitenta e Dois Jin",
+    "Vínculo de Irmandade de Sangue",
+    "Estoicismo Imune à Dor"
+  ],
+  "Tupã": [
+    "Estrondo que Estremece a Copa",
+    "Salto de Fulgor Entre Galhos",
+    "Dilúvio de Renovação Selvagem"
+  ],
+  "Jaci": [
+    "Condensação de Prata Curativa",
+    "Puxão de Lua Cheia",
+    "Melancolia Paralítica"
+  ],
+  "Guaraci": [
+    "Zona de Exaustão Térmica",
+    "Lâminas de Luz Filtrada",
+    "Pulso de Vigor Fototrópico"
+  ],
+  "Anhangá": [
+    "Esquiva de Miragem da Floresta",
+    "Maldição da Presa Protegida",
+    "Alucinação de Olhos de Fogo"
+  ],
+  "Boitatá": [
+    "Chama Fria Seletiva",
+    "Clarão de Cegueira Absoluta",
+    "Enrolar de Escamas de Brasa"
+  ],
+  "Curupira": [
+    "Salto de Emboscada de Copa",
+    "Eco Acústico de Labirinto",
+    "Laço de Timbó e Jiboia"
+  ],
+  "Iara": [
+    "Ressonância de Fascínio Letal",
+    "Espelho d'Água no Chão Seco",
+    "Asfixia de Água Doce"
+  ],
+  "Ceuci": [
+    "Alquimia de Cianeto e Pão",
+    "Germinação sobre o Sangue Caído",
+    "Ritmo das Estações Agrícolas"
+  ],
+  "Jurupari": [
+    "Peso da Sombra Noturna",
+    "Tabu do Som Proibido",
+    "Engolir no Breu da Mata"
+  ],
+  "Ogum": [
+    "Ressonância de Todas as Ferramentas",
+    "Golpe Desbravador de Linha",
+    "Falange de Lâminas Forjadas"
+  ],
+  "Xangô": [
+    "Meteoro de Trovão e Basalto",
+    "Balança de Golpe e Contragolpe",
+    "Sopro da Corte Real"
+  ],
+  "Iansã — Oyá": [
+    "Vendaval de Deslocamento Rápido",
+    "Domínio sobre os Espíritos e a Morte",
+    "Investida de Cobre Incandescente"
+  ],
+  "Oxóssi": [
+    "Doutrina do Disparo Único",
+    "Abundância Compartilhada",
+    "Passo que Não Quebra Galho"
+  ],
+  "Oxum": [
+    "Espelho de Encanto e Reflexão",
+    "Fluidez de Água Doce Profunda",
+    "Aura de Preciosidade Intocável"
+  ],
+  "Iemanjá": [
+    "Fortaleza da Mente Serena",
+    "Maré que Leva e Devolve",
+    "Espelho de Lua Cheia no Oceano"
+  ],
+  "Obaluaê — Omolu": [
+    "Mistério Intocável sob a Palha",
+    "Transmutação de Chaga em Flor",
+    "Tremor de Febre Telúrica"
+  ],
+  "Exu": [
+    "Disparo de Causalidade Invertida",
+    "Domínio dos Quatro Caminhos",
+    "Mensageiro Entre Dois Mundos"
+  ],
+  "Oxalá": [
+    "Redoma de Paz e Alvorada",
+    "Dualidade do Jovem Guerreiro e do Sábio",
+    "Argila Primordial Imaculada"
+  ]
+}

@@ -1,3 +1,4 @@
+import retiredNames from "@/data/retired-blessing-names.json";
 import deities from "@/data/pantheon-deities.json";
 import {
   blessingAccessError,
@@ -159,7 +160,27 @@ export function playableBlessingGrants(divine: DivineState): BlessingGrant[] {
 
 // Restore mechanics from the current catalog while keeping invalid grants visible for correction.
 export function canonicalizeBlessings(divine: DivineState): DivineState {
-  const grants = blessingGrants(divine);
+  const existing = blessingGrants(divine);
+  const oldNames: Record<string, string[]> = retiredNames;
+  const grants = existing.filter((grant) => {
+    const number = /^catalog-blessing-(\d+)$/.exec(grant.id);
+    if (number) return Number(number[1]) > 243 || Number(number[1]) < 1;
+    return !oldNames[grant.deity]?.includes(grant.name);
+  });
+  if (grants.length !== existing.length) {
+    divine = withBlessings(divine, grants);
+    if (!grants.length)
+      divine = {
+        ...divine,
+        pantheon: "",
+        deity: "",
+        deityId: undefined,
+        deityEpithet: "",
+        grantOrigin: "",
+        grantReason: "",
+        essentialLimits: "",
+      };
+  }
   if (
     !grants.some(
       (grant) => playerCatalogEntry(grant.id) && !blessingAccessError(grant),
