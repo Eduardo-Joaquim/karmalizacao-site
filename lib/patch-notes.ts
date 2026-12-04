@@ -14,7 +14,7 @@ export const PATCH_NOTES: readonly PatchNote[] = [
     label: "Patch 2.3.0 - 04/12/2026",
     title: "As Nove Asas e o Domínio do Espírito",
     highlights: [
-      "Espírito integra a tabela de despertar. As 45 histórias ganharam uma segunda passagem narrativa e cada divindade compartilha um emblema com sua runa.",
+      "Espírito integra a tabela de despertar. As 45 histórias apresentam os relatos integrais dos nove panteões e cada divindade compartilha um emblema com sua runa.",
       "Capítulo 11 — Força, Velocidade, Técnica e Superação ganham benefícios durante a Manifestação. O Domínio do Espírito desperta em Onisciência ou Onipotência.",
       "Capítulo 13 — Conheça as histórias de 45 divindades, aprenda as regras da Comunhão e consulte 45 Runas Divinas em três Graus. Cada pacto concede as duas Bênçãos Inatas do patrono.",
     ],
