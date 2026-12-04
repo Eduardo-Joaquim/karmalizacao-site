@@ -1,3 +1,56 @@
+const crestIds: Record<string, string> = {
+  "Valyan": "1",
+  "Kaelen": "2",
+  "Aurelius": "3",
+  "Kravak": "4",
+  "Lumina": "5",
+  "Tiberius": "6",
+  "Zalmon": "7",
+  "Gao-Zhan": "8",
+  "Cydar": "9",
+  "Kusanagi": "10",
+  "Iscariot": "11",
+  "Vorax": "12",
+  "Ouroboros": "13",
+  "Avaris": "14",
+  "Somnia": "15",
+  "Phix": "16",
+  "Euryale": "17",
+  "Nefera": "18",
+  "Tartaros": "19",
+  "Pyra": "20",
+  "Boiuna": "21",
+  "Ignis-Tatá": "22",
+  "Abissal": "23",
+  "Chakra": "24",
+  "Alícea": "25",
+  "Aethel": "26",
+  "Galea": "27",
+  "Rubi": "28",
+  "Magnólia": "29",
+  "Zamby": "30",
+  "Loxley": "31",
+  "Tupã-Curu": "32",
+  "Caa-Pora": "33",
+  "Pererê": "34",
+  "Anhangú": "35",
+  "Gorja": "36",
+  "Chama Sem Rosto": "37",
+  "Ocas": "38",
+  "Cuco": "39",
+  "Homem-Estática": "40",
+  "Uyara": "41",
+  "O Dançarino Oculto": "42",
+  "O Mercador de Couro": "43",
+  "Beliar": "44",
+  "Quasimo": "45",
+  "Força": "46",
+  "Velocidade": "47",
+  "Resistência": "48",
+  "Técnica": "49",
+  "Superação": "50",
+  "Espírito": "51"
+};
 const filigree =
   '<svg class="section-filigree" viewBox="0 0 400 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M1 12h144q26 0 38-8l17 8-17 8q-12-8-38-8m255 0H255q-26 0-38-8l-17 8 17 8q12-8 38-8"/><path d="m200 1 11 11-11 11-11-11zM159 12l6-4 6 4-6 4zM229 12l6-4 6 4-6 4z"/></svg>';
 const corner =
@@ -5,6 +58,15 @@ const corner =
 const runeSeal =
   '<svg class="rune-seal" viewBox="0 0 64 64" fill="none" stroke="currentColor" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="28"/><circle cx="32" cy="32" r="21" stroke-dasharray="2 5"/><path d="m32 9 20 35H12zM32 55 12 20h40zM32 20v24m-10-12h20"/><circle cx="32" cy="32" r="5"/></svg>';
 export function decorateRuleHtml(html: string, chapter: number) {
+  if (chapter === 11 || chapter === 13) {
+    html = html.replace(/<(h[34])([^>]*)>([^<]+)<\/\1>/g, (original, tag, attrs, title: string) => {
+      const parts = title.split(" — ");
+      const key = chapter === 11 ? title.replace(/^Domínio (?:da|do) /, "") :
+        (crestIds[parts[0]] ? parts[0] : parts[1]);
+      if (!crestIds[key]) return original;
+      return `<${tag}${attrs} class="illuminated-title"><img alt="" width="68" height="68" src="/selos-divinos/${crestIds[key]}.svg"><span>${title}</span></${tag}>`;
+    });
+  }
   let heading = 0;
   let n = 0;
   const decorated = html
@@ -24,6 +86,7 @@ export function decorateRuleHtml(html: string, chapter: number) {
             : undefined;
       return (
         '<div class="canon-table-wrap tome-table-wrap"' +
+        (chapter === 11 && t.includes("Parede enfrentada") ? ' data-awakening="true"' : "") +
         (kind ? ` data-rune-kind="${kind}"` : "") +
         ' tabindex="0" role="region" aria-label="Tabela de regras com rolagem">' +
         t +
@@ -145,7 +208,7 @@ export function MarkdownArticle({
 }) {
   return (
     <div
-      className="rule-content"
+      className={`rule-content codex-chapter-${chapter}`}
       dangerouslySetInnerHTML={{ __html: decorateRuleHtml(html, chapter) }}
     />
   );

@@ -17,6 +17,7 @@ Cada Domínio possui um Atributo regente, um Limiar, uma Parede e um despertar. 
 | Resistência | Constituição | Continuar sustentando uma responsabilidade sob dano ou desgaste    | Constituição + Atletismo ou Sobrevivência   |
 | Técnica     | Intelecto    | Uma solução que exige precisão além do treino habitual             | Intelecto + uma Perícia treinada pertinente |
 | Superação   | Presença     | Preservar a identidade ou um vínculo quando ceder seria mais fácil | Presença + uma Perícia treinada pertinente  |
+| Espírito | Espírito | Sustentar a própria vontade quando uma força externa procura impor sua decisão | Espírito + uma Perícia treinada pertinente |
 
 ## Essência e Manifestação
 

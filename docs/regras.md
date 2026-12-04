@@ -3476,6 +3476,7 @@ Cada Domínio possui um Atributo regente, um Limiar, uma Parede e um despertar. 
 | Resistência | Constituição | Continuar sustentando uma responsabilidade sob dano ou desgaste    | Constituição + Atletismo ou Sobrevivência   |
 | Técnica     | Intelecto    | Uma solução que exige precisão além do treino habitual             | Intelecto + uma Perícia treinada pertinente |
 | Superação   | Presença     | Preservar a identidade ou um vínculo quando ceder seria mais fácil | Presença + uma Perícia treinada pertinente  |
+| Espírito | Espírito | Sustentar a própria vontade quando uma força externa procura impor sua decisão | Espírito + uma Perícia treinada pertinente |
 
 ## Essência e Manifestação
 
@@ -3678,7 +3679,6 @@ A dobra da Culminação junto de um crítico produz no máximo três vezes os da
 ## Registro e limites
 
 Anote separadamente Domínios despertados, Marcas da Parede, Refinamentos, ativações gastas, durações, Lei, fronteiras, manutenção da Imposição, Afirmação usada na rodada e ápice da cena. A majestade dessas manifestações deve aparecer nas consequências e nas decisões de combate, mantendo visível como alguém pode enfrentá-las.
-
 
 # Capítulo 12 - Elementos Primordiais
 
@@ -3938,21 +3938,31 @@ A exclusividade de uma arma amaldiçoada também vale quando ela é um Foco de M
 
 Terminada a batalha, o porta-estandarte procurou alguém que pudesse render o campeão. Valyan continuava de pé, embora o último inimigo já tivesse partido. Na tradição de seus devotos, o momento da queda ainda lhe pertencia. A Carne Insubordinada conserva esse breve intervalo entre receber um ferimento e ceder ao seu peso.
 
+Nos pátios de treino, os veteranos de Valyan contam a história do ponto de vista de quem foi buscar uma maca. O campeão ainda apertava o punho da espada. Havia tempo para uma última escolha. É esse instante que o Monumento Intransigente consagra, e por isso até os carregadores que nunca empunharam uma arma reconhecem nele um deus seu.
+
 #### Kaelen — O Conquistador do Fim
 
 Kaelen chegou ao mar seguindo um exército em retirada. Tinha quebrado todas as linhas de defesa, mas a água ainda separava sua espada do outro lado. Morreu olhando a margem distante. Cada Fenda Curta responde à mesma pergunta que o perseguiu naquela praia — de que serve o horizonte a quem jurou alcançá-lo?
+
+Os mapas das campanhas de Kaelen traziam datas nas margens. Cada dia que o exército gastava para atravessar uma planície era um dia que seus adversários ganhavam para reunir os dispersos. Seus discípulos guardam a lembrança dessa perseguição no aço. Quando alguém recua diante deles, a estrada parece dobrar-se como o mapa que o conquistador fechou pela última vez junto ao mar.
 
 #### Aurelius — O Soberano da Lâmina
 
 Quando o rei caiu na lama, dois soldados deixaram suas lanças para carregá-lo. Outros fecharam a brecha. Pela primeira vez Aurelius viu por dentro a formação que sempre comandara de longe. Seus devotos dividem assim o peso de um golpe, e a Coroa de Trincheira cresce em poder à medida que a formação perde gente.
 
+Nas vigílias das guarnições cercadas, conta-se que o rei passou aquela noite escutando os nomes dos ausentes. Conhecia o desenho da coroa melhor do que os rostos de quem a sustentava. Hoje, quando um companheiro vacila, os fiéis de Aurelius sentem o peso em seu próprio braço. A lâmina que ainda se ergue carrega a memória de todas as mãos da trincheira.
+
 #### Kravak — O Nascido da Batalha
 
 Traído pelos companheiros e abandonado numa ravina, o exilado ouviu a própria risada voltar das paredes. Era a primeira vez que sua voz não dependia de um estandarte. Os gladiadores que invocam Kravak conhecem o perigo desse eco. A Ruína Fervente lhes dá força quando estão feridos, justamente quando um novo golpe pode encerrar a luta.
 
+Na arena, os devotos contam a história da ravina em voz baixa. Todos conhecem a euforia de Kravak, mas o detalhe que os veteranos recordam é o silêncio de seus companheiros depois da traição. A bênção nasce dessa solidão. Quando falta força ao portador, o rival que se julgava a salvo começa a sentir no próprio corpo o preço de continuar a luta.
+
 #### Lumina — A Mártir da Vanguarda
 
 Na praça da execução, Lumina continuou falando até que a multidão já não pudesse distinguir suas palavras. As cinzas alcançaram as primeiras fileiras e os guardas baixaram os olhos. Seus devotos recordam aquele instante ao tomar o lugar de um aliado. A luz da interceptação obriga o agressor a encarar quem escolheu receber o golpe.
+
+Quem guarda a memória de Lumina costuma perguntar onde estavam as testemunhas naquele dia. Algumas seguravam tochas. Outras, perto o bastante para intervir, baixaram o rosto. A devota que troca de lugar com um companheiro responde àquela pergunta com o próprio gesto. A cinza inscrita em sua pele conserva o instante em que uma pessoa pôde escolher por outra e escolheu protegê-la.
 
 ### Asa da Autoridade
 
@@ -3960,21 +3970,31 @@ Na praça da execução, Lumina continuou falando até que a multidão já não 
 
 Até seus assassinos tiveram de obedecer a uma ordem. Tiberius alisou a túnica e marcou o compasso do último golpe. Entre os soldados da legião, seu legado vive em duas disciplinas — avançar ao passo de um companheiro e anunciar uma lei que até o adversário consegue ouvir antes de quebrá-la.
 
+Antes de comandar a legião, qualquer aspirante aprende a ouvir a passada do soldado ao lado. Uma fileira que acelera sozinha abre uma brecha nas costas da outra. Tiberius levou esse princípio até o pátio da sua morte. Na Lex Sacra, sua voz ainda atravessa o tumulto com a mesma nitidez de uma ordem dada no silêncio de uma formatura.
+
 #### Zalmon — O Arquiteto das Correntes
 
 Os cofres de Zalmon guardavam contratos com criaturas que nenhum exército teria vencido. Quando os signatários vieram cobrá-lo, o último documento que encontraram proibia a saída do túmulo. O selo de seus devotos ainda reconhece essa falha em toda ordem de invocação — a criatura ouve uma voz, mas o vínculo pode atender a outra.
+
+Dizem os copistas que o guardião do túmulo ainda pode ouvir, de tempos em tempos, alguém lá dentro procurando uma cláusula de saída. Zalmon conhecia a diferença entre o nome escrito no selo e a mão que o empunhava. Seus fiéis estudam justamente esse intervalo. Basta que uma ordem mude de destinatário para que o poder de um grande conjurador se volte contra ele.
 
 #### Gao-Zhan — O Juiz da Guerra
 
 O último ferido atravessou o passo ao anoitecer. Do outro lado, seus perseguidores ainda viam a silhueta de Gao-Zhan, lança firme, guardando a estrada. Levaram três dias para descobrir que ele morrera. O Juiz da Guerra pesa um combate a partir de quem precisa ser protegido e chama à sua frente quem escolheu atacar o mais fraco.
 
+Os feridos lembraram por muitos anos o som dos próprios passos naquele desfiladeiro. Enquanto o ouviam atrás de si, acreditavam que o general ainda os acompanhava. Mais tarde entenderam a distância que ele havia posto entre eles e seus perseguidores. É dela que vem o duelo de Gao-Zhan. O agressor que escolhe alguém indefeso encontra o juiz ocupando toda a passagem.
+
 #### Cydar — O Estandarte Imortal
 
 Os cavaleiros sabiam que a peste alcançara seu campeão. Na manhã da carga, viram sua armadura na sela e retomaram as rédeas. Apenas os soldados que o haviam amarrado ao cavalo conheciam o preço daquela imagem. O Estandarte Imortal dá abrigo aos que continuam de pé quando o próprio portador já caiu.
 
+Quem cavalgava na última fileira mal conseguia distinguir o rosto sob o elmo. Ainda assim, conhecia o balanço do estandarte e sabia em que direção seguir. É assim que os devotos explicam a Marcha Póstuma a um recruta. Mesmo quando o campeão já entregou sua última ordem, sua silhueta continua dando aos outros um lugar onde reunir a formação.
+
 #### Kusanagi — O Ceifeiro de Fronteiras
 
 Cercado por um incêndio, Kusanagi abriu com a lâmina um anel no capim. O fogo percorreu toda a planície e parou junto a seus pés. Seus discípulos estudam aquela primeira fronteira, modesta o bastante para ser traçada por uma pessoa e firme o bastante para deter uma força maior que ela.
+
+Os que vieram depois encontraram um círculo estreito de capim intacto em meio à planície escura. Bastava um passo para atravessá-lo, e ainda assim o incêndio inteiro parara ali. Os guardiões de Kusanagi conservam essa imagem quando defendem uma porta ou uma retirada. Antes de escolher onde fincar a lâmina, olham para quem precisará permanecer do outro lado da linha.
 
 ### Asa do Destino
 
@@ -3982,21 +4002,31 @@ Cercado por um incêndio, Kusanagi abriu com a lâmina um anel no capim. O fogo 
 
 Os cantos que celebraram a salvação do reino conservaram também o nome de seu traidor. Iscariot conhecia os dois versos quando aceitou seu papel. Quem recebe suas Bênçãos aprende a comprometer algo próprio antes de fechar a saída de outra pessoa. As Trinta Pratas guardam a memória desse preço.
 
+Poucos santuários trazem seu retrato à entrada. Para os devotos, faz parte da história que alguém possa passar pela imagem de Iscariot e seguir viagem acreditando ter visto apenas um traidor. As trinta pratas pesam porque cada uma traz consigo a lembrança de uma escolha. Quem invoca seu poder aceita pagar antes de descobrir se haverá alguém disposto a compreender o preço.
+
 #### Vorax — O Fim Desacorrentado
 
 No fundo do poço, Vorax conhecia cada elo pelo som. Quando saiu, deixou no chão os ferros que seus captores julgavam eternos. Seus devotos reconhecem no instante em que uma corrente estica a oportunidade de romper o cerco. Quanto mais perto os inimigos fecham o círculo, maior a violência da resposta.
+
+Há quem conte a fuga a partir do instante em que a corrente cedeu. Os seguidores de Vorax começam antes, quando o prisioneiro conhecia pelo som cada elo arrastado acima do poço. É por isso que reconhecem tão depressa o movimento de uma nova amarra. Cercar um deles significa trazer para perto todas as forças que ele aprendeu a enfrentar no escuro.
 
 #### Ouroboros — O Cerco do Abismo
 
 O cartógrafo seguiu a borda do mundo até reconhecer, adiante, suas próprias pegadas. No mapa, o fim da estrada tocava seu início. Seus seguidores encontram a mesma dobra no último instante de um veneno ou de uma vida. Reabrir um instante tem preço — a fé oferecida para fazê-lo passa mesmo quando o tempo volta.
 
+Entre seus discípulos, o antigo mapa passa de mão em mão. A trilha do erudito alcança a margem do pergaminho e reaparece no ponto de partida. O mesmo desenho governa suas bênçãos. Uma ferida prestes a fechar encontra de novo o próprio começo, e até uma rodada que parecia perdida pode regressar. O preço divino pago pelo retorno fica com o abismo.
+
 #### Avaris — A Escama Escarlate
 
 Quando o castelo afundou, o senhor dos cofres ainda segurava a alça do último baú. As moedas ficaram onde caíram, mas a terra ao redor continuou cedendo por gerações. Um devoto de Avaris ocupa o campo como aquele tesouro ocupa o solo — atrai o agressor e cobra de quem insiste em alcançá-lo.
 
+Quando o castelo afundou, as casas da encosta ficaram inclinadas na direção do cofre. Os vizinhos continuaram a sentir por muito tempo o peso da fortuna que jamais tinham visto. Os fiéis de Avaris dizem que todo tesouro exerce essa atração. Na batalha, o corpo do devoto ocupa o lugar do castelo, e cada vantagem que se aproxima dele passa a integrar o espólio.
+
 #### Somnia — A Tecelã do Sono Eterno
 
 Cada amanhecer envelhecia Somnia um ano. Acamada, aprendeu a perceber o intervalo entre duas batidas do coração. Nesse intervalo construiu um repouso que durou séculos. Quem leva sua Runa reconhece o instante antes de uma proteção expirar e sabe como guardar mais algum tempo para um companheiro.
+
+Por gerações, as famílias que velavam Somnia mediram os anos pelas árvores do lado de fora da janela. Para a jovem adormecida, entre duas folhas que caíam cabia uma vida inteira. Seus devotos aprenderam a reconhecer esse intervalo no último instante de uma proteção. Quando o encanto parece prestes a se desfazer, a tecelã encontra ainda um fio de tempo para sustentá-lo.
 
 ### Asa da Balança
 
@@ -4004,17 +4034,25 @@ Cada amanhecer envelhecia Somnia um ano. Acamada, aprendeu a perceber o interval
 
 Phix ouvia nas mentiras um ruído de vidro riscado. Anos depois de sentenciar seu primeiro acusado, leu o próprio diário em voz alta e reconheceu o som. Seus devotos aprendem a procurar a falha no disfarce e a reconhecer o perigo de confundir a certeza do juiz com a verdade.
 
+Na sala do tribunal, Phix conhecia de cor o som de um depoimento ensaiado. O que a surpreendeu no diário foi reconhecê-lo na própria voz. Quem carrega o Enigma Imposto aprende a procurar esse mesmo desencontro entre aparência e gesto. Às vezes basta ver uma criatura errar um golpe para perceber qual de suas defesas ela mais se esforçou para esconder.
+
 #### Euryale — A Sentença de Pedra
 
 Euryale procurou reparação e recebeu a sentença destinada ao próprio agressor. Nas montanhas de seu exílio, a pedra reteve as feições dos que ainda vieram persegui-la. A calcificação que os fiéis despertam começa no movimento de quem se excede, detendo o próximo golpe de uma sequência.
+
+Nas montanhas do exílio, os caminhos acabavam em figuras imóveis. Algumas ainda estendiam a mão como se esperassem que a sentença estivesse reservada a outra pessoa. Os devotos de Euryale evocam essas silhuetas quando um combatente ergue a arma para golpear de novo um alvo já ferido. A pedra começa precisamente na articulação com que o agressor pretendia repetir o gesto.
 
 #### Nefera — A Víbora dos Impérios
 
 Três impérios caíram pela assinatura de Nefera. No último banquete, todos beberam da mesma taça e só depois descobriram que a rainha comprara o único antídoto. Seus tratados divinos alcançam a cura antes que ela chegue ao destinatário. Diante de um soberano quase ileso, ela pode obrigá-lo a partilhar a fragilidade de seu adversário.
 
+No dia do último banquete, o preço do antídoto já havia sido pago. Quem brindou com a rainha descobriu tarde que possuir um palácio inteiro valia pouco quando outra pessoa decidia o destino de uma única taça. A mesma precisão orienta seus devotos. Diante de um inimigo que se acredita inalcançável, procuram a cláusula que pode fazer ambos partilharem a mesma fragilidade.
+
 #### Tartaros — O Cão da Fronteira
 
 O guardião sabia quantos corpos haviam entrado no necrotério e quantos tentavam deixá-lo ao anoitecer. Quando percebeu os sinais da peste em si, fechou a porta pelo lado de dentro. Ainda se invoca Tartaros junto aos que tombam — para guardar o corpo de um companheiro ou para selar a passagem de quem tentaria voltar.
+
+Do lado de fora, os habitantes da cidade esperaram ouvir a chave girar pela manhã. O silêncio lhes permitiu compreender o que o guardião havia decidido. Nos ritos de Tartaros, quem guarda o limiar fica até que os vivos possam seguir adiante. O selo sobre os caídos e a guarda ao lado de um companheiro inconsciente nasceram dessa última vigília.
 
 ### Asa do Ciclo
 
@@ -4022,21 +4060,31 @@ O guardião sabia quantos corpos haviam entrado no necrotério e quantos tentava
 
 Pyra acendia fogueiras para ferver a água da vila. Quando a condenaram, as pessoas que ela tratara reconheceram na praça o cheiro das brasas junto aos leitos. Seus devotos recolhem calor até entre as cinzas de um confronto. Ali encontram força para purgar uma aflição ou permitir que alguém se erga outra vez.
 
+Antes da fogueira, havia as pequenas tarefas da enfermaria. Pyra levantava cedo para ferver água, limpava os instrumentos e esperava que esfriassem antes de visitar os doentes. Seus aprendizes ainda reconhecem nas brasas o calor paciente desse trabalho. Quando o fogo de sua runa se apaga, o lugar que parecia perdido volta a oferecer abrigo a quem consegue alcançá-lo.
+
 #### Boiuna — A Fenda das Águas
 
 A água chegou às grades antes dos guardas. Esquecida na cela, Boiuna aprendeu a sentir pela pressão a corrente que corria do outro lado da pedra. Quando a enchente baixou, a cela estava vazia. Cada devoto carrega essa memória do fundo e pode fazê-la pesar sob os pés de um adversário.
+
+Na superfície, a enchente durou uma noite. Para a prisioneira, o tempo inteiro do mundo coube entre o primeiro degrau coberto e o desaparecimento da última fresta de luz. Os seguidores de Boiuna conhecem esse silêncio. Quando invocam a maré, até um guerreiro em terra firme sente o esforço de erguer o braço sob o peso de uma coluna de água.
 
 #### Ignis-Tatá — A Sentinela Cega
 
 Os invasores apagaram as tochas depois de cegar a sentinela. A estrada esfriara com o sereno, mas as pegadas ainda guardavam calor. Ignis-Tatá permaneceu no posto até o último intruso passar. Seus devotos leem a trilha pelo Espectro Ardente e deixam com os Passos de Carvão um aviso para quem vier atrás.
 
+Ao amanhecer, quem percorria a trilha encontrou a sentinela ainda em seu posto. Na noite anterior, cada perseguidor havia deixado no escuro um rastro de calor, legível para o guarda como pegadas em cinza clara. É essa memória que orienta seus devotos. O calor revela uma presença oculta e, quando o vigia passa, as brasas conservam no chão o traçado da ronda.
+
 #### Abissal — A Fome do Oceano
 
 Quando o redemoinho engoliu a frota, o navegador viu desaparecerem, à mesma velocidade, os navios ricos e os barcos sem bandeira. Entregou ao oceano o último nome que ainda conhecia — o seu. Seus devotos herdam a fome indiferente das profundezas e recolhem os restos de um desastre para proteger quem o atravessa.
 
+Antes de perder a frota, o navegador sabia distinguir um navio pelo ranger da madeira. No centro do redemoinho, ouviu todos aqueles sons se tornarem um só, até que o próprio mar os recolheu. Seus devotos recordam a calmaria posterior quando atravessam uma zona de magia hostil. Aquilo que o abismo engole muda de forma e pode voltar à superfície com a força da maré.
+
 #### Chakra — O Arrependido
 
 Depois de sua derradeira conquista, Chakra esperou ouvir vozes de vitória. No silêncio, reconheceu o que suas campanhas haviam custado. Depôs a coroa e dedicou os últimos cuidados aos sobreviventes. O Voto de seus devotos começa por uma escolha concreta, abrir mão de atacar quando se tem poder para fazê-lo.
+
+Os sobreviventes chegaram diante de Chakra trazendo os nomes de quem havia desaparecido nas campanhas. Pela primeira vez, o antigo conquistador ouviu a lista inteira sem dar uma ordem. Esse silêncio passou aos seus discípulos. Quando um deles abdica do ataque, abre para os companheiros o mesmo breve intervalo em que a guerra parou e alguém pôde finalmente cuidar dos feridos.
 
 ### Asa da Pureza
 
@@ -4044,21 +4092,31 @@ Depois de sua derradeira conquista, Chakra esperou ouvir vozes de vitória. No s
 
 No labirinto, cada caminho obedecia à intenção de seus carcereiros. Alícea deu um passo de costas, viu a saída se aproximar e caiu na gargalhada. Seus seguidores conservam essa dúvida diante de uma maldição. Na lógica do espelho, o inimigo pode ter oferecido precisamente o poder de que o devoto precisava.
 
+Os construtores deixaram no labirinto instruções precisas para cada porta. Alícea foi a primeira pessoa a ler as setas pelo reflexo das poças. Depois disso, até os guardas perderam a certeza de qual lado das grades ocupavam. Os devotos preservam essa alegria desconcertante. Quando uma maldição lhes impõe uma regra, procuram o reflexo em que ela passa a favorecer quem a recebeu.
+
 #### Aethel — O Voo da Recusa
 
 Do alto do desfiladeiro, Aethel fechou os olhos e decidiu que a queda podia esperar. A sombra da criança permaneceu no vale muito depois que o céu escureceu. Seus devotos procuram o mesmo intervalo quando um golpe cobre toda a área onde se encontram e parece já não haver para onde ir.
+
+Do alto do desfiladeiro, a família esperou um som que jamais chegou. Entre a borda e o vale permaneceu aquele pequeno espaço onde uma criança havia fechado os olhos. Os fiéis de Aethel procuram o mesmo lugar quando a magia cobre todo o terreno à volta. Para eles, a passagem por uma barricada começa com a lembrança de um chão que nunca chegou a tocar o menino.
 
 #### Galea — A Andarilha do Vento
 
 Galea cresceu no olho de uma tempestade que viajava de cidade em cidade. Conhecia a força necessária para tirar alguém do vendaval e o cuidado de recebê-lo quando chegasse ao centro. Os fios de suas Bênçãos reúnem aliados separados, e o Vendaval Coeso transforma o lugar onde ela está no abrigo de todo o grupo.
 
+Galea conhecia os sobreviventes pelas coisas que o vento devolvia. Um pedaço de tecido preso a uma telha podia dizer de onde viera uma família e em que direção procurá-la. Seus discípulos fazem do olho da tempestade um ponto de encontro. Cada corrente que puxa um aliado de volta repete o trabalho da andarilha que passou a vida reunindo vizinhos em uma casa sem paredes.
+
 #### Rubi — A Caçadora Oculta
 
 A rastreadora alcançou a besta ao cabo de trinta noites. Esperou ao lado da gruta até que ela acordasse e a reconhecesse. Desde então, seus devotos seguem o rastro de uma presa ferida e sabem aguardar o momento em que o predador se aproxima certo de que ainda conduz a caça.
 
+Durante trinta noites, Rubi precisou aprender o passo da besta antes de reconhecer a entrada da toca. Cada mudança no rastro dizia onde ela hesitara e quanto chão ainda conseguia percorrer. Os caçadores que seguem Rubi contam com especial cuidado a manhã da espera. Quando a criatura finalmente a viu, já havia revelado pelo caminho tudo o que a caçadora precisava saber.
+
 #### Magnólia — A Espada Sem Nome
 
 Os desafiantes seguiam a fama da duelista até a casa de quem ela amava. Magnólia levou o próprio nome ao poço do esquecimento. Depois disso, ainda podiam vê-la empunhar a espada, mas bastava ela virar as costas para que o rosto escapasse à memória. Suas Bênçãos conservam esse anonimato até no meio de um combate.
+
+Depois da viagem ao poço, as pessoas da aldeia puderam voltar a abrir a porta sem temer mais um desafiante. Às vezes encontravam pela manhã marcas de uma luta junto ao portão. Ninguém sabia a quem agradecer, e essa era a medida exata da proteção de Magnólia. Seus discípulos reconhecem uma vitória semelhante quando a sentinela cai e os sinos da muralha continuam quietos.
 
 ### Asa do Mandato
 
@@ -4066,25 +4124,37 @@ Os desafiantes seguiam a fama da duelista até a casa de quem ela amava. Magnól
 
 Na pedreira, os feitores haviam decidido onde cada pessoa podia ficar. Zamby quebrou as correntes e fundou uma comunidade que escolhia o próprio chão. Quando os ginetes vieram arrastá-lo, descobriram tarde demais que a corrente ligava os dois lados. O Rei Fica e Arrasto do Povo repetem os dois tempos dessa história.
 
+Na pedreira, o som de uma corrente indicava a todos em que direção um corpo seria obrigado a se mover. No último dia de Zamby, os cavaleiros ouviram o mesmo som e descobriram que a força podia percorrer o ferro de volta. Os fiéis guardam a lembrança desse instante no próprio equilíbrio. Diante de um puxão, firmam os pés no lugar que escolheram ocupar.
+
 #### Loxley — O Ladrão de Vantagens
 
 O ladrão conhecia de infância as chaves das abadias. Enquanto a doença se espalhava nas ruas, ele retirava dos cofres relíquias e remédios que ninguém usava e os deixava junto aos enfermos. Suas Bênçãos ainda procuram o aliado que menos tem para entregar a ele a vantagem que parecia pertencer ao mais forte.
+
+Nos becos, as pessoas aprenderam a reconhecer as garrafas roubadas pelo desenho dos lacres. Um brasão que ontem fechava as portas da abadia aparecia hoje na mão de quem tratava a febre de um vizinho. A devoção de Loxley conserva essa mudança de endereço. Seus fiéis prestam atenção ao momento em que uma proteção é concedida e a fazem chegar ao companheiro que mais precisa dela.
 
 #### Tupã-Curu — O Inversor de Caminhos
 
 O guia prometeu caminhar à frente dos invasores. Virou uma pedra no vau, deixou um corte no tronco errado e entregou-lhes o caminho que julgavam ter comprado. Seus devotos repetem o gesto quando uma área hostil já tem direção — um pequeno desvio basta para mudar quem estará ali quando ela cair.
 
+Os soldados copiavam cada sinal deixado pelo guia. Nenhum deles percebeu que uma seta podia estar impecavelmente desenhada e ainda apontar para o lugar errado. Essa é a lição que os devotos de Tupã-Curu repetem diante de um mapa. Desviar o centro de uma magia por um único quadrado pode bastar para transformar uma formação segura no destino do próprio ataque.
+
 #### Caa-Pora — O Agiota das Feras
 
 Nas travessias do ermo, Caa-Pora andava em silêncio junto aos viajantes que se julgavam sozinhos. Quanto mais depressa tentavam deixar a mata, mais caro lhes custava o caminho. Seus devotos marcam a fronteira entre dar um passo e contrair uma dívida, sobretudo entre os que avançam sem medir o terreno.
+
+Os viajantes mais cuidadosos deixavam o negociador marcar o ritmo e chegavam ao outro lado com forças para contar a viagem. Os apressados sentiam o preço da passagem crescer muito depois de terem perdido Caa-Pora de vista. Seus devotos conhecem a diferença entre um passo e uma investida. Para eles, é o próprio invasor quem escolhe a extensão da dívida ao escolher a distância que vai correr.
 
 #### Pererê — O Arauto do Caos Local
 
 No cadafalso, Pererê riu. O carrasco conhecia o golpe de cor, mas perdeu o compasso diante daquela gargalhada. O tribunal inteiro viu o instante em que uma execução ensaiada se tornou um vexame. É nesse intervalo entre a certeza e o resultado que os devotos do Acaso Entrópico intervêm.
 
+Os escrivães prepararam o registro da execução antes de o carrasco levantar o machado. Quando chegou a hora de escrever o que de fato acontecera, ninguém conseguiu terminar a ata. O riso de Pererê ainda vive nessa distância entre a previsão e o resultado. Seus devotos esperam o instante em que o adversário tem certeza absoluta do acerto para lembrar ao acaso que ele continua livre.
+
 #### Anhangú — O Juiz da Caçada
 
 Mandado incendiar as aldeias, o batedor abandonou o exército e ficou na mata. Os soldados seguiram rastros que os afastaram das casas até perderem o caminho de volta. A caçada de Anhangú começa quando um agressor revela, por seus próprios atos, o mal que é capaz de causar. Então o Fogo que Pune encontra seu alvo.
+
+O batedor aprendera nas fileiras imperiais a reconhecer o oficial responsável por uma ordem. Ao voltar para a mata, usou essa memória para distinguir, em meio à marcha, quem conduzia a devastação. Seus seguidores esperam pelo mesmo sinal antes de marcar a presa. Quando o fogo alcança o abrigo de alguém, as raízes devolvem ao agressor a lembrança da floresta que ele julgava indefesa.
 
 ### Asa do Assombro
 
@@ -4092,21 +4162,31 @@ Mandado incendiar as aldeias, o batedor abandonou o exército e ficou na mata. O
 
 Soterrado na mina, Gorja passou semanas ouvindo os estalos que precediam cada novo desabamento. Quando a montanha se abriu, quartzo e pele formavam uma só carapaça, e seu grito fez vibrar a encosta. A Bênção protege contra a perfuração. O urro devolve ao cerco o som que o mineiro ouviu lá dentro.
 
+Do lado de fora da mina, as equipes de busca silenciavam as ferramentas para escutar a montanha. Quando ouviram Gorja, o som parecia vir de todas as paredes ao mesmo tempo. A rocha que o mantivera preso já fazia parte da sua voz. Seus devotos carregam essa dupla herança em combate, a dureza mineral da pele e o eco que encontra passagem até numa formação cerrada.
+
 #### Chama Sem Rosto
 
 O capuz de ferro ocultou a condenada dos que assistiram ao julgamento. Naquela noite a fumaça atravessou as ruas e encontrou, uma a uma, as casas dos juízes. Seus devotos reconhecem o mesmo caminho entre um disparo e o abrigo de quem atirou. A brasa revela o agressor que acreditava estar a salvo.
+
+Na manhã seguinte ao julgamento, cada rua por onde passara a fumaça guardava a marca de um casco escuro. Os habitantes puderam seguir a trilha até as casas de quem julgara em segredo. A Chama conserva essa memória de testemunha. Um atirador pode escolher a sombra mais funda da muralha, mas a brasa acesa sob seus pés revela a todos de onde partiu o disparo.
 
 #### Ocas — O Homem de Casca
 
 Na seca, Ocas preferiu a lama do fundo do poço a pedir água na casa vizinha. Depois de sua morte, voltou ao campo coberto de raízes secas, e a água escurecia onde ele se detinha. Em sua devoção, a mesma recusa contamina a cura que um adversário estava prestes a receber.
 
+As famílias da aldeia haviam deixado água à porta de Ocas durante a seca. As bilhas permaneceram cheias enquanto ele voltava sozinho ao poço. Quem conta sua história lembra esse detalhe para explicar a maldição do húmus. Quando um devoto interfere numa cura, o auxílio chega ao destinatário trazendo o gosto daquele poço, como se o último gesto de recusa do cultivador ainda estivesse por acontecer.
+
 #### Cuco — A Devoradora de Sonhos
 
 De madrugada, a curandeira recolhia os pesadelos dos que não conseguiam voltar a dormir. Com os anos, tantas lembranças alheias ocuparam sua mente que ela esqueceu as feições do próprio rosto. Seus devotos conhecem a outra face desse dom — retirar da memória de um inimigo o gesto exato com que ele pretendia atacar.
 
+A princípio, os pacientes da curandeira acordavam lembrando apenas que alguém velara por eles. Com os anos, Cuco passou a esquecer qual das lembranças à sua mesa era realmente sua. Seus devotos conhecem o poder desse pequeno vazio. No instante em que uma criatura se prepara para usar o golpe que melhor domina, a memória do gesto pode adormecer na mente de outra pessoa.
+
 #### Homem-Estática
 
 O arquivista passou tantos anos nos porões da biblioteca que os guardas já o reconheciam pelo som das páginas. Certo dia só restou o som. Ainda se pode ouvi-lo bem perto quando nenhum vulto se move. Os fiéis aprenderam a fazer dessa incerteza uma presença capaz de paralisar uma reação.
+
+Os fichários da biblioteca conservaram a caligrafia do arquivista muito depois de sua cadeira ficar vazia. Quem ia consultar um volume ouvia papel virar na estante vizinha, sempre uma prateleira além do alcance da luz. Os devotos aprenderam a habitar essa margem da atenção. A presença quase percebida prende o olhar do adversário, dando aos companheiros tempo de escolher por onde se aproximar.
 
 ### Asa da Reciprocidade
 
@@ -4114,21 +4194,31 @@ O arquivista passou tantos anos nos porões da biblioteca que os guardas já o r
 
 Da margem, os perseguidores ouviram uma nota subir da correnteza. Deixaram cair as tochas e entraram no rio para ouvi-la melhor. Uyara tornou-se a voz que faz o adversário abandonar por vontade aparente o abrigo que escolhera com tanto cuidado. A última distância até o perigo é percorrida pelos próprios pés.
 
+Na margem do rio restaram as tochas e uma fileira de pegadas que seguia até a água. Ninguém havia dado aos perseguidores uma ordem para avançar. Cada um acreditou que a nota de Uyara se dirigia somente a ele. A mesma intimidade percorre o canto de seus devotos. Por um instante, o adversário esquece por que procurou abrigo e dá sozinho o primeiro passo para fora.
+
 #### O Dançarino Oculto
 
 O espião representou tanta gente para alimentar a família que, quando voltou, seus filhos não reconheceram o homem à porta. Os devotos guardam o lado doloroso da troca de máscaras. Em combate, a troca chega ao corpo inteiro e põe um adversário no lugar em que o golpe deveria encontrar o devoto.
+
+A família lembrava perfeitamente do filho que saíra de casa. Foi esse o detalhe mais cruel da volta do ator, pois cada gesto ensaiado para parecer familiar pertencia agora a algum outro papel. Seus devotos reconhecem na troca de máscaras essa perda de lugar. Quando duas figuras permutam suas posições no campo, o golpe já desferido encontra um novo intérprete ocupando a marca deixada no palco.
 
 #### O Mercador de Couro
 
 Na encruzilhada, o viajante trocou ao diabo uma parte de si por prata. A primeira compra matou a fome. As seguintes lhe custaram tudo o que teria levado para casa. O selo da Moeda de Sangue abre crédito para um ataque e conserva a dívida até o fim daquele turno.
 
+Os primeiros negócios na encruzilhada pareciam pequenos o bastante para que o viajante pudesse voltar atrás. Só depois ele percebeu que o credor guardava uma lembrança exata de cada moeda, até das que o próprio Mercador já havia esquecido. Seus devotos ouvem esse tilintar quando recebem poder a crédito. Entre a promessa e a cobrança cabe precisamente o ataque pelo qual decidiram apostar.
+
 #### Beliar — O Contador das Almas
 
 Em vida, o escrivão contava indenizações que nunca chegavam às famílias atingidas pela guerra. No além, tomou para si o posto de cobrador. Cada ferimento anotado agora tem um responsável. O devoto mantém o livro aberto durante a rodada e fecha a conta quando chega a hora de devolver o dano.
 
+No cartório dos vivos, Beliar aprendera a reconhecer um pedido de indenização que atravessaria muitos guichês até desaparecer. Levou consigo para o além os nomes das famílias que esperaram em vão. Por isso os registros de seus devotos começam com quem recebeu o golpe. Só depois de apurar o que cada companheiro suportou é que o contador escreve o nome a quem cabe pagar.
+
 #### Quasimo — A Gárgula Leal
 
 Quasimo encontrou casa no alto de uma catedral, entre as gárgulas. Quando as milícias vieram buscar o chumbo do telhado, pôs o corpo entre as estátuas e as marretas. A Pedra-Sabão guarda a lembrança daqueles impactos. Quem protege um companheiro recebe o golpe inteiro e faz a pedra recordar de onde ele veio.
+
+Do chão da praça, ninguém distinguia qual das silhuetas no beiral pertencia a Quasimo. Entre as gárgulas ele conheceu a tranquilidade de poder vigiar uma cidade que raramente olhava para cima. Seus fiéis recordam o momento em que decidiu descer. A pedra que até então lhe oferecera abrigo passou a ter seu peso e seus braços, pronta para interpor-se entre o golpe e aquilo que merecia cuidado.
 
 ## Comunhão Divina
 
