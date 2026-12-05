@@ -14,6 +14,7 @@ export const PATCH_NOTES: readonly PatchNote[] = [
     label: "Patch 2.4.0 - 05/12/2026",
     title: "Bestiário — patronos e fichas",
     highlights: [
+      "Foram revistas 21 entradas do Bestiário, incluindo as soberanas, Al-Aqwa, as princesas de Hubur e a Corte da Falsa Santa. As fichas trazem os novos valores, técnicas, fases, Caminhos e runas onde se aplicam.",
       "Fichas do Bestiário com nova hierarquia de leitura para recursos, atributos e técnicas. Os modos Combate e Mestre foram retirados da navegação.",
       "As fichas de todas as Etapas passam a usar patronos dos Nove Panteões nas outorgas antes ligadas aos deuses antigos. Bênçãos de origem primordial ou exterior seguem sua tradição própria.",
       "Quasimo concede Geometria do Amparo à linhagem de Aveline, Kravak concede Desespero a Valac, Anhangú guarda o vínculo de Naerith com Nemeton e Galea concede Ius Procellae a Atargatis.",

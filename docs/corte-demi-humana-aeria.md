@@ -33,17 +33,17 @@ O título Rainha Dracônica também nasceu dos ringues. Sael é o ápice dos Pug
 
 #### Ficha de Combate {#rainha-sael-combate}
 
-**Identidade:** Demi-humana dracônica · Pugilista · Etapa VII · soberana SSS · 46 anos. **Vida:** 200. **Karma:** 128. **CA:** 29. **Deslocamento:** 12 m. **Atributos:** Força 8 · Agilidade 8 · Constituição 8 · Intelecto 5 · Presença 5 · Espírito 8.
+**Identidade:** Demi-humana dracônica · Pugilista · Etapa VII · soberana SSS · 46 anos. **Vida:** 200. **Karma:** 160. **CA:** 27. **Deslocamento:** 18 m. **Atributos:** Força 10 · Agilidade 8 · Constituição 8 · Intelecto 5 · Presença 5 · Espírito 8.
 
-**Perícias:** Luta 3 e Reflexos 3: maior de 4d20 +10. Atletismo 3: maior de 4d20 +10 com Constituição. Controle de Fogo 3 e Manifestação de Bênção 3: maior de 4d20 +10 com Espírito. Acrobacia 2: maior de 4d20 +5. Tática 2, Percepção 2 e Investigação 2: maior de 3d20 +8 com Analítico. Liderança 2: maior de 3d20 +5. Perícias não indicadas são 0.
+**Perícias:** Luta 3 com Força: maior de 5d20 +10; Reflexos 3: maior de 4d20 +10. Atletismo 3: maior de 4d20 +10 com Constituição. Controle de Fogo 3 e Manifestação de Bênção 3: maior de 4d20 +10 com Espírito. Acrobacia 2: maior de 4d20 +5. Tática 2, Percepção 2 e Investigação 2: maior de 3d20 +8 com Analítico. Liderança 2: maior de 3d20 +5. Perícias não indicadas são 0.
 
 **Ações:** 1 Principal, 1 Movimento, 1 Livre, 1 Extra para Sequência Brutal e 2 Reações por rodada, uma por resolução. Não recebe turnos adicionais. **Punhos:** Principal, 2 m, Luta contra CA, 1d10 físico; parcial metade, falha nenhum dano. O bônus de Impulso não está incluído nos testes listados.
 
 **Arma principal:** Cestus Aruven - par de manoplas de bronze escuro, com canais térmicos que deixam os dedos articulados. Ataque equipado: Principal, 2 m, Força + Luta contra CA, 2d4 físico no Total, metade no Parcial, nada na Falha; exige ambas as mãos desimpedidas. O ataque da manopla e o ataque desarmado de 1d10 são modos alternativos: escolha um na declaração, sem somar seus dados. Sael conserva os golpes desarmados de seu estilo, inclusive cotoveladas, joelhadas e chutes quando houver apoio e alcance, com a base já escrita de 1d10. Um golpe equipado não gera Impulso, não recebe o bônus reservado ao próximo ataque desarmado e não serve como ataque de Sequência Brutal. Talion e Anábasis podem ser entregues pela manopla direita ou como golpe desarmado; mantêm seus próprios dados, custos e requisitos nos dois modos.
 
-**Runa da arma:** Runa do Julgamento Final (Tiwaz-Omega) - Grau V. Retém 10 Karma e ocupa uma vaga pessoal; na reserva cheia de 128, são 118 livres e 10 retidos. Enquanto armada: Soma +2 no teste de ataque e +2 no dano fixo de todos os golpes da arma. Estouro: Golpe cataclísmico: adiciona +3d8 de dano antes do parcial e reduz a CA Total do alvo em -3 até o fim da rodada. O Estouro acompanha a resolução indicada, sem ataque adicional; dados extras entram antes do Parcial, sem multiplicação por crítico. Falha não causa dano nem aplica condições. Condições seguem a gravidade do Capítulo 7. Estourar libera a vaga e encerra a passiva; o Karma retido só fica disponível ao fim da cena. Reinscrever exige Principal, contato com o suporte e nova retenção disponível, sem antecipar a liberação anterior. Inscrita somente na manopla direita de Cestus Aruven, sem maldição ou tributo. O Ápice de Grau V da cena é comprometido ao ativar a passiva de Grau V em combate ou declarar o Estouro; ambos usam o mesmo Ápice, sem cobrar um segundo Ápice pelo Estouro daquela inscrição. Não habilita outra técnica de Grau V na cena. Golpes desarmados não recebem a inscrição.
+**Runa da arma — Dois Vulcões, Elemental IV:** Única inscrição elemental conhecida em uma arma. Duas erupções comprimidas nos Cestus Aruven compartilham uma inscrição, uma vaga e 10 Karma retidos (150 livres). Uma vez por rodada, um Total equipado acende uma das duas crateras. Com ambas acesas, um Total posterior pode Estourar: +2d8 de Fogo após o crítico e 1d6 de Fogo no início do turno seguinte do alvo, evitável se apagar com Movimento antes do pulso. O Estouro encerra a inscrição na cena e o Karma retido retorna ao fim. Talion e Anábasis equipados são elegíveis. A inscrição não usa o Ápice.
 
-**Regente da CA:** Agilidade 8. Na igualdade exata com CA 29, somente um Atributo de ataque maior que 8 produz Acerto Total; menor ou igual produz Parcial.
+**Regente da CA:** Agilidade 8. Na igualdade exata com CA 27, somente um Atributo de ataque maior que 8 produz Acerto Total; menor ou igual produz Parcial.
 
 **Impulso:** Começa com 1; cada dois acertos desarmados válidos gera 1, máximo 3. Cada ponto guardado dá +1 a Luta. Perde-os se passar seu ciclo sem atacar, aproximar-se de ameaça ou defender-se ativamente. Sequência Brutal custa Extra, 6 Karma e 1–3 Impulsos após acertar no próprio turno, uma vez por rodada: um ataque básico por ponto, sem movimento ou geração de Impulso; não encadeia ataques adicionais. Os bônus de Luta usam apenas o saldo após pagamento. Impiedoso ampliado acrescenta 1d6 ao próximo acerto depois de gastar Impulso, uma vez, e ignora 2 de Resistência física nesse acerto. Não multiplique o adicional no crítico.
 
@@ -62,7 +62,9 @@ O título Rainha Dracônica também nasceu dos ringues. Sael é o ápice dos Pug
 
 ##### 1 · Talion
 
-**Fonte e Grau:** Marcial IV. **Uso:** Principal, 7 Karma, 2 m, um alvo percebido. Sael recolhe a guarda adversária com o antebraço e golpeia o apoio do corpo; Força + Luta contra CA. Declare o golpe desarmado ou entregue pela manopla direita; só o segundo modo pode marcar pela Forja de Medula, e nenhum deles soma outro ataque básico. **Total:** 2d8 físico; o alvo testa Constituição + Atletismo CD 22, perdendo uma Reação ainda disponível na falha. Igualar a CD preserva a Reação. **Parcial:** Metade, sem perda. **Falha:** nenhum efeito. Não remove a Principal, não cria uma dívida de Reação para a rodada seguinte nem renova a perda durante a mesma rodada. Um Talion desarmado válido pode alimentar Impulso normalmente; o equipado não pode.
+**Fonte e Grau:** Marcial IV. **Uso:** Principal, 7 Karma, 2 m, um alvo percebido. Sael recolhe a guarda adversária com o antebraço e golpeia o apoio do corpo; Força + Luta contra CA. Declare o golpe desarmado ou entregue pela manopla direita; só o segundo modo pode alimentar a runa, e nenhum deles soma outro ataque básico. **Total:** 2d8 físico; o alvo testa Constituição + Atletismo CD 22, perdendo uma Reação ainda disponível na falha. Igualar a CD preserva a Reação. **Parcial:** Metade, sem perda. **Falha:** nenhum efeito. Não remove a Principal, não cria uma dívida de Reação para a rodada seguinte nem renova a perda durante a mesma rodada. Um Talion desarmado válido pode alimentar Impulso normalmente; o equipado não pode.
+
+Se o alvo falhar sem ter Reações, Sael pode circular 1 m mantendo o alcance.
 
 **Composição de Karma:** 6 Base IV + 1 efeito menor = 7 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -71,12 +73,16 @@ O título Rainha Dracônica também nasceu dos ringues. Sael é o ápice dos Pug
 
 **Fonte e Grau:** Marcial III. **Uso:** Reação, 7 Karma, após resolver um ataque corpo a corpo percebido contra Sael, agressor a até 2 m e uma mão da rainha disponível para conter. Sael precisa continuar capaz de agir. Força + Luta oposta a Força + Luta ou Agilidade + Acrobacia dele, escolhido pelo agressor antes de rolar. **Vitória:** O agressor sofre 2d6 físico e fica Agarrado por uma mão da rainha. **Empate:** metade, sem agarrão, conforme a exceção própria deste golpe. **Derrota:** nada. Escapar exige Principal e nova oposição contra a Luta de Sael; empate favorece quem tenta escapar. Distância superior a 2 m, incapacidade da rainha ou mão liberada encerra. Enquanto mantém a contenção, essa mão não pode sustentar o ataque equipado das manoplas, mas Sael conserva chutes e outros golpes desarmados possíveis. Não evita o ataque original, não responde a outro contra-ataque e não pode acompanhar Tegmen, Escória ou outra Reação da rainha à mesma ocorrência. O agarrão não é um golpe da manopla e não marca a vítima.
 
+Enquanto mantém a contenção, ainda pode executar chutes elegíveis.
+
 **Composição de Karma:** 4 Base III + 1 reação + 2 Função secundária II = 7 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ##### 3 · Drómē
 
 **Fonte e Grau:** Marcial III. **Uso:** Movimento, 6 Karma, pessoal. Avança até 5 m por caminho livre, inclusive parede ou estrutura que consiga apoiar durante o trajeto; precisa terminar em apoio estável ou em voo já ativo. Escolha a rota antes de deslocar; contenção impede a partida até ser removida. O próximo ataque desarmado até o fim do turno recebe +2; o bônus é consumido nesse ataque mesmo que ele erre. Pode preparar a entrada de um Talion desarmado ou de um ataque básico que abra a Sequência Brutal, mas não melhora os ataques posteriores da sequência nem a versão equipada de Talion. Não concede ataque, travessia de barreira ou voo por si só; os 5 m pertencem a esta Movimento, sem somar outro deslocamento terrestre ou aéreo à mesma ação.
+
+O +2 termina no golpe declarado, sem se estender à Sequência Brutal.
 
 **Composição de Karma:** 4 Base III + 1 movimento + 1 teste específico +2 = 6 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -85,26 +91,34 @@ O título Rainha Dracônica também nasceu dos ringues. Sael é o ápice dos Pug
 
 **Fonte e Grau:** Bênção de Tiamat IV. **Uso:** Reação, 7 Karma, pessoal ou um aliado adjacente percebido, depois do acerto e antes de retirar Vida. Uma asa escamosa intercepta a trajetória e concede 2d10 de escudo apenas àquela resolução. Escolha um único protegido, inclusive numa área; aplique primeiro as reduções permanentes dele. Excedente desaparece, e um escudo temporário já existente não se soma a este. Não permite outra defesa ativa de Sael contra a mesma incidência nem uma resposta de Istmo ou Escória a esse golpe. Não exige o voo de Alária nem cria uma asa independente.
 
+Se absorver toda a parcela de um aliado, ele pode mover 1 m se estiver livre para mover-se.
+
 **Composição de Karma:** 6 Base IV + 1 reação = 7 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ##### 5 · Alária
 
-**Fonte e Grau:** Bênção de Tiamat III. **Uso:** Movimento, 7 Karma, pessoal; três rodadas, manutenção 1 Karma no início dos turnos seguintes. Abre as asas e pode usar o deslocamento normal como voo de 12 m, sem somar trajeto aéreo e terrestre. Ativação não desloca; voar ainda exige uma Movimento disponível, normalmente a partir do turno seguinte. Espaço insuficiente para abrir as asas impede a sustentação, e cobertura fechada bloqueia a rota. Drómē pode terminar em voo enquanto Alária estiver ativa, usando somente os 5 m daquele avanço. Não transporta outra criatura sem carga e mãos compatíveis. Pode encerrar como Livre no próprio turno; deixar de pagar a manutenção, encerrar ou perder consciência elimina sustentação. Quedas seguem as regras da cena, sem dano automático acrescentado a um golpe.
+**Fonte e Grau:** Bênção de Tiamat III. **Uso:** Movimento, 7 Karma, pessoal; três rodadas, manutenção 1 Karma no início dos turnos seguintes. Abre as asas e pode usar o deslocamento normal como voo de 18 m, sem somar trajeto aéreo e terrestre. A ativação permite subir 3 m se houver espaço; os deslocamentos seguintes exigem Movimento disponível. Espaço insuficiente para abrir as asas impede a sustentação, e cobertura fechada bloqueia a rota. Drómē pode terminar em voo enquanto Alária estiver ativa, usando somente os 5 m daquele avanço. Não transporta outra criatura sem carga e mãos compatíveis. Pode encerrar como Livre no próprio turno; deixar de pagar a manutenção, encerrar ou perder consciência elimina sustentação. Quedas seguem as regras da cena, sem dano automático acrescentado a um golpe.
+
+A ativação permite subir 3 m se houver espaço; os próximos deslocamentos usam Movimento.
 
 **Composição de Karma:** 4 Base III + 1 movimento + 2 duração três rodadas = 7 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ##### 6 · Regnum
 
-**Fonte e Grau:** Bênção de Tiamat IV. **Uso:** Principal, 15 Karma, cone de 8 m, até três inimigos percebidos escolhidos na declaração. O rugido se concentra no peito dos alvos: uma rolagem de Espírito + Manifestação de Bênção oposta a Constituição + Atletismo de cada um, com resultados individuais. **Vitória:** Empurra até 3 m para longe de Sael, por rota livre, e impõe −1d20 ao próximo ataque até o fim do próximo turno do alvo. A rainha escolhe a distância antes de mover o alvo, sem arremessá-lo para dentro de uma barreira ou outro corpo. **Empate:** empurra 1 m, sem penalidade, conforme a exceção expressa deste rugido. **Derrota:** nada. A penalidade não acumula consigo e termina depois de um ataque ou no prazo indicado. Não ordena obediência, não causa dano de impacto por descrição e não afeta quem estiver isolado por cobertura completa.
+**Fonte e Grau:** Bênção de Tiamat IV. **Uso:** Principal, 15 Karma, cone de 8 m, até três inimigos percebidos escolhidos na declaração. O rugido se concentra no peito dos alvos: uma rolagem de Espírito + Manifestação de Bênção oposta a Constituição + Atletismo de cada um, com resultados individuais. **Vitória:** Escolha empurrar até 3 m para longe de Sael, por rota livre, ou impor −1d20 ao próximo ataque até o fim do próximo turno do alvo. A rainha escolhe a distância antes de mover o alvo, sem arremessá-lo para dentro de uma barreira ou outro corpo. **Empate:** empurra 1 m, sem penalidade, conforme a exceção expressa deste rugido. **Derrota:** nada. A penalidade não acumula consigo e termina depois de um ataque ou no prazo indicado. Não ordena obediência, não causa dano de impacto por descrição e não afeta quem estiver isolado por cobertura completa.
+
+No sucesso, escolha o empurrão ou a penalidade, por alvo.
 
 **Composição de Karma:** 6 Base IV + 4 área / destinatários + 2 seleção de aliados + 3 Função secundária III = 15 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ##### 7 · Fulmen
 
-**Fonte e Grau:** Subdobra de Combustão IV. **Uso:** Principal, 7 Karma, 2 m, um alvo percebido; punho e ignição chegam juntos. Espírito + Controle de Fogo contra CA, 2d12 Fogo no Total; pode deslocar o alvo até 2 m para longe de Sael por espaço livre, sem derrubar. Parcial causa metade sem deslocamento; Falha não causa dano ou movimento. O calor acompanha o gesto, sem atravessar cobertura total. Substitui o ataque físico, não soma seu dano nem gera Impulso: a resolução é elemental. Usar a manopla como aparência do gesto não transfere a maldição, pois o teste não é um ataque de contato com Força + Luta.
+**Fonte e Grau:** Subdobra de Combustão IV. **Uso:** Principal, 7 Karma, 2 m, um alvo percebido; punho e ignição chegam juntos. Espírito + Controle de Fogo contra CA, 2d12 Fogo no Total; pode deslocar o alvo até 2 m para longe de Sael por espaço livre, sem derrubar. Parcial causa metade sem deslocamento; Falha não causa dano ou movimento. O calor acompanha o gesto, sem atravessar cobertura total. Substitui o ataque físico, não soma seu dano nem gera Impulso: a resolução é elemental. Usar a manopla como aparência do gesto não aciona a runa, pois o teste não é um ataque de contato com Força + Luta.
+
+Contra alvo que Sael mantém Agarrado por Istmo, pode soltar a contenção para aplicar Caído em vez de empurrar.
 
 **Composição de Karma:** 6 Base IV + 1 efeito menor = 7 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -113,29 +127,41 @@ O título Rainha Dracônica também nasceu dos ringues. Sael é o ápice dos Pug
 
 **Fonte e Grau:** Subdobra de Combustão III. **Uso:** Livre, 8 Karma, antes de um ataque desarmado do próprio turno, uma vez por rodada. Declare o ataque beneficiado; um Talion desarmado é elegível, enquanto a versão equipada não é. Se esse golpe alcançar Total, o calor sela a lesão e impede que o alvo recupere Vida até o início do próximo turno dele. Parcial ou Falha não aplicam o bloqueio, e o custo continua gasto; se o ataque não ocorrer, o preparo termina no fim do turno. Pode fechar uma abertura antes de um aliado agir, mas não interrompe uma cura já resolvida. Não acrescenta dano ao golpe, não afeta escudos e não se transfere à Sequência Brutal ou à assinatura.
 
+Encerra-se depois de suprimir a primeira cura dentro do prazo.
+
 **Composição de Karma:** 4 Base III + 4 Livre = 8 Karma.
 
 
 ##### 9 · Escória
 
-**Fonte e Grau:** Subdobra de Combustão IV. **Uso:** Reação, 7 Karma, após sofrer dano físico à própria Vida por um ataque percebido a até 2 m, desde que Sael continue capaz de agir. Um golpe inteiramente absorvido por escudo ou Resistência não abre o gatilho. Compara Espírito + Controle de Fogo à CA do agressor: Total causa 2d12 Fogo e −2 m ao próximo Movimento dele, até o fim do próximo turno; Parcial causa metade sem redução; Falha não produz efeito. A redução não acumula consigo e não cancela um movimento já encerrado. Não reduz o golpe original, não responde a dano contínuo, refletido ou a outro contra-ataque. Não combina com Istmo, Tegmen ou outra Reação da rainha à mesma resolução, e não aplica marcas da manopla.
+**Fonte e Grau:** Subdobra de Combustão IV. **Uso:** Reação, 7 Karma, após sofrer dano físico à própria Vida por um ataque percebido a até 2 m, desde que Sael continue capaz de agir. Um golpe inteiramente absorvido por escudo ou Resistência não abre o gatilho. Compara Espírito + Controle de Fogo à CA do agressor: Total causa 2d12 Fogo e −2 m ao próximo Movimento dele, até o fim do próximo turno; Parcial causa metade sem redução; Falha não produz efeito. A redução não acumula consigo e não cancela um movimento já encerrado. Não reduz o golpe original, não responde a dano contínuo, refletido ou a outro contra-ataque. Não combina com Istmo, Tegmen ou outra Reação da rainha à mesma resolução, e não alimenta a runa.
+
+Se o alvo estiver Caído, pode aplicar a redução ao primeiro deslocamento após ele se levantar dentro do prazo.
 
 **Composição de Karma:** 6 Base IV + 1 reação = 7 Karma. Manutenção e outros recursos são pagos separadamente.
 
+
+##### 10 · Dorsal de Basalto
+
+**Fonte e Grau:** Tiamat IV. **Uso:** Reação, 9 Karma, pessoal, uma vez por rodada. Sobre apoio firme, a cauda e as escamas estabilizam Sael. Quando um efeito confirmado fosse derrubá-la ou movê-la à força, cancele Caído ou reduza o deslocamento em até 4 m. O dano segue.
+
+##### 11 · Maxila de Tiamat
+
+**Fonte e Grau:** Tiamat IV. **Uso:** Principal, 11 Karma, 2 m, alvo até porte Grande. Força + Luta contra CA. Total: 2d10 perfurante e pode agarrar até o fim do próximo turno de Sael. A vítima escapa com Principal e Força + Atletismo, igualando ou superando a rolagem original. Solte a presa antes de Regnum ou do sopro. Parcial: metade, sem agarrão.
 
 ##### Assinatura · Anábasis
 
 **Fonte e Grau:** Bênção de Tiamat e Combustão V.
 
-**Uso:** Principal, 19 Karma e 2 Impulsos, um alvo percebido a 2 m, uma vez por cena; consome seu único ápice de Grau V.
+**Uso:** Principal, 19 Karma e 1 Impulso, um alvo percebido a 30 m, uma vez por cena; consome seu único ápice de Grau V.
 
 **Descrição:** Sael prende uma espiral de calor entre as mãos.
 
-**Preparação:** A preparação não causa dano e se perde se ficar Inconsciente, Incapacitada ou se o alvo terminar fora de 5 m antes do início do próximo turno dela; custos permanecem gastos.
+**Preparação:** A preparação não causa dano e se perde se ficar Inconsciente, Incapacitada ou se o alvo terminar fora de 30 m antes do início do próximo turno dela; custos permanecem gastos.
 
-**Conclusão:** Na Principal do turno seguinte, avança até 3 m por rota possível até 2 m do alvo e faz Luta contra CA.
+**Conclusão:** Na Principal do turno seguinte, avança até 20 m por rota possível até 5 m do alvo e faz Luta contra CA.
 
-**Acerto Total:** Total causa 2d10 +1d6, metade físico e metade Fogo antes das reduções.
+**Acerto Total:** Total causa 2d10 físico + 3d6 de Fogo, com reduções por parcela.
 
 **Defesa do alvo:** A vítima ainda pode Evadir.
 
@@ -149,11 +175,13 @@ O título Rainha Dracônica também nasceu dos ringues. Sael é o ápice dos Pug
 
 **Posição e limites:** Sequência Brutal não pode encadear-se à conclusão. Sael termina no apoio de onde atacou ou adjacente, escolhido antes da oposição. A assinatura não retira a Principal do alvo, não ignora armadura nem mata por descrição.
 
-**Dados da assinatura:** Base V de 3d10; o perfil próprio de Anábasis substitui um d10 por 1d6. Role 2d10 +1d6 como dano-base único, sem somar os 1d10 do ataque desarmado comum ou os 2d4 das manoplas. Declare no preparo se a conclusão será desarmada ou pela manopla direita; apenas a segunda pode aplicar uma marca da Forja de Medula. O dado de 1d6 pertence à construção desta assinatura, conservado nos dois modos, e não muda o dado do ataque básico de Sael. Se a maldição despertar, resolva seu dano Corrupto separadamente, sem alterar a divisão físico/Fogo da assinatura. O dano e o eventual pulso da maldição não alimentam Impulso nem criam uma segunda conclusão de Anábasis.
+**Dados da assinatura:** Role 2d10 físico e 3d6 de Fogo. No Parcial, reduza cada parcela à metade. Declare no preparo se a conclusão será desarmada ou com os Cestus. Dados do ataque básico ficam fora da assinatura.
 
 **Composição de Karma:** 12 Base V + 6 Função secundária IV + 3 arremesso e retorno − 2 preparo e uso limitado = 19 Karma. Manutenção e outros recursos são pagos separadamente.
 
+**Segunda fase — Dragão de Bronze de Tiamat:** Uma vez por cena, após Falha de Anábasis ou perda do preparo e com Vida abaixo de 100, Sael assume forma dracônica até o fim da cena ou inconsciência. Um Parcial permanece acerto. Se falhar acima do limiar, a transformação espera a queda a 99 Vida ou menos. CA-base 35, 30 de Escudo Temporário na transição, voo 24 m e básico desarmado de 2d10 físico a 3 m, elegível para Impulso. Maxila também alcança 3 m. Cestus se fundem às patas e o primeiro Total com garras pode Estourar as duas crateras já acesas. Vida, Karma e ações atuais seguem normalmente.
 
+**Sopro das Duas Crateras:** Principal, 16 Karma, cone de 10 m, uma vez por cena na forma completa. Espírito + Manifestação de Bênção contra cada CA na área, inclusive aliados. Total: 3d10 de Fogo, mais Queimando de 1d6 no início do próximo turno do alvo. Movimento pode apagar a chama antes do pulso. Parcial: metade, sem Queimando.
 
 ### Princesa Maelis Aruven · Alária {#princesa-maelis}
 
@@ -182,12 +210,16 @@ Maelis reconhece o poder da mãe e ainda deseja seu afeto. Quando encontram um d
 
 **Fonte e Grau:** Bênção de Tiamat III. **Uso:** Reação, 5 Karma, aliado percebido a 5 m antes do dano. Uma asa de escamas claras concede 2d6 de escudo só para a resolução; excedente se perde. Não combina com Evasão ou outro escudo temporário na mesma incidência.
 
+Guarda de Passagem resolve o passo depois do dano, mesmo que todo o escudo tenha sido consumido. Condições do golpe limitam esse passo.
+
 **Composição de Karma:** 4 Base III + 1 reação = 5 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ##### 2 · Íris
 
 **Fonte e Grau:** Bênção de Tiamat II. **Uso:** Principal, 7 Karma, três rodadas. Escolha uma abertura visível a até 10 m, de até 3 m de largura; a pulsação de uma escama avisa Maelis quando uma criatura corporal a atravessa. Não identifica nome, raça ou intenção nem revela invisibilidade fora dessa passagem. Uma abertura registrada por vez; cobertura total interrompe o aviso.
+
+Marque um lado como interior e perceba a direção de cada travessia. Na primeira incursão inimiga para esse lado, um aliado percebido a 5 m da abertura pode mover 1 m para longe dela por rota livre.
 
 **Composição de Karma:** 3 Base II + 2 médio + 2 duração três rodadas = 7 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -196,19 +228,23 @@ Maelis reconhece o poder da mãe e ainda deseja seu afeto. Quando encontram um d
 
 **Fonte e Grau:** Bênção de Tiamat III. **Uso:** Principal, 8 Karma, cone de 5 m; Manifestação contra CA de cada criatura, aliada ou não. Total causa 2d10 Fogo e empurra 2 m por trajeto livre; parcial metade sem empurrão. É sopro da bênção, não Controle de Fogo ou imunidade a incêndio.
 
+Na declaração pode poupar um aliado percebido dentro do cone.
+
 **Composição de Karma:** 4 Base III + 4 área / destinatários = 8 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ##### 4 · Passo de quilha
 
-**Fonte e Grau:** Karma II. **Uso:** Movimento, 4 Karma, pessoal. Percorre 4 m por estrutura acessível sem Desvantagem de equilíbrio causada por vento comum durante esse trajeto; obstáculos, carga e contenção continuam válidos. Precisa terminar apoiada. Não concede voo, ataque ou proteção contra dano de vento.
+**Fonte e Grau:** Karma II. **Uso:** Movimento, 4 Karma, pessoal. Percorre 6 m por estrutura acessível, incluindo um vão de até 2 m entre apoios firmes, sem Desvantagem de equilíbrio causada por vento comum durante esse trajeto; obstáculos, carga e contenção continuam válidos. Precisa terminar apoiada. Não concede voo, ataque ou proteção contra dano de vento.
 
 **Composição de Karma:** 3 Base II + 1 movimento = 4 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ##### 5 · Limiar
 
-**Fonte e Grau:** Marcial III. **Uso:** Principal, 5 Karma, um alvo a 3 m, lança empunhada. Luta contra CA; total 2d6 perfurante e −2 m ao próximo Movimento do alvo até o fim do próximo turno dele; parcial metade sem penalidade. Não reduz CA nem prende no ar.
+**Fonte e Grau:** Marcial III. **Uso:** Principal, 5 Karma, um alvo a 3 m, lança empunhada. Luta contra CA; total 2d6 perfurante e restringe a próxima aproximação descrita abaixo; parcial metade sem penalidade. Não reduz CA nem prende no ar.
+
+No Total, escolha um aliado percebido a 3 m de Maelis. Na primeira aproximação voluntária do alvo àquele aliado até o fim do próximo turno dele, os primeiros 2 m custam o dobro. Esse efeito substitui a redução genérica de Movimento.
 
 **Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -216,6 +252,8 @@ Maelis reconhece o poder da mãe e ainda deseja seu afeto. Quando encontram um d
 ##### Assinatura · Aster
 
 **Fonte e Grau:** Bênção de Tiamat III. **Uso:** Principal, 12 Karma, até três aliados voluntários percebidos a 8 m, uma vez por cena. Maelis abre as asas como um arco de pouso: role uma única reserva de 2d6; cada alvo recebe esse valor como escudo até o início do próximo turno dela e pode deslocar-se imediatamente até 3 m por trajeto livre em direção a um apoio visível. Não retira agarrão ou imobilização, não transporta criaturas e não concede ataque. Maelis pode incluir-se, mas seu próprio deslocamento consome a Movimento ainda disponível. Não há teste, parcial ou multiplicação por crítico; escudos maiores substituem menores.
+
+Declare apoios distintos, visíveis e livres a até 3 m dos escolhidos. Resolva os deslocamentos depois do escudo, na ordem de Maelis, com opção de ficar. Guarda de Passagem não acrescenta 1 m a Aster.
 
 **Composição de Karma:** 4 Base III + 2 médio + 4 até seis alvos + 2 movimento secundário ii = 12 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -225,6 +263,8 @@ Maelis reconhece o poder da mãe e ainda deseja seu afeto. Quando encontram um d
 ##### Liturgia · Sopro do Primeiro Céu
 
 **Fonte e Grau:** Divino III. **Uso:** Principal, 7 Karma; Maelis entoa a memória primordial de Tiamat e sopra contra um alvo a até 15 m. Presença + Comunhão Divina contra CA. Total: 2d6 de dano Kármico e empurra 2 m por rota desobstruída. Parcial: metade do dano sem empurrão. Falha: nenhum dano. A pressão não é Combustão e não acrescenta o dano de uma segunda fonte.
+
+Na declaração, pode escolher Ancoragem em vez de Pressão: um aliado voluntário percebido a até 15 m reduz em até 2 m o primeiro deslocamento forçado que sofrer até o início do próximo turno de Maelis. O dano e as condições originais seguem.
 
 **Composição de Karma:** 4 Base III + 2 Alcance + 1 Empurrão = 7 Karma.
 

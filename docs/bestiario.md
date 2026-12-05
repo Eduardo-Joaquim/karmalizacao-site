@@ -96,7 +96,7 @@ Grupos clandestinos ainda caçam ghouls e falsificam mandados de execução. Alg
 
 ##### História e Origem {#nosferato-historia}
 
-Nosferato tem 1.767 anos e é a sexta rainha dos vampiros. Terceira filha da terceira soberana, cresceu distante da sucessão e escolheu servir à corte como mercenária. Conheceu seus limites nas marchas, nos cercos e nas escadarias da Torre, muito antes de conhecer o peso de uma coroa. Antes de subir ao trono, tornou-se a principal vanguarda contra a entidade do terceiro andar: um deus exterior que ajudou a eliminar ao lado da então primeira princesa tritã, que mais tarde assumiria a coroa de seu povo, e de duas Asas da Santa que exercia o cargo naquela época. Nosferato conduziu a investida com a própria lança. As marcas deixadas na haste permanecem sob o revestimento atual.
+Nosferato tem 1.767 anos e é a sexta rainha dos vampiros. Terceira filha da terceira soberana, cresceu distante da sucessão e escolheu servir à corte como mercenária. Conheceu seus limites nas marchas, nos cercos e nas escadarias da Torre, muito antes de conhecer o peso de uma coroa. Antes de subir ao trono, tornou-se a principal vanguarda contra a entidade do terceiro andar: um deus exterior que ajudou a eliminar ao lado da atual rainha tritã, e de duas Asas da Santa que exercia o cargo naquela época. Nosferato conduziu a investida com a própria lança. As marcas deixadas na haste permanecem sob o revestimento atual.
 
 Séculos de serviço permitiram que percebesse o mesmo conselheiro atravessando os reinados da quarta e da quinta soberanas e conduzindo a corte para um isolamento cada vez maior. As mortes dessas rainhas, sem herdeiras aptas a assumir, trouxeram a terceira filha da terceira soberana de volta à sucessão. Nosferato tornou-se a sexta rainha, destituiu o conselheiro e abriu seus arquivos. Nos documentos encontrou provas dos cativeiros protegidos pelo conselheiro, mas não uma resposta para as mortes das soberanas. O Édito dos Nomes nasceu das pessoas que encontrou neles, reduzidas a inventário.
 
@@ -104,15 +104,15 @@ Os dragões que matou lhe renderam temor; o deus exterior, uma reputação que a
 
 ##### Ficha de Combate {#nosferato-combate}
 
-**Identidade:** Vampira · Mercenária · Etapa VII · chefe SSS · 1.767 anos. **Vida:** 200. **Karma:** 126. **CA:** 29. **Deslocamento:** 12 m. **Atributos:** Força 7 · Agilidade 7 · Constituição 7 · Intelecto 7 · Presença 7 · Espírito 7.
+**Identidade:** Vampira · Mercenária · Etapa VII · chefe SSS · 1.767 anos. **Vida:** 200. **Karma:** 126. **CA:** 29. **Deslocamento:** 15 m. **Atributos:** Força 7 · Agilidade 7 · Constituição 7 · Intelecto 7 · Presença 7 · Espírito 7.
 
 **Ações:** 1 Principal, 1 Movimento, 1 Livre e 2 Reações por rodada. Cada resolução aceita apenas uma Reação da rainha. Técnicas que concedem um ataque de resposta consomem a Reação indicada e não geram novas respostas entre si.
 
 **Perícias:** Luta 3, Reflexos 3, Atletismo 3, Controle de Água 3 e Canalização de Karma 3: maior de 4d20 +10. Tática 3 e Percepção 3: maior de 4d20 +14 com Analítico e a Essência de Técnica. História 2 e Investigação 2: maior de 4d20 +9 com Analítico e a Essência de Técnica. Liderança 3 e Intimidação 3: maior de 4d20 +10. Perícias não indicadas são 0.
 
-**Arma principal:** Asta - lança de haste negra e ponta estriada, empunhada com duas mãos. Ataque básico: Principal, alcance 3 m, Força + Luta contra CA, 2d10 perfurante no Total; Parcial causa metade e Falha não causa dano. A arma permite aparar, mas não concede ataques adicionais. Uma vez por rodada, o primeiro Total regido por Força ignora 1 de Resistência física pela Essência de Força. Hasta e Retorsio usam seus próprios dados em lugar dos 2d10 do ataque básico; Imperium conserva sua base única de 2d10 +1d12.
+**Arma principal:** Asta - lança de haste negra e ponta estriada, empunhada com duas mãos. Ataque básico: Principal, alcance 3 m, Força + Luta contra CA, 2d10 perfurante no Total; Parcial causa metade e Falha não causa dano. A arma permite aparar, mas não concede ataques adicionais. Uma vez por rodada, o primeiro Total regido por Força ignora 1 de Resistência física pela Essência de Força. Hasta e Retorsio usam seus próprios dados em lugar dos 2d10 do ataque básico; Imperium conserva sua base única de 3d12.
 
-**Runa da arma:** Runa do Dreno Espiritual (Othala) - Grau III. Retém 4 Karma e ocupa uma vaga pessoal; na reserva cheia de 126, são 122 livres e 4 retidos. Enquanto armada: Acertos Totais com a arma recuperam 1 de Karma para o portador. Estouro: Causa +2d6 de dano kármico e drena 3 de Karma do alvo atingido (transferindo-os para você). O Estouro acompanha a resolução indicada, sem ataque adicional; dados extras entram antes do Parcial, sem multiplicação por crítico. Falha não causa dano nem aplica condições. Condições seguem a gravidade do Capítulo 7. Estourar libera a vaga e encerra a passiva; o Karma retido só fica disponível ao fim da cena. Reinscrever exige Principal, contato com o suporte e nova retenção disponível, sem antecipar a liberação anterior. Inscrita em Asta. Recuperação limitada ao Karma máximo e à reserva livre; o dreno transfere apenas o Karma efetivamente retirado do alvo. Não se aplica a golpes que não usem a lança.
+**Runa das Coroas Depostas — Grau IV:** Inscrita em Asta. Retém 6 Karma e ocupa uma vaga pessoal, deixando 120 livres. Uma vez por rodada, um Total com Asta permite recuar 1 m sem provocar Reação do alvo, escolhendo esse passo ou o recuo de Retorsio. Estouro no Total: +2d8 kármico fora do crítico. A vítima perde Ataques de Oportunidade até o próximo turno da rainha. Em Imperium, esse Total pode aplicar um Estigma adicional mesmo se a marca da rodada já foi concedida, até o teto de três por alvo. O Estouro encerra a inscrição, libera a vaga e devolve o Karma retido ao fim da cena.
 
 **Regente da CA:** Constituição 7. Na igualdade exata com CA 29, somente um Atributo de ataque maior que 7 produz Acerto Total; menor ou igual produz Parcial.
 
@@ -134,9 +134,13 @@ Os dragões que matou lhe renderam temor; o deus exterior, uma reputação que a
 
 **Resolução:** Escolha o maior d20 e some apenas o bônus indicado, sem acrescentar atributo ao dano. Parcial reduz o dano à metade antes das reduções. Oposições favorecem o defensor em empate. Um 20 natural dobra apenas os dados de dano-base; um 1 natural selecionado falha. As rolagens escritas não incluem Manifestações temporárias dos Domínios.
 
+**Runa Elemental de Sangue — Selo da Maré Rubra:** Principal, 6 Karma e uma dose de sangue, uma vez por cena. Trace em chão a até 10 m. Raio de 10 m, três rodadas. Registre Espírito + Controle de Água. Na primeira entrada ou início de turno na área por rodada, cada inimigo opõe Agilidade + Reflexos. Em falha, sofre 1d8 de Sangue, perde 2 m até o fim do turno e deixa uma gota que serve de origem de Cruor até o próximo turno de Nosferato. Dissipar a inscrição encerra a zona e desfaz as gotas.
+
 ###### 1 · Hasta
 
-**Fonte e Grau:** Marcial IV; estocada de ruptura. **Uso:** Principal, 7 Karma, um alvo a até 3 m, lança empunhada com as duas mãos; Elhaz armada permite 4,5 m. Nosferato prende a haste sob o braço e concentra o peso numa única abertura; Força + Luta contra CA. **Total:** 2d8 perfurante, ignorando até 2 de Resistência física. **Parcial:** Metade do dano, sem ignorar Resistência. **Falha:** nenhum efeito. A técnica depende da lança e do apoio físico da rainha; não produz água ou projéteis. Um alvo contido por Rubedo continua defendendo-se normalmente; a contenção permite manter a distância da haste, sem transformar o ataque em Total automático. O dado do ataque básico não se soma a esta estocada.
+**Fonte e Grau:** Marcial IV; estocada de ruptura. **Uso:** Principal, 7 Karma, um alvo a até 3 m, lança empunhada com as duas mãos. Nosferato prende a haste sob o braço e concentra o peso numa única abertura; Força + Luta contra CA. **Total:** 2d8 perfurante, ignorando até 2 de Resistência física. **Parcial:** Metade do dano, sem ignorar Resistência. **Falha:** nenhum efeito. A técnica depende da lança e do apoio físico da rainha; não produz água ou projéteis. Um alvo contido por Rubedo continua defendendo-se normalmente; a contenção permite manter a distância da haste, sem transformar o ataque em Total automático. O dado do ataque básico não se soma a esta estocada.
+
+Contra alvo Imobilizado por Rubedo, um Total permite um passo livre de 1 m mantendo o alcance.
 
 **Composição de Karma:** 6 Base IV + 1 efeito menor = 7 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -145,6 +149,8 @@ Os dragões que matou lhe renderam temor; o deus exterior, uma reputação que a
 
 **Fonte e Grau:** Subdobra de Sangue IV; ataque e absorção. **Uso:** Principal, 13 Karma, um alvo vivo percebido a até 20 m. Exige sangue já exteriorizado a até 3 m da vítima, com trajetória desobstruída entre a matéria e o alvo. Pode usar o sangue de uma estaca de Imperium nessa distância sem mover nem danificar a estaca; sua destruição ou afastamento retira esse ponto de origem. Espírito + Controle de Água contra CA. **Total:** 2d10 de Sangue e Nosferato recupera metade do dano que efetivamente retirou da Vida, arredondada para baixo, máximo 15. **Parcial:** Metade do dano e nenhuma cura. **Falha:** nada. A cura ocorre uma vez por rodada; sangue armazenado serve de foco, não de alimento inesgotável. Dano absorvido por escudo ou Resistência não alimenta a cura, e acertar um corpo já sem Vida não a concede.
 
+O sangue escolhido é a origem para fins de cobertura.
+
 **Composição de Karma:** 6 Base IV + 4 alcance longo + 3 Função secundária III = 13 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
@@ -152,12 +158,16 @@ Os dragões que matou lhe renderam temor; o deus exterior, uma reputação que a
 
 **Fonte e Grau:** Elemental de Água IV; defesa. **Uso:** Reação, 9 Karma, quando um ataque percebido alcança Nosferato ou um aliado percebido a até 10 m; declare depois do acerto e antes de retirar Vida. Um escudo de água densa reduz em **2d10** o dano daquela resolução, após as reduções permanentes e antes de retirar Vida. Escolha um único beneficiário, mesmo que uma área alcance vários aliados. O excedente da barreira se perde. Não devolve dano, não cancela condições que independam do dano e não protege de um segundo ataque. A mesma ocorrência não permite somar Aegis a Evasão, Bloqueio ou Retorsio da rainha.
 
+Se absorver todo o dano, também cancela o empurrão associado ao golpe.
+
 **Composição de Karma:** 6 Base IV + 1 reação + 2 alcance médio = 9 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ###### 4 · Retorsio
 
-**Fonte e Grau:** Karma IV; contraestocada. **Uso:** Reação, 8 Karma, depois de um ataque corpo a corpo percebido contra a rainha ser resolvido, com o agressor a até 3 m; Elhaz armada permite a resposta a até 4,5 m. Asta precisa estar empunhada, e Nosferato precisa continuar capaz de agir após o golpe. Karma percorre a haste e prolonga o impulso do giro; Força + Luta contra CA. **Total:** 2d10 kármico e o agressor perde 2 m de Deslocamento até o fim do próximo turno dele. **Parcial:** Metade do dano, sem redução de Deslocamento. **Falha:** nenhum efeito. A redução não acumula consigo; renovar conserva apenas a aplicação mais recente. Não impede o ataque que a desencadeou, não responde a outro contra-ataque e não pode acompanhar outra Reação da rainha à mesma ocorrência.
+**Fonte e Grau:** Karma IV; contraestocada. **Uso:** Reação, 8 Karma, depois de um ataque corpo a corpo percebido contra a rainha ser resolvido, com o agressor a até 3 m. Asta precisa estar empunhada, e Nosferato precisa continuar capaz de agir após o golpe. Karma percorre a haste e prolonga o impulso do giro; Força + Luta contra CA. **Total:** 2d10 kármico e o agressor perde 2 m de Deslocamento até o fim do próximo turno dele. **Parcial:** Metade do dano, sem redução de Deslocamento. **Falha:** nenhum efeito. A redução não acumula consigo; renovar conserva apenas a aplicação mais recente. Não impede o ataque que a desencadeou, não responde a outro contra-ataque e não pode acompanhar outra Reação da rainha à mesma ocorrência.
+
+No Total, pode substituir a redução do Deslocamento por um recuo livre de 2 m sem provocar Reação do agressor.
 
 **Composição de Karma:** 6 Base IV + 1 reação + 1 efeito menor = 8 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -166,6 +176,8 @@ Os dragões que matou lhe renderam temor; o deus exterior, uma reputação que a
 
 **Fonte e Grau:** Subdobra de Sangue IV; controle de campo. **Uso:** Principal, 23 Karma, centro percebido a até 20 m, raio de 5 m, três rodadas; manutenção de 3 Karma no início dos turnos seguintes. Exige sangue exteriorizado na área ou uma dose carregada, consumida na ativação. O sangue se espalha em lâminas rasas e solidifica ao redor dos tornozelos. Registre Espírito + Controle de Água na ativação. Entrar na área pela primeira vez na rodada ou começar o turno nela exige Agilidade + Reflexos contra esse resultado, uma vez por alvo por rodada, sem pulso imediato por estar na área quando ela surge. Quem perder sofre **2d10 de Sangue** e fica Imobilizado até usar Movimento para vencer Força + Atletismo contra a mesma rolagem; empate favorece quem resiste. Sucesso evita dano e prisão. As estacas e a passagem de Imperium continuam funcionando dentro do campo, mas a passagem não desfaz uma contenção sofrida pela própria rainha. A área afeta aliados; sair dela após libertar-se, encerrar a técnica ou deixar de pagar a manutenção desfaz a prisão correspondente. Pode ser encerrada por Nosferato como Livre no próprio turno, sem recuperar o Karma gasto.
 
+Na criação, pode deixar uma faixa reta e visível de 1,5 m de largura livre do efeito até o fim da técnica.
+
 **Composição de Karma:** 6 Base IV + 4 alcance longo + 4 área / destinatários + 3 Função secundária III + 6 pulsos posteriores = 23 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
@@ -173,12 +185,16 @@ Os dragões que matou lhe renderam temor; o deus exterior, uma reputação que a
 
 **Fonte e Grau:** Karma IV; sustentação. **Uso:** Principal, 7 Karma, toque em si ou em um vivo voluntário ou incapaz de se opor, duas ativações por cena. Fecha lacerações e restaura **2d10 Vida**. Também encerra um Sangramento em curso, escolhido na ativação, mesmo que o alvo já esteja com Vida cheia. A resolução é automática e não produz crítico. Não regenera membros, não remove veneno ou Corrupção e não ressuscita. A reserva máxima de Vida nunca é ultrapassada; uma penalidade de cura em vigor afeta a Vida restaurada, sem impedir por si só o encerramento do Sangramento.
 
+Ao encerrar Sangramento em um aliado capaz de se mover, ele pode dar um passo livre de 1 m.
+
 **Composição de Karma:** 6 Base IV + 1 encerrar sangramento = 7 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ###### 7 · Coagulum
 
-**Fonte e Grau:** Subdobra de Sangue IV; armadura hemática. **Uso:** Principal, 14 Karma, si mesma ou um aliado voluntário tocado, por três rodadas. Consome uma dose de sangue exteriorizado. Placas de coágulo encaixam-se sobre roupas e pele, concedendo **24 de escudo**. A primeira vez em cada rodada que um agressor a até 3 m retira pontos desse escudo com um ataque corpo a corpo, espículas lhe causam **2d10 perfurante**, sem teste adicional. Esse gatilho é automático, não gasta a Reação do protegido e não atinge quem causou somente dano à distância ou contínuo. A resposta não ativa outra espícula ou contra-ataque, não recebe Elhaz e não produz Estigmas. Só uma armadura pode existir; substituí-la desfaz a anterior. Escudos temporários não se somam; mantenha apenas o maior saldo, com o prazo e o gatilho da fonte escolhida. Coagulum desaparece ao expirar, ao perder seus 24 pontos ou por dispensa como Livre no turno da rainha. Não aumenta CA e não restaura Vida.
+**Fonte e Grau:** Subdobra de Sangue IV; armadura hemática. **Uso:** Principal, 14 Karma, si mesma ou um aliado voluntário tocado, por três rodadas. Consome uma dose de sangue exteriorizado. Placas de coágulo encaixam-se sobre roupas e pele, concedendo **24 de escudo**. A primeira vez em cada rodada que um agressor a até 3 m retira pontos desse escudo com um ataque corpo a corpo, espículas lhe causam **2d10 perfurante**, sem teste adicional. Esse gatilho é automático, não gasta a Reação do protegido e não atinge quem causou somente dano à distância ou contínuo. A resposta não ativa outra espícula ou contra-ataque, e não produz Estigmas. Só uma armadura pode existir; substituí-la desfaz a anterior. Escudos temporários não se somam; mantenha apenas o maior saldo, com o prazo e o gatilho da fonte escolhida. Coagulum desaparece ao expirar, ao perder seus 24 pontos ou por dispensa como Livre no turno da rainha. Não aumenta CA e não restaura Vida.
+
+O protegido pode trocar a retaliação em dano por um empurrão livre de 1 m no agressor.
 
 **Composição de Karma:** 6 Base IV + 2 duração + 3 Função secundária III + 3 resposta das espículas = 14 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -191,19 +207,19 @@ Os dragões que matou lhe renderam temor; o deus exterior, uma reputação que a
 
 **Duração:** Duração até o fim do terceiro turno seguinte de Nosferato.
 
-**Pagamento e ativação:** O preço em Vida é pago diretamente e não pode ser reduzido por escudos ou Resistência; ela precisa permanecer com pelo menos 1 Vida. A rainha deixa seu sangue escorrer pela lança e ergue **três estacas hemáticas**, em pontos de chão percebidos a até 15 m. A ativação não causa dano. Elhaz não aumenta a distância das estacas, da passagem ou do recolhimento.
+**Pagamento e ativação:** O preço em Vida é pago diretamente e não pode ser reduzido por escudos ou Resistência; ela precisa permanecer com pelo menos 1 Vida. A rainha deixa seu sangue escorrer pela lança e ergue **três estacas hemáticas**, em pontos de chão percebidos a até 20 m. A ativação não causa dano.
 
-**As três estacas:** Cada uma tem CA 20, Vida 18 e ocupa um ponto fixo. Não age, não ataca e não impede passagem. Uma estaca destruída se desfaz, sem transferir dano à rainha. Se todas forem destruídas, Imperium termina. Nosferato precisa manter ao menos uma estaca a até 20 m; perder essa proximidade também encerra o território.
+**As três estacas:** Cada uma tem CA 20, Vida 18 e ocupa um ponto fixo. Não age, não ataca e não impede passagem. Uma estaca destruída se desfaz, sem transferir dano à rainha. Se todas forem destruídas, Imperium termina. Nosferato precisa manter ao menos uma estaca a até 25 m; perder essa proximidade também encerra o território.
 
-**Passagem régia:** Uma vez por turno, usando Movimento, Nosferato desfaz o corpo numa corrente de sangue e reaparece num espaço livre adjacente a uma estaca percebida a até 15 m. O trajeto precisa estar desobstruído; a corrente não atravessa paredes, barreiras fechadas ou prisões ancoradas. A passagem não provoca reações de saída de alcance, não concede ataque e não remove condições. Mantém as duas Reações habituais da rainha.
+**Passagem régia:** Uma vez por turno, usando Movimento, Nosferato desfaz o corpo numa corrente de sangue e reaparece num espaço livre adjacente a uma estaca percebida a até 20 m. O trajeto precisa estar desobstruído; a corrente não atravessa paredes, barreiras fechadas ou prisões ancoradas. A passagem não provoca reações de saída de alcance, não concede ataque e não remove condições. Mantém as duas Reações habituais da rainha.
 
-**Estigmas:** Uma vez por rodada, um acerto total direto da lança contra uma criatura viva a até 8 m de qualquer estaca deixa nela um Estigma visível de sangue. Cada criatura pode acumular até três. Dano de Rubedo, espículas, reflexos e respostas de outras criaturas não produz Estigmas. A vítima ou um aliado adjacente pode gastar Principal e vencer Medicina CD 17 para remover um Estigma. Todos se apagam quando Imperium termina.
+**Estigmas:** Uma vez por rodada, um acerto total direto da lança contra uma criatura viva a até 10 m de qualquer estaca deixa nela um Estigma visível de sangue. Cada criatura pode acumular até três. Dano de Rubedo, espículas, reflexos e respostas de outras criaturas não produz Estigmas. A vítima ou um aliado adjacente pode gastar Principal e vencer Medicina CD 17 para remover um Estigma. Todos se apagam quando Imperium termina.
 
-**Recolher o sangue:** Nosferato pode gastar Principal, sem novo custo-base além das Ampliações escolhidas, para encerrar Imperium sobre uma criatura com Estigmas, percebida a até 15 m de uma estaca restante.
+**Recolher o sangue:** Nosferato pode gastar Principal, sem novo custo-base além das Ampliações escolhidas, para encerrar Imperium sobre uma criatura com Estigmas, percebida a até 20 m de uma estaca restante.
 
 **Teste de recolhimento:** Controle de Água oposto a Força + Atletismo ou Espírito + Canalização de Karma da vítima.
 
-**Vitória da rainha:** As estacas desabam em fios que causam **2d10 +1d12 de Sangue** (Base V: o d12 da lança substitui um d10); pode gastar 3 Karma por Estigma para acrescentar 1d10, no máximo dois dados adicionais, e arrastam o alvo até 2 m em direção à estaca escolhida, por caminho livre. O alvo fica Imobilizado até gastar Principal para vencer novamente a oposição, ou até a estaca escolhida ser destruída; essa estaca permanece por uma rodada para sustentar os fios.
+**Vitória da rainha:** As estacas desabam em fios que causam **3d12 de Sangue**; pode gastar 3 Karma por Estigma para acrescentar 1d10, no máximo dois dados adicionais, e arrastam o alvo até 2 m em direção à estaca escolhida, por caminho livre. O alvo fica Imobilizado até gastar Principal para vencer novamente a oposição, ou até a estaca escolhida ser destruída; essa estaca permanece por uma rodada para sustentar os fios.
 
 **Empate:** metade do dano, sem arrasto ou prisão.
 
@@ -553,39 +569,39 @@ O deus que lhe concedeu Desespero não recebeu um templo no palácio. Recebeu um
 
 ##### Ficha de Combate {#valac-combate}
 
-**Identidade:** Demônia · Ocultista · Etapa VII · soberana SSS · 86 anos. **Vida:** 200. **Karma:** 180. **CA:** 29. **Deslocamento:** 12 m. **Atributos:** Força 6 · Agilidade 7 · Constituição 8 · Intelecto 5 · Presença 12 · Espírito 10.
+**Identidade:** Demônia · Ocultista · Etapa VII · soberana SSS · 86 anos. **Vida:** 200. **Karma:** 180. **CA:** 31. **Deslocamento:** 15 m. **Atributos:** Força 8 · Agilidade 7 · Constituição 8 · Intelecto 5 · Presença 12 · Espírito 8.
 
-**Ações:** 1 Principal, 1 Movimento, 1 Livre e 3 Reações por rodada, uma por resolução. Desespero dispõe de uma ativação Extra no próprio turno quando seu contador estiver completo; essa ativação não concede outra Principal.
+**Ações:** 1 Principal, 1 Movimento, 1 Livre e 2 Reações por rodada, uma por resolução. Desespero dispõe de uma ativação Extra no próprio turno quando seu contador estiver completo; essa ativação não concede outra Principal.
 
-**Perícias:** Controle de Trevas 3 e Manifestação de Bênção 3: maior de 5d20 +10 com Espírito. Ocultismo 3: maior de 5d20 +10 com Espírito. Controle da Corrupção 3 e Liderança 3: maior de 6d20 +10 com Presença. Tática 3 e Percepção 3: maior de 3d20 +13 com Analítico e Técnica. Reflexos 2: maior de 4d20 +5. Atletismo 2: maior de 4d20 +5 com Constituição. Luta 2: maior de 3d20 +5. Demais perícias 0.
+**Perícias:** Controle de Trevas, Manifestação de Bênção e Ocultismo 3: maior de 4d20 +10 com Espírito. Luta 3: maior de 4d20 +10 com Força. Controle da Corrupção e Liderança 3: maior de 6d20 +10 com Presença. Tática e Percepção 2: maior de 3d20 +7 com Analítico. Reflexos e Atletismo 2: maior de 4d20 +5. Demais 0.
 
 **Trevas e subdobra do Abismo:** Valac comprime suas próprias sombras em cavidades que puxam matéria ou absorvem impacto. A subdobra usa Controle de Trevas; não abre passagem para dentro de corpos, não apaga uma criatura da existência e não concede conhecimento sobre lugares que ela não percebe.
 
-**Bênção Verdadeira — Desespero, não hereditária:** <span data-divine-grant="kravak">Outorgada por Kravak · Asa da Glória</span><span data-world-blessing="outorga-6"></span> Kravak concedeu Desespero diretamente a Valac, reconhecendo a vontade que persistiu na noite de sua ascensão. A dádiva pertence à rainha e não se transmite às filhas. Some ao contador o dano que Valac efetivamente retira da Vida de inimigos e o dano que efetivamente perde de sua própria Vida por ações hostis. Escudos, custos voluntários, excesso além da Vida restante e dano entre cúmplices não alimentam o contador. O limite é **50**; excedentes se perdem. Limiar ou Legado consomem os 50 pontos e contam como uma ativação da bênção. Encerrar a cena zera contador e número de ativações.
+**Bênção Verdadeira — Desespero, não hereditária:** <span data-divine-grant="kravak">Outorgada por Kravak · Asa da Glória</span><span data-world-blessing="outorga-6"></span> Kravak concedeu Desespero diretamente a Valac, reconhecendo a vontade que persistiu na noite de sua ascensão. A dádiva pertence à rainha e não se transmite às filhas. Some ao contador o dano que Valac efetivamente retira da Vida de inimigos e o dano que efetivamente perde de sua própria Vida por ações hostis. Escudos, custos voluntários, excesso além da Vida restante e dano entre cúmplices não alimentam o contador. O contador guarda até **75**. Limiar e Legado normalmente debitam 50 e avançam a contagem. Após duas ativações, apenas Limiar pode disparar a terceira, por 25 Desespero. Encerrar a cena zera contador e número de ativações.
 
 **Exaltação do Desespero:** O beneficiário recebe **dois dados adicionais do mesmo tipo de dado do dano-base** de suas técnicas de dano direto e **+5 de Resistência contra todo dano**, até o final da rodada seguinte à ativação. Os dados entram uma vez por resolução, depois do crítico e antes do parcial; não ampliam cura, dano contínuo ou outro dado adicional. Se uma base misturar dados, use o maior dado presente. Exaltações não se acumulam; substituem-se.
 
-**Caminho — Terceiro Lamento:** A terceira ativação de Desespero na cena dobra os benefícios e a duração: **quatro dados adicionais**, **+10 de Resistência contra todo dano**, até o final da terceira rodada seguinte. A quarta ativação volta ao efeito normal. O Caminho não duplica alvos, ações, custos nem efeitos de outras fontes.
-
-**Domínio — Velocidade 2 manifestada:** **Ativação:** Livre, 2 Karma, quatro rodadas, uma vez por cena. **Manifestação:** +1d20 em ataques de Agilidade e testes de Reflexos ou Acrobacia regidos por Agilidade. Uma vez por rodada após um total ou Evasão bem-sucedida, move 2 m por passagem possível, sem novo ataque. **Essência:** CA e Deslocamento já incluídos.
+**Caminho — Terceiro Lamento:** Após duas ativações, no início do turno com até 100 Vida, eleve o contador a 25 se estiver abaixo disso. O Limiar seguinte debita 25. Crie duas Coroas de Sombra a até 6 m, cada uma CA 18 e 16 Vida. Cada Coroa destruída retira 5 da Resistência desta Exaltação. As Coroas somem ao terminar a Exaltação. A terceira ativação de Desespero na cena dobra os benefícios e a duração: **quatro dados adicionais**, **+10 de Resistência contra todo dano**, até o final da terceira rodada seguinte. A quarta ativação volta ao efeito normal. O Caminho não duplica alvos, ações, custos nem efeitos de outras fontes.
 
 **Domínio — Resistência 2 manifestada:** **Ativação:** Livre, 2 Karma, quatro rodadas, uma vez por cena. **Manifestação:** +1d20 em esforço físico de Constituição; Resistência física total 3 e 1 contra os demais tipos. Uma vez na Manifestação, permanece em 1 Vida quando dano a levaria a zero. Perda direta de Vida que ignora proteção não ativa a permanência. **Essência:** Redução 1 contra qualquer tipo de dano.
 
-**Domínio — Técnica 2 manifestada:** **Ativação:** Livre, 2 Karma, quatro rodadas, uma vez por cena. **Manifestação:** +1d20 ao teste principal de uma técnica contra alvo ou situação percebido. Uma vez por turno após total, pode Derrubar, Empurrar ou Desarmar um alvo atingido sem outra ação, com alcance, meio físico e teste oposto normais. **Essência:** Bônus de Intelecto já incluído nas rolagens.
-
 **Domínio — Superação 2 manifestada:** **Ativação:** Livre, 2 Karma, quatro rodadas, uma vez por cena. **Manifestação:** +1d20 em testes sobrenaturais regidos por Presença ou Espírito. Com Vida até 75%, 50% ou 25%, recebe respectivamente +1, +2 ou +3 de dano e Resistência; use apenas a maior faixa. **Essência:** +2d20 contra medo, coerção ou controle que ameacem diretamente sua identidade de soberana.
 
-**Corrupção e Voz:** Carga inicial 0; máximo 10. Cada técnica da Matriz Corrupta paga a Carga indicada e faz Controle CD 16 + Carga efetiva atual; os demais gatilhos da Marca usam CD 14 + Carga. Se o mesmo uso acionar ambos, faça um único Controle contra a maior CD aplicável. Familiaridade com a Voz concede Vantagem e +2 apenas nesse Controle, não ao ataque nem à Fome da arma. Falhar abre Intrusão; chegar a 10 aciona Ruptura, com Controle CD 24. A Carga não é restituída por errar. As técnicas abaixo não concedem imunidade à Voz.
+**Corrupção e Voz:** Carga inicial 0; máximo 10. Cada técnica da Matriz Corrupta paga a Carga indicada e faz Controle CD 16 + Carga efetiva atual; os demais gatilhos da Marca usam CD 14 + Carga. Se o mesmo uso acionar ambos, faça um único Controle contra a maior CD aplicável. Familiaridade com a Voz concede Vantagem e +2 apenas nesse Controle, não ao ataque nem à Fome da arma. Falhar abre Intrusão. Ao alcançar 10 Cargas pela primeira vez na cena, após resolver a técnica ou falha, manifesta o Anjo Caído por três rodadas, sem Ruptura nesta chegada. Recebe 30 de Escudo Temporário, CA 33 enquanto houver saldo e voo 20 m. Um Total com Sceptrum por rodada permite pousar 2 m sem Reação do alvo. Na forma, a Carga fica em 10 e a Matriz testa CD 26. A forma termina por duração ou inconsciência, volta a 7 Cargas e novos limiares de 10 voltam a acionar Ruptura CD 24. A Carga não é restituída por errar. As técnicas abaixo não concedem imunidade à Voz.
 
 **Arma principal:** Sceptrum - cetro de obsidiana com empunhadura de ferro, usado como arma de contato e foco exposto dos ritos. Ataque básico: Principal, 2 m, Força + Luta contra CA, 1d8 físico no Total, metade no Parcial e nenhum dano na Falha. O cetro não concede os benefícios de um Cetro de Comando nem aumenta Presença, Espírito, CA ou Karma. O foco de Oblatio e o trono de Miserere mantêm suas próprias estatísticas e podem ser atacados conforme as técnicas; empunhar Sceptrum não os torna indestrutíveis.
 
+**Sceptrum — formas:** Uma Livre por turno molda o cetro em espada (1d10 cortante, 2 m, um passo de 1 m em Total uma vez por rodada), lança (1d8 perfurante, 3 m) ou maça (1d12 contundente, 2 m, empurrão de até 1 m no Total). Use Força + Luta. As formas preservam as marcas da mesma arma, inclusive quando a lança marca a 3 m.
+
 **Runa da arma:** Trono de Ossos Vazios - Genuflexão pelo Peso, Maldição Soberana de cinco condições, sem Grau, Karma Retido ou vaga pessoal. Composição fixa: C1 - Restrição de Vetor Corpo a Corpo; C4 - Ciclo de 3 Marcas na Cena, persistentes no mesmo alvo; C5 - Selo de Precisão, Acerto Total para o estado; C6 - Fome Intacta, errar um ataque ou trocar de alvo antes de fechar o ciclo apaga as marcas acumuladas da arma; C8 - Dízimo de Carne, exige a portadora já ferida (Vida atual menor que a máxima) e cobra 4 Vida irreduzíveis no despertar. Só um golpe de contato com Sceptrum, resolvido por Força + Luta, marca; Parcial e Total contam uma marca, máximo uma por ataque. Ao fechar três marcas no mesmo alvo, pague o tributo e cause 1d20 Corrupto, com Resistência normal; se a sequência contiver ao menos um Total, o alvo também fica Caído e Imobilizado no solo. Libertar-se exige Principal e Força ou Constituição + Atletismo contra a CD de Escape; sucesso encerra a imobilização, mas levantar de Caído ainda usa o movimento normal. As três marcas se apagam após o disparo. O estado não se acumula consigo, e a runa não acrescenta outro estado da tabela de potência. A CD de Escape é 35, o maior entre 24 e (20 + Presença final 12 + nível de Controle 3). Gravar ou alterar exige 1 TE (2 horas) e Presença + Controle da Corrupção contra CD de forja 22. Um 1 natural selecionado num ataque do cetro exige Presença + Controle da Corrupção CD 19; Valac usa maior de 6d20 +10, sem o bônus de Familiaridade com a Voz. Na falha sofre 1d6 Corrupto direto, sem Carga Temporária alternativa. Tributo e mordida da própria arma não alimentam Desespero; o dano efetivo causado a inimigos segue o contador normal. A maldição ocupa toda a arma e não admite inscrições convencionais. Nadir, Nexum, Oblatio, Miserere e os demais ritos não são golpes do cetro, não aplicam marcas e não disparam a maldição; seus dados não multiplicam o 1d20 da runa.
 
-**Regente da CA:** Constituição 8. Na igualdade exata com CA 29, somente um Atributo de ataque maior que 8 produz Acerto Total; menor ou igual produz Parcial. Nos ataques contra outra CA, aplique o regente daquele defensor. Oposição empata em favor do defensor; dano parcial é dividido antes de Resistência e escudos. Dados de Exaltação e da maldição são adicionais e nunca dobram pelo crítico.
+**Regente da CA:** Constituição 8. Na igualdade exata com CA 31, somente um Atributo de ataque maior que 8 produz Acerto Total; menor ou igual produz Parcial. Nos ataques contra outra CA, aplique o regente daquele defensor. Oposição empata em favor do defensor; dano parcial é dividido antes de Resistência e escudos. Dados de Exaltação e da maldição são adicionais e nunca dobram pelo crítico.
 
 ###### 1 · Nadir {#valac-nadir}
 
 **Fonte e Grau:** Subdobra do Abismo IV. **Uso:** Principal, 15 Karma, centro percebido a até 20 m, raio de 3 m. Espírito + Controle de Trevas contra a CA de cada criatura na área; uma rolagem comparada separadamente a cada defesa. Total: **2d10 de Trevas** e arrasto de até 3 m em direção ao centro por caminho livre, sem fazer duas criaturas ocuparem o mesmo espaço. Parcial: metade do dano sem arrasto. Falha: nada. O centro precisa de trajetória aberta; cobertura total protege quem estiver atrás dela, sem ocultar os demais alvos da área. A rainha escolhe a distância de cada arrasto válido, podendo aproximar dois adversários para o alcance de Nexum num turno posterior. Essa aproximação não concede outra ação nem transforma o rito seguinte em acerto automático. Pode atingir aliados.
+
+O arrasto pode convergir em outro alvo atingido por Total, em vez do centro.
 
 **Composição de Karma:** 6 Base IV + 4 alcance longo + 4 área / destinatários + 1 efeito menor = 15 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -594,19 +610,25 @@ O deus que lhe concedeu Desespero não recebeu um templo no palácio. Recebeu um
 
 **Fonte e Grau:** Subdobra do Abismo IV. **Uso:** Reação, 9 Karma, contra ataque percebido em si ou em um aliado percebido a até 8 m, depois do acerto e antes da perda de Vida. Uma dobra escura recebe o impacto, reduzindo **2d12** do dano daquela resolução, depois das reduções permanentes. O excesso se perde. Escolha um único protegido, mesmo numa área. Não desvia condições sem dano nem absorve um segundo ataque, e não pode somar-se a outra Reação de Valac contra a mesma ocorrência. A redução não conta como Vida perdida para Desespero; apenas o dano que atravessar as proteções e atingir sua Vida alimenta o contador.
 
+Se absorver todo o dano, o protegido pode mover 2 m após a resolução sem provocar Reação do agressor.
+
 **Composição de Karma:** 6 Base IV + 1 reação + 2 alcance médio = 9 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ###### 3 · Limiar {#valac-limiar}
 
-**Fonte e Grau:** Bênção IV. **Uso:** Extra, 10 Karma e 50 Desespero, no próprio turno. Valac recebe Exaltação do Desespero. A ativação é automática, esvazia o contador e avança a contagem do Terceiro Lamento. A duração e os valores dobrados só se aplicam à terceira ativação da cena. Declare antes da técnica que receberá os dados adicionais; não recalcula um ataque já encerrado nem devolve dano absorvido anteriormente. Uma Exaltação ainda vigente é substituída, sem somar dados ou Resistência. O novo dano efetivo pode alimentar o contador conforme a regra da bênção, mas a ativação não cria dano por si só.
+**Fonte e Grau:** Bênção IV. **Uso:** Extra, 10 Karma e 50 Desespero (25 no Terceiro Lamento), no próprio turno. Valac recebe Exaltação do Desespero. A ativação é automática, debita o custo do contador e avança a contagem do Terceiro Lamento. A duração e os valores dobrados só se aplicam à terceira ativação da cena. Declare antes da técnica que receberá os dados adicionais; não recalcula um ataque já encerrado nem devolve dano absorvido anteriormente. Uma Exaltação ainda vigente é substituída, sem somar dados ou Resistência. O novo dano efetivo pode alimentar o contador conforme a regra da bênção, mas a ativação não cria dano por si só.
 
-**Composição de Karma:** 6 Base IV + 3 proteção secundária III + 1 duração = 10 Karma. Ação Extra é a ativação própria da Bênção Verdadeira; exige também 50 Desespero.
+Pode moldar Sceptrum na mesma Extra, inclusive se já o moldou nesse turno.
+
+**Composição de Karma:** 6 Base IV + 3 proteção secundária III + 1 duração = 10 Karma. Ação Extra é a ativação própria da Bênção Verdadeira; exige também o custo de Desespero do estágio.
 
 
 ###### 4 · Legado {#valac-legado}
 
-**Fonte e Grau:** Bênção IV. **Requisito:** Ao menos um dos quatro Domínios de Valac manifestado. **Uso:** Principal, 11 Karma e 50 Desespero, um aliado voluntário percebido a até 15 m. O escolhido recebe Exaltação no lugar da rainha, com os dados-base das próprias técnicas, sem teste ou acerto crítico. A bênção continua sendo dela: o aliado não ganha seu contador, Caminho ou Domínios, e o dano que ele infligir não preenche o contador pessoal de Valac. Conta para o Terceiro Lamento e termina imediatamente se Valac cair Inconsciente. Se o destinatário já estiver Exaltado, substitua a aplicação anterior, conservando somente a nova duração, sem acumular dados ou Resistência.
+**Fonte e Grau:** Bênção IV. **Requisito:** Ao menos um dos dois Domínios de Valac manifestado. **Uso:** Principal, 11 Karma e 50 Desespero, um aliado voluntário percebido a até 15 m. O escolhido recebe Exaltação no lugar da rainha, com os dados-base das próprias técnicas, sem teste ou acerto crítico. A bênção continua sendo dela: o aliado não ganha seu contador, Caminho ou Domínios, e o dano que ele infligir não preenche o contador pessoal de Valac. Conta para o Terceiro Lamento e termina imediatamente se Valac cair Inconsciente. Se o destinatário já estiver Exaltado, substitua a aplicação anterior, conservando somente a nova duração, sem acumular dados ou Resistência.
+
+Uma vez durante a Exaltação, após Total direto do aliado, pode gastar Reação para mover até 3 m em direção a ele.
 
 **Composição de Karma:** 6 Base IV + 2 alcance médio + 3 Função secundária III = 11 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -615,12 +637,16 @@ O deus que lhe concedeu Desespero não recebeu um templo no palácio. Recebeu um
 
 **Fonte e Grau:** Corrupção IV. **Requisito:** Ao menos um Domínio de Valac manifestado. **Uso:** Principal, 11 Karma e 1 Carga, alvo percebido a até 15 m; Controle contra CD 16 + Carga após pagar a Carga. Presença + Controle da Corrupção contra CA. Total: **2d10 corrupto** e −2 nos ataques feitos com um membro escolhido até o final do próximo turno da vítima. Escolha o membro na declaração: a penalidade acompanha o uso desse membro para atacar ou sustentar a arma, mas não afeta ataques feitos inteiramente por outra fonte ou outro membro. Parcial: metade do dano sem penalidade. Falha: nada, sem devolver a Carga ou o Karma. A penalidade não se acumula consigo. Não amputa automaticamente, não altera atributos e não atinge seres imunes à Corrupção.
 
+A primeira tentativa de Ataque de Oportunidade com o membro interditado gasta a Reação sem realizar o ataque.
+
 **Composição de Karma:** 6 Base IV + 2 alcance médio + 3 Função secundária III = 11 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ###### 6 · Mortis {#valac-mortis}
 
 **Fonte e Grau:** Corrupção IV. **Requisito:** Ao menos um Domínio de Valac manifestado. **Uso:** Principal, 11 Karma e 1 Carga, alvo percebido a até 15 m; Controle contra CD 16 + Carga após o pagamento. Presença + Controle da Corrupção oposto a Espírito + Ocultismo ou Presença + Liderança, escolhido pelo defensor antes de rolar. Vitória: **2d10 corrupto** e o próximo efeito de cura recebido antes do fim do próximo turno de Valac restaura metade da Vida, arredondada para baixo. Empate ou derrota: nada. O selo não acumula consigo e se encerra após afetar uma cura; não reduz escudos, drenagem de Karma ou remoção de condições. O alvo ainda pode escolher quando receber a cura, esperar o prazo ou usar uma proteção que não restaure Vida.
+
+Quando a cura for reduzida, a parcela impedida dá até 8 de Escudo Temporário a Valac até seu próximo turno.
 
 **Composição de Karma:** 6 Base IV + 2 alcance médio + 3 Função secundária III = 11 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -629,6 +655,8 @@ O deus que lhe concedeu Desespero não recebeu um templo no palácio. Recebeu um
 
 **Fonte e Grau:** Ocultismo IV. **Requisito:** Ao menos um Domínio de Valac manifestado. **Uso:** Principal, 12 Karma, alvo percebido a até 15 m. Espírito + Ocultismo contra Presença + Liderança ou Espírito + Ocultismo, escolhido pelo defensor antes de rolar. Vitória: **−3 em ataques e testes por duas rodadas**, até o fim do segundo turno seguinte do alvo, sem alterar CA ou dano. A vítima pode gastar Principal para romper contra CD 20, com a defesa escolhida; igualdade é sucesso, e a própria penalidade não se aplica a essa tentativa de libertação. Empate ou derrota não aplica efeito; maldições de Valac não acumulam suas penalidades. Uma nova aplicação renova o prazo sem transformar −3 em −6.
 
+A penalidade afeta ataques ou testes sobrenaturais que não sejam ataques, à escolha de Valac na declaração.
+
 **Composição de Karma:** 6 Base IV + 2 alcance médio + 1 duração + 3 Função secundária III = 12 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
@@ -636,12 +664,16 @@ O deus que lhe concedeu Desespero não recebeu um templo no palácio. Recebeu um
 
 **Fonte e Grau:** Ocultismo III. **Uso:** Principal, 10 Karma, até dois alvos percebidos a até 15 m, separados por no máximo 5 m. Uma rolagem de Espírito + Ocultismo contra suas CAs, com defesas individuais. Total: Lento e perda das Reações disponíveis, sem recuperá-las até o início do próximo turno de Valac. Parcial: somente Lento, expressamente permitido por este rito. Lento reduz Deslocamento à metade até esse mesmo início de turno. Falha: nada. A distância entre os alvos é exigida somente na declaração; afastar-se depois não transfere a perda de Reações a outra criatura. Cobertura total impede o vínculo com quem estiver protegido. Não causa dano, arrasto ou agarrão físico, e o alvo conserva sua Principal e seus demais recursos.
 
+Se ambos sofrerem Total, afastar-se mais de 5 m um do outro volta a liberar as Reações ainda disponíveis.
+
 **Composição de Karma:** 4 Base III + 2 alcance médio + 2 área / destinatários + 2 Função secundária II = 10 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ###### 9 · Oblatio {#valac-oblatio}
 
 **Fonte e Grau:** Ocultismo IV. **Uso:** Principal, 17 Karma e 1 Carga, uma vez por cena, alvo percebido a até 15 m do foco. O foco exige 1 TE de preparo ou uma Principal num turno anterior; CA 14, Vida 6, regente Constituição 0. Declare seu ponto físico de origem no preparo; ele precisa permanecer exposto e não acompanha a vítima. A Carga aciona o Controle comum da Marca, CD 14 + Carga após o pagamento; este rito não usa a Matriz Corrupta. Presença + Controle da Corrupção oposto a Presença + Liderança ou Espírito + Ocultismo, escolhido pela vítima antes de rolar. Vitória: **2d10 espiritual** no início dos próximos três turnos da vítima, sem dano imediato, novos ataques ou críticos. Empate ou derrota não cria o vínculo; custos permanecem gastos. Ela pode gastar Principal e alcançar o resultado inicial registrado com sua defesa para encerrar. Destruir ou cobrir completamente o foco, ou afastar-se mais de 15 m dele, encerra o ritual antes do próximo pulso. Exaltação não amplia os pulsos contínuos, e acertar o foco não dispara a maldição do cetro contra o atacante.
+
+Um aliado junto ao foco pode usar Reação antes do pulso para cobri-lo e encerrar o rito.
 
 **Composição de Karma:** 6 Base IV + 2 alcance médio + 3 Função secundária III + 6 pulsos posteriores, pagos na criação = 17 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -669,6 +701,8 @@ O deus que lhe concedeu Desespero não recebeu um templo no palácio. Recebeu um
 **Após a cobrança:** A técnica declarada ainda é resolvida se o personagem continuar capaz de agir; o tributo não a cancela automaticamente. Os pulsos não recebem crítico ou dados de Exaltação.
 
 **A abdicação:** Um Vinculado pode gastar Principal para repetir a defesa contra o resultado original registrado, encerrando o vínculo em igualdade ou sucesso. Destruir o trono, afastar a vítima mais de 15 m dele, ou deixar Valac Inconsciente também a liberta. A assinatura não transfere ações à rainha nem permite ordens sobre as escolhas dos jogadores.
+
+Durante o Terceiro Lamento, um Vinculado adjacente ao trono pode gastar Principal. Igualar ou superar a oposição original rompe o vínculo e retira 10 Vida do trono.
 
 **Composição de Karma:** 12 Base V + 2 alcance médio + 4 até seis alvos + 2 duração três rodadas + 6 controle secundário iv − 2 foco e dois domínios ativos = 24 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -1079,22 +1113,28 @@ Ele recusa uma coroa que exigiria abandonar as ruas onde cresceu. Recebe pretend
 
 ##### Ficha de Combate {#aqwa-combate}
 
-**Identidade:** Ghoul, Tanque VII, 20 anos, Ranque SSS. **Vida:** 280. **Karma:** 100. **CA:** 29. **Deslocamento:** 9 m. **Atributos:** Força 10 · Agilidade 3 · Constituição 14 · Intelecto 3 · Presença 5 · Espírito 3.
+**Identidade:** Ghoul, Tanque VII, 20 anos, Ranque SSS. **Vida:** 250. **Karma:** 140. **CA:** 35. **Deslocamento:** 20 m. **Atributos:** Força 10 · Agilidade 10 · Constituição 14 · Intelecto 1 · Presença 5 · Espírito 1.
 
 **Ações:** Principal, Movimento, Livre e 2 Reações por rodada. Uma mesma resolução admite uma única resposta dele.
 
-**Perícias:** Luta 3 — 5d20 + 10; Atletismo 3 — 7d20 + 10 com Constituição ou 5d20 + 10 com Força; Reflexos 2 — 2d20 + 5; Percepção 2 — 2d20 + 6; Intimidação 2 — 3d20 + 5; Canalização 2 — 2d20 + 5.
+**Perícias:** Luta 3 — 5d20 + 10; Atletismo 3 — 7d20 + 10 com Constituição ou 5d20 + 10 com Força; Reflexos 2 — 5d20 + 5; Percepção 2 — 1d20 + 5; Intimidação 2 — 3d20 + 5; Canalização 2 — 1d20 + 5.
 
-**Punhos:** Luta contra CA, alcance 2 m, dano base 2d10 físico. As técnicas substituem esse dano quando indicam outro valor. **Carne obstinada:** Redução 4 contra dano físico. Ferimentos continuam a afetá-lo normalmente; não regenera membros durante um confronto.
+**Punhos:** Luta contra CA, alcance 2 m, dano base 2d10 físico. As técnicas substituem esse dano quando indicam outro valor. **Carne obstinada:** Redução 3 contra dano não físico. Ferimentos continuam a afetá-lo normalmente; não regenera membros durante um confronto.
 
 **Arma principal:** Férulas de Qahir - reforços articulados de punho e antebraço, usados para quebrar linhas de defesa. Principal, Força + Luta, maior de 5d20 +10 contra CA, alcance 2 m, 2d10 físico; Parcial metade e Falha nada. O ataque equipado e os punhos livres são modos alternativos, sem somar seus dados. Técnicas conservam seus custos, fontes e dados próprios.
 
-**Runa da arma:** Runa da Ruptura de Essência (Hagalaz) - Grau IV. Retém 6 Karma e ocupa uma vaga pessoal; na reserva cheia de 100, são 94 livres e 6 retidos. Enquanto armada: A arma ignora até 2 pontos de Resistência física e elemental (Resistência Média). Estouro: Causa +2d8 de dano e aplica Sangramento e Abalado ignorando Resistência física. O Estouro acompanha a resolução indicada, sem ataque adicional; dados extras entram antes do Parcial, sem multiplicação por crítico. Falha não causa dano nem aplica condições. Condições seguem a gravidade do Capítulo 7. Estourar libera a vaga e encerra a passiva; o Karma retido só fica disponível ao fim da cena. Reinscrever exige Principal, contato com o suporte e nova retenção disponível, sem antecipar a liberação anterior. Inscrita nas Férulas de Qahir. Apenas golpes entregues por essa arma recebem a runa; punhos livres não a acionam.
+**Runa da arma:** Runa da Ruptura de Essência (Hagalaz) - Grau IV. Retém 6 Karma e ocupa uma vaga pessoal; na reserva cheia de 140, são 134 livres e 6 retidos. Enquanto armada: A arma ignora até 2 pontos de Resistência física e elemental (Resistência Média). Estouro: Causa +2d8 de dano e aplica Sangramento e Abalado ignorando Resistência física. O Estouro acompanha a resolução indicada, sem ataque adicional; dados extras entram antes do Parcial, sem multiplicação por crítico. Falha não causa dano nem aplica condições. Condições seguem a gravidade do Capítulo 7. Estourar libera a vaga e encerra a passiva; o Karma retido só fica disponível ao fim da cena. Reinscrever exige Principal, contato com o suporte e nova retenção disponível, sem antecipar a liberação anterior. Inscrita nas Férulas de Qahir. Apenas golpes entregues por essa arma recebem a runa; punhos livres não a acionam.
 
+
+**Domínios — Força, Resistência e Superação:** Força e Resistência têm dois Refinamentos de Eficiência, custando 1 Karma cada. Superação custa 3 Karma. Cada Manifestação usa Extra, dura quatro rodadas e tem um uso por cena. Força ignora 1 de Resistência física no primeiro Total corpo a corpo da rodada. Manifestada, dá +1d20 em Luta ou Atletismo com Força e, uma vez por rodada após Total, um dado-base após o crítico ou empurrão de 4 m. Use o maior deslocamento se o mesmo golpe já mover o alvo. Resistência dá 1 geral pela Essência. Manifestada, dá 3 física, mantém 1 nos demais tipos, concede +1d20 no esforço de Constituição e pode deixá-lo a 1 Vida uma vez quando sofreria dano letal. Carne Obstinada soma 3 contra dano não físico. Superação protege o vínculo de defender a liberdade política dos ghouls com +2d20 contra coerção pertinente. Manifestada, dá +1d20 a fontes regidas por Presença ou Espírito e +1, +2 ou +3 de dano e Resistência em até 187, 125 ou 62 Vida, respectivamente.
+
+**Caminho do Instinto de Presa:** Imposição: Extra, 8 Karma, uma vez por cena, manutenção 1 Karma no início dos turnos seguintes. Lei — Diante da minha presença, o corpo da presa hesita. Enquanto impõe a Lei, uma vez por rodada, gasta Reação contra uma ação voluntária de inimigo que o perceba no raio de 20 m. Compare Constituição + Atletismo a Presença + Atletismo da vítima. Vitória gasta a ação declarada sem efeito e deixa o alvo Imobilizado até o fim do turno em curso. Empate ou imunidade a Medo protege a vítima. Afirma a Lei uma vez por cena ao interromper um inimigo que já lhe tirou Vida. A Culminação consome a Afirmação e o Ápice, custa +4 Karma sobre Ananké e, no Total, também imobiliza até o início do próximo turno do ghoul enquanto o alvo o perceber e estiver a até 20 m. Ao concluir a Culminação, a Imposição termina e Al-Aqwa fica Exausto.
 
 ###### 1 · Ruína {#aqwa-ruina}
 
 **Fonte e Grau:** Marcial IV. **Uso:** Principal, 9 Karma, alvo a 2 m. Luta contra CA: total **2d8 físico** E Caído. Parcial causa metade, sem derrubar. Levantar consome Movimento.
+
+Se o alvo já estiver Caído, um Total permite deslocá-lo 1 m até espaço livre adjacente.
 
 **Composição de Karma:** 6 Base IV + 3 Função secundária III = 9 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -1102,6 +1142,8 @@ Ele recusa uma coroa que exigiria abandonar as ruas onde cresceu. Recebe pretend
 ###### 2 · Cerco {#aqwa-cerco}
 
 **Fonte e Grau:** Marcial IV. **Uso:** Principal, 9 Karma, alvo a 2 m. Luta contra Força + Atletismo. Vitória aplica Agarrado até o final do próximo turno de Al-Aqwa; enquanto mantém o agarrão, ele também não pode se afastar. A vítima pode gastar Principal para repetir a oposição. Não causa dano e só mantém um alvo.
+
+A vítima escapa em empate ou vitória. Al-Aqwa pode soltar a trava ao declarar Ananké para elevar a primeira CD de recuperação a 26.
 
 **Composição de Karma:** 6 Base IV + 3 Função secundária III = 9 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -1117,6 +1159,8 @@ Ele recusa uma coroa que exigiria abandonar as ruas onde cresceu. Recebe pretend
 
 **Fonte e Grau:** Marcial IV. **Uso:** Reação, 8 Karma, quando um ataque corpo a corpo percebido erra sua CA. Luta contra CA do atacante a 2 m: **2d8 físico** E empurrão de 4 m; se houver obstáculo antes dessa distância, o alvo fica Caído, sem dano adicional. Parcial metade sem deslocamento. Não responde a contra-ataques nem inicia ciclos de reação.
 
+Se o trajeto for interrompido, a queda ocorre no último espaço livre, sem dano de colisão.
+
 **Composição de Karma:** 6 Base IV + 1 reação + 1 efeito menor = 8 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
@@ -1131,6 +1175,8 @@ Ele recusa uma coroa que exigiria abandonar as ruas onde cresceu. Recebe pretend
 
 **Fonte e Grau:** Marcial IV. **Uso:** Principal, 9 Karma, alvo a 2 m. Luta contra CA: total **2d8 físico** E Braço Inerte, impondo −3 aos ataques que usem um braço escolhido até o final do próximo turno da vítima. Parcial metade sem penalidade. Não amputa nem destrói equipamentos.
 
+Escolha o braço na declaração. O −3 também atinge ataques que dependem das duas mãos.
+
 **Composição de Karma:** 6 Base IV + 3 Função secundária III = 9 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
@@ -1138,12 +1184,16 @@ Ele recusa uma coroa que exigiria abandonar as ruas onde cresceu. Recebe pretend
 
 **Fonte e Grau:** Marcial IV. **Uso:** Principal, 9 Karma, alvo a 2 m. Luta contra CA: total **2d8 físico** E Desorientado até o final do próximo turno da vítima; enquanto durar, ela não pode usar Reações. Parcial metade, sem condição. Não remove ações já resolvidas.
 
+Uma defesa declarada contra o próprio Interdito ainda é resolvida. A restrição começa após o golpe.
+
 **Composição de Karma:** 6 Base IV + 3 Função secundária III = 9 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ###### Assinatura · Ananké {#aqwa-ananke}
 
-**Fonte e Grau:** Marcial V. **Uso:** Principal, 19 Karma, uma vez por cena, alvo a 2 m. Al-Aqwa firma os pés e desfere um golpe curto contra o centro do corpo. Luta contra CA: total **3d8 físico** E Abalado Grave por duas rodadas: deslocamento reduzido à metade, sem Reações e −3 aos ataques. No início de cada turno, a vítima pode testar Constituição + Atletismo, CD 22; sucesso encerra a condição antes de agir. Parcial causa metade do dano, sem condição. O golpe não recebe os danos das outras técnicas nem exige que o alvo esteja previamente agarrado.
+**Fonte e Grau:** Marcial V. **Uso:** Principal, 19 Karma, uma vez por cena, alvo a 2 m. Al-Aqwa firma os pés e desfere um golpe curto contra o centro do corpo. Luta contra CA: total **3d8 físico** E Abalado Grave por duas rodadas: deslocamento reduzido à metade, sem Reações e −3 aos ataques. No início de cada turno, a vítima pode testar Constituição + Atletismo, CD 24; sucesso encerra a condição antes de agir. Parcial causa metade do dano, sem condição. O golpe não recebe os danos das outras técnicas nem exige que o alvo esteja previamente agarrado.
+
+Em falha em cada um dos dois testes de recuperação, o alvo sofre 1d4 físico após reduções. Sucesso encerra o estado antes do pulso. A primeira CD é 26 se Al-Aqwa soltou Cerco nesta assinatura. As demais são 24.
 
 **Composição de Karma:** 12 Base V + 1 duração + 6 Função secundária IV = 19 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -1607,25 +1657,27 @@ Aveline quer deixar às filhas um reino que sobreviva à ausência de sua protet
 
 ##### Ficha de Combate
 
-**Identidade:** Humana · Especialista · Etapa VII · chefe SSS. **Vida:** 200. **Karma:** 90. **CA:** 29. **Deslocamento:** 11 m. **Atributos:** Força 5 · Agilidade 7 · Constituição 10 · Intelecto 7 · Presença 5 · Espírito 10.
+**Identidade:** Humana · Especialista · Etapa VII · chefe SSS. **Vida:** 170. **Karma:** 150. **CA:** 32. **Deslocamento:** 11 m. **Atributos:** Força 5 · Agilidade 10 · Constituição 10 · Intelecto 7 · Presença 5 · Espírito 10.
 
-**Ações:** 1 Principal, 1 Movimento, 1 Livre e 2 Reações por rodada. Apenas uma Reação pode responder à mesma resolução hostil, mesmo quando mais de uma habilidade seria válida.
+**Ações:** 1 Principal, 1 Movimento, 1 Livre e 3 Reações por rodada. Apenas uma Reação pode responder à mesma resolução hostil, mesmo quando mais de uma habilidade seria válida.
 
-**Perícias:** Manifestação de Bênção 3; Controle de Água 3; Atletismo 3; Reflexos 2; Luta 1; Persuasão 2; Percepção 2; Canalização de Karma 1 (Espírito, maior de 5d20 +2). Bênção e Água: maior de 5d20 +10. Evasão: maior de 4d20 +5. Constituição + Atletismo: maior de 5d20 +10. Ataque básico: Principal, até 2 m, maior de 3d20 +2, 1d8 físico, sem Karma; parcial metade, falha nenhum dano. Perícias não indicadas são 0. Não possui imunidade, Resistência a dano ou Comunhão Divina implícitas.
+**Perícias:** Manifestação de Bênção 3; Controle de Água 3; Controle de Terra 3; Controle de Metal 3; Atletismo 3; Reflexos 2; Luta 1; Persuasão 2; Percepção 2; Canalização de Karma 1 (Espírito, maior de 5d20 +2). Bênção e Água: maior de 5d20 +10. Evasão: maior de 5d20 +5. Constituição + Atletismo: maior de 5d20 +10. Ataque básico: Principal, até 2 m, maior de 3d20 +2, 1d8 cortante, sem Karma; parcial metade, falha nenhum dano. Perícias não indicadas são 0. Não possui imunidade, Resistência a dano ou Comunhão Divina implícitas.
 
-**Arma principal:** Prumo de Aurival - lança de guarda com haste de freixo e ponta prismática, usada para firmar a linha entre a rainha e quem ela protege. Seu ataque básico é o já indicado: Principal, Força + Luta, maior de 3d20 +2, contato de 2 m, 1d8 físico; Parcial causa metade e Falha nada. A geometria da ponta não acrescenta dano divino. Desarmar a lança retira seus ataques e sua inscrição, mas não apaga a Geometria do Amparo.
+**Arma principal:** Prumo de Aurival, uma tesoura enorme de duas mãos com lâminas prismáticas. Principal, Força + Luta, maior de 3d20 +2 contra CA, contato de 2 m, 1d8 cortante. Parcial causa metade. Thurisaz está inscrita no Prumo.
 
-**Inscrições rúnicas:** Runa da Fenda de Guarda (Thurisaz) - Grau II. Retém 3 Karma e ocupa uma vaga pessoal; na reserva cheia de 90, são 87 livres e 3 retidos. Enquanto armada: Ataques com a arma reduzem em -1 a CA Parcial do alvo. Estouro: Causa +1d8 de dano e destrói até 7 pontos de Escudo Temporário do alvo antes de aplicar o dano. O Estouro acompanha a resolução indicada, sem ataque adicional; dados extras entram antes do Parcial, sem multiplicação por crítico. Falha não causa dano nem aplica condições. Condições seguem a gravidade do Capítulo 7. Estourar libera a vaga e encerra a passiva; o Karma retido só fica disponível ao fim da cena. Reinscrever exige Principal, contato com o suporte e nova retenção disponível, sem antecipar a liberação anterior. Inscrita somente em Prumo de Aurival; não altera as técnicas que não utilizem a lança.
+**Inscrições rúnicas:** Runa da Fenda de Guarda (Thurisaz) - Grau II. Retém 3 Karma e ocupa uma vaga pessoal; na reserva cheia de 150, são 147 livres e 3 retidos. Enquanto armada: Ataques com a arma reduzem em -1 a CA Parcial do alvo. Estouro: Causa +1d8 de dano e destrói até 7 pontos de Escudo Temporário do alvo antes de aplicar o dano. O Estouro acompanha a resolução indicada, sem ataque adicional; dados extras entram antes do Parcial, sem multiplicação por crítico. Falha não causa dano nem aplica condições. Condições seguem a gravidade do Capítulo 7. Estourar libera a vaga e encerra a passiva; o Karma retido só fica disponível ao fim da cena. Reinscrever exige Principal, contato com o suporte e nova retenção disponível, sem antecipar a liberação anterior. Inscrita somente em Prumo de Aurival; não altera técnicas que não utilizem a tesoura.
 
 **Resolução dos ataques:** Nos testes contra CA, superar o valor resulta em Acerto Total; abaixo dele e a partir da metade da CA, arredondada para baixo, resulta em Parcial. Na igualdade exata, compare o Atributo do ataque ao regente declarado da defesa: somente o atacante maior obtém Total; menor ou igual obtém Parcial. O dano Parcial é metade, arredondada para baixo, antes das proteções. Falha não causa dano nem aplica efeitos de acerto. Os dados da arma entram apenas em seu ataque básico ou quando uma técnica os mencionar expressamente; não se somam novamente a projéteis, reflexões ou manifestações.
 
-**Defesa e sinais:** O regente da CA é Constituição 10. A CA já inclui a proteção pessoal da bênção. Dois selos quadrados giram junto aos ombros, cada um com CA 18 e Vida 12. Atacá-los exige uma ação e um ataque próprio; não se retira Vida da rainha pelo mesmo golpe. Cada selo destruído reduz sua CA em 2, até 25; os selos não são recriados durante a cena. Destruí-los não remove a bênção ou as Expressões conhecidas.
+**Defesa e sinais:** O regente da CA é Constituição 10. A CA já inclui a proteção pessoal da bênção. Dois selos quadrados giram junto aos ombros, cada um com CA 18 e Vida 12. Atacá-los exige uma ação e um ataque próprio; não se retira Vida da rainha pelo mesmo golpe. Cada selo destruído reduz sua CA em 2, até 28; os selos não são recriados durante a cena. Destruí-los não remove a bênção ou as Expressões conhecidas.
 
 **Bênção hereditária — Geometria do Amparo:** <span data-divine-grant="quasimo">Outorgada por Quasimo · Asa da Reciprocidade</span><span data-world-blessing="outorga-1"></span> Quasimo entregou os seis ângulos do amparo à linhagem que sustentou uma cidade sitiada. Aveline guarda essa outorga hereditária em defesa de quem vive dentro das muralhas. Atributo regente: Espírito. Núcleo: dar existência a superfícies geométricas que separam espaços, interceptam trajetórias e redistribuem impactos. Dom Inicial: sustentar uma placa do tamanho da mão para aparar chuva, apoiar um objeto leve ou apresentar o brasão, sem benefício de combate. A Marca Divina são ângulos verdes luminosos nas íris. A bênção não cria matéria dentro de corpos, não corta almas, não produz ar respirável e não concede invulnerabilidade. Sua interdição proíbe manter deliberadamente uma pessoa indefesa presa numa barreira enquanto lhe nega água; a rainha precisa desfazer a prisão antes de violá-la.
 
 ###### 1 · Face do Juramento
 
 **Fonte e Grau:** Bênção IV; defesa. **Uso:** Reação defensiva, 7 Karma, rainha ou um aliado percebido a até 5 m; uma resolução imediata. Antes do dano de um ataque com trajetória identificável, Aveline escolhe o beneficiário antes de rolar, ergue uma face hexagonal entre ele e a origem percebida e rola maior de 5d20 +10 contra o resultado do ataque. Se superar, a face intercepta aquela parcela do ataque e impede seu dano e os efeitos que dependiam desse acerto. Em empate, aplica-se metade do dano que seria recebido e apenas a forma reduzida dos efeitos. Se ficar abaixo, nada é reduzido pela face. Não protege outros alvos da mesma área, não reflete e não é combinada com Evasão contra a mesma resolução. Pode proteger um aliado que esteja atrás de uma de suas passarelas, desde que ele permaneça percebido e dentro dos 5 m; a face não exige que a lança esteja empunhada.
+
+Após a interceptação completa, o protegido pode dar um passo livre de 1 m, se puder mover-se.
 
 **Composição de Karma:** 6 Base IV + 1 reação = 7 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -1634,6 +1686,8 @@ Aveline quer deixar às filhas um reino que sobreviva à ausência de sua protet
 
 **Fonte e Grau:** Bênção III; defesa. **Uso:** Principal, 9 Karma, até quatro criaturas voluntárias a até 5 m, por duas rodadas. Cada uma recebe 2d6 de escudo temporário, rolados separadamente, até o início do segundo turno seguinte de Aveline. Os escudos não se somam a outros escudos temporários: conserve o maior valor restante. Não aumentam a CA, não removem condições e não são renovados automaticamente. Aveline escolhe todos os beneficiários antes de rolar; cada um conserva seu próprio saldo, de modo que o dano sofrido por um não consome o escudo dos demais. Sem teste contra aliados voluntários; não possui parcial. Os escudos acompanham os beneficiários depois da criação; sair dos 5 m não os renova nem os transfere.
 
+Uma vez por ativação, como Livre, transfira até 4 pontos entre dois saldos do Pavilhão com consentimento de ambos os protegidos a até 5 m. A duração original permanece.
+
 **Composição de Karma:** 4 Base III + 4 área / destinatários + 1 duração = 9 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
@@ -1641,17 +1695,21 @@ Aveline quer deixar às filhas um reino que sobreviva à ausência de sua protet
 
 **Fonte e Grau:** Bênção IV; aprisionamento. **Uso:** Principal, 8 Karma, uma criatura a até 15 m, por no máximo duas rodadas. Aveline rola maior de 5d20 +10; o alvo opõe Força + Atletismo ou Espírito + Canalização de Karma, à sua escolha. Se Aveline superar, um prisma prende o alvo e aplica Imobilizado, sem suprimir sua Principal ou impedir ataques possíveis através da grade. Em empate, reduz o Deslocamento à metade apenas até o fim do próximo turno do alvo. Se perder, a cela não se fecha. A prisão tem CA 20 e Vida 25, não causa dano nem sufoca. Uma Principal permite repetir o confronto para rompê-la; dano externo também pode destruí-la. Termina se Aveline ficar Inconsciente, morrer ou se afastar mais de 15 m. Somente uma cela pode existir por vez; criar outra encerra a anterior. O alvo liberado não volta a ser preso pela mesma cela, e a rolagem de fuga usa o resultado original de Aveline. Aliados externos podem atacar as faces da cela sem ferir automaticamente quem está dentro.
 
-**Composição de Karma:** 6 Base IV + 2 alcance médio = 8 Karma. Manutenção e outros recursos são pagos separadamente.
-
-
-###### 4 · Agulha do Tetraedro
-
-**Fonte e Grau:** Bênção IV; ataque. **Uso:** Principal, 8 Karma, um alvo percebido a até 15 m; instantâneo. Maior de 5d20 +10 contra CA. Um vértice projetado causa 2d10 de dano divino no total; parcial metade, falha nenhum dano. Não ignora armadura ou cobertura e não causa ferimento adicional gratuito. A luz se concentra entre os dedos antes do disparo, permitindo reconhecer sua direção. Aveline pode mirar uma criatura, um objeto ou uma estrutura percebida, sempre contra a CA desse alvo; acertar o objeto não transfere o dano ao seu portador. A Agulha não transporta Elhaz nem o dano físico da lança.
+Uma face designada como porta pode ser aberta com Livre para libertar o prisioneiro e encerrar a técnica.
 
 **Composição de Karma:** 6 Base IV + 2 alcance médio = 8 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
-###### 5 · Lança das Comportas
+###### 4 · Vértice do Tetraedro {#agulha-do-tetraedro}
+
+**Fonte e Grau:** Bênção IV; ataque. **Uso:** Principal, 8 Karma, um alvo percebido a até 15 m; instantâneo. Maior de 5d20 +10 contra CA. Um vértice projetado causa 2d10 de dano divino no total; parcial metade, falha nenhum dano. Não ignora armadura ou cobertura e não causa ferimento adicional gratuito. A luz se concentra entre os dedos antes do disparo, permitindo reconhecer sua direção. Aveline pode mirar uma criatura, um objeto ou uma estrutura percebida, sempre contra a CA desse alvo; acertar o objeto não transfere o dano ao seu portador. O Vértice usa seu próprio dano.
+
+Ao destruir uma barreira, um aliado percebido a até 5 m dela pode dar um passo livre de 1 m pela abertura.
+
+**Composição de Karma:** 6 Base IV + 2 alcance médio = 8 Karma. Manutenção e outros recursos são pagos separadamente.
+
+
+###### 5 · Canal das Comportas {#lança-das-comportas}
 
 **Fonte e Grau:** Água conduzida pela bênção, III; ataque elemental. **Uso:** Principal, 7 Karma, um alvo a até 15 m; instantâneo. Exige pelo menos um litro de água disponível e uma trajetória desobstruída. Maior de 5d20 +10 contra CA; total 2d8 de dano elemental de Água e deslocamento de 2 m para trás por passagem possível; parcial metade do dano e 1 m; falha nenhum efeito. A água percorre um canal triangular visível. Aveline define a direção do empurrão ao declarar o ataque; o percurso afasta o alvo dela e não atravessa paredes ou ocupantes. Se não houver espaço, o movimento termina no último ponto livre, sem dano de colisão adicional. A geometria não acrescenta dano divino, ataque extra ou vantagem adicional de fonte.
 
@@ -1661,6 +1719,8 @@ Aveline quer deixar às filhas um reino que sobreviva à ausência de sua protet
 ###### 6 · Guilhotina do Rio Suspenso
 
 **Fonte e Grau:** Água e moldura de barreiras, IV; ataque elemental. **Uso:** Principal, 8 Karma, linha de 5 m de comprimento e 1 m de largura que começa a até 5 m, até dois alvos; instantâneo. Exige água disponível. Maior de 5d20 +10, comparado separadamente à CA de cada alvo; total 2d10 elemental de Água, parcial metade, falha nenhum dano. Não imobiliza, não atravessa cobertura total e não acumula bônus por ser uma combinação de fontes. Aveline define os dois extremos da linha antes de rolar, incluindo os aliados eventualmente alcançados; os dois alvos são resolvidos separadamente e não repartem uma reserva comum de dano. Um retângulo cheio de água anuncia o plano do corte antes de a lâmina descer.
+
+Escolha uma extremidade da linha. Total também pode mover 1 m pela linha em direção a essa extremidade se houver espaço.
 
 **Composição de Karma:** 6 Base IV + 2 área / destinatários = 8 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -1673,8 +1733,18 @@ Aveline quer deixar às filhas um reino que sobreviva à ausência de sua protet
 
 **Integridade:** CA 18, regente Constituição 10 de Aveline, e Vida 20 para a estrutura inteira. Ao chegar a 0 Vida, perder uma base de apoio, atingir o fim da duração ou se Aveline ficar Inconsciente, as placas se desfazem; ocupantes resolvem a queda ou a entrada na água pelas regras do terreno. Atacar a passarela não causa dano direto aos ocupantes. Uma passarela ativa por vez; criar outra encerra a anterior. A ponte não substitui a Face do Juramento nem devolve projéteis.
 
+Na criação, escolha travessia plana ou rampa com até 2 m de desnível dentro dos mesmos 5 m.
+
 **Composição de Karma:** 4 Base III + 2 área / destinatários + 1 duração = 7 Karma. Não possui manutenção.
 
+
+###### 8 · Bastião de Fundação
+
+**Fonte e Grau:** Terra IV. **Uso:** Principal, 11 Karma, a até 10 m, duas rodadas. Ergue parede de até 3 m por 1,5 m em solo desocupado. CA 18, 24 Vida, Cobertura Parcial quando intercepta a trajetória. Uma vez durante a duração, uma Livre abre ou fecha uma passagem de 1 m em trecho desocupado. Um Bastião por vez.
+
+###### 9 · Fecho de Aurival
+
+**Fonte e Grau:** Metal IV. **Uso:** Principal, 11 Karma, a até 10 m, Prumo empunhado. Metal exposto do alvo prende-se a apoio rígido adjacente. Controle de Metal oposto a Força + Atletismo ou Agilidade + Reflexos, à escolha do alvo. Vitória obriga a soltar a peça ou ficar Imobilizado até o fim do próximo turno da vítima. Uma Principal repete a oposição original. O fecho tem CA 17 e 12 Vida.
 
 ###### Assinatura · Três Rodadas sem Ferida {#três-rodadas-sem-ferida}
 
@@ -1694,7 +1764,7 @@ Aveline quer deixar às filhas um reino que sobreviva à ausência de sua protet
 
 **Retorno:** Um ataque devolvido conserva o resultado e o dano originais, comparados à CA do agressor, que ainda pode usar uma defesa legal se tiver Reação. Um efeito com resistência conserva a CD e permite ao agressor seu teste normal. Não duplica dano nem inverte cura. Contra área, apenas a parcela destinada à rainha retorna; os demais alvos resolvem seus próprios efeitos. Um efeito refletido não pode ser refletido novamente. A assinatura não cria dados próprios: devolve somente a parcela original, sem acrescentar os 3d10 de uma técnica ofensiva de Grau V.
 
-**Fronteiras e preço:** Não devolve clima, desabamento sem fonte ativa identificável, veneno já ingerido, doença instalada, juramento aceito ou o custo dos próprios poderes. Não atinge um agressor além de 30 m e não cancela automaticamente autoridade divina fora da escala mortal. Encerrada a barreira, perde as duas Reações até o início de seu turno seguinte; não pode reativá-la naquela cena. A rainha ainda precisa perceber a ameaça, conservar sua Reação comum e vencer o confronto: três rodadas de possibilidade de reflexão não são imunidade a todo o combate.
+**Fronteiras e preço:** Não devolve clima, desabamento sem fonte ativa identificável, veneno já ingerido, doença instalada, juramento aceito ou o custo dos próprios poderes. Não atinge um agressor além de 30 m e não cancela automaticamente autoridade divina fora da escala mortal. Encerrada a barreira, perde as três Reações até o início de seu turno seguinte; não pode reativá-la naquela cena. A rainha ainda precisa perceber a ameaça, conservar sua Reação comum e vencer o confronto: três rodadas de possibilidade de reflexão não são imunidade a todo o combate.
 
 **Composição de Karma:** 12 Base V + 1 reação de reflexão + 4 alcance longo + 2 duração três rodadas − 2 preparo e uso limitado = 17 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -2176,7 +2246,7 @@ Naerith quer que Ilyra possa aceitar ou recusar a sucessão antes do juramento d
 
 ##### Ficha de Combate
 
-**Identidade:** Elfa · Ranger · Etapa VII · chefe SSS. **Vida:** 200. **Karma:** 100. **CA:** 29. **Deslocamento:** 13 m. **Atributos:** Força 5 · Agilidade 10 · Constituição 3 · Intelecto 10 · Presença 8 · Espírito 8.
+**Identidade:** Elfa · Ranger · Etapa VII · chefe SSS. **Vida:** 160. **Karma:** 175. **CA:** 29. **Deslocamento:** 18 m. **Atributos:** Força 5 · Agilidade 10 · Constituição 3 · Intelecto 10 · Presença 8 · Espírito 8.
 
 **Ações:** 1 Principal, 1 Movimento, 1 Livre e 3 Reações por rodada. Cada Reação precisa responder a uma resolução diferente; Naerith não combina duas Reações contra o mesmo ataque ou efeito.
 
@@ -2186,11 +2256,11 @@ Naerith quer que Ilyra possa aceitar ou recusar a sucessão antes do juramento d
 
 **Armas secundárias:** Duas pistolas vegetais, Principal, 20 m, maior de 5d20 +10 contra CA, 1d8 perfurante; cada pistola comporta um disparo e recarregar uma delas exige Movimento. Empunhar as duas não concede ataque adicional. Trocar o armamento não renova as Reações nem recarrega uma pistola já disparada.
 
-**Inscrições rúnicas:** Runa da Dissipação Prismática (Sowilo) - Grau IV. Retém 6 Karma e ocupa uma vaga pessoal; na reserva cheia de 100, são 94 livres e 6 retidos. Enquanto armada: Concede +1 na CA contra técnicas elementais, kármicas e divinas. Estouro: Ao ser atingido por técnica de área ou feixe: Reduz em um quarto o dano recebido, arredondando a redução para baixo, e concede imunidade à condição secundária do golpe. O Estouro acompanha a resolução indicada, sem ataque adicional; dados extras entram antes do Parcial, sem multiplicação por crítico. Falha não causa dano nem aplica condições. Condições seguem a gravidade do Capítulo 7. Estourar libera a vaga e encerra a passiva; o Karma retido só fica disponível ao fim da cena. Reinscrever exige Principal, contato com o suporte e nova retenção disponível, sem antecipar a liberação anterior. Inscrição na guarda da armadura. Heliánthos, as pistolas e munições permanecem sem runa. O +1 é condicional e não aumenta a CA-base 29. Declare o Estouro como Reação ao golpe elegível, sem outra defesa na mesma resolução; reduza o dano em um quarto, arredondando a redução para baixo, e ignore a condição secundária.
+**Inscrições rúnicas:** Runa da Dissipação Prismática (Sowilo) - Grau IV. Retém 6 Karma e ocupa uma vaga pessoal; na reserva cheia de 175, são 169 livres e 6 retidos. Enquanto armada: Concede +1 na CA contra técnicas elementais, kármicas e divinas. Estouro: Ao ser atingido por técnica de área ou feixe: Reduz em um quarto o dano recebido, arredondando a redução para baixo, e concede imunidade à condição secundária do golpe. O Estouro acompanha a resolução indicada, sem ataque adicional; dados extras entram antes do Parcial, sem multiplicação por crítico. Falha não causa dano nem aplica condições. Condições seguem a gravidade do Capítulo 7. Estourar libera a vaga e encerra a passiva; o Karma retido só fica disponível ao fim da cena. Reinscrever exige Principal, contato com o suporte e nova retenção disponível, sem antecipar a liberação anterior. Inscrição na guarda da armadura. Heliánthos, as pistolas e munições permanecem sem runa. O +1 é condicional e não aumenta a CA-base 29. Declare o Estouro como Reação ao golpe elegível, sem outra defesa na mesma resolução; reduza o dano em um quarto, arredondando a redução para baixo, e ignore a condição secundária.
 
 **Resolução dos ataques:** Nos testes contra CA, superar o valor resulta em Acerto Total; abaixo dele e a partir da metade da CA, arredondada para baixo, resulta em Parcial. Na igualdade exata, compare o Atributo do ataque ao regente declarado da defesa: somente o atacante maior obtém Total; menor ou igual obtém Parcial. O dano Parcial é metade, arredondada para baixo, antes das proteções. Falha não causa dano nem aplica efeitos de acerto. Os dados da arma entram apenas em seu ataque básico ou quando uma técnica os mencionar expressamente; não se somam novamente a projéteis, reflexões ou manifestações.
 
-**Defesa:** O regente da CA 29 é Agilidade 10. Os benefícios permanentes dos Domínios já estão incluídos; a guarda que recebe Laguz não acrescenta outro bônus de armadura.
+**Defesa:** O regente da CA 29 é Agilidade 10. Os benefícios permanentes dos Domínios já estão incluídos; a guarda que recebe Sowilo não acrescenta outro bônus de armadura.
 
 **Bênção hereditária — Nemeton:** <span data-divine-grant="anhangu">Outorgada por Anhangú · Asa do Mandato.</span><span data-world-blessing="outorga-3"></span> Anhangú confiou à coroa o santuário vivo da floresta. Naerith recebeu Nemeton na coroação; a outorga passa integralmente à sucessora, sem duas portadoras completas simultâneas. A soberana desperta formas vegetais completas a partir de sementes, raízes e solo fértil. Plantas simples florescem sem custo; manifestações de combate usam as técnicas abaixo. A bênção passa integralmente à herdeira durante a coroação e não permanece completa em duas rainhas ao mesmo tempo.
 
@@ -2200,7 +2270,7 @@ Naerith quer que Ilyra possa aceitar ou recusar a sucessão antes do juramento d
 
 ###### 1 · Sagitta
 
-**Fonte e Grau:** Bênção III; ataque. **Uso:** Principal, 9 Karma, um alvo a até 30 m. Naerith faz brotar uma flor balística e rola Manifestação de Bênção contra a CA. Total: **2d8 perfurante** E o alvo fica marcado por pólen até o início do próximo turno da rainha; o primeiro ataque de um aliado contra ele recebe +2. Parcial: metade do dano, sem marca. Falha: nenhum efeito. Apenas uma marca de Sagitta pode existir; acertar outro alvo substitui a anterior. O +2 é consumido na declaração do primeiro ataque aliado, mesmo que ele erre. A flor precisa de linha de efeito, e o pólen não revela alvos invisíveis nem transmite o dano de Dendron.
+**Fonte e Grau:** Bênção III; ataque. **Uso:** Principal, 9 Karma, um alvo a até 30 m. Naerith faz brotar uma flor balística e rola Manifestação de Bênção contra a CA. Total: **2d8 perfurante** E o alvo fica marcado por pólen até o início do próximo turno da rainha; o primeiro ataque de um aliado contra ele recebe +2. Parcial: metade do dano, sem marca. Falha: nenhum efeito. Apenas uma marca de Sagitta pode existir; acertar outro alvo substitui a anterior. O +2 é consumido na declaração do primeiro ataque aliado, mesmo que ele erre. A flor precisa de linha de efeito, e o pólen não revela alvos invisíveis nem transmite o dano de Heliánthos.
 
 **Composição de Karma:** 4 Base III + 4 alcance longo + 1 efeito menor = 9 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -2249,7 +2319,7 @@ Naerith quer que Ilyra possa aceitar ou recusar a sucessão antes do juramento d
 
 ###### Reação · Aegis
 
-**Fonte e Grau:** Bênção IV; reação. **Uso:** Reação, 9 Karma, Naerith ou aliado percebido a até 15 m, antes do dano de um ataque com trajetória. Uma folha colossal intercepta o golpe; Naerith opõe Manifestação de Bênção ao resultado do ataque. Vitória impede o dano e os efeitos dependentes do acerto; empate reduz o dano à metade e impede apenas os efeitos que exigem total. Falha não reduz o golpe. Não protege outros alvos da mesma área e não pode compartilhar a ocorrência com Laguz ou Ékdysis; a folha se desfaz após aquela resolução, sem se tornar uma barreira persistente.
+**Fonte e Grau:** Bênção IV; reação. **Uso:** Reação, 9 Karma, Naerith ou aliado percebido a até 15 m, antes do dano de um ataque com trajetória. Uma folha colossal intercepta o golpe; Naerith opõe Manifestação de Bênção ao resultado do ataque. Vitória impede o dano e os efeitos dependentes do acerto; empate reduz o dano à metade e impede apenas os efeitos que exigem total. Falha não reduz o golpe. Não protege outros alvos da mesma área e não pode compartilhar a ocorrência com Sowilo ou Ékdysis; a folha se desfaz após aquela resolução, sem se tornar uma barreira persistente.
 
 **Composição de Karma:** 6 Base IV + 1 reação + 2 alcance médio = 9 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -2288,7 +2358,7 @@ Naerith quer que Ilyra possa aceitar ou recusar a sucessão antes do juramento d
 
 **Falha:** Falha não causa dano ou perda de Reações.
 
-**Dados e defesas:** A fórmula própria de 2d10 +1d8 já é o dano completo da assinatura: não some os dados de Dendron ou das pistolas. Cobertura total interrompe a linha. O clarão conta como luz solar para características afetadas por ela até o fim da resolução, mas não se torna Poder Divino.
+**Dados e defesas:** A fórmula própria de 2d10 +1d8 já é o dano completo da assinatura: não some os dados de Heliánthos ou das pistolas. Cobertura total interrompe a linha. O clarão conta como luz solar para características afetadas por ela até o fim da resolução, mas não se torna Poder Divino.
 
 **Segunda coroa:** Ao chegar a 100 Vida, raízes brancas cobrem a cicatriz de Naerith. Plantas criadas por suas técnicas recebem +2 CA e pode pagar mais 3 Karma ao ativar uma nova manifestação para acrescentar um dado do mesmo tipo àquela execução, depois do crítico e dentro do teto de dois dados adicionais. A transformação ocorre uma vez, não recupera Vida ou Karma e não concede ação imediata.
 
@@ -2594,17 +2664,17 @@ Vectis percorre a linhagem Kalypso como Bênção Hereditária de Manipulação 
 
 ##### Ficha de Combate {#atargatis-kalypso-ficha}
 
-**Identidade:** Tritã · Elementalista · Etapa VII · ÁPICE TRITÃ · ECLUSAS DE HALIKARNÓS. **Vida:** 280. **Karma:** 220. **CA:** 28. **Deslocamento:** 9 m; natação 9 m. **Atributos:** Força 1 · Agilidade 5 · Constituição 10 · Intelecto 5 · Presença 10 · Espírito 12.
+**Identidade:** Tritã · Elementalista · Etapa VII · ÁPICE TRITÃ · ECLUSAS DE HALIKARNÓS. **Vida:** 180. **Karma:** 220. **CA:** 28. **Deslocamento:** 18 m; natação 18 m. **Atributos:** Força 1 · Agilidade 5 · Constituição 10 · Intelecto 5 · Presença 10 · Espírito 12.
 
 **Perícias:** Luta 3; Reflexos 3; Atletismo 2; Canalização de Karma 3; Controle Elemental 3; Manifestação de Bênção 3; Comunhão Divina 2; Liderança 3; Percepção 2; demais 0.
 
-**Reações:** 3 Reações por rodada, recuperadas no início do próprio turno. Uma defesa por ocorrência; retaliação é ataque, não outra defesa gratuita.
+**Reações:** 2 Reações por rodada, recuperadas no início do próprio turno. Uma defesa por ocorrência; retaliação é ataque, não outra defesa gratuita.
 
-**Domínios:** Técnica, Resistência e Superação. Nível máximo: Essência e dois Refinamentos de Permanência; Manifestação custa 3 Karma, Ação Extra, dura seis rodadas. Não concede ações adicionais. Uma ativação por combate, salvo exceção expressa.
+**Domínios:** Espírito (Onisciência), Resistência e Superação. Nível máximo: Essência e dois Refinamentos de Permanência; Manifestação custa 3 Karma, Ação Extra, dura seis rodadas. Não concede ações adicionais. Uma ativação por combate, salvo exceção expressa.
 
 **Resolução do arsenal:** Pague ação e Karma conforme o perfil individual. Acerto Total exige superar a CA. Acerto Parcial vai do limiar Parcial até CA − 1. Na igualdade exata com a CA, compare o Atributo usado no ataque ao regente da CA do defensor: somente o atacante com Atributo maior obtém Total; menor ou igual produz Parcial. Um 20 natural que acerta dobra apenas os dados-base do ataque, salvo a vedação expressa do retorno de Reflexio; dano contínuo ambiental não tem crítico. Dados adicionais e bônus fixos entram uma vez. Área compara uma rolagem separadamente à defesa de cada alvo; não some os dados de modos alternativos no mesmo alvo.
 
-**Arma principal - Clavis Pelagi:** Um cetro físico de bronze azul, curto o bastante para a mão direita, cuja cabeça reproduz a chave de uma comporta. Exige uma mão, Força 1 e ocupa 1 espaço. O braço hidrostático não conta como segunda mão. Focal: Espírito + Canalização de Karma; Precisa: +2 no ataque básico apenas quando uma abertura concreta já existir, sem acumular outra propriedade Precisa. Ataque básico: Principal, 0 Karma, alcance 12 m, maior de 6d20 +10 contra CA, dano 1d8 Kármico/contundente. Total causa o dado integral; Parcial, metade arredondada para baixo; Falha, nada. Na igualdade com a CA, compare Espírito 12 ao regente da defesa. Os ataques próprios do cetro não acrescentam seu dado às técnicas, nem recebem automaticamente os alcances ou alvos do arsenal soberano.
+**Arma principal - Clavis Pelagi:** Âncora espectral de bronze azul, chamada Âncora do Holandês Voador, ligada por corrente ao braço hidrostático. Vectis a conduz com a mão direita. Principal, 3 m, Espírito + Canalização de Karma contra CA. Total: 1d10 contundente. Parcial: metade. Jera está inscrita na âncora.
 
 **Arsenal rúnico - Runa da Hélice Dupla (Jera):** Runa da Hélice Dupla (Jera) - Grau III. Retém 4 Karma e ocupa uma vaga pessoal; na reserva cheia de 220, são 216 livres e 4 retidos. Enquanto armada: Ao errar um ataque (Falha), você recupera 1m de deslocamento livre. Estouro: Cria um eco kármico do golpe: causa +2d6 de dano e atinge também um segundo inimigo a até 2m do primeiro. O Estouro acompanha a resolução indicada, sem ataque adicional; dados extras entram antes do Parcial, sem multiplicação por crítico. Falha não causa dano nem aplica condições. Condições seguem a gravidade do Capítulo 7. Estourar libera a vaga e encerra a passiva; o Karma retido só fica disponível ao fim da cena. Reinscrever exige Principal, contato com o suporte e nova retenção disponível, sem antecipar a liberação anterior. Jera pertence somente ao cetro; o eco afeta um segundo inimigo a até 2 m do primeiro, resolvido contra sua própria CA e defesa, sem duplicar o dano-base da arma ou técnicas soberanas.
 
@@ -2617,6 +2687,8 @@ Vectis percorre a linhagem Kalypso como Bênção Hereditária de Manipulação 
 **Traço 3:** Vectis — Manipulação Vetorial: a linhagem Kalypso altera direção, sentido e módulo de forças cinéticas. O braço hidrostático ocupa o lugar do membro esquerdo arrancado por Valac; não concede uma Ação Principal, uma mão de equipamento ou um ataque gratuito. A inversão amplificada de Reflexio Vectoris duplica os dados-base nos termos da técnica, consumindo 30 Karma e uma Reação; um retorno não pode originar outro retorno.
 
 **Traço 4:** Perfis soberanos: custos, Graus, dados, defesa e efeitos descritos neste arsenal são os valores próprios destes ataques. Não os substitua pela progressão genérica da tabela de criação. Pague o Karma na declaração e a ação na execução; preparação interrompida não reembolsa. Acerto Parcial e Falha obedecem à resolução escrita em cada técnica.
+
+**Traço 5:** Caminho da Maré sem Coroa — despertou após a derrota para Valac. Imposição: Extra, 8 Karma, uma vez por cena, manutenção 1 Karma no início dos turnos seguintes. Axiomas: nenhuma coroa governa todas as águas e toda Lei deve sustentar-se diante de quem a contesta. Uma vez por rodada, Reação para disputar uma ativação percebida de Bênção ou Caminho a até 15 m. Em vitória, anula a ativação, com ação e recursos já gastos. Uma Principal disputa um efeito ativo para suspendê-lo até o início do próximo turno dela. Use Espírito + Manifestação de Bênção, maior de 6d20 +10, ou 7d20 +10 com Superação. Oponha ao resultado da fonte, ou ao atributo e perícia regentes quando automática; empate favorece o portador. Afirma uma vez por cena ao vencer uma disputa significativa. Culminar com o Martelo custa +4 Karma, Afirmação e Ápice; anuncie até três portadores e um efeito por portador no preparo. Após Total contra um anunciado, vença nova disputa para encerrar o efeito escolhido. Ao concluir a Culminação, a Imposição termina e Atargatis fica Exausta.
 
 ###### 1 · Spearhead Glacial — Cuspis Glacialis {#atargatis-kalypso-1}
 
@@ -2636,7 +2708,7 @@ Vectis percorre a linhagem Kalypso como Bênção Hereditária de Manipulação 
 
 **Descrição:** O chão embranquece como os lábios de um afogado. Costelas de gelo sobem pelas bordas da área e se encontram acima das cabeças, fechando um mausoléu cuja espessura engole os contornos do mundo exterior. Na junção entre a parede e o solo, o frio se agarra a tornozelos, tendões e juntas; quem tenta saltar descobre que o próprio corpo chegou tarde ao movimento.
 
-**Fonte e Grau:** Gelo IV. **Uso:** Principal, 30 Karma. **Alcance e alvos:** 20 m; domo de até 4 m de raio e 4 m de altura.
+**Fonte e Grau:** Gelo IV. **Uso:** Principal, 30 Karma. **Alcance e alvos:** 20 m; domo de até 25 m de raio e 5 m de altura.
 
 **Preparação:** Sem turno de preparação; declare antes da rolagem.
 
@@ -2656,7 +2728,7 @@ Vectis percorre a linhagem Kalypso como Bênção Hereditária de Manipulação 
 
 **Teste e limiares:** Espírito + Controle Elemental: maior de 6d20 +10 contra a CA de cada alvo; Acerto Total exige superar a CA; Acerto Parcial vai de metade da CA, arredondada para baixo, até CA − 1; na igualdade exata com a CA, compare Espírito do ataque ao Atributo regente da CA do defensor: Espírito maior produz Total, menor ou igual produz Parcial.
 
-**Resolução mecânica:** Escolha um centro sobre água, solo molhado ou superfície previamente umedecida; a coluna atinge todas as criaturas no volume, inclusive aliados. Para esta rolagem, ignore até 5 pontos do bônus de CA proveniente de armadura natural ou metálica: desconte apenas essa contribuição, depois recalcule a CA Parcial pela metade da CA resultante. Não remova CA de Agilidade, tamanho, classe, escudo físico ou cobertura. Total causa 2d8 Elemental / Vapor; parcial metade; falha nada. A proteção elemental contra Vapor usa metade da maior defesa parental de Água e Fogo; não se subtraem outros 5 pontos de Resistência além da exclusão de armadura já descrita. O calor deforma rebites e revestimentos na prosa, mas não destrói permanentemente uma ficha de equipamento sem regra específica. Um impacto único: não reaplique dano no turno seguinte. A superfície do próprio Mausoléu e a área de Vapor Caligo contam como umidade para escolher o centro. Essa combinação não atravessa cobertura total do domo nem repete dano já aplicado pela névoa.
+**Resolução mecânica:** Escolha um centro sobre água, solo molhado ou superfície previamente umedecida; a coluna atinge as criaturas no volume, poupando os aliados escolhidos na declaração. Para esta rolagem, ignore até 5 pontos do bônus de CA proveniente de armadura natural ou metálica: desconte apenas essa contribuição, depois recalcule a CA Parcial pela metade da CA resultante. Não remova CA de Agilidade, tamanho, classe, escudo físico ou cobertura. Total causa 2d8 Elemental / Vapor; parcial metade; falha nada. A proteção elemental contra Vapor usa metade da maior defesa parental de Água e Fogo; não se subtraem outros 5 pontos de Resistência além da exclusão de armadura já descrita. O calor deforma rebites e revestimentos na prosa, mas não destrói permanentemente uma ficha de equipamento sem regra específica. Um impacto único: não reaplique dano no turno seguinte. A superfície do próprio Mausoléu e a área de Vapor Caligo contam como umidade para escolher o centro. Essa combinação não atravessa cobertura total do domo nem repete dano já aplicado pela névoa.
 
 **Limites:** Uma execução por Ação Principal; pagar novamente exige outra ação disponível.
 
@@ -2684,7 +2756,7 @@ Vectis percorre a linhagem Kalypso como Bênção Hereditária de Manipulação 
 
 **Teste e limiares:** Espírito + Controle Elemental: maior de 6d20 +10 contra a CA de cada alvo; Acerto Total exige superar a CA; Acerto Parcial vai de metade da CA, arredondada para baixo, até CA − 1; na igualdade exata com a CA, compare Espírito do ataque ao Atributo regente da CA do defensor: Espírito maior produz Total, menor ou igual produz Parcial.
 
-**Resolução mecânica:** Total causa 1d10 de dano cortante puro, registrado como Marcial/cortante nesta execução; parcial causa metade. Puro significa que não há segunda parcela elemental, e não que ignora toda defesa. Após qualquer acerto, role 1d100 uma única vez: de 1 a 30 aplica Sangramento Profundo; de 31 a 100 não aplica. A condição afeta criaturas vivas, Abissais e constructos por perda de sangue, fluido ou integridade estrutural, sem exigir hemomancia. Causa 1d8 do mesmo tipo no início de cada um dos próximos três turnos do alvo. Uma Principal e Intelecto + Medicina CD 19, ou Intelecto + Criação CD 19 para constructos, encerram a condição em sucesso; falha gasta a ação. Outra aplicação renova o prazo sem duplicar pulsos. Falha no ataque não rola a chance. A imunidade a Sangrando comum não impede automaticamente esta lesão estrutural nomeada.
+**Resolução mecânica:** Total: 1d10 Marcial/cortante e Sangramento Profundo por três turnos, 1d8 no início de cada turno. Se após um pulso o alvo se mover voluntariamente mais de 3 m, o próximo pulso sobe a 1d10. Parcial: metade, sem Sangramento. Uma Principal de Medicina CD 19, ou Criação CD 19 em constructo, encerra o estado. Reaplicar renova a duração.
 
 **Limites:** Uma execução por Ação Principal; pagar novamente exige outra ação disponível.
 
@@ -2698,7 +2770,7 @@ Vectis percorre a linhagem Kalypso como Bênção Hereditária de Manipulação 
 
 **Teste e limiares:** Espírito + Controle Elemental: maior de 6d20 +10 contra a CA de cada alvo; Acerto Total exige superar a CA; Acerto Parcial vai de metade da CA, arredondada para baixo, até CA − 1; na igualdade exata com a CA, compare Espírito do ataque ao Atributo regente da CA do defensor: Espírito maior produz Total, menor ou igual produz Parcial.
 
-**Resolução mecânica:** Total causa 2d10 Elemental / Pressão, descritor contundente; parcial causa metade. Após qualquer acerto, o alvo faz Constituição + Atletismo CD 19, a resistência física do sistema. Falha aplica Fratura de Compressão: −2 em testes físicos regidos por Força, Agilidade ou Constituição durante dois turnos próprios, encerrando ao fim do segundo. Constructos sofrem a mesma penalidade por deformação estrutural. Sucesso evita apenas a fratura, não o dano já acertado. A penalidade não acumula consigo; renovar reinicia o prazo. Falha no ataque não causa dano nem resistência secundária. Não use uma Perícia inexistente chamada Resistência.
+**Resolução mecânica:** Total: 2d10 Pressão. Parcial: metade. Após qualquer acerto, Constituição + Atletismo CD 19. Em falha, Fratura de Compressão impõe −2 nos próximos dois testes regidos por Força, Agilidade ou Constituição; cada teste consome uma aplicação. Não acumula.
 
 **Limites:** Uma execução por Ação Principal; pagar novamente exige outra ação disponível.
 
@@ -2712,7 +2784,7 @@ Vectis percorre a linhagem Kalypso como Bênção Hereditária de Manipulação 
 
 **Teste e limiares:** Agilidade + Luta: maior de 3d20 +10 contra CA; 1 natural selecionado falha.
 
-**Resolução mecânica:** Ataque corpo a corpo com o braço direito; não exige que tenha sofrido dano antes e não é uma reação gratuita. Total causa 1d10 Marcial/contundente e empurra 4 m diretamente para longe dela. Parcial causa metade, sem empurrão; falha nada. O deslocamento forçado termina no primeiro obstáculo ou espaço ocupado e não produz outro dado de dano por colisão. Não atravessa paredes, não cria um ataque de oportunidade próprio e não derruba automaticamente. Um efeito que impeça empurrões preserva o dano do acerto. Como alternativa ao empurrão no Acerto Total, pode interromper o alvo no espaço ocupado, deixando-o Lento até o início do próximo turno dela. A escolha é declarada antes da rolagem; não combina Lento e empurrão, nem acrescenta dano.
+**Resolução mecânica:** Agilidade + Luta contra CA. Total: 1d10 Marcial/contundente e Abalado até o fim do próximo turno da vítima; −2 no próximo teste de ataque nesse prazo. Parcial: metade, sem estado.
 
 **Limites:** Uma execução por Ação Principal; pagar novamente exige outra ação disponível.
 
@@ -2768,7 +2840,7 @@ Vectis percorre a linhagem Kalypso como Bênção Hereditária de Manipulação 
 
 **Teste e limiares:** O teste de manifestação contra as CAs é feito na liberação, depois de validar os três Domínios.
 
-**Requisitos:** Requer os três Domínios de Técnica, Resistência e Superação manifestados na liberação.
+**Requisitos:** Requer os três Domínios de Onisciência, Resistência e Superação manifestados na liberação.
 
 **Preparação e liberação:** Uma Principal prepara a massa, paga 60 Karma e marca o centro; a Principal seguinte a lança.
 
@@ -3304,9 +3376,9 @@ Nammu reconheceu Atargatis após os três anos de disputa. Agora exige corredore
 
 ##### Ficha de Combate {#nammu-salacia-ficha}
 
-**Identidade:** Tritã · Tanque · Etapa VI · RAINHA TRITÃ SUBMERSA. **Vida:** 150. **Karma:** 96. **CA:** 26. **Deslocamento:** 9 m; natação 9 m. **Atributos:** Força 5 · Agilidade 4 · Constituição 8 · Intelecto 6 · Presença 6 · Espírito 7.
+**Identidade:** Tritã · Tanque · Etapa VI · RAINHA TRITÃ SUBMERSA. **Vida:** 130. **Karma:** 96. **CA:** 26. **Deslocamento:** 9 m; natação 9 m. **Atributos:** Força 5 · Agilidade 3 · Constituição 8 · Intelecto 8 · Presença 5 · Espírito 7.
 
-**Perícias:** Luta 2; Reflexos 2; Atletismo 3; Canalização de Karma 2; Controle Elemental 3; Liderança 2; Investigação 2; Percepção 2; demais 0.
+**Perícias:** Luta 2; Reflexos 2; Atletismo 2; Canalização de Karma 2; Controle Elemental 2; Liderança 2; Investigação 2; Percepção 2; demais 0.
 
 **Reações:** 2 Reações por rodada, recuperadas no início do próprio turno. Uma defesa por ocorrência; retaliação é ataque, não outra defesa gratuita.
 
@@ -3314,7 +3386,7 @@ Nammu reconheceu Atargatis após os três anos de disputa. Agora exige corredore
 
 **Resolução do arsenal:** Pague ação e Karma conforme o perfil individual. Acerto Total exige superar a CA. Acerto Parcial vai do limiar Parcial até CA − 1. Na igualdade exata com a CA, compare o Atributo usado no ataque ao regente da CA do defensor: somente o atacante com Atributo maior obtém Total; menor ou igual produz Parcial. Um 20 natural que acerta dobra apenas os dados-base do ataque, salvo a vedação expressa do retorno de Reflexio; dano contínuo ambiental não tem crítico. Dados adicionais e bônus fixos entram uma vez. Área compara uma rolagem separadamente à defesa de cada alvo; não some os dados de modos alternativos no mesmo alvo.
 
-**Arma principal - Haste da Válvula:** Uma lança física de haste vedada e ponta em forma de válvula tripartida, usada como apoio nas galerias de Ápsu. Exige duas mãos, Força 2 e ocupa 2 espaços. Focal: Espírito + Controle Elemental. Alcance: contato a até 5 m; alvos a até 2 m impõem Desvantagem ao ataque da lança. Empunhá-la não aumenta a CA 26 nem concede defesa adicional. Ataque básico: Principal, 0 Karma, maior de 4d20 +10 contra CA, dano 1d8 Kármico/perfurante; a Desvantagem de contato reduz essa reserva em 1d20. Total causa o dado integral; Parcial, metade arredondada para baixo; Falha, nada. Na igualdade com a CA, compare Espírito 7 ao regente da defesa. A lança não acrescenta seu dano às técnicas de Água ou ao escudo de Claustrum Bathys.
+**Arma principal - Haste da Válvula:** Uma lança física de haste vedada e ponta em forma de válvula tripartida, usada como apoio nas galerias de Ápsu. Exige duas mãos, Força 2 e ocupa 2 espaços. Focal: Espírito + Controle Elemental. Alcance: contato a até 5 m; alvos a até 2 m impõem Desvantagem ao ataque da lança. Empunhá-la não aumenta a CA 26 nem concede defesa adicional. Ataque básico: Principal, 0 Karma, maior de 4d20 +5 contra CA, dano 1d8 Kármico/perfurante; a Desvantagem de contato reduz essa reserva em 1d20. Total causa o dado integral; Parcial, metade arredondada para baixo; Falha, nada. Na igualdade com a CA, compare Espírito 7 ao regente da defesa. A lança não acrescenta seu dano às técnicas de Água ou ao escudo de Claustrum Bathys.
 
 **Arsenal rúnico - Runa do Alcance Estendido (Elhaz):** Runa do Alcance Estendido (Elhaz) - Grau I. Retém 2 Karma e ocupa uma vaga pessoal; na reserva cheia de 96, são 94 livres e 2 retidos. Enquanto armada: Aumenta o alcance de ataques corpo a corpo em +1,5m ou à distância em +6m. Estouro: O ataque ignora cobertura parcial e soma +2 no teste de acerto. O Estouro acompanha a resolução indicada, sem ataque adicional; dados extras entram antes do Parcial, sem multiplicação por crítico. Falha não causa dano nem aplica condições. Condições seguem a gravidade do Capítulo 7. Estourar libera a vaga e encerra a passiva; o Karma retido só fica disponível ao fim da cena. Reinscrever exige Principal, contato com o suporte e nova retenção disponível, sem antecipar a liberação anterior. Elhaz pertence à Haste da Válvula: o contato passa de 5 m para 6,5 m. Não estende áreas nem técnicas que não usem a lança.
 
@@ -3426,13 +3498,13 @@ Nammu reconheceu Atargatis após os três anos de disputa. Agora exige corredore
 
 **Descrição:** Claustrum Bathys se fecha como um dique de emergência. As paredes respiram com o esforço da rainha: cada golpe abre uma rachadura que permanece, e proteger a passagem exige que ela abandone a ofensiva.
 
-**Fonte e Grau:** Água V. **Uso:** Principal, 18 Karma. **Alcance e alvos:** até dois aliados num raio de 4 m.
+**Fonte e Grau:** Água IV. **Uso:** Principal, 18 Karma. **Alcance e alvos:** até dois aliados num raio de 4 m.
 
 **Preparação:** Sem preparação adicional.
 
 **Teste e limiares:** Automático.
 
-**Ativação:** Uma Principal e 18 Karma criam uma única reserva compartilhada de Escudo 2d8, rolada uma vez, para até dois aliados escolhidos num raio de 4 m centrado em Nammu.
+**Ativação:** Uma Principal e 18 Karma criam uma única reserva compartilhada de Escudo 3d8, rolada uma vez, para até dois aliados escolhidos num raio de 4 m centrado em Nammu.
 
 **Reserva compartilhada:** Não é um Escudo por aliado, não regenera e não acumula com outros Escudos: use o maior em cada ocorrência, sem descontar ambos.
 
@@ -3765,7 +3837,9 @@ Jurou vingança contra os deuses e as raças que participaram do massacre. Suas 
 
 **Requisitos e escolha do modo:** Exige os cinco Domínios manifestados em ambos os modos. Pague 120 Karma e escolha o modo na preparação, sem poder trocá-lo na liberação.
 
-**Modo Longo:** Modo Longo: linha de 50 m de comprimento e 10 m de largura, origem na soberana, um teste de Espírito + Canalização, maior de 6d20 +10, contra cada CA; total 5d12 de dano espacial irreduzível, parcial metade, falha nada.
+**Modo Longo:** Modo Longo: linha de 50 m de comprimento e 10 m de largura, origem na soberana, um teste de Espírito + Canalização, maior de 6d20 +10, contra cada CA; total 6d12 de dano espacial irreduzível e Caído, parcial metade, falha nada.
+
+**Terreno fraturado:** A faixa é Terreno Difícil para todos até o início do segundo turno seguinte de Ummu.
 
 **Proteções no Modo Longo:** Essa parcela ignora Resistência, reduções numéricas e Escudo, chegando diretamente à Vida sem consumir o Escudo ultrapassado.
 
@@ -3794,15 +3868,15 @@ Cada planeta é uma ferramenta de órbita e gravidade, não uma cópia astronôm
 
 ##### Ficha de Combate {#asteria-hubur-ficha}
 
-**Identidade:** Abissal · Conjurador · Etapa VII · PRIMEIRA PRINCESA · REGENTE DE HUBUR. **Vida:** 340. **Karma:** 250. **CA:** 29. **Deslocamento:** 9 m. **Atributos:** Força 1 · Agilidade 7 · Constituição 7 · Intelecto 9 · Presença 5 · Espírito 12.
+**Identidade:** Abissal · Conjurador · Etapa VII · PRIMEIRA PRINCESA · REGENTE DE HUBUR. **Vida:** 220. **Karma:** 200. **CA:** 30. **Deslocamento:** 20 m. **Atributos:** Força 1 · Agilidade 7 · Constituição 7 · Intelecto 9 · Presença 5 · Espírito 12.
 
-**Perícias:** Luta 1; Reflexos 3; Atletismo 2; Canalização de Karma 3; Manifestação de Bênção 3; Ocultismo 3; Percepção 3; Investigação 3; demais 0.
+**Perícias:** Luta 1; Reflexos 3; Atletismo 2; Canalização de Karma 3; Manifestação de Bênção 3; Ocultismo 2; Percepção 2; Investigação 2; demais 0.
 
-**Reações:** 3 Reações por rodada, recuperadas no início do próprio turno.
+**Reações:** 1 Reações por rodada, recuperadas no início do próprio turno. Uma defesa por ocorrência; retaliação é ataque, não outra defesa gratuita.
 
 **Domínios:** Velocidade, Técnica, Superação e Resistência. Nível máximo: Essência e dois Refinamentos de Permanência; Manifestação custa 3 Karma, Ação Extra, dura seis rodadas. Não concede ações adicionais. Uma ativação por combate, salvo exceção expressa. Convicções de Técnica e Velocidade não concedem uma quarta ativação nem usos adicionais de Manifestação.
 
-**Resolução:** Uma Reação responde a um evento; não se acumulam duas defesas na mesma resolução. Ataques de área usam um teste contra cada CA; aliados também são atingidos, salvo seleção expressa. Parcial causa metade do dano, arredondada para baixo, sem efeito adicional; falha não causa dano nem condição. Um 20 natural que acerta dobra só os dados-base. Reduções de custo não reduzem custos extraordinários declarados.
+**Resolução do arsenal:** Pague ação e Karma conforme o perfil individual. Acerto Total exige superar a CA. Acerto Parcial vai do limiar Parcial até CA − 1. Na igualdade exata com a CA, compare o Atributo usado no ataque ao regente da CA do defensor: somente o atacante com Atributo maior obtém Total; menor ou igual produz Parcial. Um 20 natural que acerta dobra apenas os dados-base do ataque, salvo a vedação expressa do retorno de Reflexio; dano contínuo ambiental não tem crítico. Dados adicionais e bônus fixos entram uma vez. Área compara uma rolagem separadamente à defesa de cada alvo; não some os dados de modos alternativos no mesmo alvo.
 
 **Traço 1:** Gravidade é expressão própria da Bênção Astrônoma, registrada como dano Kármico; não cria um sétimo elemento primordial nem altera as nove raças. A Convicção de Agilidade corresponde ao Domínio de Velocidade do Capítulo 11; não cria um sexto Domínio.
 
@@ -3810,113 +3884,159 @@ Cada planeta é uma ferramenta de órbita e gravidade, não uma cópia astronôm
 
 **Traço 3:** Cosmogênese: não pode manter mais de três astros regulares simultâneos; invocar o quarto dissipa o mais antigo. Astros são estruturas da bênção, não invocações com turnos próprios.
 
+**Traço 4:** Penalidades de CA de Urano, Júpiter e Vênus não se somam. Se coincidirem, aplique uma e consuma as que disparariam nesse ataque.
+
 ###### 1 · Estrela Cadente {#asteria-hubur-1}
+
+**Descrição:** Estrela Cadente
 
 **Fonte e Grau:** Astrônoma IV. **Uso:** Principal, 10 Karma. **Alcance e alvos:** 30 m.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 2d10 de dano Kármico. Um astro artificial de um metro percorre a rota anunciada; no total empurra 2 m. É técnica regular, não assinatura.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Total: 3d8 kármico. Empurra até 2 m. Se obstáculo sólido interromper o trajeto, deixa Caído sem dano extra. Parcial: metade sem efeito adicional.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ###### 2 · Netuno {#asteria-hubur-2}
 
+**Descrição:** Netuno
+
 **Fonte e Grau:** Astrônoma IV. **Uso:** Principal, 9 Karma. **Alcance e alvos:** 20 m; um alvo.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 1d8 de dano Kármico. Uma órbita externa reduz o próximo deslocamento do alvo em 3 m, até o próximo turno, mínimo 0.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Total: 2d8 kármico. Reduz em 4 m o próximo deslocamento voluntário; se utilizado, o primeiro ataque à distância contra o alvo recebe +2 até o fim do turno dele. Parcial: metade sem efeito adicional.
 
 **Limites:** Uma vez por rodada; um astro de até 3 m por técnica, duração máxima duas rodadas; não acumula reduções de movimento acima de 6 m por turno; destruir astro CA 20, Vida 15 encerra seu controle.
 
 ###### 3 · Urano {#asteria-hubur-3}
 
+**Descrição:** Urano
+
 **Fonte e Grau:** Astrônoma IV. **Uso:** Principal, 9 Karma. **Alcance e alvos:** 20 m; um alvo.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 1d8 de dano Kármico. No total inverte o eixo de apoio e aplica Caído; levantar usa Movimento.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Total: 2d8 kármico. Deixa Caído. Ao levantar até o fim do próximo turno dele, sofre −2 CA contra o próximo ataque corpo a corpo nesse turno. Parcial: metade sem efeito adicional.
 
 **Limites:** Uma vez por rodada; um astro de até 3 m por técnica, duração máxima duas rodadas; não acumula reduções de movimento acima de 6 m por turno; destruir astro CA 20, Vida 15 encerra seu controle.
 
 ###### 4 · Saturno {#asteria-hubur-4}
 
+**Descrição:** Saturno
+
 **Fonte e Grau:** Astrônoma IV. **Uso:** Principal, 9 Karma. **Alcance e alvos:** 20 m; um alvo.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 1d8 de dano Kármico. No total um anel impede Ação Extra até o próximo turno; o alvo pode gastar Principal e Atletismo CD 20 para dissipá-lo antes.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Total: 2d8 kármico. Impede Ação Extra até o fim do próximo turno do alvo. Principal e Força + Atletismo CD 20 rompem o anel e permitem passo livre de 2 m. Parcial: metade sem efeito adicional.
 
 **Limites:** Uma vez por rodada; um astro de até 3 m por técnica, duração máxima duas rodadas; não acumula reduções de movimento acima de 6 m por turno; destruir astro CA 20, Vida 15 encerra seu controle.
 
 ###### 5 · Júpiter {#asteria-hubur-5}
 
+**Descrição:** Júpiter
+
 **Fonte e Grau:** Astrônoma IV. **Uso:** Principal, 9 Karma. **Alcance e alvos:** 20 m; um alvo.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 1d8 de dano Kármico. No total puxa 4 m em direção ao astro até espaço livre, sem atravessar cobertura; nunca termina dentro dele.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Total: 2d8 kármico. Puxa 4 m ao astro. Se terminar a 2 m dele, −2 CA contra o próximo ataque de Astrônoma até o fim do próximo turno de Asteria. Parcial: metade sem efeito adicional.
 
 **Limites:** Uma vez por rodada; um astro de até 3 m por técnica, duração máxima duas rodadas; não acumula reduções de movimento acima de 6 m por turno; destruir astro CA 20, Vida 15 encerra seu controle.
 
 ###### 6 · Marte {#asteria-hubur-6}
 
+**Descrição:** Marte
+
 **Fonte e Grau:** Astrônoma IV. **Uso:** Principal, 9 Karma. **Alcance e alvos:** 20 m; um alvo.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 1d8 de dano Kármico. No total desvia a mira: −2 no próximo ataque à distância antes do próximo turno.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Total: 2d8 kármico. −2 no primeiro ataque à distância do alvo e o primeiro ataque à distância contra ele ignora Cobertura Parcial até o fim do próximo turno dele. Parcial: metade sem efeito adicional.
 
 **Limites:** Uma vez por rodada; um astro de até 3 m por técnica, duração máxima duas rodadas; não acumula reduções de movimento acima de 6 m por turno; destruir astro CA 20, Vida 15 encerra seu controle.
 
 ###### 7 · Terra {#asteria-hubur-7}
 
+**Descrição:** Terra
+
 **Fonte e Grau:** Astrônoma IV. **Uso:** Principal, 9 Karma. **Alcance e alvos:** 20 m; um alvo.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 1d8 de dano Kármico. No total fixa uma faixa de 3 m de terreno difícil por duas rodadas; não transforma seres vivos em terreno.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Total: 2d8 kármico. Faixa de 3 m de Terreno Difícil por duas rodadas. O alvo perde uma Reação disponível na primeira travessia voluntária da faixa. Parcial: metade sem efeito adicional.
 
 **Limites:** Uma vez por rodada; um astro de até 3 m por técnica, duração máxima duas rodadas; não acumula reduções de movimento acima de 6 m por turno; destruir astro CA 20, Vida 15 encerra seu controle.
 
 ###### 8 · Vênus {#asteria-hubur-8}
 
+**Descrição:** Vênus
+
 **Fonte e Grau:** Astrônoma IV. **Uso:** Principal, 9 Karma. **Alcance e alvos:** 20 m; um alvo.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 1d8 de dano Kármico. No total uma lente luminosa aplica Ofuscado por uma rodada; Reflexos CD 20 ao iniciar o turno encerra.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Total: 2d8 kármico. Ofuscado e −2 CA contra o primeiro ataque à distância até o fim do próximo turno do alvo. Agilidade + Reflexos CD 20 no início do turno encerra ambos. Parcial: metade sem efeito adicional.
 
 **Limites:** Uma vez por rodada; um astro de até 3 m por técnica, duração máxima duas rodadas; não acumula reduções de movimento acima de 6 m por turno; destruir astro CA 20, Vida 15 encerra seu controle.
 
 ###### 9 · Mercúrio {#asteria-hubur-9}
 
+**Descrição:** Mercúrio
+
 **Fonte e Grau:** Astrônoma IV. **Uso:** Principal, 9 Karma. **Alcance e alvos:** 20 m; um alvo.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 1d8 de dano Kármico. No total marca o próximo ponto de parada do alvo; a primeira vez que ele sair dali até o próximo turno, perde 2 m do deslocamento restante, sem dano adicional.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Total: 2d8 kármico. Marca onde o alvo parar após o próximo deslocamento voluntário. Na primeira saída voluntária do ponto, até o fim do próximo turno dele, perde 2 m restantes e sofre 1d6 kármico. Parcial: metade sem efeito adicional.
 
 **Limites:** Uma vez por rodada; um astro de até 3 m por técnica, duração máxima duas rodadas; não acumula reduções de movimento acima de 6 m por turno; destruir astro CA 20, Vida 15 encerra seu controle.
 
 ###### Assinatura · Horizonte Cosmológico — Universo de Bolso Infinito {#asteria-hubur-10}
 
+**Descrição:** Horizonte Cosmológico — Universo de Bolso Infinito
+
 **Fonte e Grau:** Astrônoma V. **Uso:** Principal, 24 Karma. **Alcance e alvos:** raio de 20 m centrado nela.
 
-**Preparação:** Uma Principal; quatro Domínios ativos; anuncia o perímetro luminoso. **Teste:** Espírito + Manifestação de Bênção em oposição.
+**Preparação:** Uma Principal; quatro Domínios ativos; anuncia o perímetro luminoso.
 
-**Efeito:** Inclui a princesa e todas as criaturas na área. Espírito + Manifestação de Bênção contra Espírito + Ocultismo ou Presença + Liderança, escolha de cada defensor; empate preserva o defensor na realidade. Não existe parcial. Cada criatura capturada pode tentar romper na primeira Principal por nova oposição; vitória a liberta na posição de entrada. O interior parece infinito, mas o espaço de jogo e a saída obedecem ao percurso descrito. Nas rodadas 1 a 7 os astros se desfazem: técnicas planetárias ganham +1d6 de dano adicional, uma vez por execução, sem ampliar penalidades ou impedir saída. Ao fim da 7ª rodada de Asteria, todos os ainda presentes, inclusive ela, são colocados num ponto comum a 30 m de um portal visível. Rodadas 8, 9 e 10 oferecem três turnos completos de fuga antes do 11º início do turno dela. Durante o colapso, a partir desse reposicionamento, qualquer ocupante pode gastar Principal em Atletismo, Acrobacia ou Canalização de Karma (Controle de Karma), CD 18: sucesso avança +6 m, falha não avança por esse impulso. Movimento normal continua permitido. A rota não pode ser alongada, fechada ou soterrada; restrições planetárias de movimento somadas limitam-se a 6 m por turno. Asteria também deve atravessar o portal. Cair a 0 Vida ou dissipar a fronteira por oposição de Canalização, CD 24 e Principal, devolve todos sem explosão.
+**Teste e limiares:** Espírito + Manifestação de Bênção em oposição.
+
+**Resolução mecânica:** Inclui a princesa e todas as criaturas na área. Espírito + Manifestação de Bênção contra Espírito + Ocultismo ou Presença + Liderança, escolha de cada defensor; empate preserva o defensor na realidade. Não existe parcial. Cada criatura capturada pode tentar romper na primeira Principal por nova oposição; vitória a liberta na posição de entrada. O interior parece infinito, mas o espaço de jogo e a saída obedecem ao percurso descrito. Nas rodadas 1 a 7 os astros se desfazem: técnicas planetárias ganham +1d6 de dano adicional, uma vez por execução, sem ampliar penalidades ou impedir saída. Ao fim da 7ª rodada de Asteria, todos os ainda presentes, inclusive ela, são colocados num ponto comum a 30 m de um portal visível. Rodadas 8, 9 e 10 oferecem três turnos completos de fuga antes do 11º início do turno dela. Durante o colapso, a partir desse reposicionamento, qualquer ocupante pode gastar Principal em Atletismo, Acrobacia ou Canalização de Karma (Controle de Karma), CD 18: sucesso avança +6 m, falha não avança por esse impulso. Movimento normal continua permitido. A rota não pode ser alongada, fechada ou soterrada; restrições planetárias de movimento somadas limitam-se a 6 m por turno. Asteria também deve atravessar o portal. Cair a 0 Vida ou dissipar a fronteira por oposição de Canalização, CD 24 e Principal, devolve todos sem explosão.
 
 **Limites:** Uma vez por combate; manter custa 2 Karma a cada início de turno a partir do segundo. Se não pagar, devolve todos. O relógio começa no turno da captura, rodada 1; nenhuma manobra reinicia a contagem.
 
 ###### Assinatura · Big Bang {#asteria-hubur-11}
 
+**Descrição:** Big Bang
+
 **Fonte e Grau:** Astrônoma V. **Uso:** Reação, 20 Karma. **Alcance e alvos:** todo o universo de bolso ainda ocupado.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Só dispara no 11º início do turno de Asteria, antes das ações normais, consumindo sua Reação e o custo. Causa 2d30 Kármico aos que não atravessaram a saída, incluindo Asteria se ainda estiver dentro. Uma rolagem de Espírito + Manifestação de Bênção contra cada CA; parcial metade, falha nada. Depois todos são devolvidos à posição de entrada livre mais próxima. Sair pelo portal evita completamente esse dano. Se Asteria estiver inconsciente, sem Reação ou Karma, a fronteira se desfaz sem explosão.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Só dispara no 11º início do turno de Asteria, antes das ações normais, consumindo sua Reação e o custo. Causa 2d30 Kármico aos que não atravessaram a saída, incluindo Asteria se ainda estiver dentro. Uma rolagem de Espírito + Manifestação de Bênção contra cada CA; parcial metade, falha nada. Depois todos são devolvidos à posição de entrada livre mais próxima. Sair pelo portal evita completamente esse dano. Se Asteria estiver inconsciente, sem Reação ou Karma, a fronteira se desfaz sem explosão.
 
 **Limites:** Uma vez por combate; exige Horizonte Cosmológico ainda ativo; não pode antecipar o 11º turno nem atingir quem escapou.
 
@@ -3933,15 +4053,15 @@ Discute com a mãe sobre os mortos que uma cadeia de reações produziria fora d
 
 ##### Ficha de Combate {#lachesis-hubur-ficha}
 
-**Identidade:** Abissal · Alquimista · Etapa VI · SEGUNDA PRINCESA ABISSAL · CHEFE. **Vida:** 330. **Karma:** 190. **CA:** 27. **Deslocamento:** 9 m. **Atributos:** Força 3 · Agilidade 6 · Constituição 9 · Intelecto 10 · Presença 6 · Espírito 10.
+**Identidade:** Abissal · Alquimista · Etapa VI · SEGUNDA PRINCESA ABISSAL · CHEFE. **Vida:** 170. **Karma:** 280. **CA:** 25. **Deslocamento:** 9 m. **Atributos:** Força 3 · Agilidade 6 · Constituição 6 · Intelecto 14 · Presença 6 · Espírito 10.
 
-**Perícias:** Luta 2; Reflexos 3; Atletismo 3; Criação 3; Medicina 3; Canalização de Karma 3; Manifestação de Bênção 3; Percepção 2; demais 0.
+**Perícias:** Luta 2; Reflexos 2; Atletismo 2; Criação 2; Medicina 2; Canalização de Karma 2; Manifestação de Bênção 2; Percepção 2; Investigação 2; Ocultismo 2. Demais perícias mentais e sociais no nível 1. Demais 0.
 
-**Reações:** 3 Reações por rodada, recuperadas no início do próprio turno.
+**Reações:** 1 Reações por rodada, recuperadas no início do próprio turno. Uma defesa por ocorrência; retaliação é ataque, não outra defesa gratuita.
 
-**Domínios:** Resistência, Superação, Técnica e Velocidade. Nível máximo: Essência e dois Refinamentos de Permanência; Manifestação custa 3 Karma, Ação Extra, dura seis rodadas. Não concede ações adicionais. Uma ativação por combate, salvo exceção expressa.
+**Domínios:** Resistência, Técnica e Velocidade. Nível máximo: Essência e dois Refinamentos de Permanência; Manifestação custa 3 Karma, Ação Extra, dura seis rodadas. Não concede ações adicionais. Uma ativação por combate, salvo exceção expressa.
 
-**Resolução:** Uma Reação responde a um evento; não se acumulam duas defesas na mesma resolução. Ataques de área usam um teste contra cada CA; aliados também são atingidos, salvo seleção expressa. Parcial causa metade do dano, arredondada para baixo, sem efeito adicional; falha não causa dano nem condição. Um 20 natural que acerta dobra só os dados-base. Reduções de custo não reduzem custos extraordinários declarados.
+**Resolução do arsenal:** Pague ação e Karma conforme o perfil individual. Acerto Total exige superar a CA. Acerto Parcial vai do limiar Parcial até CA − 1. Na igualdade exata com a CA, compare o Atributo usado no ataque ao regente da CA do defensor: somente o atacante com Atributo maior obtém Total; menor ou igual produz Parcial. Um 20 natural que acerta dobra apenas os dados-base do ataque, salvo a vedação expressa do retorno de Reflexio; dano contínuo ambiental não tem crítico. Dados adicionais e bônus fixos entram uma vez. Área compara uma rolagem separadamente à defesa de cada alvo; não some os dados de modos alternativos no mesmo alvo.
 
 **Traço 1:** Fissão e Meia-Vida: expressão inédita da sua Bênção, dano Kármico. Contadores visíveis e individuais; máximo dois por alvo, seis no campo. No início do turno, uma criatura pode gastar Principal em Constituição + Atletismo CD 21 para remover um contador; sucesso remove um, falha nenhum.
 
@@ -3949,81 +4069,113 @@ Discute com a mãe sobre os mortos que uma cadeia de reações produziria fora d
 
 ###### 1 · Isótopo {#lachesis-hubur-1}
 
+**Descrição:** Isótopo
+
 **Fonte e Grau:** Fissão IV. **Uso:** Principal, 10 Karma. **Alcance e alvos:** 20 m.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 2d10 de dano Kármico. No total coloca um Contador de Decaimento, até dois por alvo; expiram no início do terceiro turno dela.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** No total coloca um Contador de Decaimento, até dois por alvo; expiram no início do terceiro turno dela.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ###### 2 · Meia-Vida {#lachesis-hubur-2}
 
+**Descrição:** Meia-Vida
+
 **Fonte e Grau:** Fissão IV. **Uso:** Principal, 11 Karma. **Alcance e alvos:** alvo com contador a 20 m.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 2d8 de dano Kármico. Consome um contador para reduzir à metade apenas o Escudo Temporário atual do alvo, arredondando para baixo, antes do dano. Se não houver Escudo, o alvo perde até 3 Karma, nunca metade do Karma máximo. Não altera Vida máxima nem CA-base.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Consome um contador para reduzir à metade apenas o Escudo Temporário atual do alvo, arredondando para baixo, antes do dano. Se não houver Escudo, o alvo perde até 3 Karma, nunca metade do Karma máximo. Não altera Vida máxima nem CA-base.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ###### 3 · Massa Crítica {#lachesis-hubur-3}
 
-**Fonte e Grau:** Fissão V. **Uso:** Principal, 15 Karma. **Alcance e alvos:** 20 m; alvo com dois contadores.
+**Descrição:** Massa Crítica
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Fonte e Grau:** Fissão IV. **Uso:** Principal, 15 Karma. **Alcance e alvos:** 20 m; alvo com dois contadores.
 
-**Efeito:** Dano-base 3d10 de dano Kármico. Consome ambos; no total, reação em cadeia atinge um segundo alvo a até 3 m por 1d6 adicional, com CA própria; ninguém é atingido duas vezes.
+**Preparação:** Sem preparação adicional.
+
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Consome ambos; no total, reação em cadeia atinge um segundo alvo a até 3 m por 1d6 adicional, com CA própria; ninguém é atingido duas vezes. Se o segundo alvo marcado sofrer Total, consuma um contador dele para +1d6 na descarga, sem novos saltos.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ###### 4 · Captura Neutrônica {#lachesis-hubur-4}
 
+**Descrição:** Captura Neutrônica
+
 **Fonte e Grau:** Fissão IV. **Uso:** Reação, 9 Karma. **Alcance e alvos:** si.
 
-**Preparação:** Sem preparação adicional. **Teste:** Automático; exige contador.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Consome um contador em inimigo visível a 20 m para reduzir 12 do dano de um ataque percebido; não retorna dano.
+**Teste e limiares:** Automático; exige contador.
+
+**Resolução mecânica:** Consome um contador em inimigo visível a 20 m para reduzir 12 do dano de um ataque percebido; não retorna dano.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ###### 5 · Separação de Massa {#lachesis-hubur-5}
 
+**Descrição:** Separação de Massa
+
 **Fonte e Grau:** Fissão IV. **Uso:** Principal, 11 Karma. **Alcance e alvos:** raio de 3 m a 15 m.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 2d10 de dano Kármico. No total aplica Lento por uma rodada; estruturas comuns da área perdem até 10 Vida, sem ruína automática.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** No total aplica Lento por uma rodada; estruturas comuns da área perdem até 10 Vida, sem ruína automática. Pode consumir um contador de um alvo atingido por Total para empurrá-lo 2 m por caminho livre.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ###### 6 · Janela de Decaimento {#lachesis-hubur-6}
 
+**Descrição:** Janela de Decaimento
+
 **Fonte e Grau:** Fissão IV. **Uso:** Principal, 10 Karma. **Alcance e alvos:** 20 m.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 2d10 de dano Kármico. No total impede recuperar Escudo até o próximo turno dela; cura de Vida continua possível.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** No total impede recuperar Escudo até o próximo turno dela; cura de Vida continua possível. Pode consumir um contador do alvo para prolongar até o início do segundo turno seguinte de Lachesis.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ###### 7 · Resíduo Físsil {#lachesis-hubur-7}
 
+**Descrição:** Resíduo Físsil
+
 **Fonte e Grau:** Fissão IV. **Uso:** Principal, 10 Karma. **Alcance e alvos:** linha de 10 m.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 2d8 de dano Kármico. No total coloca um contador; não existe radiação permanente de campanha nem dano oculto depois da cena.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** No total coloca um contador; não existe radiação permanente de campanha nem dano oculto depois da cena. Até o próximo turno de Lachesis, a primeira travessia voluntária da esteira aplica um contador sem dano.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ###### Assinatura · Prazo de Cisão {#lachesis-hubur-8}
 
-**Fonte e Grau:** Fissão V. **Uso:** Principal, 20 Karma. **Alcance e alvos:** raio de 5 m a 20 m.
+**Descrição:** Prazo de Cisão
 
-**Preparação:** Uma Principal; centro fixo e luminoso. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Fonte e Grau:** Fissão IV. **Uso:** Principal, 20 Karma. **Alcance e alvos:** raio de 5 m a 20 m.
 
-**Efeito:** Dano-base 3d10 de dano Kármico. Marca o centro por uma rodada inteira. Ao liberar, consome todos os contadores na área: causa 3d10 Kármico uma única vez e, no total, reduz pela metade o Escudo restante depois desse dano. Quem saiu evita tudo. Não reduz Vida máxima, não divide CA-base, não mata por proporção e não cria contadores novos.
+**Preparação:** Uma Principal; centro fixo e luminoso.
+
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Principal de preparo por 20 Karma anuncia um círculo fixo. Na Principal seguinte, registre e consuma as marcas ainda dentro. Uma rolagem contra cada CA, incluindo aliados. Total 3d10 kármico, Parcial metade. Cada Total contra uma criatura com duas marcas registradas emite pulso de 1d8 kármico contra a criatura mais próxima no círculo a até 3 m e em linha de efeito, usando a rolagem original contra sua CA (Parcial metade). Um pulso secundário por vítima e sem nova cadeia. Se perder a conclusão, o círculo se desfaz.
 
 **Limites:** Uma vez por combate; não soma o dano escrito no efeito ao dano-base novamente.
 
@@ -4040,15 +4192,15 @@ Prefere levar pequenos grupos até a superfície a vencer batalhas que obriguem 
 
 ##### Ficha de Combate {#atropos-hubur-ficha}
 
-**Identidade:** Abissal · Duelista · Etapa VI · TERCEIRA PRINCESA ABISSAL · CHEFE. **Vida:** 320. **Karma:** 180. **CA:** 29. **Deslocamento:** 9 m. **Atributos:** Força 8 · Agilidade 12 · Constituição 8 · Intelecto 7 · Presença 5 · Espírito 8.
+**Identidade:** Abissal · Duelista · Etapa VI · TERCEIRA PRINCESA ABISSAL · CHEFE. **Vida:** 180. **Karma:** 220. **CA:** 30. **Deslocamento:** 13 m. **Atributos:** Força 8 · Agilidade 12 · Constituição 8 · Intelecto 7 · Presença 5 · Espírito 8.
 
-**Perícias:** Luta 3; Reflexos 3; Atletismo 3; Acrobacia 3; Canalização de Karma 3; Controle Elemental 2; Manifestação de Bênção 3; Percepção 3; demais 0.
+**Perícias:** Luta 2; Reflexos 2; Atletismo 2; Acrobacia 2; Canalização de Karma 2; Controle Elemental 2; Manifestação de Bênção 2; Percepção 2; Furtividade 2; Tática 2; demais 0.
 
-**Reações:** 3 Reações por rodada, recuperadas no início do próprio turno.
+**Reações:** 2 Reações por rodada, recuperadas no início do próprio turno. Uma defesa por ocorrência; retaliação é ataque, não outra defesa gratuita.
 
-**Domínios:** Velocidade, Técnica, Força e Resistência. Nível máximo: Essência e dois Refinamentos de Permanência; Manifestação custa 3 Karma, Ação Extra, dura seis rodadas. Não concede ações adicionais. Uma ativação por combate, salvo exceção expressa.
+**Domínios:** Velocidade, Técnica, e Força. Nível máximo: Essência e dois Refinamentos de Permanência; Manifestação custa 3 Karma, Ação Extra, dura seis rodadas. Não concede ações adicionais. Uma ativação por combate, salvo exceção expressa.
 
-**Resolução:** Uma Reação responde a um evento; não se acumulam duas defesas na mesma resolução. Ataques de área usam um teste contra cada CA; aliados também são atingidos, salvo seleção expressa. Parcial causa metade do dano, arredondada para baixo, sem efeito adicional; falha não causa dano nem condição. Um 20 natural que acerta dobra só os dados-base. Reduções de custo não reduzem custos extraordinários declarados.
+**Resolução do arsenal:** Pague ação e Karma conforme o perfil individual. Acerto Total exige superar a CA. Acerto Parcial vai do limiar Parcial até CA − 1. Na igualdade exata com a CA, compare o Atributo usado no ataque ao regente da CA do defensor: somente o atacante com Atributo maior obtém Total; menor ou igual produz Parcial. Um 20 natural que acerta dobra apenas os dados-base do ataque, salvo a vedação expressa do retorno de Reflexio; dano contínuo ambiental não tem crítico. Dados adicionais e bônus fixos entram uma vez. Área compara uma rolagem separadamente à defesa de cada alvo; não some os dados de modos alternativos no mesmo alvo.
 
 **Traço 1:** Blueshift e Redshift: Bênção de Cinemática Relativística e Óptica. Não usa Som ou Vibração como poder, não cria turnos entre turnos e não multiplica ataques pela quantidade de imagens.
 
@@ -4056,83 +4208,115 @@ Prefere levar pequenos grupos até a superfície a vencer batalhas que obriguem 
 
 ###### 1 · Blueshift {#atropos-hubur-1}
 
+**Descrição:** Blueshift
+
 **Fonte e Grau:** Cinemática IV. **Uso:** Principal, 10 Karma. **Alcance e alvos:** 2 m após mover ao menos 3 m.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 2d8 de dano Kármico. Comprime a aproximação em múltiplas imagens, mas resolve um único ataque e uma única aplicação de dano; no total reduz 2 de Resistência Marcial nesse golpe.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Comprime a aproximação em múltiplas imagens, mas resolve um único ataque e uma única aplicação de dano; no total reduz 2 de Resistência Kármica nesse golpe. No Total, após Ataque de Oportunidade do alvo durante a aproximação, pode dar um passo lateral de 1 m mantendo alcance.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ###### 2 · Redshift {#atropos-hubur-2}
 
+**Descrição:** Redshift
+
 **Fonte e Grau:** Cinemática IV. **Uso:** Reação, 9 Karma. **Alcance e alvos:** si; ataque percebido.
 
-**Preparação:** Sem preparação adicional. **Teste:** Automático; exige recuo válido.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Reação depois de recuar ao menos 3 m desde o último turno: reduz o dano em 12, sem alterar retrospectivamente o alcance do ataque.
+**Teste e limiares:** Automático; exige recuo válido.
+
+**Resolução mecânica:** Reação depois de recuar ao menos 3 m desde o último turno: reduz o dano em 12, sem alterar retrospectivamente o alcance do ataque. Se anular todo o dano, recua 2 m sem provocar resposta do agressor.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ###### 3 · Paralaxe {#atropos-hubur-3}
 
+**Descrição:** Paralaxe
+
 **Fonte e Grau:** Cinemática IV. **Uso:** Principal, 9 Karma. **Alcance e alvos:** 2 m.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 2d8 de dano Kármico. No total desloca o alvo 2 m lateralmente e pode ocupar o espaço que ele deixou se houver rota livre; não atravessa inimigos.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** No total desloca o alvo 2 m lateralmente e pode ocupar o espaço que ele deixou se houver rota livre; não atravessa inimigos. Se ocupar o espaço deixado, o primeiro ataque corpo a corpo do alvo contra ela até o fim do próximo turno dele sofre −2.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ###### 4 · Aberração Óptica {#atropos-hubur-4}
 
+**Descrição:** Aberração Óptica
+
 **Fonte e Grau:** Luz IV. **Uso:** Principal, 10 Karma. **Alcance e alvos:** 15 m.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Controle Elemental contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 2d10 de dano Elemental / Luz. No total aplica Ofuscado até seu próximo turno; Reflexos CD 21 ao iniciar o turno encerra.
+**Teste e limiares:** Espírito + Controle Elemental contra CA.
+
+**Resolução mecânica:** No total aplica Ofuscado até seu próximo turno; Reflexos CD 21 ao iniciar o turno encerra. Enquanto Ofuscado, o primeiro ataque à distância de outro personagem contra ele tem −2 CA.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ###### 5 · Referencial Inercial {#atropos-hubur-5}
 
+**Descrição:** Referencial Inercial
+
 **Fonte e Grau:** Cinemática IV. **Uso:** Extra, 8 Karma. **Alcance e alvos:** si.
 
-**Preparação:** Sem preparação adicional. **Teste:** Automático.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Até o próximo turno, ignora um empurrão de até 4 m; não cancela dano nem efeitos de queda de cenário.
+**Teste e limiares:** Automático.
+
+**Resolução mecânica:** Até o próximo turno, ignora um empurrão de até 4 m; não cancela dano nem efeitos de queda de cenário. Após cancelar, sobre apoio firme, pode dar um passo lateral de 1 m.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ###### 6 · Linha de Visada {#atropos-hubur-6}
 
+**Descrição:** Linha de Visada
+
 **Fonte e Grau:** Cinemática IV. **Uso:** Principal, 11 Karma. **Alcance e alvos:** 15 m.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 2d10 de dano Kármico. No total desfaz a cobertura parcial de uma criatura até o próximo turno; cobertura total não é afetada.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Dano-base 2d12 kármico. No Total, marque a peça de Cobertura Parcial. O primeiro ataque aliado até o próximo turno de Atropos ignora aquela peça se o alvo permanecer atrás dela.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ###### 7 · Intervalo Próprio {#atropos-hubur-7}
 
+**Descrição:** Intervalo Próprio
+
 **Fonte e Grau:** Marcial IV. **Uso:** Principal, 9 Karma. **Alcance e alvos:** 2 m.
 
-**Preparação:** Sem preparação adicional. **Teste:** Agilidade + Luta contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 2d8 de dano Marcial. No total deixa o alvo sem Reação até o início do turno dele. O efeito não retira Reações já gastas nem persiste além disso.
+**Teste e limiares:** Agilidade + Luta contra CA.
+
+**Resolução mecânica:** No total deixa o alvo sem Reação até o início do turno dele. O efeito não retira Reações já gastas nem persiste além disso. Se o alvo usou Reação contra o golpe, pode mover 1 m após o Total.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
-###### Assinatura · Doppler — Limite de Aproximação {#atropos-hubur-8}
+###### Assinatura · Doppler — Duas Imagens, Uma Lâmina {#atropos-hubur-8}
 
-**Fonte e Grau:** Cinemática V. **Uso:** Principal, 20 Karma. **Alcance e alvos:** trajeto retilíneo de até 12 m.
+**Descrição:** Doppler — Duas Imagens, Uma Lâmina
 
-**Preparação:** Uma Principal; marca início, rota e destino. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Fonte e Grau:** Cinemática IV. **Uso:** Principal, 20 Karma. **Alcance e alvos:** alvo a 10 m; ângulos a até 2 m dele.
 
-**Efeito:** Dano-base 3d8 de dano Kármico. Exige uma Principal preparando e rota livre, descontada do deslocamento normal. Na liberação cruza o trajeto e escolhe até três inimigos adjacentes à rota: um teste contra cada CA e uma aplicação de 3d8 Marcial em cada. No total, −2 no próximo ataque deles até o turno seguinte. Imagens sucessivas não são ataques independentes. Se a rota for bloqueada, para antes do obstáculo e só alcança os alvos já cruzados.
+**Preparação:** Uma Principal de preparo e outra de conclusão.
 
-**Limites:** Uma vez por combate; exige Velocidade e Técnica manifestadas; não concede deslocamento além dos 12 m declarados nem ações extras.
+**Teste e limiares:** Agilidade + Luta contra CA.
+
+**Resolução mecânica:** Exige Técnica manifestada no preparo e na conclusão. Pague 20 Karma e marque dois espaços livres a até 2 m de um inimigo percebido a até 10 m, cada espaço a até 10 m por rota livre. Antes da conclusão, a vítima pode gastar Reação para guardar um dos ângulos ou deslocar-se para invalidá-los. Na Principal seguinte, Atropos percorre uma rota válida até um desses espaços ainda livre e a até 2 m do alvo, então ataca. Ângulo guardado dá +3 CA ao alvo. Se a vítima guardou o outro, Atropos recebe +2 no teste. Total: 3d10 kármico e pode recuar até a outra imagem por rota livre de até 4 m, sem Ataque de Oportunidade do alvo. Parcial: metade. Sem ângulo válido, perde o preparo sem reembolso.
+
+**Limites:** Uma vez por combate. Exige Técnica manifestada. As duas imagens são marcadores de um único ataque.
 
 
 
@@ -4176,17 +4360,17 @@ O título Rainha Dracônica também nasceu dos ringues. Sael é o ápice dos Pug
 
 ##### Ficha de Combate {#rainha-sael-combate}
 
-**Identidade:** Demi-humana dracônica · Pugilista · Etapa VII · soberana SSS · 46 anos. **Vida:** 200. **Karma:** 128. **CA:** 29. **Deslocamento:** 12 m. **Atributos:** Força 8 · Agilidade 8 · Constituição 8 · Intelecto 5 · Presença 5 · Espírito 8.
+**Identidade:** Demi-humana dracônica · Pugilista · Etapa VII · soberana SSS · 46 anos. **Vida:** 200. **Karma:** 160. **CA:** 27. **Deslocamento:** 18 m. **Atributos:** Força 10 · Agilidade 8 · Constituição 8 · Intelecto 5 · Presença 5 · Espírito 8.
 
-**Perícias:** Luta 3 e Reflexos 3: maior de 4d20 +10. Atletismo 3: maior de 4d20 +10 com Constituição. Controle de Fogo 3 e Manifestação de Bênção 3: maior de 4d20 +10 com Espírito. Acrobacia 2: maior de 4d20 +5. Tática 2, Percepção 2 e Investigação 2: maior de 3d20 +8 com Analítico. Liderança 2: maior de 3d20 +5. Perícias não indicadas são 0.
+**Perícias:** Luta 3 com Força: maior de 5d20 +10; Reflexos 3: maior de 4d20 +10. Atletismo 3: maior de 4d20 +10 com Constituição. Controle de Fogo 3 e Manifestação de Bênção 3: maior de 4d20 +10 com Espírito. Acrobacia 2: maior de 4d20 +5. Tática 2, Percepção 2 e Investigação 2: maior de 3d20 +8 com Analítico. Liderança 2: maior de 3d20 +5. Perícias não indicadas são 0.
 
 **Ações:** 1 Principal, 1 Movimento, 1 Livre, 1 Extra para Sequência Brutal e 2 Reações por rodada, uma por resolução. Não recebe turnos adicionais. **Punhos:** Principal, 2 m, Luta contra CA, 1d10 físico; parcial metade, falha nenhum dano. O bônus de Impulso não está incluído nos testes listados.
 
 **Arma principal:** Cestus Aruven - par de manoplas de bronze escuro, com canais térmicos que deixam os dedos articulados. Ataque equipado: Principal, 2 m, Força + Luta contra CA, 2d4 físico no Total, metade no Parcial, nada na Falha; exige ambas as mãos desimpedidas. O ataque da manopla e o ataque desarmado de 1d10 são modos alternativos: escolha um na declaração, sem somar seus dados. Sael conserva os golpes desarmados de seu estilo, inclusive cotoveladas, joelhadas e chutes quando houver apoio e alcance, com a base já escrita de 1d10. Um golpe equipado não gera Impulso, não recebe o bônus reservado ao próximo ataque desarmado e não serve como ataque de Sequência Brutal. Talion e Anábasis podem ser entregues pela manopla direita ou como golpe desarmado; mantêm seus próprios dados, custos e requisitos nos dois modos.
 
-**Runa da arma:** Runa do Julgamento Final (Tiwaz-Omega) - Grau V. Retém 10 Karma e ocupa uma vaga pessoal; na reserva cheia de 128, são 118 livres e 10 retidos. Enquanto armada: Soma +2 no teste de ataque e +2 no dano fixo de todos os golpes da arma. Estouro: Golpe cataclísmico: adiciona +3d8 de dano antes do parcial e reduz a CA Total do alvo em -3 até o fim da rodada. O Estouro acompanha a resolução indicada, sem ataque adicional; dados extras entram antes do Parcial, sem multiplicação por crítico. Falha não causa dano nem aplica condições. Condições seguem a gravidade do Capítulo 7. Estourar libera a vaga e encerra a passiva; o Karma retido só fica disponível ao fim da cena. Reinscrever exige Principal, contato com o suporte e nova retenção disponível, sem antecipar a liberação anterior. Inscrita somente na manopla direita de Cestus Aruven, sem maldição ou tributo. O Ápice de Grau V da cena é comprometido ao ativar a passiva de Grau V em combate ou declarar o Estouro; ambos usam o mesmo Ápice, sem cobrar um segundo Ápice pelo Estouro daquela inscrição. Não habilita outra técnica de Grau V na cena. Golpes desarmados não recebem a inscrição.
+**Runa da arma — Dois Vulcões, Elemental IV:** Única inscrição elemental conhecida em uma arma. Duas erupções comprimidas nos Cestus Aruven compartilham uma inscrição, uma vaga e 10 Karma retidos (150 livres). Uma vez por rodada, um Total equipado acende uma das duas crateras. Com ambas acesas, um Total posterior pode Estourar: +2d8 de Fogo após o crítico e 1d6 de Fogo no início do turno seguinte do alvo, evitável se apagar com Movimento antes do pulso. O Estouro encerra a inscrição na cena e o Karma retido retorna ao fim. Talion e Anábasis equipados são elegíveis. A inscrição não usa o Ápice.
 
-**Regente da CA:** Agilidade 8. Na igualdade exata com CA 29, somente um Atributo de ataque maior que 8 produz Acerto Total; menor ou igual produz Parcial.
+**Regente da CA:** Agilidade 8. Na igualdade exata com CA 27, somente um Atributo de ataque maior que 8 produz Acerto Total; menor ou igual produz Parcial.
 
 **Impulso:** Começa com 1; cada dois acertos desarmados válidos gera 1, máximo 3. Cada ponto guardado dá +1 a Luta. Perde-os se passar seu ciclo sem atacar, aproximar-se de ameaça ou defender-se ativamente. Sequência Brutal custa Extra, 6 Karma e 1–3 Impulsos após acertar no próprio turno, uma vez por rodada: um ataque básico por ponto, sem movimento ou geração de Impulso; não encadeia ataques adicionais. Os bônus de Luta usam apenas o saldo após pagamento. Impiedoso ampliado acrescenta 1d6 ao próximo acerto depois de gastar Impulso, uma vez, e ignora 2 de Resistência física nesse acerto. Não multiplique o adicional no crítico.
 
@@ -4205,7 +4389,9 @@ O título Rainha Dracônica também nasceu dos ringues. Sael é o ápice dos Pug
 
 ###### 1 · Talion
 
-**Fonte e Grau:** Marcial IV. **Uso:** Principal, 7 Karma, 2 m, um alvo percebido. Sael recolhe a guarda adversária com o antebraço e golpeia o apoio do corpo; Força + Luta contra CA. Declare o golpe desarmado ou entregue pela manopla direita; só o segundo modo pode marcar pela Forja de Medula, e nenhum deles soma outro ataque básico. **Total:** 2d8 físico; o alvo testa Constituição + Atletismo CD 22, perdendo uma Reação ainda disponível na falha. Igualar a CD preserva a Reação. **Parcial:** Metade, sem perda. **Falha:** nenhum efeito. Não remove a Principal, não cria uma dívida de Reação para a rodada seguinte nem renova a perda durante a mesma rodada. Um Talion desarmado válido pode alimentar Impulso normalmente; o equipado não pode.
+**Fonte e Grau:** Marcial IV. **Uso:** Principal, 7 Karma, 2 m, um alvo percebido. Sael recolhe a guarda adversária com o antebraço e golpeia o apoio do corpo; Força + Luta contra CA. Declare o golpe desarmado ou entregue pela manopla direita; só o segundo modo pode alimentar a runa, e nenhum deles soma outro ataque básico. **Total:** 2d8 físico; o alvo testa Constituição + Atletismo CD 22, perdendo uma Reação ainda disponível na falha. Igualar a CD preserva a Reação. **Parcial:** Metade, sem perda. **Falha:** nenhum efeito. Não remove a Principal, não cria uma dívida de Reação para a rodada seguinte nem renova a perda durante a mesma rodada. Um Talion desarmado válido pode alimentar Impulso normalmente; o equipado não pode.
+
+Se o alvo falhar sem ter Reações, Sael pode circular 1 m mantendo o alcance.
 
 **Composição de Karma:** 6 Base IV + 1 efeito menor = 7 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -4214,12 +4400,16 @@ O título Rainha Dracônica também nasceu dos ringues. Sael é o ápice dos Pug
 
 **Fonte e Grau:** Marcial III. **Uso:** Reação, 7 Karma, após resolver um ataque corpo a corpo percebido contra Sael, agressor a até 2 m e uma mão da rainha disponível para conter. Sael precisa continuar capaz de agir. Força + Luta oposta a Força + Luta ou Agilidade + Acrobacia dele, escolhido pelo agressor antes de rolar. **Vitória:** O agressor sofre 2d6 físico e fica Agarrado por uma mão da rainha. **Empate:** metade, sem agarrão, conforme a exceção própria deste golpe. **Derrota:** nada. Escapar exige Principal e nova oposição contra a Luta de Sael; empate favorece quem tenta escapar. Distância superior a 2 m, incapacidade da rainha ou mão liberada encerra. Enquanto mantém a contenção, essa mão não pode sustentar o ataque equipado das manoplas, mas Sael conserva chutes e outros golpes desarmados possíveis. Não evita o ataque original, não responde a outro contra-ataque e não pode acompanhar Tegmen, Escória ou outra Reação da rainha à mesma ocorrência. O agarrão não é um golpe da manopla e não marca a vítima.
 
+Enquanto mantém a contenção, ainda pode executar chutes elegíveis.
+
 **Composição de Karma:** 4 Base III + 1 reação + 2 Função secundária II = 7 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ###### 3 · Drómē
 
 **Fonte e Grau:** Marcial III. **Uso:** Movimento, 6 Karma, pessoal. Avança até 5 m por caminho livre, inclusive parede ou estrutura que consiga apoiar durante o trajeto; precisa terminar em apoio estável ou em voo já ativo. Escolha a rota antes de deslocar; contenção impede a partida até ser removida. O próximo ataque desarmado até o fim do turno recebe +2; o bônus é consumido nesse ataque mesmo que ele erre. Pode preparar a entrada de um Talion desarmado ou de um ataque básico que abra a Sequência Brutal, mas não melhora os ataques posteriores da sequência nem a versão equipada de Talion. Não concede ataque, travessia de barreira ou voo por si só; os 5 m pertencem a esta Movimento, sem somar outro deslocamento terrestre ou aéreo à mesma ação.
+
+O +2 termina no golpe declarado, sem se estender à Sequência Brutal.
 
 **Composição de Karma:** 4 Base III + 1 movimento + 1 teste específico +2 = 6 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -4228,26 +4418,34 @@ O título Rainha Dracônica também nasceu dos ringues. Sael é o ápice dos Pug
 
 **Fonte e Grau:** Bênção de Tiamat IV. **Uso:** Reação, 7 Karma, pessoal ou um aliado adjacente percebido, depois do acerto e antes de retirar Vida. Uma asa escamosa intercepta a trajetória e concede 2d10 de escudo apenas àquela resolução. Escolha um único protegido, inclusive numa área; aplique primeiro as reduções permanentes dele. Excedente desaparece, e um escudo temporário já existente não se soma a este. Não permite outra defesa ativa de Sael contra a mesma incidência nem uma resposta de Istmo ou Escória a esse golpe. Não exige o voo de Alária nem cria uma asa independente.
 
+Se absorver toda a parcela de um aliado, ele pode mover 1 m se estiver livre para mover-se.
+
 **Composição de Karma:** 6 Base IV + 1 reação = 7 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ###### 5 · Alária
 
-**Fonte e Grau:** Bênção de Tiamat III. **Uso:** Movimento, 7 Karma, pessoal; três rodadas, manutenção 1 Karma no início dos turnos seguintes. Abre as asas e pode usar o deslocamento normal como voo de 12 m, sem somar trajeto aéreo e terrestre. Ativação não desloca; voar ainda exige uma Movimento disponível, normalmente a partir do turno seguinte. Espaço insuficiente para abrir as asas impede a sustentação, e cobertura fechada bloqueia a rota. Drómē pode terminar em voo enquanto Alária estiver ativa, usando somente os 5 m daquele avanço. Não transporta outra criatura sem carga e mãos compatíveis. Pode encerrar como Livre no próprio turno; deixar de pagar a manutenção, encerrar ou perder consciência elimina sustentação. Quedas seguem as regras da cena, sem dano automático acrescentado a um golpe.
+**Fonte e Grau:** Bênção de Tiamat III. **Uso:** Movimento, 7 Karma, pessoal; três rodadas, manutenção 1 Karma no início dos turnos seguintes. Abre as asas e pode usar o deslocamento normal como voo de 18 m, sem somar trajeto aéreo e terrestre. A ativação permite subir 3 m se houver espaço; os deslocamentos seguintes exigem Movimento disponível. Espaço insuficiente para abrir as asas impede a sustentação, e cobertura fechada bloqueia a rota. Drómē pode terminar em voo enquanto Alária estiver ativa, usando somente os 5 m daquele avanço. Não transporta outra criatura sem carga e mãos compatíveis. Pode encerrar como Livre no próprio turno; deixar de pagar a manutenção, encerrar ou perder consciência elimina sustentação. Quedas seguem as regras da cena, sem dano automático acrescentado a um golpe.
+
+A ativação permite subir 3 m se houver espaço; os próximos deslocamentos usam Movimento.
 
 **Composição de Karma:** 4 Base III + 1 movimento + 2 duração três rodadas = 7 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ###### 6 · Regnum
 
-**Fonte e Grau:** Bênção de Tiamat IV. **Uso:** Principal, 15 Karma, cone de 8 m, até três inimigos percebidos escolhidos na declaração. O rugido se concentra no peito dos alvos: uma rolagem de Espírito + Manifestação de Bênção oposta a Constituição + Atletismo de cada um, com resultados individuais. **Vitória:** Empurra até 3 m para longe de Sael, por rota livre, e impõe −1d20 ao próximo ataque até o fim do próximo turno do alvo. A rainha escolhe a distância antes de mover o alvo, sem arremessá-lo para dentro de uma barreira ou outro corpo. **Empate:** empurra 1 m, sem penalidade, conforme a exceção expressa deste rugido. **Derrota:** nada. A penalidade não acumula consigo e termina depois de um ataque ou no prazo indicado. Não ordena obediência, não causa dano de impacto por descrição e não afeta quem estiver isolado por cobertura completa.
+**Fonte e Grau:** Bênção de Tiamat IV. **Uso:** Principal, 15 Karma, cone de 8 m, até três inimigos percebidos escolhidos na declaração. O rugido se concentra no peito dos alvos: uma rolagem de Espírito + Manifestação de Bênção oposta a Constituição + Atletismo de cada um, com resultados individuais. **Vitória:** Escolha empurrar até 3 m para longe de Sael, por rota livre, ou impor −1d20 ao próximo ataque até o fim do próximo turno do alvo. A rainha escolhe a distância antes de mover o alvo, sem arremessá-lo para dentro de uma barreira ou outro corpo. **Empate:** empurra 1 m, sem penalidade, conforme a exceção expressa deste rugido. **Derrota:** nada. A penalidade não acumula consigo e termina depois de um ataque ou no prazo indicado. Não ordena obediência, não causa dano de impacto por descrição e não afeta quem estiver isolado por cobertura completa.
+
+No sucesso, escolha o empurrão ou a penalidade, por alvo.
 
 **Composição de Karma:** 6 Base IV + 4 área / destinatários + 2 seleção de aliados + 3 Função secundária III = 15 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ###### 7 · Fulmen
 
-**Fonte e Grau:** Subdobra de Combustão IV. **Uso:** Principal, 7 Karma, 2 m, um alvo percebido; punho e ignição chegam juntos. Espírito + Controle de Fogo contra CA, 2d12 Fogo no Total; pode deslocar o alvo até 2 m para longe de Sael por espaço livre, sem derrubar. Parcial causa metade sem deslocamento; Falha não causa dano ou movimento. O calor acompanha o gesto, sem atravessar cobertura total. Substitui o ataque físico, não soma seu dano nem gera Impulso: a resolução é elemental. Usar a manopla como aparência do gesto não transfere a maldição, pois o teste não é um ataque de contato com Força + Luta.
+**Fonte e Grau:** Subdobra de Combustão IV. **Uso:** Principal, 7 Karma, 2 m, um alvo percebido; punho e ignição chegam juntos. Espírito + Controle de Fogo contra CA, 2d12 Fogo no Total; pode deslocar o alvo até 2 m para longe de Sael por espaço livre, sem derrubar. Parcial causa metade sem deslocamento; Falha não causa dano ou movimento. O calor acompanha o gesto, sem atravessar cobertura total. Substitui o ataque físico, não soma seu dano nem gera Impulso: a resolução é elemental. Usar a manopla como aparência do gesto não aciona a runa, pois o teste não é um ataque de contato com Força + Luta.
+
+Contra alvo que Sael mantém Agarrado por Istmo, pode soltar a contenção para aplicar Caído em vez de empurrar.
 
 **Composição de Karma:** 6 Base IV + 1 efeito menor = 7 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -4256,29 +4454,41 @@ O título Rainha Dracônica também nasceu dos ringues. Sael é o ápice dos Pug
 
 **Fonte e Grau:** Subdobra de Combustão III. **Uso:** Livre, 8 Karma, antes de um ataque desarmado do próprio turno, uma vez por rodada. Declare o ataque beneficiado; um Talion desarmado é elegível, enquanto a versão equipada não é. Se esse golpe alcançar Total, o calor sela a lesão e impede que o alvo recupere Vida até o início do próximo turno dele. Parcial ou Falha não aplicam o bloqueio, e o custo continua gasto; se o ataque não ocorrer, o preparo termina no fim do turno. Pode fechar uma abertura antes de um aliado agir, mas não interrompe uma cura já resolvida. Não acrescenta dano ao golpe, não afeta escudos e não se transfere à Sequência Brutal ou à assinatura.
 
+Encerra-se depois de suprimir a primeira cura dentro do prazo.
+
 **Composição de Karma:** 4 Base III + 4 Livre = 8 Karma.
 
 
 ###### 9 · Escória
 
-**Fonte e Grau:** Subdobra de Combustão IV. **Uso:** Reação, 7 Karma, após sofrer dano físico à própria Vida por um ataque percebido a até 2 m, desde que Sael continue capaz de agir. Um golpe inteiramente absorvido por escudo ou Resistência não abre o gatilho. Compara Espírito + Controle de Fogo à CA do agressor: Total causa 2d12 Fogo e −2 m ao próximo Movimento dele, até o fim do próximo turno; Parcial causa metade sem redução; Falha não produz efeito. A redução não acumula consigo e não cancela um movimento já encerrado. Não reduz o golpe original, não responde a dano contínuo, refletido ou a outro contra-ataque. Não combina com Istmo, Tegmen ou outra Reação da rainha à mesma resolução, e não aplica marcas da manopla.
+**Fonte e Grau:** Subdobra de Combustão IV. **Uso:** Reação, 7 Karma, após sofrer dano físico à própria Vida por um ataque percebido a até 2 m, desde que Sael continue capaz de agir. Um golpe inteiramente absorvido por escudo ou Resistência não abre o gatilho. Compara Espírito + Controle de Fogo à CA do agressor: Total causa 2d12 Fogo e −2 m ao próximo Movimento dele, até o fim do próximo turno; Parcial causa metade sem redução; Falha não produz efeito. A redução não acumula consigo e não cancela um movimento já encerrado. Não reduz o golpe original, não responde a dano contínuo, refletido ou a outro contra-ataque. Não combina com Istmo, Tegmen ou outra Reação da rainha à mesma resolução, e não alimenta a runa.
+
+Se o alvo estiver Caído, pode aplicar a redução ao primeiro deslocamento após ele se levantar dentro do prazo.
 
 **Composição de Karma:** 6 Base IV + 1 reação = 7 Karma. Manutenção e outros recursos são pagos separadamente.
 
+
+###### 10 · Dorsal de Basalto
+
+**Fonte e Grau:** Tiamat IV. **Uso:** Reação, 9 Karma, pessoal, uma vez por rodada. Sobre apoio firme, a cauda e as escamas estabilizam Sael. Quando um efeito confirmado fosse derrubá-la ou movê-la à força, cancele Caído ou reduza o deslocamento em até 4 m. O dano segue.
+
+###### 11 · Maxila de Tiamat
+
+**Fonte e Grau:** Tiamat IV. **Uso:** Principal, 11 Karma, 2 m, alvo até porte Grande. Força + Luta contra CA. Total: 2d10 perfurante e pode agarrar até o fim do próximo turno de Sael. A vítima escapa com Principal e Força + Atletismo, igualando ou superando a rolagem original. Solte a presa antes de Regnum ou do sopro. Parcial: metade, sem agarrão.
 
 ###### Assinatura · Anábasis
 
 **Fonte e Grau:** Bênção de Tiamat e Combustão V.
 
-**Uso:** Principal, 19 Karma e 2 Impulsos, um alvo percebido a 2 m, uma vez por cena; consome seu único ápice de Grau V.
+**Uso:** Principal, 19 Karma e 1 Impulso, um alvo percebido a 30 m, uma vez por cena; consome seu único ápice de Grau V.
 
 **Descrição:** Sael prende uma espiral de calor entre as mãos.
 
-**Preparação:** A preparação não causa dano e se perde se ficar Inconsciente, Incapacitada ou se o alvo terminar fora de 5 m antes do início do próximo turno dela; custos permanecem gastos.
+**Preparação:** A preparação não causa dano e se perde se ficar Inconsciente, Incapacitada ou se o alvo terminar fora de 30 m antes do início do próximo turno dela; custos permanecem gastos.
 
-**Conclusão:** Na Principal do turno seguinte, avança até 3 m por rota possível até 2 m do alvo e faz Luta contra CA.
+**Conclusão:** Na Principal do turno seguinte, avança até 20 m por rota possível até 5 m do alvo e faz Luta contra CA.
 
-**Acerto Total:** Total causa 2d10 +1d6, metade físico e metade Fogo antes das reduções.
+**Acerto Total:** Total causa 2d10 físico + 3d6 de Fogo, com reduções por parcela.
 
 **Defesa do alvo:** A vítima ainda pode Evadir.
 
@@ -4292,11 +4502,13 @@ O título Rainha Dracônica também nasceu dos ringues. Sael é o ápice dos Pug
 
 **Posição e limites:** Sequência Brutal não pode encadear-se à conclusão. Sael termina no apoio de onde atacou ou adjacente, escolhido antes da oposição. A assinatura não retira a Principal do alvo, não ignora armadura nem mata por descrição.
 
-**Dados da assinatura:** Base V de 3d10; o perfil próprio de Anábasis substitui um d10 por 1d6. Role 2d10 +1d6 como dano-base único, sem somar os 1d10 do ataque desarmado comum ou os 2d4 das manoplas. Declare no preparo se a conclusão será desarmada ou pela manopla direita; apenas a segunda pode aplicar uma marca da Forja de Medula. O dado de 1d6 pertence à construção desta assinatura, conservado nos dois modos, e não muda o dado do ataque básico de Sael. Se a maldição despertar, resolva seu dano Corrupto separadamente, sem alterar a divisão físico/Fogo da assinatura. O dano e o eventual pulso da maldição não alimentam Impulso nem criam uma segunda conclusão de Anábasis.
+**Dados da assinatura:** Role 2d10 físico e 3d6 de Fogo. No Parcial, reduza cada parcela à metade. Declare no preparo se a conclusão será desarmada ou com os Cestus. Dados do ataque básico ficam fora da assinatura.
 
 **Composição de Karma:** 12 Base V + 6 Função secundária IV + 3 arremesso e retorno − 2 preparo e uso limitado = 19 Karma. Manutenção e outros recursos são pagos separadamente.
 
+**Segunda fase — Dragão de Bronze de Tiamat:** Uma vez por cena, após Falha de Anábasis ou perda do preparo e com Vida abaixo de 100, Sael assume forma dracônica até o fim da cena ou inconsciência. Um Parcial permanece acerto. Se falhar acima do limiar, a transformação espera a queda a 99 Vida ou menos. CA-base 35, 30 de Escudo Temporário na transição, voo 24 m e básico desarmado de 2d10 físico a 3 m, elegível para Impulso. Maxila também alcança 3 m. Cestus se fundem às patas e o primeiro Total com garras pode Estourar as duas crateras já acesas. Vida, Karma e ações atuais seguem normalmente.
 
+**Sopro das Duas Crateras:** Principal, 16 Karma, cone de 10 m, uma vez por cena na forma completa. Espírito + Manifestação de Bênção contra cada CA na área, inclusive aliados. Total: 3d10 de Fogo, mais Queimando de 1d6 no início do próximo turno do alvo. Movimento pode apagar a chama antes do pulso. Parcial: metade, sem Queimando.
 
 #### Princesa Maelis Aruven · Alária {#princesa-maelis}
 
@@ -4325,12 +4537,16 @@ Maelis reconhece o poder da mãe e ainda deseja seu afeto. Quando encontram um d
 
 **Fonte e Grau:** Bênção de Tiamat III. **Uso:** Reação, 5 Karma, aliado percebido a 5 m antes do dano. Uma asa de escamas claras concede 2d6 de escudo só para a resolução; excedente se perde. Não combina com Evasão ou outro escudo temporário na mesma incidência.
 
+Guarda de Passagem resolve o passo depois do dano, mesmo que todo o escudo tenha sido consumido. Condições do golpe limitam esse passo.
+
 **Composição de Karma:** 4 Base III + 1 reação = 5 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ###### 2 · Íris
 
 **Fonte e Grau:** Bênção de Tiamat II. **Uso:** Principal, 7 Karma, três rodadas. Escolha uma abertura visível a até 10 m, de até 3 m de largura; a pulsação de uma escama avisa Maelis quando uma criatura corporal a atravessa. Não identifica nome, raça ou intenção nem revela invisibilidade fora dessa passagem. Uma abertura registrada por vez; cobertura total interrompe o aviso.
+
+Marque um lado como interior e perceba a direção de cada travessia. Na primeira incursão inimiga para esse lado, um aliado percebido a 5 m da abertura pode mover 1 m para longe dela por rota livre.
 
 **Composição de Karma:** 3 Base II + 2 médio + 2 duração três rodadas = 7 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -4339,19 +4555,23 @@ Maelis reconhece o poder da mãe e ainda deseja seu afeto. Quando encontram um d
 
 **Fonte e Grau:** Bênção de Tiamat III. **Uso:** Principal, 8 Karma, cone de 5 m; Manifestação contra CA de cada criatura, aliada ou não. Total causa 2d10 Fogo e empurra 2 m por trajeto livre; parcial metade sem empurrão. É sopro da bênção, não Controle de Fogo ou imunidade a incêndio.
 
+Na declaração pode poupar um aliado percebido dentro do cone.
+
 **Composição de Karma:** 4 Base III + 4 área / destinatários = 8 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ###### 4 · Passo de quilha
 
-**Fonte e Grau:** Karma II. **Uso:** Movimento, 4 Karma, pessoal. Percorre 4 m por estrutura acessível sem Desvantagem de equilíbrio causada por vento comum durante esse trajeto; obstáculos, carga e contenção continuam válidos. Precisa terminar apoiada. Não concede voo, ataque ou proteção contra dano de vento.
+**Fonte e Grau:** Karma II. **Uso:** Movimento, 4 Karma, pessoal. Percorre 6 m por estrutura acessível, incluindo um vão de até 2 m entre apoios firmes, sem Desvantagem de equilíbrio causada por vento comum durante esse trajeto; obstáculos, carga e contenção continuam válidos. Precisa terminar apoiada. Não concede voo, ataque ou proteção contra dano de vento.
 
 **Composição de Karma:** 3 Base II + 1 movimento = 4 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ###### 5 · Limiar
 
-**Fonte e Grau:** Marcial III. **Uso:** Principal, 5 Karma, um alvo a 3 m, lança empunhada. Luta contra CA; total 2d6 perfurante e −2 m ao próximo Movimento do alvo até o fim do próximo turno dele; parcial metade sem penalidade. Não reduz CA nem prende no ar.
+**Fonte e Grau:** Marcial III. **Uso:** Principal, 5 Karma, um alvo a 3 m, lança empunhada. Luta contra CA; total 2d6 perfurante e restringe a próxima aproximação descrita abaixo; parcial metade sem penalidade. Não reduz CA nem prende no ar.
+
+No Total, escolha um aliado percebido a 3 m de Maelis. Na primeira aproximação voluntária do alvo àquele aliado até o fim do próximo turno dele, os primeiros 2 m custam o dobro. Esse efeito substitui a redução genérica de Movimento.
 
 **Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -4359,6 +4579,8 @@ Maelis reconhece o poder da mãe e ainda deseja seu afeto. Quando encontram um d
 ###### Assinatura · Aster
 
 **Fonte e Grau:** Bênção de Tiamat III. **Uso:** Principal, 12 Karma, até três aliados voluntários percebidos a 8 m, uma vez por cena. Maelis abre as asas como um arco de pouso: role uma única reserva de 2d6; cada alvo recebe esse valor como escudo até o início do próximo turno dela e pode deslocar-se imediatamente até 3 m por trajeto livre em direção a um apoio visível. Não retira agarrão ou imobilização, não transporta criaturas e não concede ataque. Maelis pode incluir-se, mas seu próprio deslocamento consome a Movimento ainda disponível. Não há teste, parcial ou multiplicação por crítico; escudos maiores substituem menores.
+
+Declare apoios distintos, visíveis e livres a até 3 m dos escolhidos. Resolva os deslocamentos depois do escudo, na ordem de Maelis, com opção de ficar. Guarda de Passagem não acrescenta 1 m a Aster.
 
 **Composição de Karma:** 4 Base III + 2 médio + 4 até seis alvos + 2 movimento secundário ii = 12 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -4368,6 +4590,8 @@ Maelis reconhece o poder da mãe e ainda deseja seu afeto. Quando encontram um d
 ###### Liturgia · Sopro do Primeiro Céu
 
 **Fonte e Grau:** Divino III. **Uso:** Principal, 7 Karma; Maelis entoa a memória primordial de Tiamat e sopra contra um alvo a até 15 m. Presença + Comunhão Divina contra CA. Total: 2d6 de dano Kármico e empurra 2 m por rota desobstruída. Parcial: metade do dano sem empurrão. Falha: nenhum dano. A pressão não é Combustão e não acrescenta o dano de uma segunda fonte.
+
+Na declaração, pode escolher Ancoragem em vez de Pressão: um aliado voluntário percebido a até 15 m reduz em até 2 m o primeiro deslocamento forçado que sofrer até o início do próximo turno de Maelis. O dano e as condições originais seguem.
 
 **Composição de Karma:** 4 Base III + 2 Alcance + 1 Empurrão = 7 Karma.
 
@@ -5303,40 +5527,42 @@ De pele parda e cabelos azul-escuros, Euphere fala baixo e observa as saídas an
 | Característica | Valor |
 |---|---|
 | Raça · classe · posição | Abissal · Especialista · chefe SS, Etapa VI |
-| Vida · Karma | 180 · 126 |
-| CA | 23 sem armadura; 27 nas duas fases da armadura |
-| Limiar Parcial / CA Total | 11 / 23 sem armadura; 13 / 27 com armadura. Na igualdade com a CA, confronte os Atributos; acima dela, Total. |
+| Vida · Karma | 150 · 126 |
+| CA | 25 sem armadura; 30 nas duas fases da armadura |
+| Limiar Parcial / CA Total | 12 / 25 sem armadura; 15 / 30 com armadura. Na igualdade com a CA, confronte os Atributos; acima dela, Total. |
 | Deslocamento | 11 m; voo 12 m com asas |
 | Atributos | FOR 7 · AGI 4 · CON 5 · INT 8 · PRE 5 · ESP 6 |
 | Reações | Uma comum e uma adicional para defesa ou movimento |
 
-**Perícias:** Luta 2, Reflexos 2, Atletismo 2, Canalização de Karma 2, Controle de Água 2; Tática 2 e Investigação 2 com Intelecto e Analítico. Demais 0.
+**Perícias:** Luta 2, Reflexos 2, Atletismo 2, Canalização de Karma 2, Controle de Água 2 e Manifestação de Bênção 2; Tática 2 e Investigação 2 com Intelecto e Analítico. Demais 0.
 
 **Resolução de danos e efeitos:** Em ataques contra CA, escolha o maior d20 e some o bônus escrito uma única vez. Acerto Total exige superar a CA; Parcial vai de metade da CA, arredondada para baixo, até CA − 1. Na igualdade exata com a CA, compare o Atributo do ataque ao regente da CA do defensor: somente o atacante com Atributo maior obtém Total; menor ou igual produz Parcial. Dados de dano são somados: 3d10 significa rolar três d10 e somar os três resultados. Não some Atributo ao dano sem uma regra expressa. No parcial, role o dano indicado e divida por dois, arredondando para baixo, antes de aplicar Resistência e escudo. Falha não causa dano ou condição, salvo efeito expresso. Condições, empurrões e duração só se aplicam como descritos em cada habilidade. Em ataques contra CA, use a faixa do resultado total. Um 20 natural dobra apenas os dados de dano-base quando o ataque produz efeito. Dados adicionais e bônus fixos entram uma vez. Testes por CD são bem-sucedidos ao igualar ou superar a dificuldade; em oposição, empate favorece quem resiste. Ataques de área usam uma rolagem comparada separadamente à CA de cada alvo.
 
 **Bênção — Dragão Negro:** <span data-divine-grant="tiamat">Outorgada por Tiamat · Entidade Primordial.</span><span data-world-blessing="outorga-15"></span> O Dragão Negro é uma carapaça viva, distribuída entre placas, garras e asas. Euphere molda essa presença com a massa disponível; Nadir reúne sua matéria, plasma e Karma em uma única assinatura.
 
-**Armadura Viva — Dragão Negro:** Principal, 10 Karma; manutenção de 1 Karma no início de cada turno. Reduz em 3 o dano final recebido, além das Resistências aplicáveis. Possui 12 Unidades de Massa na primeira fase e 16 na segunda. Asas ocupam 4 UM. Mais de 6 UM destacadas da carapaça reduzem sua CA em 2. Placas, garras e asas não perdem Vida por ataques; o dano que supera a defesa alcança Euphere. Se não pagar a manutenção, a armadura desaparece ao fim do turno e ela fica Exausta. **Composição de Karma:** 4 Base III, 4 Cena, 2 Defesa secundária II = 10 Karma.
+**Núcleo e interdição:** Espírito + Manifestação de Bênção, maior de 3d20 +5 para peças que agem separadas do corpo. Dom Inicial: escama para vedar frestas, apoiar item leve ou marcar um lugar. Marca Divina: linhas azul-escuras nas mãos. A carapaça não pode bloquear a última rota de alguém rendido sob sua proteção.
+
+**Armadura Viva — Dragão Negro:** Bênção III, Principal, 10 Karma; manutenção de 1 Karma por turno. CA 30 e redução final 3 após Resistências. Começa com 12 UM, reserve 4 para voo 12 m. Com mais de 6 UM destacadas, incluindo asas, a CA desce a 28. Após golpes instantâneos as UM retornam, inclusive em falha. Nadir reserva as UM até o fim da contenção. Se não pagar a manutenção, desfaz ao fim do turno e fica Exausta.
 
 **Foco Operacional:** Escolhe um alvo, área ou mecanismo no início da cena; uma vez por rodada, recebe +2 no primeiro teste de Luta ou Tática contra o Foco. Trocar exige Movimento.
 
-**Análise Operacional:** Movimento, 13 Karma; permite usar Intelecto + Tática para atacar o Foco. O primeiro total de cada rodada recebe +1d6 e ignora 2 de Resistência. **Composição de Karma:** 4 Base III, 1 Movimento, 4 Cena, 3 Dado adicional, 1 Penetração = 13 Karma.
+**Análise Operacional:** Movimento, 13 Karma; permite usar Intelecto + Tática nos ataques de Luta e em Horizonte Partido contra o Foco. O primeiro total de cada rodada recebe +1d8 e ignora 2 de Resistência. **Composição de Karma:** 4 Base III, 1 Movimento, 4 Cena, 3 Dado adicional, 1 Penetração = 13 Karma.
 
 | Técnica | Ação · custo · alcance | Efeito |
 |---|---|---|
-| Horizonte Partido | Grau III · Principal · 8 Karma · 15 m · 2 UM | Teste: Agilidade + Luta contra CA. Total: 2d6 cortantes; pode trocar o +1d6 do Foco por Desarmar quando houver objeto exposto. Parcial: metade, sem Desarmar. Custo: 4 Base III, 2 Médio, 2 Controle secundário II = 8 Karma. |
-| Coroa das Mil Lâminas | Grau III · Principal · 9 Karma · raio de 3 m · 3 UM | Teste: Agilidade + Luta contra CA. Total: 2d6 cortantes e empurra 2 m. Parcial: metade, sem deslocamento. Atinge aliados na área. Custo: 4 Base III, 4 Área média, 1 Empurrão 2 m = 9 Karma. |
-| Martelo da Massa Furiosa | Grau III · Principal · 6 Karma · corpo a corpo · 3 UM | Teste: Força + Luta contra CA. Total: 2d6 de impacto e desloca 4 m. Parcial: metade e desloca 2 m. Custo: 4 Base III, 2 Movimento secundário II = 6 Karma. |
-| Punho da Maré Morta | Grau III · Principal · 5 Karma · corpo a corpo | Teste: Força + Luta contra CA. Total: 2d6 de impacto e empurra 2 m. Parcial: metade do dano, sem empurrão. Custo: 4 Base III, 1 Empurrão 2 m = 5 Karma. |
-| Queda do Leviatã | Grau III · Principal · 7 Karma · raio de 2 m centrado nela; aproximação usa Movimento normal | Teste: Força + Luta contra CA. Total: 2d6 de impacto e Derrubado. Parcial: metade, sem queda. Custo: 4 Base III, 2 Área pequena, 1 Caído = 7 Karma. |
-| Arco de Plasma Cru | Grau IV · Principal · 11 Karma · 15 m | Teste: Espírito + Canalização de Karma contra CA. Total: 2d10 de plasma e perda da Reação até o início do próximo turno da vítima. Parcial: metade, sem perda da Reação. Custo: 6 Base IV, 2 Médio, 3 Controle secundário III = 11 Karma. |
-| Nadir | Assinatura · Grau IV · Principal · 15 Karma · centro a até 15 m, raio de 2 m · requer Armadura Viva · ocupa 2 UM | Bênção, plasma e Karma. O Dragão Negro desprende duas costelas de sua carapaça e as fecha em torno de um núcleo de plasma, sustentado por filamentos de Karma. As peças se encontram sobre o ponto escolhido; a descarga nasce voltada para dentro e desenha a silhueta de uma mandíbula negra. Exige Armadura Viva ativa e 2 UM disponíveis, não destinadas às asas ou a outra estrutura. Euphere rola Espírito + Canalização de Karma (maior de 3d20 +5) uma vez contra a CA de cada inimigo na área; aliados são excluídos pelos filamentos. Total: 2d10 de plasma e Imobilizado pelas costelas até o início do próximo turno de Euphere. Uma Principal permite ao alvo tentar romper a contenção com Força + Atletismo contra o resultado original; empate ou sucesso liberta. Parcial: metade do dano, sem contenção. Falha: nenhum efeito. A descarga ocorre uma única vez; a prisão não causa dano recorrente, não impede ataques ou ações possíveis e se desfaz se a armadura terminar. As 2 UM não são consumidas: ficam ocupadas até a contenção se desfazer e então voltam a ficar disponíveis. Não criam massa adicional. Uma utilização por cena; compartilha o ápice da cena com outras assinaturas. Não soma o dano de outra arma ou de outra técnica ao ataque. Os 15 Karma pagam apenas Nadir. Ativar a Armadura Viva exige outra Ação Principal e 10 Karma; sua manutenção habitual de 1 Karma por turno continua sendo paga separadamente. |
+| Horizonte Partido | Grau III · Principal · 8 Karma · 15 m · 2 UM | Teste: Espírito + Manifestação de Bênção contra CA. Total: 2d8 cortantes; pode trocar o +1d8 do Foco por Desarmar quando houver objeto exposto. Parcial: metade, sem Desarmar. Custo: 4 Base III, 2 Médio, 2 Controle secundário II = 8 Karma. |
+| Coroa das Mil Lâminas | Grau III · Principal · 9 Karma · raio de 3 m · 3 UM | Teste: Espírito + Manifestação de Bênção contra CA. Total: 2d8 cortantes e empurra 2 m. Parcial: metade, sem deslocamento. Atinge aliados na área. Custo: 4 Base III, 4 Área média, 1 Empurrão 2 m = 9 Karma. |
+| Martelo da Massa Furiosa | Grau III · Principal · 6 Karma · corpo a corpo · 3 UM | Teste: Força + Luta contra CA. Total: 2d8 de impacto e desloca 4 m. Parcial: metade e desloca 2 m. Custo: 4 Base III, 2 Movimento secundário II = 6 Karma. |
+| Punho da Maré Morta | Grau III · Principal · 5 Karma · corpo a corpo | Teste: Força + Luta contra CA. Total: 2d8 de impacto e empurra 2 m. Parcial: metade do dano, sem empurrão. Custo: 4 Base III, 1 Empurrão 2 m = 5 Karma. |
+| Queda do Leviatã | Grau III · Principal · 7 Karma · raio de 2 m centrado nela; aproximação usa Movimento normal | Teste: Força + Luta contra CA. Total: 2d8 de impacto e Derrubado. Parcial: metade, sem queda. Custo: 4 Base III, 2 Área pequena, 1 Caído = 7 Karma. |
+| Arco de Plasma Cru | Grau IV · Principal · 11 Karma · 15 m | Teste: Espírito + Canalização de Karma contra CA. Total: 2d12 de plasma e perda da Reação até o início do próximo turno da vítima. Parcial: metade, sem perda da Reação. Custo: 6 Base IV, 2 Médio, 3 Controle secundário III = 11 Karma. |
+| Nadir | Assinatura · Grau IV · Principal · 15 Karma · centro a até 15 m, raio de 2 m · requer Armadura Viva · ocupa 2 UM | Bênção, plasma e Karma. O Dragão Negro desprende duas costelas de sua carapaça e as fecha em torno de um núcleo de plasma, sustentado por filamentos de Karma. As peças se encontram sobre o ponto escolhido; a descarga nasce voltada para dentro e desenha a silhueta de uma mandíbula negra. Exige Armadura Viva ativa e 2 UM disponíveis, não destinadas às asas ou a outra estrutura. Euphere rola Espírito + Manifestação de Bênção (maior de 3d20 +5) uma vez contra a CA de cada inimigo na área; aliados são excluídos pelos filamentos. Total: 2d12 de plasma e Imobilizado pelas costelas até o início do próximo turno de Euphere. Uma Principal permite ao alvo tentar romper a contenção com Força + Atletismo contra o resultado original; empate ou sucesso liberta. Parcial: metade do dano, sem contenção. Falha: nenhum efeito. A descarga ocorre uma única vez; a prisão não causa dano recorrente, não impede ataques ou ações possíveis e se desfaz se a armadura terminar. As 2 UM não são consumidas: ficam ocupadas até a contenção se desfazer e então voltam a ficar disponíveis. Não criam massa adicional. Uma utilização por cena; compartilha o ápice da cena com outras assinaturas. Não soma o dano de outra arma ou de outra técnica ao ataque. Os 15 Karma pagam apenas Nadir. Ativar a Armadura Viva exige outra Ação Principal e 10 Karma; sua manutenção habitual de 1 Karma por turno continua sendo paga separadamente. |
 
 **Traços:** Atua submersa sem penalidades por pressão ou profundidade comum; recebe um dado Extra para investigar vestígios abissais. A armadura molda armas e estruturas com a massa disponível; não produz criaturas independentes ou matéria permanente.
 
 **Votos:** A Última Testemunha a impede de executar estudantes, escritores, civis desarmados e rendidos quando existe alternativa. Meu Nome Não Será Apagado a obriga a reconhecer a própria identidade diante de uma lembrança verdadeira. Uma vez por cena, pode repetir uma resistência à coerção com dois dados Extras. Pronunciar seu nome, expor as inscrições e apresentar passagens de seus livros abre caminhos para romper o controle.
 
-**Fases:** De 180 a 91 Vida, conserva a primeira forma. Com 90 Vida ou menos, a armadura se compacta, conserva CA 27 e recebe 4 UM até o máximo de 16. A mudança não restaura Vida ou Karma nem concede uma ação.
+**Fases:** De 150 a 76 Vida, conserva a primeira forma. Com 75 Vida ou menos, a armadura se compacta, conserva CA 30 e recebe 4 UM até o máximo de 16. A mudança não restaura Vida ou Karma nem concede uma ação.
 
 ### Gula · João e Maria {#joao-e-maria}
 
@@ -5354,34 +5580,37 @@ Na corte, Gula possui duas vozes. João enfraquece a resistência e conduz as v�
 |---|---|---|
 | Classe · Etapa | Ocultista · V | Ranger · V |
 | Especialidade | Trevas: Breu Faminto | Terra e Fogo: Magma |
-| Karma | 63 | 55 |
-| Vida de referência para Ferimentos | 120 | 120 |
+| Karma | 65 | 65 |
+| Vida de referência para Ferimentos | 130 | 130 |
 | Ranque · CA | S · 25 | S · 25 |
 | Atributos FOR/AGI/CON/INT/PRE/ESP | 3/3/4/5/6/6 | 4/6/4/5/3/5 |
 | Deslocamento | 9 m | 9 m |
-| Vida compartilhada | **120, em uma única reserva para os dois** | **A mesma reserva** |
+| Vida compartilhada | **130, em uma única reserva para os dois** | **A mesma reserva** |
 
-**Perícias:** João: Controle de Trevas 2, Ocultismo 2 e Reflexos 2. Maria: Controle de Terra 2, Controle de Fogo 2, Pontaria 2 e Reflexos 2. Cada combinação usa o Atributo do próprio corpo. Demais 0.
+**Perícias:** João: Controle de Trevas 2, Ocultismo 2 e Reflexos 2. Maria: Controle de Terra 2, Controle de Fogo 2, Pontaria 2, Reflexos 2 e Criação 1. Cada combinação usa o Atributo do próprio corpo. Demais 0.
 
 **Resolução de danos e efeitos:** Em ataques contra CA, escolha o maior d20 e some o bônus escrito uma única vez. Acerto Total exige superar a CA; Parcial vai de metade da CA, arredondada para baixo, até CA − 1. Na igualdade exata com a CA, compare o Atributo do ataque ao regente da CA do defensor: somente o atacante com Atributo maior obtém Total; menor ou igual produz Parcial. Dados de dano são somados: 3d10 significa rolar três d10 e somar os três resultados. Não some Atributo ao dano sem uma regra expressa. No parcial, role o dano indicado e divida por dois, arredondando para baixo, antes de aplicar Resistência e escudo. Falha não causa dano ou condição, salvo efeito expresso. Condições, empurrões e duração só se aplicam como descritos em cada habilidade. Em ataques contra CA, use a faixa do resultado total. Um 20 natural dobra apenas os dados de dano-base quando o ataque produz efeito. Dados adicionais e bônus fixos entram uma vez. Testes por CD são bem-sucedidos ao igualar ou superar a dificuldade; em oposição, empate favorece quem resiste. Ataques de área usam uma rolagem comparada separadamente à CA de cada alvo.
 
-**Coração da Gula:** Resolva defesa, Resistência e escudo no corpo atingido; retire o dano restante uma vez da reserva comum. Condições e Ferimentos pertencem ao corpo afetado. Uma cura que alcance os dois na mesma resolução restaura a reserva uma única vez. A 0 Vida, ambos ficam Morrendo e Inconscientes e usam um único marcador de morte. Karma, ações e concentração são individuais; ambos estão na Etapa V e não possuem ápice de Grau V.
+**Coração da Gula:** Resolva defesa, Resistência e escudo no corpo atingido; retire o dano restante da reserva comum. Se ambos sofrerem dano na mesma resolução, aplique apenas a maior perda final de Vida à reserva compartilhada; condições e Ferimentos são individuais. Condições e Ferimentos pertencem ao corpo afetado. Uma cura que alcance os dois na mesma resolução restaura a reserva uma única vez. A 0 Vida, ambos ficam Morrendo e Inconscientes e usam um único marcador de morte. Karma, ações e concentração são individuais; ambos estão na Etapa V e não possuem ápice de Grau V.
 
 | João · técnica | Ação · custo | Resolução |
 |---|---|---|
-| Fome do Breu | Grau II · Principal · 5 Karma · 15 m | Espírito + Ocultismo contra Espírito + Ocultismo ou Presença + Liderança da vítima. Vitória: −2 no próximo ataque até o início do próximo turno de João. Empate favorece a vítima. Por 7 Karma (Base III 4 + médio 2 + duração 1), a penalidade é −3 e dura duas rodadas. Custo: 3 Base II, 2 Médio = 5 Karma. |
-| Correntes da Garganta Vazia | Grau III · Principal · 8 Karma · 15 m | Espírito + Ocultismo contra CA. Total: Lento e sem Reação até o início do próximo turno de João. Parcial: apenas Lento. Custo: 4 Base III, 2 Médio, 2 Controle secundário II = 8 Karma. |
-| Liturgia da Boca Sem Fundo | Grau IV · Principal · 10 Karma · uma vez por cena | Exige foco preparado e alvo a 15 m. Oposição de Espírito + Ocultismo contra a defesa espiritual da vítima. Vitória: 2d10 de Trevas no início do próximo turno dela. No início de cada um dos dois turnos seguintes de João, repetir o pulso exige sua Principal e mais 8 Karma; sem esse pagamento, o ritual termina. Uma Principal e resistência contra o resultado registrado rompem o ritual; cobrir ou destruir o foco também o encerra. Custo: 6 Base IV, 2 Médio, 2 Três rodadas = 10 Karma. |
-| Banquete do Breu | Grau IV · Principal · 15 Karma · uma vez por cena | Centro a até 15 m, raio 5 m. Espírito + Controle de Trevas contra cada CA; total 2d10 de Trevas e puxa 2 m para o centro por caminho livre; parcial metade e puxa 1 m; falha nada. Maria pode ser excluída. Custo: 6 Base IV, 2 Médio, 4 Área média, 2 Poupar Maria, 1 Empurrão = 15 Karma. |
+| Fome do Breu | Grau II · Principal · 5 Karma · 15 m | Espírito + Ocultismo contra Espírito + Ocultismo ou Presença + Liderança da vítima. Vitória: −2 no próximo ataque até o início do próximo turno de João. Empate favorece a vítima. Por 7 Karma (Base III 4 + médio 2 + duração 1), a penalidade é −3 no primeiro ataque de cada um dos próximos dois turnos da vítima. Uma vez por ativação, após falha num ataque penalizado, puxe a vítima 1 m por rota livre. Custo: 3 Base II, 2 Médio = 5 Karma. |
+| Correntes da Garganta Vazia | Grau III · Principal · 8 Karma · 15 m | Espírito + Ocultismo contra CA. Total: Lento e sem Reação até o início do próximo turno de João. Em Total, o primeiro deslocamento forçado por Maria no prazo pode ser estendido 2 m. Parcial: apenas Lento. Custo: 4 Base III, 2 Médio, 2 Controle secundário II = 8 Karma. |
+| Liturgia da Boca Sem Fundo | Grau IV · Principal · 10 Karma · uma vez por cena | Exige foco preparado e alvo a 15 m. Oposição de Espírito + Ocultismo contra a defesa espiritual da vítima. Vitória: puxe até 2 m ao foco antes de causar 2d10 de Trevas no início do próximo turno dela. No início de cada um dos dois turnos seguintes de João, repetir o pulso exige sua Principal e mais 8 Karma; sem esse pagamento, o ritual termina. Uma Principal e resistência contra o resultado registrado rompem o ritual; cobrir ou destruir o foco também o encerra. Custo: 6 Base IV, 2 Médio, 2 Três rodadas = 10 Karma. |
+| Banquete do Breu | Assinatura IV · Principal · 15 Karma · uma vez por cena | Centro a 15 m, raio de captura de 15 m. Espírito + Controle de Trevas contra cada CA, podendo poupar Maria. Total: 2d12 de Trevas e puxa até 15 m ao centro por rota livre. Parcial: metade e puxa até 1 m. Para no centro ou antes do primeiro obstáculo ou espaço ocupado. |
+| Mandíbula sem Luz | Grau IV · Principal · 9 Karma · 15 m | Espírito + Controle de Trevas contra CA. Total: 2d10 de Trevas. Pode encerrar Lentidão das Correntes ou vínculo da Liturgia para +1d6 depois do crítico. Parcial: metade, conserva o efeito. |
 
 | Maria · técnica | Ação · custo | Resolução |
 |---|---|---|
-| Flecha de Escória | Grau II · Livre antes de atirar · 8 Karma · uma vez por rodada | +2 no teste do disparo; o dano da arma torna-se Magma/Fogo. O ataque conserva sua ação e seu dano-base. Custo: 3 Base II, 4 Livre, 1 Teste específico +2 = 8 Karma. |
-| Passo de Escória | Grau II · Livre após Pontaria · 7 Karma · uma vez por rodada | Move até 9 m por trajeto livre, sujeito a gatilhos normais; não concede ataque ou ocultação. Esconder-se exige a ação e o teste normais. Custo: 3 Base II, 4 Livre = 7 Karma. |
-| Olho da Caldeira | Grau III · Movimento · 9 Karma · uma vez por cena | Por três rodadas, percebe calor e vibrações de criaturas em 15 m, respeitando cobertura total. Por mais 5 Karma na ativação (2 por alcance longo e 3 por um dado adicional), alcança 30 m; o dado adicional de 1d6 vale somente para o próximo acerto antes do início do turno seguinte, não a cada rodada. Custo: 4 Base III, 1 Movimento, 2 Médio, 2 Três rodadas = 9 Karma. |
-| Caldeirão da Gula | Grau IV · Principal · 17 Karma · uma vez por cena | Flecha-âncora a até 15 m, raio 5 m. Pontaria contra cada CA: total 2d10 de Magma e Imobilizado até o início do próximo turno de Maria; parcial metade e Lento pelo mesmo prazo; falha nada. Uma Principal e Força + Atletismo contra o resultado inicial permitem sair antes. João e até dois aliados podem ser excluídos. Não causa dano periódico adicional. Custo: 6 Base IV, 2 Médio, 4 Área média, 2 Poupar aliados, 3 Controle secundário III = 17 Karma. |
+| Três Pontas de Obsidiana | Livre antes do disparo · 8 Karma · Grau II | Escolha Estilhaço (perfurante, Total ignora 2 de Resistência física), Brasa (Magma, Total acrescenta 1d6 de Magma a uma segunda criatura a 2 m e em linha de efeito) ou Gancho (perfurante, Total desloca 2 m lateralmente). Uma vez por rodada. Mantenha o dano-base e ação do disparo. |
+| Rota pela Rocha Negra | Livre após ataque de Pontaria · 7 Karma · Grau II | Move 9 m, uma vez por rodada. Escolha ignorar o custo extra de até 3 m de terreno difícil de pedra ou magma solidificado, ou terminar sob Cobertura Parcial e impor −2 ao primeiro ataque à distância contra si até o próximo turno. |
+| Leitura das Fendas | Movimento · 9 Karma · Grau III · uma vez por cena | Por três rodadas percebe calor e vibração a 15 m. Uma vez por rodada, ataque ignorando penalidade de fumaça ou penumbra comum, ou some +2 se o alvo mudou de posição desde o último turno de Maria. Cobertura Total vale. Por +5 Karma na ativação, alcance 30 m e +1d6 ao próximo acerto antes do turno seguinte. |
+| Câmara de Obsidiana | Principal · 17 Karma · Assinatura IV · uma vez por cena | Centro a 15 m, raio de 5 m. Agilidade + Pontaria contra cada CA. Total: 2d20 de Magma e Imobilizado. Parcial: metade e Lento. Até o próximo turno dela. Principal e Força + Atletismo contra o resultado original permitem fuga; empate favorece a vítima. Pode poupar João e dois aliados. |
 
-**Vínculo da Fornalha:** O vínculo não transmite condições entre os corpos. Impedir João de manter o foco interrompe sua pressão ritual; impedir Maria de sustentar o Caldeirão encerra a fervura. Separá-los dificulta a coordenação, mas não divide a Vida nem permite transferir Karma. O Caldeirão admite fuga física e destruição de suas paredes; não impede teleporte por si só.
+**Vínculo da Fornalha:** O vínculo não transmite condições entre os corpos. Impedir João de manter o foco interrompe sua pressão ritual; impedir Maria de sustentar a Câmara encerra a fervura. Separá-los dificulta a coordenação, mas não divide a Vida nem permite transferir Karma. A Câmara admite fuga física e destruição de suas paredes; não impede teleporte por si só.
+
+**Runa Elemental — Falha da Rocha Negra:** Principal, 6 Karma, uma vez por cena, solo visível a até 15 m. Intelecto + Criação contra CD 12 + Intelecto final + nível de Criação. Sucesso cria zona de raio 10 m por três rodadas com fissura visível de até 8 m. Primeira travessia voluntária ou forçada por criatura por rodada exige Reflexos contra a gravação. Em falha, 1d8 de Magma e o espaço cruzado vira Terreno Difícil até o fim. Inclui aliados.
 
 ### Orgulho · Geppeto {#geppeto}
 
@@ -5447,7 +5676,7 @@ Pinóquio, o Grilo Falante, a Fada Azul, o Gato, a Raposa, a Baleia e Pavio repr
 
 **Puxar os Fios:** **Ação:** Manifestar ou Reação com ordem reservada **Custo:** 11 Karma de Geppeto **Alcance:** Uma criatura marcada a até 15 m **Teste:** maior de 6d20 +5 contra CA. A Reação exige uma nova mentira deliberada da vítima. **Acerto total:** Impõe um comando executável de uma frase, por até três rodadas ou até sua conclusão. A vítima usa suas próprias ações em seus turnos. Antes de obedecer, pode tentar romper o controle com Espírito + Ocultismo CD 18. **Acerto parcial:** Uma interação simples imediata, sem ataque ou gasto de recurso. Não concede cópia. **Falha:** Não controla; rompe o fio. A vítima não pode sofrer Puxar os Fios novamente nesta cena. **Limites:** Não cria turnos ou ações ofensivas adicionais para a vítima. **Composição de Karma:** Grau IV: 6 Base IV, 1 Reação possível, 2 Médio, 2 Três rodadas = 11 Karma.
 
-**Cópia Vinculada — Bênção e Técnica:** **Ação:** Registro após concluir um comando de acerto total; Manifestar para usar a cópia **Custo:** Registro sem custo adicional. Cada uso paga o custo e a manutenção originais com os recursos de Geppeto. **Teste:** Quando o poder copiado exige ataque, use maior de 6d20 +5 contra a defesa indicada pelo poder. Se exige resistência por CD, preserve a CD original. Benefícios voluntários e passivos não recebem teste novo sem necessidade. **Efeito:** Ao concluir um comando total de Puxar os Fios, Pinóquio registra poderes que tenha observado a vítima manifestar nesta cena. Pode manter simultaneamente uma Bênção e uma técnica de Grau I a IV. Os dois espaços são independentes: registrar uma técnica substitui somente a técnica anterior; registrar outra Bênção substitui somente a Bênção anterior. **Acerto total:** Reproduz o dano, a cura, a proteção ou o efeito integral escrito no poder copiado, com seus alvos, alcance, duração, manutenção e limites de uso. Uma Bênção concede seu Núcleo e apenas as Expressões que Pinóquio observou, não capacidades ainda desconhecidas. **Acerto parcial:** Usa a forma parcial do próprio poder. Se um ataque copiado não possuir forma parcial, causa metade do dano e não aplica condição grave. Poder sem ataque contra CA não ganha resultado parcial artificial. **Duração:** Cada cópia permanece disponível por três rodadas contadas nos turnos de Geppeto; a reprodução e seus efeitos mantidos encerram quando a cópia expira ou o fio que a sustenta é rompido. **Limites:** Uma ordem Manifestar ativa um poder copiado, não os dois ao mesmo tempo. Os usos por cena ficam registrados por poder e não reiniciam ao copiar de novo. A cópia não retira a Bênção do original, não concede Comunhão, traços raciais ou transcendência, e não permite copiar técnica de Grau V.
+**Cópia Vinculada — Bênção e Técnica:** **Ação:** Registro após concluir um comando de acerto total; Manifestar para usar a cópia **Custo:** Registro sem custo adicional. Cada uso paga o custo e a manutenção originais com os recursos de Geppeto. **Teste:** Quando o poder copiado exige ataque, use maior de 6d20 +5 contra a defesa indicada pelo poder. Se exige resistência por CD, preserve a CD original. Benefícios voluntários e passivos não recebem teste novo sem necessidade. **Efeito:** Ao concluir um comando total de Puxar os Fios, Pinóquio registra poderes que tenha observado a vítima manifestar nesta cena. Pode manter simultaneamente uma Bênção e uma técnica de Grau I a IV. Os dois espaços são independentes: registrar uma técnica substitui somente a técnica anterior; registrar outra Bênção substitui somente a Bênção anterior. **Acerto total:** Reproduz o dano, a cura, a proteção ou o efeito integral escrito no poder copiado, com seus alvos, alcance, duração, manutenção e limites de uso. Uma Bênção concede seu Núcleo e apenas as Expressões que Pinóquio observou, não capacidades ainda desconhecidas. **Acerto parcial:** Usa a forma parcial do próprio poder. Se um ataque copiado não possuir forma parcial, causa metade do dano e não aplica condição grave. Poder sem ataque contra CA não ganha resultado parcial artificial. **Duração:** Cada cópia permanece disponível por três rodadas contadas nos turnos de Geppeto; a reprodução e seus efeitos mantidos encerram quando a cópia expira ou o fio que a sustenta é rompido. **Limites:** Uma ordem Manifestar ativa um poder copiado, não os dois ao mesmo tempo. Os usos por cena ficam registrados por poder e não reiniciam ao copiar de novo. A cópia não retira a Bênção do original, não concede Comunhão, traços raciais ou transcendência, e não permite copiar técnica de Grau V. Registra uma técnica observada e reproduzível até Grau IV, sem acesso ao repertório da Bênção. Usar exige ordem Manifestar, rolagem de Pinóquio e custo original de Geppeto.
 
 **Limites:** Uma Principal e Espírito + Ocultismo CD 18 encerram o comando antes de cumpri-lo. Um aliado pode cortar o fio, CA 12 e Vida 8. Confessar voluntariamente a mentira com uma Principal também rompe o controle e apaga as cópias ligadas àquela vítima. Comando impossível ou contraditório desfaz o fio.
 
@@ -5573,6 +5802,8 @@ Pinóquio, o Grilo Falante, a Fada Azul, o Gato, a Raposa, a Baleia e Pavio repr
 
 **Fases:** Com 40 Vida ou três Âncoras desligadas, a máscara se rompe. A mudança não recupera recursos. Cinco das nove Âncoras Territoriais desligadas expulsam sua manifestação.
 
+**Runa do Último Ato — Grau III:** Estilete, 4 Karma retidos e uma vaga pessoal. Uma vez por rodada, em Total, mova 1 m uma peça percebida a 5 m. Estouro: +2d6 kármico fora do crítico e passo de até 3 m em vez de 1 m. Os comandos das peças seguem normais. A inscrição se encerra e devolve o Karma retido ao fim da cena.
+
 ### Ganância · O Colecionador de Vidas {#ganancia}
 
 #### História e Origem {#ganancia-historia}
@@ -5615,6 +5846,8 @@ De cabelos brancos muito longos, olhos vermelhos e vestes nobres claras, Ganânc
 
 **Maldição solar:** Sol direto impõe Desvantagem em testes físicos e sobrenaturais e impede sua cura por Drenagem Vital. Esta pode ocorrer três vezes por cena, após acerto corpo a corpo contra vivo voluntário, Agarrado ou Indefeso: +1d6 de dano e cura igual. A luz que ele próprio produz não é solar.
 
+**Runa do Espólio Marcado — Grau III:** Rapieira, 4 Karma retidos e uma vaga. Uma vez por rodada, Total contra alvo com Usurpação ignora 2 de Resistência física. Estouro: +2d6 perfurante fora do crítico; pode consumir uma marca para retirar até 5 de Escudo antes do dano. O Karma retido volta no fim da cena. Estocada de Luz resolve cobertura e CA individualmente na mesma linha de 15 m. Arrombamento respeita barreiras com restrições expressas de passagem.
+
 ### Preguiça · Nemetor {#nemetor}
 
 #### História e Origem {#nemetor-historia}
@@ -5636,7 +5869,7 @@ Ele protege o ritual antes de perseguir adversários. Libertar uma oferenda muda
 | Deslocamento | 7 m; 14 m sob o solo; 10 m na segunda fase |
 | Reações | Uma comum e uma defensiva adicional |
 
-**Perícias:** Luta 2, Atletismo 2, Canalização de Karma 2 e Controle de Terra 2; Percepção 1. Demais 0.
+**Perícias:** Luta 2, Atletismo 2, Canalização de Karma 2 e Controle de Terra 2; Percepção 1 e Criação 1. Demais 0.
 
 **Resolução de danos e efeitos:** Em ataques contra CA, escolha o maior d20 e some o bônus escrito uma única vez. Acerto Total exige superar a CA; Parcial vai de metade da CA, arredondada para baixo, até CA − 1. Na igualdade exata com a CA, compare o Atributo do ataque ao regente da CA do defensor: somente o atacante com Atributo maior obtém Total; menor ou igual produz Parcial. Dados de dano são somados: 3d10 significa rolar três d10 e somar os três resultados. Não some Atributo ao dano sem uma regra expressa. No parcial, role o dano indicado e divida por dois, arredondando para baixo, antes de aplicar Resistência e escudo. Falha não causa dano ou condição, salvo efeito expresso. Condições, empurrões e duração só se aplicam como descritos em cada habilidade. Em ataques contra CA, use a faixa do resultado total. Um 20 natural dobra apenas os dados de dano-base quando o ataque produz efeito. Dados adicionais e bônus fixos entram uma vez. Testes por CD são bem-sucedidos ao igualar ou superar a dificuldade; em oposição, empate favorece quem resiste. Ataques de área usam uma rolagem comparada separadamente à CA de cada alvo.
 
@@ -5655,6 +5888,8 @@ Ele protege o ritual antes de perseguir adversários. Libertar uma oferenda muda
 **Coração-Semente:** Emerge depois de mergulhos e sacrifícios. Uma Principal de Ocultismo ou Sobrevivência CD 20 identifica o ritmo de exposição. Um total dirigido ao coração suspende proteções de raiz e impede novo Mergulho até o próximo turno. Percepção ou Sobrevivência CD 20 localiza sua posição subterrânea e remove o dado Extra da emergência; 5 de dano que alcance o subsolo força sua saída.
 
 **Fases:** Com 60 Vida ou menos, a casca se abre, o movimento sobe para 10 m, o coração permanece visível e o Santuário fica disponível. A transição não recupera Vida, Karma ou ações.
+
+**Runa Elemental do Solo Adormecido:** Terra, Principal e 6 Karma, uma vez por cena. Intelecto + Criação contra CD 12 + Intelecto final + nível de Criação. Raio de 10 m por três rodadas. Primeira vez por rodada que criatura no solo percorre 3 m voluntários dentro da zona, Agilidade + Reflexos contra gravação; falha aplica Lento até o fim do turno. Inclui aliados. Mergulho substitui o deslocamento da ação; Arrasto termina visível. Erupção imobiliza um alvo que sofreu Total, escolhido após a rolagem.
 
 ### Luxúria · Branca de Neve {#branca-de-neve}
 
@@ -5690,11 +5925,13 @@ As maçãs acompanham seus encontros como um sinal reconhecível. Uma superfíci
 | Jardim Proibido | Grau IV · 13 Karma | Principal; centro a 15 m, raio 5 m, duas rodadas. Controle de Água contra Constituição + Atletismo de cada criatura na criação. Vitória aplica Desorientado até o início do turno seguinte da assassina; empate ou derrota nada. O miasma obscurece a área, impondo −2 à Percepção visual enquanto permanecer; aliados também. Não drena Karma e não repete a condição ao entrar. Custo: 6 Base IV, 2 Médio, 4 Área média, 1 Duas rodadas = 13 Karma. |
 | Sete Gotas do Pecado | Grau IV · 13 Karma | Principal; até seis alvos a 15 m. Sete agulhas formam um único ataque por alvo; uma rolagem de Pontaria e um dano de 2d12, comparados individualmente à CA. Total aplica Envenenado até o início do próximo turno dela; parcial metade sem condição; falha nada. Concentrar agulhas não multiplica dano contra a mesma criatura. Custo: 6 Base IV, 2 Médio, 4 Até seis alvos, 1 Envenenado = 13 Karma. |
 | Espelho, Espelho Meu | Grau III · 7 Karma | Reação antes de ataque percebido contra ela. Uma imagem sustenta defesa oposta de Controle de Água contra o ataque; vitória anula apenas aquela incidência e permite recuar 2 m por trajeto livre, empate metade do dano sem recuo, derrota dano normal. Não combina com Evasão ou outra defesa. Custo: 4 Base III, 1 Reação, 2 Movimento secundário II = 7 Karma. |
-| A Última Maçã | Grau IV · 15 Karma | Principal; uma vez por cena; centro a 15 m, raio 5 m; paga também 2 PC e faz Controle da Corrupção CD 18. Controle da Corrupção contra cada CA: total 3d8 corrupto e Cego até o início do próximo turno dela; parcial metade e −2 ao próximo ataque visual; falha nada. Atinge aliados, pode ser dispersa por vento forte e não cancela técnicas alheias. Não existe execução automática. Custo: 6 Base IV, 2 Médio, 4 Área média, 3 Controle secundário III = 15 Karma. |
+| A Última Maçã | Grau IV · 15 Karma | Principal; uma vez por cena; centro a 15 m, raio 5 m; paga também 1 Carga e faz Controle da Corrupção CD 16 + Carga efetiva após incremento. Controle da Corrupção contra cada CA: total 3d8 corrupto e Cego até o início do próximo turno dela; parcial metade e −2 ao próximo ataque visual; falha nada. Atinge aliados, pode ser dispersa por vento forte e não cancela técnicas alheias. Não existe execução automática. Custo: 6 Base IV, 2 Médio, 4 Área média, 3 Controle secundário III = 15 Karma. |
 
 **Traços:** Prepara a eliminação por exposição e isolamento. Suas ilusões dependem da contaminação sensorial; imagens não são corpos independentes. O Miasma não transforma Trevas em Corrupção e não produz execução automática.
 
 **Rastro do Miasma:** Observar partículas, rastros interrompidos e reflexos permite reconhecer a área contaminada. Cobertura total e ausência de trajetória impedem ataques diretos; efeitos que removam o veneno ou dispersem as partículas enfrentam a preparação da assassina. Identificar a origem da contaminação é tão relevante quanto alcançar seu corpo.
+
+**Runa da Maçã de Vidro — Grau III:** Lâmina, 4 Karma retidos e uma vaga. Uma vez por rodada, Total contra Envenenado permite passo lateral de 1 m mantendo alcance. Estouro: +2d6 kármico fora do crítico e −2 no próximo ataque à distância da vítima até o fim do próximo turno dela. Karma retido retorna ao fim da cena.
 
 ### Inveja · Maélia Veyr {#maelia-veyr}
 
@@ -5717,7 +5954,7 @@ Os cabelos castanhos descem até metade das costas; a cicatriz acompanha o olho 
 | Característica | Valor |
 |---|---|
 | Classe · posição | Samaritano · chefe S, Etapa V |
-| Vida · Karma · Pontos Corruptos | 120 · 89 · 18 |
+| Vida · Karma · Cargas | 120 · 89 · 0–10 |
 | CA / parcial / total | 25 / 12–24 / 25+ |
 | Deslocamento · Reações | 7 m · uma comum e uma defensiva adicional |
 | Atributos | FOR 2 · AGI 3 · CON 4 · INT 5 · PRE 6 · ESP 5 |
@@ -5730,21 +5967,25 @@ Os cabelos castanhos descem até metade das costas; a cicatriz acompanha o olho 
 
 **Argila Viva:** Subdobra avançada de Terra que molda ferramentas, barreiras e construções animadas. A Corrupção grava memórias na matéria. As cópias não possuem alma.
 
-**Memórias que Não Me Pertencem — Grau IV:** Principal, 11 Karma e 1 PC, 15 m. Um acerto pessoal anterior permite marcar o Karma da vítima; a marca concede uma leitura no turno seguinte. Cada ativação revela um terço das memórias acessíveis. Resistência espiritual à Corrupção CD 20 evita as penalidades; a leitura ainda ocorre pelo Voto O Direito de Conhecer. Falha deixa Abalado e pode causar 1d6 mental; a terceira leitura acrescenta 1d8 mental e Desorientado até o fim do próximo turno. Romper a marca exige Principal e resistência espiritual CD 18. **Composição de Karma:** 6 Base IV, 2 Médio, 3 Controle secundário III = 11 Karma.
+**Memórias que Não Me Pertencem — Grau IV:** Principal, 11 Karma e 1 Carga, 15 m. Um acerto pessoal anterior permite marcar o Karma da vítima; a marca concede uma leitura no turno seguinte. Cada ativação revela um terço das memórias acessíveis. Resistência espiritual à Corrupção CD 20 evita as penalidades; a leitura ainda ocorre pelo Voto O Direito de Conhecer. Falha deixa Abalado e pode causar 1d6 mental; a terceira leitura acrescenta 1d8 mental e Desorientado até o fim do próximo turno. Romper a marca exige Principal e resistência espiritual CD 18. **Composição de Karma:** 6 Base IV, 2 Médio, 3 Controle secundário III = 11 Karma.
 
 **Inveja da Vida — Reflexos de Argila:** Principal, 12 Karma; até dois clones, manutenção de 1 Karma por clone a cada rodada. Um terço das memórias produz clone com Vida 8, CA 8 e Karma próprio 0; dois terços: Vida 16, CA 16 e Karma próprio 0; memória completa: Vida 24, CA 24 e Karma próprio 0. Um clone completo pode reproduzir uma habilidade Grau I–III, pagando integralmente com o Karma de Maélia; não reproduz Domínios ou Votos. Apenas um clone realiza ação ofensiva comandada por rodada, consumindo a Principal de Maélia; manter clones não cria ações ofensivas gratuitas. Enquanto mantiver clones, Maélia não restaura a própria Vida; fazê-lo desfaz todos e impede novas cópias na cena. **Composição de Karma:** 6 Base IV, 2 Dois alvos, 4 Duração de cena = 12 Karma.
 
-**Os Pequenos Famintos — Grau III:** Principal, 14 Karma e 2 PC; cria até três miniaturas, cada uma com Vida 6, CA 12 e movimento 6 m. O grupo realiza um ataque por rodada: maior de 3d20 +5 contra CA; total causa 1d6 e drena 2 Karma, parcial causa metade e drena 1. Ao acumular 4 Karma, o grupo recebe 8 de escudo temporário e +3 no próximo dano, consumido após o golpe. Só absorvem de quem já usou técnica sobrenatural na cena; violar essa regra zera a reserva e desativa o grupo por um turno. **Composição de Karma:** 4 Base III, 4 Três alvos, 4 Duração de cena, 2 Controle secundário II = 14 Karma.
+**Os Pequenos Famintos — Grau III:** Principal, 14 Karma e 1 Carga; cria até três miniaturas, cada uma com Vida 6, CA 12 e movimento 6 m. O grupo realiza um ataque por rodada: maior de 3d20 +5 contra CA; total causa 1d6 e drena 2 Karma, parcial causa metade e drena 1. Ao acumular 4 Karma, o grupo recebe 8 de escudo temporário e +3 no próximo dano, consumido após o golpe. Só absorvem de quem já usou técnica sobrenatural na cena; violar essa regra zera a reserva e desativa o grupo por um turno. **Composição de Karma:** 4 Base III, 4 Três alvos, 4 Duração de cena, 2 Controle secundário II = 14 Karma.
 
 **Os Braços que Deveriam Ter Protegido — Grau III:** Reação, 9 Karma, 10 m, uma vez por rodada. Reduz 2d6 + Espírito do dano de um ataque ou, após o acerto, cura 2d8 + Espírito de um alvo consciente. Pode manter uma ligação até o início do próximo turno e assumir uma vez até 5 de dano no lugar do protegido. Não remove condições nem desperta alguém em Estado Crítico. Uma criatura consciente pode recusar a ligação. **Composição de Karma:** 4 Base III, 1 Reação, 2 Médio, 2 Proteção secundária II = 9 Karma.
 
-**A Casa dos Amanhãs Roubados — Grau IV:** Principal, 19 Karma e 4 PC; exige um terço de memória registrado, raio 10 m, três rodadas. Inimigos perdem 2 m de deslocamento. Alvos marcados resistem à Corrupção CD 20 no início do turno: sucesso evita o efeito mental; falha impõe −2 no próximo teste sobrenatural, mais −2 m de movimento e 1d6 mental. Movimento de Maélia concede uma vez por rodada 6 de escudo temporário a uma construção, pagando 3 Karma por concessão. Reação permite trocar de posição com um clone, uma vez por rodada. Duas bonecas-âncora, CA 12 e Vida 8 cada, sustentam a casa; destruir ambas a encerra. A boneca azul de Eron nunca é uma dessas âncoras. **Composição de Karma:** 6 Base IV, 6 Área grande, 2 Três rodadas, 2 Seleção de aliados, 3 Controle secundário III = 19 Karma.
+**A Casa dos Amanhãs Roubados — Grau IV:** Principal, 19 Karma e 2 Cargas; exige um terço de memória registrado, raio 10 m, três rodadas. Inimigos perdem 2 m de deslocamento. Alvos marcados resistem à Corrupção CD 20 no início do turno: sucesso evita o efeito mental; falha impõe −2 no próximo teste sobrenatural, mais −2 m de movimento e 1d6 mental. Movimento de Maélia concede uma vez por rodada 6 de escudo temporário a uma construção, pagando 3 Karma por concessão. Reação permite trocar de posição com um clone, uma vez por rodada. Duas bonecas-âncora, CA 12 e Vida 8 cada, sustentam a casa; destruir ambas a encerra. A boneca azul de Eron nunca é uma dessas âncoras. **Composição de Karma:** 6 Base IV, 6 Área grande, 2 Três rodadas, 2 Seleção de aliados, 3 Controle secundário III = 19 Karma.
 
 **Domínio — Resistência manifestada:** **Ativação:** Extra, 1 Karma, quatro rodadas. **Manifestação:** Redução física total 2 e +1d20 em Constituição. Uma vez na Manifestação, permanece com 1 Vida em vez de cair por dano físico. **Essência:** Redução 1 contra dano físico comum.
 
 **Domínio — Superação manifestada:** **Ativação:** Extra, 1 Karma, quatro rodadas. **Manifestação:** +1d20 em Medicina, Canalização e resistências a condições. Pode reduzir uma condição grave à forma leve uma vez. **Essência:** Uma vez por cena, repete um teste falho para remover condição simples.
 
-**Fases:** Com 60 Vida ou menos, Maélia pode usar Principal, 13 Karma e 6 PC e teste de controle CD 17 para assumir a Mãe do Vazio. Se a boneca azul for tomada contra sua vontade, a transformação é imediata, sem ação ou teste, e ela perde o controle consciente. A forma concede +2 Presença e Espírito, CA 25 e redução 3 contra dano não divino. Costuras do Nunca Mais usa Reação e 2 PC após a destruição de um clone; o responsável resiste à imobilização com CD 18. Recuperar a boneca permite teste de controle CD 20 no início do turno para retomar a consciência. Nenhuma transformação restaura reservas.
+**Fases:** Com 60 Vida ou menos, Maélia pode usar Principal, 13 Karma e 2 Cargas e teste de Controle CD 14 + Carga efetiva para assumir a Mãe do Vazio. Se a boneca azul for tomada contra sua vontade, a transformação é imediata, sem ação ou teste, e ela perde o controle consciente. A forma concede +2 Presença e Espírito, CA 25 e redução 3 contra dano não divino. Costuras do Nunca Mais usa Reação e 1 Carga após a destruição de um clone; o responsável resiste à imobilização com CD 18. Recuperar a boneca permite teste de controle CD 20 no início do turno para retomar a consciência. Nenhuma transformação restaura reservas.
+
+**Cargas e cópia:** A Matriz Corrupta usa CD 16 + Carga efetiva, após incrementar o medidor. A boneca azul ancora a consciência. Transformação voluntária e Ruptura do medidor têm gatilhos distintos. Reflexos de Argila copia uma técnica I–III elegível, com uma Principal de Maélia e custo original.
+
+**Runa do Molde Vazio — Grau III:** Ferramenta de modelar, 4 Karma retidos e uma vaga pessoal. Uma vez por rodada, Total de um clone comandado pela Principal permite mover outro clone 1 m. Estouro: +2d6 kármico fora do crítico e o outro clone move até 3 m. Deslocamento exige dois clones ativos. O Estouro encerra a runa; retenção volta ao fim da cena.
 
 ### Falsa Santa · A Prorrogadora da Extinção {#prorrogadora-da-extincao}
 
@@ -5767,7 +6008,7 @@ A Falsa Santa primeiro nota o ferimento. Interrompe uma ameaça para corrigir a 
 | Raça · classe · posição | Raça desconhecida; aparência humana · Suporte, Curandeiro · Etapa Kármica · ranque Kármico · senhora da Corte |
 | Vida · Karma | 500 · 700 |
 | CA | 17 |
-| Pontos Corruptos | 20 |
+| Cargas de Corrupção · PD | 10 · 10 |
 | Deslocamento | 9 m |
 | Atributos | FOR 7 · AGI 7 · CON 7 · INT 10 · PRE 10 · ESP 10 |
 | Ações | 1 Principal, 1 Deslocamento e **3 Reações por rodada**. Apenas uma Reação pode responder à mesma resolução hostil. |
@@ -5779,27 +6020,29 @@ A Falsa Santa primeiro nota o ferimento. Interrompe uma ameaça para corrigir a 
 
 **Resolução:** Role a reserva indicada e selecione o maior d20, somando o bônus uma vez. Ataques usam a CA; no parcial, causam metade do dano, arredondada para baixo, sem condições secundárias, salvo descrição expressa. Falha não causa dano nem condição. Áreas usam um teste comparado separadamente com cada alvo, sujeito às defesas cabíveis. Em oposição, empate favorece quem resiste. Custos são pagos na declaração, inclusive em falha. Dano, cura e escudo usam os dados e bônus escritos; cura não supera a Vida máxima. Sem indicação contrária, efeitos de duas rodadas terminam no início do segundo turno seguinte da Falsa Santa. Alvos precisam ser percebidos e alcançáveis por linha de efeito. Críticos seguem as regras do livro, sem multiplicar bônus fixos, duração ou condições.
 
-**Reservatório Milenar:** Vida 500 e Karma 700 são seus máximos; a reserva já inclui o Karma acumulado durante sua longa existência. Não recupera recursos automaticamente em combate. Pontos Corruptos formam uma reserva própria de 20, compartilhada entre as técnicas que os exigem; não substituem Vida ou Karma. Seus máximos não concedem ações adicionais, imunidades ou resistência a dano. Ao chegar a 0 Vida, entra em Estado Crítico e não continua agindo por possuir reconstrução.
-
-**Conhecimento de incontáveis vidas:** Pode utilizar Medicina no lugar de Primeiros Socorros. Uma vez por cena, antes da rolagem de um aliado percebido a até 10 m, concede +2 ao teste por Intervenção Providencial; não altera dano, cura ou duração.
+**Reservatório Milenar:** Vida 500 e Karma 700 são seus máximos; a reserva já inclui o Karma acumulado durante sua longa existência. Não recupera recursos automaticamente em combate. As 10 Cargas formam uma reserva exclusiva da Falsa Santa, sem reposição na cena. Cada técnica corrupta debita 0,5 Carga na declaração, inclusive em falha. A reserva de 10 PD é independente. Seus máximos não concedem ações adicionais, imunidades ou resistência a dano. Ao chegar a 0 Vida, entra em Estado Crítico e não continua agindo por possuir reconstrução.
 
 **Seis manifestações:** Domina Fogo, Água, Terra e Ar. Luz Litúrgica manifesta Poder Divino; Sombra Profana manifesta Corrupção. Cada técnica conserva a fonte indicada; aparência elemental não acrescenta dano, uma segunda fonte ou uma segunda aplicação de dominância.
 
 **Fios da Providência Usurpada:** <span data-divine-grant="tecela-exterior">Outorgada pela Tecelã Exterior · Entidade Exterior.</span><span data-world-blessing="outorga-16"></span> Bênção de uma entidade exterior, regida por Espírito + Manifestação de Bênção. Os fios costuram carne e conduzem energia. Seus efeitos corruptos usam técnicas e custos próprios. A bênção não concede a autoridade da Santa legítima, ressurreição automática ou controle permanente sobre quem foi curado.
 
-**Domínio — Força manifestada:** O peso das mãos. **Ativação:** Ação Extra, 3 Karma, quatro rodadas, uma vez por cena; sem Refinamentos de Eficiência. **Essência:** O primeiro acerto total corpo a corpo com Força em cada rodada ignora 1 de Resistência física; empurrões de 2 m passam a 3 m. **Manifestação:** +1d20 em Luta e Atletismo com Força. Uma vez por rodada, após um acerto total com Força, acrescenta um dado-base de dano depois do crítico ou empurra 4 m, quando houver espaço e a manobra for possível. **Limites:** A ativação não restaura Vida, Karma ou Reações; encerra ao fim da duração. Bônus modificam os testes e valores-base indicados na ficha, sem duplicar uma mesma Essência.
-
-**Domínio — Resistência manifestada:** A carne que permanece. **Ativação:** Ação Extra, 3 Karma, quatro rodadas, uma vez por cena; sem Refinamentos de Eficiência. **Essência:** Resistência 1 contra dano de qualquer tipo. **Manifestação:** +1d20 em testes de Constituição com Atletismo ou Sobrevivência para esforço físico. Recebe mais 2 de Resistência física: total 3 física e 1 contra os demais danos. Uma vez por manifestação, quando dano a levaria a 0 Vida, permanece com 1; não se aplica a perda direta de Vida. **Limites:** A ativação não restaura Vida, Karma ou Reações; encerra ao fim da duração. Bônus modificam os testes e valores-base indicados na ficha, sem duplicar uma mesma Essência.
-
 **Domínio — Técnica manifestada:** A precisão da agulha. **Ativação:** Ação Extra, 3 Karma, quatro rodadas, uma vez por cena; sem Refinamentos de Eficiência. **Essência:** +1 em testes mentais ou sociais treinados efetivamente regidos por Intelecto, separado do Bônus Analítico. **Manifestação:** +1d20 no teste principal de uma técnica contra alvo percebido, usando seu atributo regente. Uma vez por turno após um acerto total de técnica, pode tentar Derrubar, Empurrar ou Desarmar sem ação adicional; mantém a oposição normal e exige meios físicos para a manobra. **Limites:** A ativação não restaura Vida, Karma ou Reações; encerra ao fim da duração. Bônus modificam os testes e valores-base indicados na ficha, sem duplicar uma mesma Essência.
 
 **Domínio — Superação manifestada:** O juramento de continuar. **Ativação:** Ação Extra, 3 Karma, quatro rodadas, uma vez por cena; sem Refinamentos de Eficiência. **Essência:** +2d20 contra medo, desespero, coerção, possessão ou controle que ameacem seu vínculo: cuidar de quem voluntariamente confiou sua vida a ela. Fissura registrada: Espírito e Manifestação de Bênção. **Manifestação:** +1d20 em testes de fonte de poder regidos por Presença ou Espírito. Com Vida atual em até 75%, 50% ou 25% do máximo, recebe respectivamente +1, +2 ou +3 no dano e na Resistência; usa somente a maior faixa, recalculada após cura. O dano fixo entra depois do crítico e antes do parcial. Esses benefícios não permitem receber efeitos de suas técnicas corruptas em si mesma. **Limites:** A ativação não restaura Vida, Karma ou Reações; encerra ao fim da duração. Bônus modificam os testes e valores-base indicados na ficha, sem duplicar uma mesma Essência.
+
+**Domínio do Espírito — Vontade Soberana, Onisciência:** Extra, 3 Karma, pelas regras do capítulo 11. Se ativar após a iniciativa, exige imediatamente a declaração da Principal do próximo inimigo. A prioridade passa a valer na próxima rodada. Empates de Onisciência usam Espírito e depois 1d20 puro. Aplica as demais propriedades de Onisciência do capítulo 11.
+
+**Comunhão — Liturgia da Última Vigília:** Começa com 10 PD. Intercessão (Reação, 1 PD): antes da perda de Vida, 1d8 de Escudo para outra criatura percebida a 10 m, somente naquela incidência. Escolha Intercessão ou Manto para o mesmo ataque. Absolvição (Principal, 2 PD): remove Cego, Imobilizado ou Desorientado de voluntário a 10 m. Consagração (3 PD ao declarar Julgamento): até duas criaturas percebidas ficam protegidas do primeiro pulso. Os custos normais das técnicas seguem.
+
+**Runa Divina — Testamento da Providência:** Relicário exclusivo. Grau I (1 PD, Livre): após declaração forçada por Onisciência, aliado a 10 m recebe +2 no primeiro teste defensivo se for alvo daquela ação. Grau II (2 PD, Livre): quando Sutura ou Adão efetivamente curar outra criatura, ela recebe escudo igual à metade da cura efetiva, arredondada para baixo, até o próximo turno da Falsa Santa. Grau III (3 PD, Reação, uma vez por cena): após reduções, limite o dano que levaria outro aliado percebido a até 10 m a 0 Vida para deixá-lo com 1.
+
+**Runa Amaldiçoada — Sutura do Cativeiro:** Agulha da Providência, Livre e 0,5 Carga adicional após Total de Linha da Mentira que imobilize a até 10 m. Uma vez por cena. Controle CD 15; falha gasta Carga e conserva a duração normal. Vitória sustenta a Imobilização por até duas rodadas. No início do turno do alvo, Espírito + Resistência à Corrupção igual ou superior ao Controle rompe o fio. Perder a linha de efeito, ultrapassar 10 m ou inconsciência encerra a runa.
 
 **Costura do Excedente:** Se Sutura Impossível, Tecelã do Destino ou Frankenstein atingir outra criatura que já esteja com Vida completa antes da resolução, converte toda a cura rolada em escudo temporário. Dura até o início do próximo turno da Falsa Santa; substitui um escudo anterior desta característica somente se for maior. Curar um alvo ferido até seu máximo não converte o excesso. Adão e a cura liberada pelo Manto não ativam esta característica.
 
 **Limite da própria carne:** A Falsa Santa não pode escolher a si mesma como alvo de nenhuma técnica corrupta, incluindo Tecelã do Destino, Manto da Linha Profana e Frankenstein. Também não recebe cura, escudo, reconstrução ou outro benefício indireto produzido por suas técnicas corruptas sobre terceiros. A única técnica de cura que pode utilizar em si mesma é **Adão — Primeiro Sopro**, de fonte Divina, **uma única vez por cena**; pode incluir-se entre seus três alvos nessa utilização. Esse limite não concede uma ativação adicional de Adão. Sutura Impossível e Costura do Excedente beneficiam somente outras criaturas.
 
-**Condução corrupta:** Técnicas que custam Pontos Corruptos exigem Controle da Corrupção, maior de 5d20 +10, contra a CD indicada. Este teste não substitui o ataque ou a oposição do efeito. Em falha, o custo é perdido e a técnica não produz seu efeito; aplicam-se as consequências de falha de Controle da Corrupção. Não some o treinamento de Resistência à Corrupção ao de Controle. Os custos abaixo são finais; ampliar uma técnica exige uma opção de ampliação expressamente permitida pelo livro, sem gerar efeitos gratuitos.
+**Condução corrupta:** Técnicas que custam Cargas exigem Controle da Corrupção, maior de 5d20 +10, contra a CD indicada. Este teste não substitui o ataque ou a oposição do efeito. Em falha, o custo é perdido e a técnica não produz seu efeito; aplicam-se as consequências de falha de Controle da Corrupção. Não some o treinamento de Resistência à Corrupção ao de Controle. Os custos abaixo são finais; ampliar uma técnica exige uma opção de ampliação expressamente permitida pelo livro, sem gerar efeitos gratuitos.
 
 **Duas assinaturas, um ápice:** Frankenstein e Dia do Julgamento Final são de Grau V e compartilham um único uso de ápice por cena. Declarar uma impede utilizar a outra na mesma cena, mesmo em falha ou interrupção. Nenhuma delas fornece um turno extra.
 
@@ -5813,19 +6056,19 @@ A Falsa Santa primeiro nota o ferimento. Interrompe uma ameaça para corrigir a 
 
 | Técnica | Uso | Resolução | Limites |
 |---|---|---|---|
-| Tecelã do Destino | Grau IV · Corrupção · Principal · 11 Karma e 6 PC · um ser vivo a até 15 m · Controle CD 16 | Após sucesso no Controle, restaura **2d10 Vida**, regenera **um membro** perdido sem remover outra condição nessa execução. O membro é escolhido na declaração; a regeneração é a única função secundária. | Não pode ser usada na própria Falsa Santa. Não desfaz cegueira mística, maldição, doença sem origem em ferimento ou alma destruída; não ressuscita. Exige alvo voluntário. Pode aplicar Costura do Excedente. Custo: 6 Base IV, 2 Médio, 3 Reconstrução secundária III = 11 Karma. |
+| Tecelã do Destino | Grau IV · Corrupção · Principal · 11 Karma e 0,5 Carga · um ser vivo a até 15 m · Controle CD 16 | Após sucesso no Controle, restaura **2d10 Vida**, regenera **um membro** perdido sem remover outra condição nessa execução. O membro é escolhido na declaração; a regeneração é a única função secundária. | Não pode ser usada na própria Falsa Santa. Não desfaz cegueira mística, maldição, doença sem origem em ferimento ou alma destruída; não ressuscita. Exige alvo voluntário. Pode aplicar Costura do Excedente. Custo: 6 Base IV, 2 Médio, 3 Reconstrução secundária III = 11 Karma. |
 
 | Técnica | Uso | Resolução | Limites |
 |---|---|---|---|
-| Manto da Linha Profana | Grau IV · Corrupção · Reação · 13 Karma e 4 PC · uma criatura a até 15 m · Controle CD 13 · duas rodadas | Declare antes de descontar o dano de um ataque percebido. Em sucesso no Controle, role **2d10 de escudo temporário**, aplicado já contra aquela incidência e conservado pelo saldo durante duas rodadas. Cada ponto efetivamente absorvido é armazenado uma única vez. Ao término natural, o protegido recupera metade desse total em Vida, arredondada para baixo; a outra metade se dissipa. O escudo nunca se renova e não soma com outra proteção temporária maior. | Um manto ativo. Reaplicá-lo encerra o anterior sem cura. Dissipação, inconsciência da Falsa Santa ou distância superior a 15 m encerram a proteção sem cura. Dano que ignore barreiras espirituais ignora o manto e não é armazenado. Não absorve condições sem dano; não devolve dano. A Falsa Santa não pode ser o alvo do manto nem receber sua cura. Custo: 6 Base IV, 1 Reação, 2 Médio, 1 Duas rodadas, 3 Restauração secundária III = 13 Karma. |
+| Manto da Linha Profana | Grau IV · Corrupção · Reação · 13 Karma e 0,5 Carga · uma criatura a até 15 m · Controle CD 13 · duas rodadas | Declare antes de descontar o dano de um ataque percebido. Em sucesso no Controle, role **2d10 de escudo temporário**, aplicado já contra aquela incidência e conservado pelo saldo durante duas rodadas. Cada ponto efetivamente absorvido é armazenado uma única vez. Ao término natural, o protegido recupera metade desse total em Vida, arredondada para baixo; a outra metade se dissipa. O escudo nunca se renova e não soma com outra proteção temporária maior. | Um manto ativo. Reaplicá-lo encerra o anterior sem cura. Dissipação, inconsciência da Falsa Santa ou distância superior a 15 m encerram a proteção sem cura. Dano que ignore barreiras espirituais ignora o manto e não é armazenado. Não absorve condições sem dano; não devolve dano. A Falsa Santa não pode ser o alvo do manto nem receber sua cura. Custo: 6 Base IV, 1 Reação, 2 Médio, 1 Duas rodadas, 3 Restauração secundária III = 13 Karma. |
 
 | Técnica | Uso | Resolução | Limites |
 |---|---|---|---|
-| Linha da Mentira | Grau III · Corrupção · Principal · 10 Karma e 4 PC · um alvo a até 20 m · Controle CD 13 | Após o Controle, ataque com **maior de 5d20 +10 contra CA**. Total: **3d6 de dano corrupto** e uma condição escolhida na declaração: Cego, Imobilizado ou Desorientado. Parcial: metade do dano, sem condição. Os fios costuram uma percepção falsa sobre o corpo. | A condição termina no início do próximo turno da Falsa Santa. Desorientado impõe −2 somente ao próximo teste feito nesse período, sendo consumido ao aplicá-lo. Condições iguais não se acumulam; Imobilizado impede deslocamento, não todas as ações. Custo: 4 Base III, 4 Longo, 2 Controle secundário II = 10 Karma. |
+| Linha da Mentira | Grau III · Corrupção · Principal · 10 Karma e 0,5 Carga · um alvo a até 20 m · Controle CD 13 | Após o Controle, ataque com **maior de 5d20 +10 contra CA**. Total: **3d6 de dano corrupto** e uma condição escolhida na declaração: Cego, Imobilizado ou Desorientado. Parcial: metade do dano, sem condição. Os fios costuram uma percepção falsa sobre o corpo. | A condição termina no início do próximo turno da Falsa Santa. Desorientado impõe −2 somente ao próximo teste feito nesse período, sendo consumido ao aplicá-lo. Condições iguais não se acumulam; Imobilizado impede deslocamento, não todas as ações. Custo: 4 Base III, 4 Longo, 2 Controle secundário II = 10 Karma. |
 
 | Técnica | Uso | Resolução | Limites |
 |---|---|---|---|
-| Agulhas do Desamparo | Grau III · Corrupção · Principal · 9 Karma e 3 PC · um alvo a até 20 m · Controle CD 12 | Após o Controle, ataque com **maior de 5d20 +10 contra CA**. Total: **3d6 de dano corrupto**; a próxima cura recebida antes do início do próximo turno da Falsa Santa é reduzida em **1d8**, mínimo 0. Parcial: metade do dano, sem redução de cura. | Role a redução quando a cura ocorrer e consuma o efeito, mesmo que reduza 0. Não afeta escudos, não causa dano adicional e não se acumula com outra aplicação desta técnica. Custo: 4 Base III, 4 Longo, 1 Efeito menor = 9 Karma. |
+| Agulhas do Desamparo | Grau III · Corrupção · Principal · 9 Karma e 0,5 Carga · um alvo a até 20 m · Controle CD 12 | Após o Controle, ataque com **maior de 5d20 +10 contra CA**. Total: **3d6 de dano corrupto**; a próxima cura recebida antes do início do próximo turno da Falsa Santa é reduzida em **1d8**, mínimo 0. Parcial: metade do dano, sem redução de cura. | Role a redução quando a cura ocorrer e consuma o efeito, mesmo que reduza 0. Não afeta escudos, não causa dano adicional e não se acumula com outra aplicação desta técnica. Custo: 4 Base III, 4 Longo, 1 Efeito menor = 9 Karma. |
 
 | Técnica | Uso | Resolução | Limites |
 |---|---|---|---|
@@ -5849,7 +6092,7 @@ A Falsa Santa primeiro nota o ferimento. Interrompe uma ameaça para corrigir a 
 
 | Técnica | Uso | Resolução | Limites |
 |---|---|---|---|
-| Frankenstein — A Obra que Respira | Assinatura corrupta · Grau V · Principal · 21 Karma e 8 PC · um ser vivo a até 10 m · Controle CD 19 · ápice da cena | Em sucesso no Controle, um alvo voluntário recupera **3d10 Vida**, regenera partes corporais perdidas ; a reconstrução restaura tecidos e membros, mas não remove maldições ou outras condições por uma terceira função. Contra alvo involuntário, primeiro oponha **Presença + Controle da Corrupção (maior de 5d20 +10)** a **Espírito + Resistência à Corrupção** do alvo: somente se superar, aplica a reconstrução e assume controle corporal por até duas rodadas. No início de cada turno da vítima, repita essa oposição; empate ou vitória da vítima encerra o controle antes de agir. | A Falsa Santa não pode ser alvo desta técnica. Sustentar o controle consome a Principal da Falsa Santa em cada turno seguinte; a vítima age apenas no próprio turno e com as próprias ações e recursos. Uma vítima por vez. Não acessa memórias, rouba bênçãos ou obriga técnicas que a Falsa Santa desconheça. Ordens de autodestruição direta encerram o controle. Inconsciência da Falsa Santa, afastamento além de 10 m ou abandono da sustentação também o encerram; a cura já realizada permanece. Não remove maldições, esgotamento de recursos ou destruição da alma, nem ressuscita. Pode aplicar Costura do Excedente. Custo: 12 Base V, 2 Médio, 6 Controle secundário IV, 1 Duas rodadas = 21 Karma. |
+| Frankenstein — A Obra que Respira | Assinatura corrupta · Grau V · Principal · 21 Karma e 0,5 Carga · um ser vivo a até 10 m · Controle CD 19 · ápice da cena | Em sucesso no Controle, um alvo voluntário recupera **3d10 Vida**, regenera partes corporais perdidas ; a reconstrução restaura tecidos e membros, mas não remove maldições ou outras condições por uma terceira função. Contra alvo involuntário, primeiro oponha **Presença + Controle da Corrupção (maior de 5d20 +10)** a **Espírito + Resistência à Corrupção** do alvo: somente se superar, aplica a reconstrução e assume controle corporal por até duas rodadas. No início de cada turno da vítima, repita essa oposição; empate ou vitória da vítima encerra o controle antes de agir. | A Falsa Santa não pode ser alvo desta técnica. Sustentar o controle consome a Principal da Falsa Santa em cada turno seguinte; a vítima age apenas no próprio turno e com as próprias ações e recursos. Uma vítima por vez. Não acessa memórias, rouba bênçãos ou obriga técnicas que a Falsa Santa desconheça. Ordens de autodestruição direta encerram o controle. Inconsciência da Falsa Santa, afastamento além de 10 m ou abandono da sustentação também o encerram; a cura já realizada permanece. Não remove maldições, esgotamento de recursos ou destruição da alma, nem ressuscita. Pode aplicar Costura do Excedente. Custo: 12 Base V, 2 Médio, 6 Controle secundário IV, 1 Duas rodadas = 21 Karma. |
 
 | Técnica | Uso | Resolução | Limites |
 |---|---|---|---|
@@ -5860,7 +6103,7 @@ A Falsa Santa primeiro nota o ferimento. Interrompe uma ameaça para corrigir a 
 | Trombeta | Manifestação | Efeito |
 |---|---|---|
 | I · Soberba | As cabeças se curvam sob uma coroa invisível. | −2 nos testes de ataque. |
-| II · Avareza | Cada fio exige um preço para deixar o corpo agir. | Técnicas que custam Karma exigem +2 Karma por ativação, uma vez por técnica; não altera manutenção nem custos em PC. Sem recursos suficientes, a técnica não pode ser declarada. |
+| II · Avareza | Cada fio exige um preço para deixar o corpo agir. | Técnicas que custam Karma exigem +2 Karma por ativação, uma vez por técnica; não altera manutenção nem custos em Cargas. Sem recursos suficientes, a técnica não pode ser declarada. |
 | III · Luxúria | O centro promete aquilo que cada coração perdeu. | Não pode aumentar voluntariamente a distância ao centro. Pode aproximar-se ou mover-se sem aumentar essa distância; movimento forçado continua possível. |
 | IV · Inveja | Os presentes alheios se tornam peso morto. | Suspende bônus numéricos concedidos por outras criaturas; não remove atributos próprios, itens, cura ou escudos já recebidos. Os bônus retomam sua duração restante ao terminar. |
 | V · Gula | Toda cura parece insuficiente para a fome da carne. | Curas recebidas são reduzidas à metade, arredondada para baixo. Não reduz escudos nem causa dano. |

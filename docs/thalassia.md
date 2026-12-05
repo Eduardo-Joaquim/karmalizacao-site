@@ -26,17 +26,17 @@ Vectis percorre a linhagem Kalypso como Bênção Hereditária de Manipulação 
 
 #### Ficha de Combate {#atargatis-kalypso-ficha}
 
-**Identidade:** Tritã · Elementalista · Etapa VII · ÁPICE TRITÃ · ECLUSAS DE HALIKARNÓS. **Vida:** 280. **Karma:** 220. **CA:** 28. **Deslocamento:** 9 m; natação 9 m. **Atributos:** Força 1 · Agilidade 5 · Constituição 10 · Intelecto 5 · Presença 10 · Espírito 12.
+**Identidade:** Tritã · Elementalista · Etapa VII · ÁPICE TRITÃ · ECLUSAS DE HALIKARNÓS. **Vida:** 180. **Karma:** 220. **CA:** 28. **Deslocamento:** 18 m; natação 18 m. **Atributos:** Força 1 · Agilidade 5 · Constituição 10 · Intelecto 5 · Presença 10 · Espírito 12.
 
 **Perícias:** Luta 3; Reflexos 3; Atletismo 2; Canalização de Karma 3; Controle Elemental 3; Manifestação de Bênção 3; Comunhão Divina 2; Liderança 3; Percepção 2; demais 0.
 
-**Reações:** 3 Reações por rodada, recuperadas no início do próprio turno. Uma defesa por ocorrência; retaliação é ataque, não outra defesa gratuita.
+**Reações:** 2 Reações por rodada, recuperadas no início do próprio turno. Uma defesa por ocorrência; retaliação é ataque, não outra defesa gratuita.
 
-**Domínios:** Técnica, Resistência e Superação. Nível máximo: Essência e dois Refinamentos de Permanência; Manifestação custa 3 Karma, Ação Extra, dura seis rodadas. Não concede ações adicionais. Uma ativação por combate, salvo exceção expressa.
+**Domínios:** Espírito (Onisciência), Resistência e Superação. Nível máximo: Essência e dois Refinamentos de Permanência; Manifestação custa 3 Karma, Ação Extra, dura seis rodadas. Não concede ações adicionais. Uma ativação por combate, salvo exceção expressa.
 
 **Resolução do arsenal:** Pague ação e Karma conforme o perfil individual. Acerto Total exige superar a CA. Acerto Parcial vai do limiar Parcial até CA − 1. Na igualdade exata com a CA, compare o Atributo usado no ataque ao regente da CA do defensor: somente o atacante com Atributo maior obtém Total; menor ou igual produz Parcial. Um 20 natural que acerta dobra apenas os dados-base do ataque, salvo a vedação expressa do retorno de Reflexio; dano contínuo ambiental não tem crítico. Dados adicionais e bônus fixos entram uma vez. Área compara uma rolagem separadamente à defesa de cada alvo; não some os dados de modos alternativos no mesmo alvo.
 
-**Arma principal - Clavis Pelagi:** Um cetro físico de bronze azul, curto o bastante para a mão direita, cuja cabeça reproduz a chave de uma comporta. Exige uma mão, Força 1 e ocupa 1 espaço. O braço hidrostático não conta como segunda mão. Focal: Espírito + Canalização de Karma; Precisa: +2 no ataque básico apenas quando uma abertura concreta já existir, sem acumular outra propriedade Precisa. Ataque básico: Principal, 0 Karma, alcance 12 m, maior de 6d20 +10 contra CA, dano 1d8 Kármico/contundente. Total causa o dado integral; Parcial, metade arredondada para baixo; Falha, nada. Na igualdade com a CA, compare Espírito 12 ao regente da defesa. Os ataques próprios do cetro não acrescentam seu dado às técnicas, nem recebem automaticamente os alcances ou alvos do arsenal soberano.
+**Arma principal - Clavis Pelagi:** Âncora espectral de bronze azul, chamada Âncora do Holandês Voador, ligada por corrente ao braço hidrostático. Vectis a conduz com a mão direita. Principal, 3 m, Espírito + Canalização de Karma contra CA. Total: 1d10 contundente. Parcial: metade. Jera está inscrita na âncora.
 
 **Arsenal rúnico - Runa da Hélice Dupla (Jera):** Runa da Hélice Dupla (Jera) - Grau III. Retém 4 Karma e ocupa uma vaga pessoal; na reserva cheia de 220, são 216 livres e 4 retidos. Enquanto armada: Ao errar um ataque (Falha), você recupera 1m de deslocamento livre. Estouro: Cria um eco kármico do golpe: causa +2d6 de dano e atinge também um segundo inimigo a até 2m do primeiro. O Estouro acompanha a resolução indicada, sem ataque adicional; dados extras entram antes do Parcial, sem multiplicação por crítico. Falha não causa dano nem aplica condições. Condições seguem a gravidade do Capítulo 7. Estourar libera a vaga e encerra a passiva; o Karma retido só fica disponível ao fim da cena. Reinscrever exige Principal, contato com o suporte e nova retenção disponível, sem antecipar a liberação anterior. Jera pertence somente ao cetro; o eco afeta um segundo inimigo a até 2 m do primeiro, resolvido contra sua própria CA e defesa, sem duplicar o dano-base da arma ou técnicas soberanas.
 
@@ -49,6 +49,8 @@ Vectis percorre a linhagem Kalypso como Bênção Hereditária de Manipulação 
 **Traço 3:** Vectis — Manipulação Vetorial: a linhagem Kalypso altera direção, sentido e módulo de forças cinéticas. O braço hidrostático ocupa o lugar do membro esquerdo arrancado por Valac; não concede uma Ação Principal, uma mão de equipamento ou um ataque gratuito. A inversão amplificada de Reflexio Vectoris duplica os dados-base nos termos da técnica, consumindo 30 Karma e uma Reação; um retorno não pode originar outro retorno.
 
 **Traço 4:** Perfis soberanos: custos, Graus, dados, defesa e efeitos descritos neste arsenal são os valores próprios destes ataques. Não os substitua pela progressão genérica da tabela de criação. Pague o Karma na declaração e a ação na execução; preparação interrompida não reembolsa. Acerto Parcial e Falha obedecem à resolução escrita em cada técnica.
+
+**Traço 5:** Caminho da Maré sem Coroa — despertou após a derrota para Valac. Imposição: Extra, 8 Karma, uma vez por cena, manutenção 1 Karma no início dos turnos seguintes. Axiomas: nenhuma coroa governa todas as águas e toda Lei deve sustentar-se diante de quem a contesta. Uma vez por rodada, Reação para disputar uma ativação percebida de Bênção ou Caminho a até 15 m. Em vitória, anula a ativação, com ação e recursos já gastos. Uma Principal disputa um efeito ativo para suspendê-lo até o início do próximo turno dela. Use Espírito + Manifestação de Bênção, maior de 6d20 +10, ou 7d20 +10 com Superação. Oponha ao resultado da fonte, ou ao atributo e perícia regentes quando automática; empate favorece o portador. Afirma uma vez por cena ao vencer uma disputa significativa. Culminar com o Martelo custa +4 Karma, Afirmação e Ápice; anuncie até três portadores e um efeito por portador no preparo. Após Total contra um anunciado, vença nova disputa para encerrar o efeito escolhido. Ao concluir a Culminação, a Imposição termina e Atargatis fica Exausta.
 
 ##### 1 · Spearhead Glacial — Cuspis Glacialis {#atargatis-kalypso-1}
 
@@ -68,7 +70,7 @@ Vectis percorre a linhagem Kalypso como Bênção Hereditária de Manipulação 
 
 **Descrição:** O chão embranquece como os lábios de um afogado. Costelas de gelo sobem pelas bordas da área e se encontram acima das cabeças, fechando um mausoléu cuja espessura engole os contornos do mundo exterior. Na junção entre a parede e o solo, o frio se agarra a tornozelos, tendões e juntas; quem tenta saltar descobre que o próprio corpo chegou tarde ao movimento.
 
-**Fonte e Grau:** Gelo IV. **Uso:** Principal, 30 Karma. **Alcance e alvos:** 20 m; domo de até 4 m de raio e 4 m de altura.
+**Fonte e Grau:** Gelo IV. **Uso:** Principal, 30 Karma. **Alcance e alvos:** 20 m; domo de até 25 m de raio e 5 m de altura.
 
 **Preparação:** Sem turno de preparação; declare antes da rolagem.
 
@@ -88,7 +90,7 @@ Vectis percorre a linhagem Kalypso como Bênção Hereditária de Manipulação 
 
 **Teste e limiares:** Espírito + Controle Elemental: maior de 6d20 +10 contra a CA de cada alvo; Acerto Total exige superar a CA; Acerto Parcial vai de metade da CA, arredondada para baixo, até CA − 1; na igualdade exata com a CA, compare Espírito do ataque ao Atributo regente da CA do defensor: Espírito maior produz Total, menor ou igual produz Parcial.
 
-**Resolução mecânica:** Escolha um centro sobre água, solo molhado ou superfície previamente umedecida; a coluna atinge todas as criaturas no volume, inclusive aliados. Para esta rolagem, ignore até 5 pontos do bônus de CA proveniente de armadura natural ou metálica: desconte apenas essa contribuição, depois recalcule a CA Parcial pela metade da CA resultante. Não remova CA de Agilidade, tamanho, classe, escudo físico ou cobertura. Total causa 2d8 Elemental / Vapor; parcial metade; falha nada. A proteção elemental contra Vapor usa metade da maior defesa parental de Água e Fogo; não se subtraem outros 5 pontos de Resistência além da exclusão de armadura já descrita. O calor deforma rebites e revestimentos na prosa, mas não destrói permanentemente uma ficha de equipamento sem regra específica. Um impacto único: não reaplique dano no turno seguinte. A superfície do próprio Mausoléu e a área de Vapor Caligo contam como umidade para escolher o centro. Essa combinação não atravessa cobertura total do domo nem repete dano já aplicado pela névoa.
+**Resolução mecânica:** Escolha um centro sobre água, solo molhado ou superfície previamente umedecida; a coluna atinge as criaturas no volume, poupando os aliados escolhidos na declaração. Para esta rolagem, ignore até 5 pontos do bônus de CA proveniente de armadura natural ou metálica: desconte apenas essa contribuição, depois recalcule a CA Parcial pela metade da CA resultante. Não remova CA de Agilidade, tamanho, classe, escudo físico ou cobertura. Total causa 2d8 Elemental / Vapor; parcial metade; falha nada. A proteção elemental contra Vapor usa metade da maior defesa parental de Água e Fogo; não se subtraem outros 5 pontos de Resistência além da exclusão de armadura já descrita. O calor deforma rebites e revestimentos na prosa, mas não destrói permanentemente uma ficha de equipamento sem regra específica. Um impacto único: não reaplique dano no turno seguinte. A superfície do próprio Mausoléu e a área de Vapor Caligo contam como umidade para escolher o centro. Essa combinação não atravessa cobertura total do domo nem repete dano já aplicado pela névoa.
 
 **Limites:** Uma execução por Ação Principal; pagar novamente exige outra ação disponível.
 
@@ -116,7 +118,7 @@ Vectis percorre a linhagem Kalypso como Bênção Hereditária de Manipulação 
 
 **Teste e limiares:** Espírito + Controle Elemental: maior de 6d20 +10 contra a CA de cada alvo; Acerto Total exige superar a CA; Acerto Parcial vai de metade da CA, arredondada para baixo, até CA − 1; na igualdade exata com a CA, compare Espírito do ataque ao Atributo regente da CA do defensor: Espírito maior produz Total, menor ou igual produz Parcial.
 
-**Resolução mecânica:** Total causa 1d10 de dano cortante puro, registrado como Marcial/cortante nesta execução; parcial causa metade. Puro significa que não há segunda parcela elemental, e não que ignora toda defesa. Após qualquer acerto, role 1d100 uma única vez: de 1 a 30 aplica Sangramento Profundo; de 31 a 100 não aplica. A condição afeta criaturas vivas, Abissais e constructos por perda de sangue, fluido ou integridade estrutural, sem exigir hemomancia. Causa 1d8 do mesmo tipo no início de cada um dos próximos três turnos do alvo. Uma Principal e Intelecto + Medicina CD 19, ou Intelecto + Criação CD 19 para constructos, encerram a condição em sucesso; falha gasta a ação. Outra aplicação renova o prazo sem duplicar pulsos. Falha no ataque não rola a chance. A imunidade a Sangrando comum não impede automaticamente esta lesão estrutural nomeada.
+**Resolução mecânica:** Total: 1d10 Marcial/cortante e Sangramento Profundo por três turnos, 1d8 no início de cada turno. Se após um pulso o alvo se mover voluntariamente mais de 3 m, o próximo pulso sobe a 1d10. Parcial: metade, sem Sangramento. Uma Principal de Medicina CD 19, ou Criação CD 19 em constructo, encerra o estado. Reaplicar renova a duração.
 
 **Limites:** Uma execução por Ação Principal; pagar novamente exige outra ação disponível.
 
@@ -130,7 +132,7 @@ Vectis percorre a linhagem Kalypso como Bênção Hereditária de Manipulação 
 
 **Teste e limiares:** Espírito + Controle Elemental: maior de 6d20 +10 contra a CA de cada alvo; Acerto Total exige superar a CA; Acerto Parcial vai de metade da CA, arredondada para baixo, até CA − 1; na igualdade exata com a CA, compare Espírito do ataque ao Atributo regente da CA do defensor: Espírito maior produz Total, menor ou igual produz Parcial.
 
-**Resolução mecânica:** Total causa 2d10 Elemental / Pressão, descritor contundente; parcial causa metade. Após qualquer acerto, o alvo faz Constituição + Atletismo CD 19, a resistência física do sistema. Falha aplica Fratura de Compressão: −2 em testes físicos regidos por Força, Agilidade ou Constituição durante dois turnos próprios, encerrando ao fim do segundo. Constructos sofrem a mesma penalidade por deformação estrutural. Sucesso evita apenas a fratura, não o dano já acertado. A penalidade não acumula consigo; renovar reinicia o prazo. Falha no ataque não causa dano nem resistência secundária. Não use uma Perícia inexistente chamada Resistência.
+**Resolução mecânica:** Total: 2d10 Pressão. Parcial: metade. Após qualquer acerto, Constituição + Atletismo CD 19. Em falha, Fratura de Compressão impõe −2 nos próximos dois testes regidos por Força, Agilidade ou Constituição; cada teste consome uma aplicação. Não acumula.
 
 **Limites:** Uma execução por Ação Principal; pagar novamente exige outra ação disponível.
 
@@ -144,7 +146,7 @@ Vectis percorre a linhagem Kalypso como Bênção Hereditária de Manipulação 
 
 **Teste e limiares:** Agilidade + Luta: maior de 3d20 +10 contra CA; 1 natural selecionado falha.
 
-**Resolução mecânica:** Ataque corpo a corpo com o braço direito; não exige que tenha sofrido dano antes e não é uma reação gratuita. Total causa 1d10 Marcial/contundente e empurra 4 m diretamente para longe dela. Parcial causa metade, sem empurrão; falha nada. O deslocamento forçado termina no primeiro obstáculo ou espaço ocupado e não produz outro dado de dano por colisão. Não atravessa paredes, não cria um ataque de oportunidade próprio e não derruba automaticamente. Um efeito que impeça empurrões preserva o dano do acerto. Como alternativa ao empurrão no Acerto Total, pode interromper o alvo no espaço ocupado, deixando-o Lento até o início do próximo turno dela. A escolha é declarada antes da rolagem; não combina Lento e empurrão, nem acrescenta dano.
+**Resolução mecânica:** Agilidade + Luta contra CA. Total: 1d10 Marcial/contundente e Abalado até o fim do próximo turno da vítima; −2 no próximo teste de ataque nesse prazo. Parcial: metade, sem estado.
 
 **Limites:** Uma execução por Ação Principal; pagar novamente exige outra ação disponível.
 
@@ -200,7 +202,7 @@ Vectis percorre a linhagem Kalypso como Bênção Hereditária de Manipulação 
 
 **Teste e limiares:** O teste de manifestação contra as CAs é feito na liberação, depois de validar os três Domínios.
 
-**Requisitos:** Requer os três Domínios de Técnica, Resistência e Superação manifestados na liberação.
+**Requisitos:** Requer os três Domínios de Onisciência, Resistência e Superação manifestados na liberação.
 
 **Preparação e liberação:** Uma Principal prepara a massa, paga 60 Karma e marca o centro; a Principal seguinte a lança.
 
@@ -736,9 +738,9 @@ Nammu reconheceu Atargatis após os três anos de disputa. Agora exige corredore
 
 #### Ficha de Combate {#nammu-salacia-ficha}
 
-**Identidade:** Tritã · Tanque · Etapa VI · RAINHA TRITÃ SUBMERSA. **Vida:** 150. **Karma:** 96. **CA:** 26. **Deslocamento:** 9 m; natação 9 m. **Atributos:** Força 5 · Agilidade 4 · Constituição 8 · Intelecto 6 · Presença 6 · Espírito 7.
+**Identidade:** Tritã · Tanque · Etapa VI · RAINHA TRITÃ SUBMERSA. **Vida:** 130. **Karma:** 96. **CA:** 26. **Deslocamento:** 9 m; natação 9 m. **Atributos:** Força 5 · Agilidade 3 · Constituição 8 · Intelecto 8 · Presença 5 · Espírito 7.
 
-**Perícias:** Luta 2; Reflexos 2; Atletismo 3; Canalização de Karma 2; Controle Elemental 3; Liderança 2; Investigação 2; Percepção 2; demais 0.
+**Perícias:** Luta 2; Reflexos 2; Atletismo 2; Canalização de Karma 2; Controle Elemental 2; Liderança 2; Investigação 2; Percepção 2; demais 0.
 
 **Reações:** 2 Reações por rodada, recuperadas no início do próprio turno. Uma defesa por ocorrência; retaliação é ataque, não outra defesa gratuita.
 
@@ -746,7 +748,7 @@ Nammu reconheceu Atargatis após os três anos de disputa. Agora exige corredore
 
 **Resolução do arsenal:** Pague ação e Karma conforme o perfil individual. Acerto Total exige superar a CA. Acerto Parcial vai do limiar Parcial até CA − 1. Na igualdade exata com a CA, compare o Atributo usado no ataque ao regente da CA do defensor: somente o atacante com Atributo maior obtém Total; menor ou igual produz Parcial. Um 20 natural que acerta dobra apenas os dados-base do ataque, salvo a vedação expressa do retorno de Reflexio; dano contínuo ambiental não tem crítico. Dados adicionais e bônus fixos entram uma vez. Área compara uma rolagem separadamente à defesa de cada alvo; não some os dados de modos alternativos no mesmo alvo.
 
-**Arma principal - Haste da Válvula:** Uma lança física de haste vedada e ponta em forma de válvula tripartida, usada como apoio nas galerias de Ápsu. Exige duas mãos, Força 2 e ocupa 2 espaços. Focal: Espírito + Controle Elemental. Alcance: contato a até 5 m; alvos a até 2 m impõem Desvantagem ao ataque da lança. Empunhá-la não aumenta a CA 26 nem concede defesa adicional. Ataque básico: Principal, 0 Karma, maior de 4d20 +10 contra CA, dano 1d8 Kármico/perfurante; a Desvantagem de contato reduz essa reserva em 1d20. Total causa o dado integral; Parcial, metade arredondada para baixo; Falha, nada. Na igualdade com a CA, compare Espírito 7 ao regente da defesa. A lança não acrescenta seu dano às técnicas de Água ou ao escudo de Claustrum Bathys.
+**Arma principal - Haste da Válvula:** Uma lança física de haste vedada e ponta em forma de válvula tripartida, usada como apoio nas galerias de Ápsu. Exige duas mãos, Força 2 e ocupa 2 espaços. Focal: Espírito + Controle Elemental. Alcance: contato a até 5 m; alvos a até 2 m impõem Desvantagem ao ataque da lança. Empunhá-la não aumenta a CA 26 nem concede defesa adicional. Ataque básico: Principal, 0 Karma, maior de 4d20 +5 contra CA, dano 1d8 Kármico/perfurante; a Desvantagem de contato reduz essa reserva em 1d20. Total causa o dado integral; Parcial, metade arredondada para baixo; Falha, nada. Na igualdade com a CA, compare Espírito 7 ao regente da defesa. A lança não acrescenta seu dano às técnicas de Água ou ao escudo de Claustrum Bathys.
 
 **Arsenal rúnico - Runa do Alcance Estendido (Elhaz):** Runa do Alcance Estendido (Elhaz) - Grau I. Retém 2 Karma e ocupa uma vaga pessoal; na reserva cheia de 96, são 94 livres e 2 retidos. Enquanto armada: Aumenta o alcance de ataques corpo a corpo em +1,5m ou à distância em +6m. Estouro: O ataque ignora cobertura parcial e soma +2 no teste de acerto. O Estouro acompanha a resolução indicada, sem ataque adicional; dados extras entram antes do Parcial, sem multiplicação por crítico. Falha não causa dano nem aplica condições. Condições seguem a gravidade do Capítulo 7. Estourar libera a vaga e encerra a passiva; o Karma retido só fica disponível ao fim da cena. Reinscrever exige Principal, contato com o suporte e nova retenção disponível, sem antecipar a liberação anterior. Elhaz pertence à Haste da Válvula: o contato passa de 5 m para 6,5 m. Não estende áreas nem técnicas que não usem a lança.
 
@@ -858,13 +860,13 @@ Nammu reconheceu Atargatis após os três anos de disputa. Agora exige corredore
 
 **Descrição:** Claustrum Bathys se fecha como um dique de emergência. As paredes respiram com o esforço da rainha: cada golpe abre uma rachadura que permanece, e proteger a passagem exige que ela abandone a ofensiva.
 
-**Fonte e Grau:** Água V. **Uso:** Principal, 18 Karma. **Alcance e alvos:** até dois aliados num raio de 4 m.
+**Fonte e Grau:** Água IV. **Uso:** Principal, 18 Karma. **Alcance e alvos:** até dois aliados num raio de 4 m.
 
 **Preparação:** Sem preparação adicional.
 
 **Teste e limiares:** Automático.
 
-**Ativação:** Uma Principal e 18 Karma criam uma única reserva compartilhada de Escudo 2d8, rolada uma vez, para até dois aliados escolhidos num raio de 4 m centrado em Nammu.
+**Ativação:** Uma Principal e 18 Karma criam uma única reserva compartilhada de Escudo 3d8, rolada uma vez, para até dois aliados escolhidos num raio de 4 m centrado em Nammu.
 
 **Reserva compartilhada:** Não é um Escudo por aliado, não regenera e não acumula com outros Escudos: use o maior em cada ocorrência, sem descontar ambos.
 
@@ -1197,7 +1199,9 @@ Jurou vingança contra os deuses e as raças que participaram do massacre. Suas 
 
 **Requisitos e escolha do modo:** Exige os cinco Domínios manifestados em ambos os modos. Pague 120 Karma e escolha o modo na preparação, sem poder trocá-lo na liberação.
 
-**Modo Longo:** Modo Longo: linha de 50 m de comprimento e 10 m de largura, origem na soberana, um teste de Espírito + Canalização, maior de 6d20 +10, contra cada CA; total 5d12 de dano espacial irreduzível, parcial metade, falha nada.
+**Modo Longo:** Modo Longo: linha de 50 m de comprimento e 10 m de largura, origem na soberana, um teste de Espírito + Canalização, maior de 6d20 +10, contra cada CA; total 6d12 de dano espacial irreduzível e Caído, parcial metade, falha nada.
+
+**Terreno fraturado:** A faixa é Terreno Difícil para todos até o início do segundo turno seguinte de Ummu.
 
 **Proteções no Modo Longo:** Essa parcela ignora Resistência, reduções numéricas e Escudo, chegando diretamente à Vida sem consumir o Escudo ultrapassado.
 
@@ -1226,15 +1230,15 @@ Cada planeta é uma ferramenta de órbita e gravidade, não uma cópia astronôm
 
 #### Ficha de Combate {#asteria-hubur-ficha}
 
-**Identidade:** Abissal · Conjurador · Etapa VII · PRIMEIRA PRINCESA · REGENTE DE HUBUR. **Vida:** 340. **Karma:** 250. **CA:** 29. **Deslocamento:** 9 m. **Atributos:** Força 1 · Agilidade 7 · Constituição 7 · Intelecto 9 · Presença 5 · Espírito 12.
+**Identidade:** Abissal · Conjurador · Etapa VII · PRIMEIRA PRINCESA · REGENTE DE HUBUR. **Vida:** 220. **Karma:** 200. **CA:** 30. **Deslocamento:** 20 m. **Atributos:** Força 1 · Agilidade 7 · Constituição 7 · Intelecto 9 · Presença 5 · Espírito 12.
 
-**Perícias:** Luta 1; Reflexos 3; Atletismo 2; Canalização de Karma 3; Manifestação de Bênção 3; Ocultismo 3; Percepção 3; Investigação 3; demais 0.
+**Perícias:** Luta 1; Reflexos 3; Atletismo 2; Canalização de Karma 3; Manifestação de Bênção 3; Ocultismo 2; Percepção 2; Investigação 2; demais 0.
 
-**Reações:** 3 Reações por rodada, recuperadas no início do próprio turno.
+**Reações:** 1 Reações por rodada, recuperadas no início do próprio turno. Uma defesa por ocorrência; retaliação é ataque, não outra defesa gratuita.
 
 **Domínios:** Velocidade, Técnica, Superação e Resistência. Nível máximo: Essência e dois Refinamentos de Permanência; Manifestação custa 3 Karma, Ação Extra, dura seis rodadas. Não concede ações adicionais. Uma ativação por combate, salvo exceção expressa. Convicções de Técnica e Velocidade não concedem uma quarta ativação nem usos adicionais de Manifestação.
 
-**Resolução:** Uma Reação responde a um evento; não se acumulam duas defesas na mesma resolução. Ataques de área usam um teste contra cada CA; aliados também são atingidos, salvo seleção expressa. Parcial causa metade do dano, arredondada para baixo, sem efeito adicional; falha não causa dano nem condição. Um 20 natural que acerta dobra só os dados-base. Reduções de custo não reduzem custos extraordinários declarados.
+**Resolução do arsenal:** Pague ação e Karma conforme o perfil individual. Acerto Total exige superar a CA. Acerto Parcial vai do limiar Parcial até CA − 1. Na igualdade exata com a CA, compare o Atributo usado no ataque ao regente da CA do defensor: somente o atacante com Atributo maior obtém Total; menor ou igual produz Parcial. Um 20 natural que acerta dobra apenas os dados-base do ataque, salvo a vedação expressa do retorno de Reflexio; dano contínuo ambiental não tem crítico. Dados adicionais e bônus fixos entram uma vez. Área compara uma rolagem separadamente à defesa de cada alvo; não some os dados de modos alternativos no mesmo alvo.
 
 **Traço 1:** Gravidade é expressão própria da Bênção Astrônoma, registrada como dano Kármico; não cria um sétimo elemento primordial nem altera as nove raças. A Convicção de Agilidade corresponde ao Domínio de Velocidade do Capítulo 11; não cria um sexto Domínio.
 
@@ -1242,113 +1246,159 @@ Cada planeta é uma ferramenta de órbita e gravidade, não uma cópia astronôm
 
 **Traço 3:** Cosmogênese: não pode manter mais de três astros regulares simultâneos; invocar o quarto dissipa o mais antigo. Astros são estruturas da bênção, não invocações com turnos próprios.
 
+**Traço 4:** Penalidades de CA de Urano, Júpiter e Vênus não se somam. Se coincidirem, aplique uma e consuma as que disparariam nesse ataque.
+
 ##### 1 · Estrela Cadente {#asteria-hubur-1}
+
+**Descrição:** Estrela Cadente
 
 **Fonte e Grau:** Astrônoma IV. **Uso:** Principal, 10 Karma. **Alcance e alvos:** 30 m.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 2d10 de dano Kármico. Um astro artificial de um metro percorre a rota anunciada; no total empurra 2 m. É técnica regular, não assinatura.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Total: 3d8 kármico. Empurra até 2 m. Se obstáculo sólido interromper o trajeto, deixa Caído sem dano extra. Parcial: metade sem efeito adicional.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ##### 2 · Netuno {#asteria-hubur-2}
 
+**Descrição:** Netuno
+
 **Fonte e Grau:** Astrônoma IV. **Uso:** Principal, 9 Karma. **Alcance e alvos:** 20 m; um alvo.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 1d8 de dano Kármico. Uma órbita externa reduz o próximo deslocamento do alvo em 3 m, até o próximo turno, mínimo 0.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Total: 2d8 kármico. Reduz em 4 m o próximo deslocamento voluntário; se utilizado, o primeiro ataque à distância contra o alvo recebe +2 até o fim do turno dele. Parcial: metade sem efeito adicional.
 
 **Limites:** Uma vez por rodada; um astro de até 3 m por técnica, duração máxima duas rodadas; não acumula reduções de movimento acima de 6 m por turno; destruir astro CA 20, Vida 15 encerra seu controle.
 
 ##### 3 · Urano {#asteria-hubur-3}
 
+**Descrição:** Urano
+
 **Fonte e Grau:** Astrônoma IV. **Uso:** Principal, 9 Karma. **Alcance e alvos:** 20 m; um alvo.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 1d8 de dano Kármico. No total inverte o eixo de apoio e aplica Caído; levantar usa Movimento.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Total: 2d8 kármico. Deixa Caído. Ao levantar até o fim do próximo turno dele, sofre −2 CA contra o próximo ataque corpo a corpo nesse turno. Parcial: metade sem efeito adicional.
 
 **Limites:** Uma vez por rodada; um astro de até 3 m por técnica, duração máxima duas rodadas; não acumula reduções de movimento acima de 6 m por turno; destruir astro CA 20, Vida 15 encerra seu controle.
 
 ##### 4 · Saturno {#asteria-hubur-4}
 
+**Descrição:** Saturno
+
 **Fonte e Grau:** Astrônoma IV. **Uso:** Principal, 9 Karma. **Alcance e alvos:** 20 m; um alvo.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 1d8 de dano Kármico. No total um anel impede Ação Extra até o próximo turno; o alvo pode gastar Principal e Atletismo CD 20 para dissipá-lo antes.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Total: 2d8 kármico. Impede Ação Extra até o fim do próximo turno do alvo. Principal e Força + Atletismo CD 20 rompem o anel e permitem passo livre de 2 m. Parcial: metade sem efeito adicional.
 
 **Limites:** Uma vez por rodada; um astro de até 3 m por técnica, duração máxima duas rodadas; não acumula reduções de movimento acima de 6 m por turno; destruir astro CA 20, Vida 15 encerra seu controle.
 
 ##### 5 · Júpiter {#asteria-hubur-5}
 
+**Descrição:** Júpiter
+
 **Fonte e Grau:** Astrônoma IV. **Uso:** Principal, 9 Karma. **Alcance e alvos:** 20 m; um alvo.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 1d8 de dano Kármico. No total puxa 4 m em direção ao astro até espaço livre, sem atravessar cobertura; nunca termina dentro dele.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Total: 2d8 kármico. Puxa 4 m ao astro. Se terminar a 2 m dele, −2 CA contra o próximo ataque de Astrônoma até o fim do próximo turno de Asteria. Parcial: metade sem efeito adicional.
 
 **Limites:** Uma vez por rodada; um astro de até 3 m por técnica, duração máxima duas rodadas; não acumula reduções de movimento acima de 6 m por turno; destruir astro CA 20, Vida 15 encerra seu controle.
 
 ##### 6 · Marte {#asteria-hubur-6}
 
+**Descrição:** Marte
+
 **Fonte e Grau:** Astrônoma IV. **Uso:** Principal, 9 Karma. **Alcance e alvos:** 20 m; um alvo.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 1d8 de dano Kármico. No total desvia a mira: −2 no próximo ataque à distância antes do próximo turno.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Total: 2d8 kármico. −2 no primeiro ataque à distância do alvo e o primeiro ataque à distância contra ele ignora Cobertura Parcial até o fim do próximo turno dele. Parcial: metade sem efeito adicional.
 
 **Limites:** Uma vez por rodada; um astro de até 3 m por técnica, duração máxima duas rodadas; não acumula reduções de movimento acima de 6 m por turno; destruir astro CA 20, Vida 15 encerra seu controle.
 
 ##### 7 · Terra {#asteria-hubur-7}
 
+**Descrição:** Terra
+
 **Fonte e Grau:** Astrônoma IV. **Uso:** Principal, 9 Karma. **Alcance e alvos:** 20 m; um alvo.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 1d8 de dano Kármico. No total fixa uma faixa de 3 m de terreno difícil por duas rodadas; não transforma seres vivos em terreno.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Total: 2d8 kármico. Faixa de 3 m de Terreno Difícil por duas rodadas. O alvo perde uma Reação disponível na primeira travessia voluntária da faixa. Parcial: metade sem efeito adicional.
 
 **Limites:** Uma vez por rodada; um astro de até 3 m por técnica, duração máxima duas rodadas; não acumula reduções de movimento acima de 6 m por turno; destruir astro CA 20, Vida 15 encerra seu controle.
 
 ##### 8 · Vênus {#asteria-hubur-8}
 
+**Descrição:** Vênus
+
 **Fonte e Grau:** Astrônoma IV. **Uso:** Principal, 9 Karma. **Alcance e alvos:** 20 m; um alvo.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 1d8 de dano Kármico. No total uma lente luminosa aplica Ofuscado por uma rodada; Reflexos CD 20 ao iniciar o turno encerra.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Total: 2d8 kármico. Ofuscado e −2 CA contra o primeiro ataque à distância até o fim do próximo turno do alvo. Agilidade + Reflexos CD 20 no início do turno encerra ambos. Parcial: metade sem efeito adicional.
 
 **Limites:** Uma vez por rodada; um astro de até 3 m por técnica, duração máxima duas rodadas; não acumula reduções de movimento acima de 6 m por turno; destruir astro CA 20, Vida 15 encerra seu controle.
 
 ##### 9 · Mercúrio {#asteria-hubur-9}
 
+**Descrição:** Mercúrio
+
 **Fonte e Grau:** Astrônoma IV. **Uso:** Principal, 9 Karma. **Alcance e alvos:** 20 m; um alvo.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 1d8 de dano Kármico. No total marca o próximo ponto de parada do alvo; a primeira vez que ele sair dali até o próximo turno, perde 2 m do deslocamento restante, sem dano adicional.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Total: 2d8 kármico. Marca onde o alvo parar após o próximo deslocamento voluntário. Na primeira saída voluntária do ponto, até o fim do próximo turno dele, perde 2 m restantes e sofre 1d6 kármico. Parcial: metade sem efeito adicional.
 
 **Limites:** Uma vez por rodada; um astro de até 3 m por técnica, duração máxima duas rodadas; não acumula reduções de movimento acima de 6 m por turno; destruir astro CA 20, Vida 15 encerra seu controle.
 
 ##### Assinatura · Horizonte Cosmológico — Universo de Bolso Infinito {#asteria-hubur-10}
 
+**Descrição:** Horizonte Cosmológico — Universo de Bolso Infinito
+
 **Fonte e Grau:** Astrônoma V. **Uso:** Principal, 24 Karma. **Alcance e alvos:** raio de 20 m centrado nela.
 
-**Preparação:** Uma Principal; quatro Domínios ativos; anuncia o perímetro luminoso. **Teste:** Espírito + Manifestação de Bênção em oposição.
+**Preparação:** Uma Principal; quatro Domínios ativos; anuncia o perímetro luminoso.
 
-**Efeito:** Inclui a princesa e todas as criaturas na área. Espírito + Manifestação de Bênção contra Espírito + Ocultismo ou Presença + Liderança, escolha de cada defensor; empate preserva o defensor na realidade. Não existe parcial. Cada criatura capturada pode tentar romper na primeira Principal por nova oposição; vitória a liberta na posição de entrada. O interior parece infinito, mas o espaço de jogo e a saída obedecem ao percurso descrito. Nas rodadas 1 a 7 os astros se desfazem: técnicas planetárias ganham +1d6 de dano adicional, uma vez por execução, sem ampliar penalidades ou impedir saída. Ao fim da 7ª rodada de Asteria, todos os ainda presentes, inclusive ela, são colocados num ponto comum a 30 m de um portal visível. Rodadas 8, 9 e 10 oferecem três turnos completos de fuga antes do 11º início do turno dela. Durante o colapso, a partir desse reposicionamento, qualquer ocupante pode gastar Principal em Atletismo, Acrobacia ou Canalização de Karma (Controle de Karma), CD 18: sucesso avança +6 m, falha não avança por esse impulso. Movimento normal continua permitido. A rota não pode ser alongada, fechada ou soterrada; restrições planetárias de movimento somadas limitam-se a 6 m por turno. Asteria também deve atravessar o portal. Cair a 0 Vida ou dissipar a fronteira por oposição de Canalização, CD 24 e Principal, devolve todos sem explosão.
+**Teste e limiares:** Espírito + Manifestação de Bênção em oposição.
+
+**Resolução mecânica:** Inclui a princesa e todas as criaturas na área. Espírito + Manifestação de Bênção contra Espírito + Ocultismo ou Presença + Liderança, escolha de cada defensor; empate preserva o defensor na realidade. Não existe parcial. Cada criatura capturada pode tentar romper na primeira Principal por nova oposição; vitória a liberta na posição de entrada. O interior parece infinito, mas o espaço de jogo e a saída obedecem ao percurso descrito. Nas rodadas 1 a 7 os astros se desfazem: técnicas planetárias ganham +1d6 de dano adicional, uma vez por execução, sem ampliar penalidades ou impedir saída. Ao fim da 7ª rodada de Asteria, todos os ainda presentes, inclusive ela, são colocados num ponto comum a 30 m de um portal visível. Rodadas 8, 9 e 10 oferecem três turnos completos de fuga antes do 11º início do turno dela. Durante o colapso, a partir desse reposicionamento, qualquer ocupante pode gastar Principal em Atletismo, Acrobacia ou Canalização de Karma (Controle de Karma), CD 18: sucesso avança +6 m, falha não avança por esse impulso. Movimento normal continua permitido. A rota não pode ser alongada, fechada ou soterrada; restrições planetárias de movimento somadas limitam-se a 6 m por turno. Asteria também deve atravessar o portal. Cair a 0 Vida ou dissipar a fronteira por oposição de Canalização, CD 24 e Principal, devolve todos sem explosão.
 
 **Limites:** Uma vez por combate; manter custa 2 Karma a cada início de turno a partir do segundo. Se não pagar, devolve todos. O relógio começa no turno da captura, rodada 1; nenhuma manobra reinicia a contagem.
 
 ##### Assinatura · Big Bang {#asteria-hubur-11}
 
+**Descrição:** Big Bang
+
 **Fonte e Grau:** Astrônoma V. **Uso:** Reação, 20 Karma. **Alcance e alvos:** todo o universo de bolso ainda ocupado.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Só dispara no 11º início do turno de Asteria, antes das ações normais, consumindo sua Reação e o custo. Causa 2d30 Kármico aos que não atravessaram a saída, incluindo Asteria se ainda estiver dentro. Uma rolagem de Espírito + Manifestação de Bênção contra cada CA; parcial metade, falha nada. Depois todos são devolvidos à posição de entrada livre mais próxima. Sair pelo portal evita completamente esse dano. Se Asteria estiver inconsciente, sem Reação ou Karma, a fronteira se desfaz sem explosão.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Só dispara no 11º início do turno de Asteria, antes das ações normais, consumindo sua Reação e o custo. Causa 2d30 Kármico aos que não atravessaram a saída, incluindo Asteria se ainda estiver dentro. Uma rolagem de Espírito + Manifestação de Bênção contra cada CA; parcial metade, falha nada. Depois todos são devolvidos à posição de entrada livre mais próxima. Sair pelo portal evita completamente esse dano. Se Asteria estiver inconsciente, sem Reação ou Karma, a fronteira se desfaz sem explosão.
 
 **Limites:** Uma vez por combate; exige Horizonte Cosmológico ainda ativo; não pode antecipar o 11º turno nem atingir quem escapou.
 
@@ -1365,15 +1415,15 @@ Discute com a mãe sobre os mortos que uma cadeia de reações produziria fora d
 
 #### Ficha de Combate {#lachesis-hubur-ficha}
 
-**Identidade:** Abissal · Alquimista · Etapa VI · SEGUNDA PRINCESA ABISSAL · CHEFE. **Vida:** 330. **Karma:** 190. **CA:** 27. **Deslocamento:** 9 m. **Atributos:** Força 3 · Agilidade 6 · Constituição 9 · Intelecto 10 · Presença 6 · Espírito 10.
+**Identidade:** Abissal · Alquimista · Etapa VI · SEGUNDA PRINCESA ABISSAL · CHEFE. **Vida:** 170. **Karma:** 280. **CA:** 25. **Deslocamento:** 9 m. **Atributos:** Força 3 · Agilidade 6 · Constituição 6 · Intelecto 14 · Presença 6 · Espírito 10.
 
-**Perícias:** Luta 2; Reflexos 3; Atletismo 3; Criação 3; Medicina 3; Canalização de Karma 3; Manifestação de Bênção 3; Percepção 2; demais 0.
+**Perícias:** Luta 2; Reflexos 2; Atletismo 2; Criação 2; Medicina 2; Canalização de Karma 2; Manifestação de Bênção 2; Percepção 2; Investigação 2; Ocultismo 2. Demais perícias mentais e sociais no nível 1. Demais 0.
 
-**Reações:** 3 Reações por rodada, recuperadas no início do próprio turno.
+**Reações:** 1 Reações por rodada, recuperadas no início do próprio turno. Uma defesa por ocorrência; retaliação é ataque, não outra defesa gratuita.
 
-**Domínios:** Resistência, Superação, Técnica e Velocidade. Nível máximo: Essência e dois Refinamentos de Permanência; Manifestação custa 3 Karma, Ação Extra, dura seis rodadas. Não concede ações adicionais. Uma ativação por combate, salvo exceção expressa.
+**Domínios:** Resistência, Técnica e Velocidade. Nível máximo: Essência e dois Refinamentos de Permanência; Manifestação custa 3 Karma, Ação Extra, dura seis rodadas. Não concede ações adicionais. Uma ativação por combate, salvo exceção expressa.
 
-**Resolução:** Uma Reação responde a um evento; não se acumulam duas defesas na mesma resolução. Ataques de área usam um teste contra cada CA; aliados também são atingidos, salvo seleção expressa. Parcial causa metade do dano, arredondada para baixo, sem efeito adicional; falha não causa dano nem condição. Um 20 natural que acerta dobra só os dados-base. Reduções de custo não reduzem custos extraordinários declarados.
+**Resolução do arsenal:** Pague ação e Karma conforme o perfil individual. Acerto Total exige superar a CA. Acerto Parcial vai do limiar Parcial até CA − 1. Na igualdade exata com a CA, compare o Atributo usado no ataque ao regente da CA do defensor: somente o atacante com Atributo maior obtém Total; menor ou igual produz Parcial. Um 20 natural que acerta dobra apenas os dados-base do ataque, salvo a vedação expressa do retorno de Reflexio; dano contínuo ambiental não tem crítico. Dados adicionais e bônus fixos entram uma vez. Área compara uma rolagem separadamente à defesa de cada alvo; não some os dados de modos alternativos no mesmo alvo.
 
 **Traço 1:** Fissão e Meia-Vida: expressão inédita da sua Bênção, dano Kármico. Contadores visíveis e individuais; máximo dois por alvo, seis no campo. No início do turno, uma criatura pode gastar Principal em Constituição + Atletismo CD 21 para remover um contador; sucesso remove um, falha nenhum.
 
@@ -1381,81 +1431,113 @@ Discute com a mãe sobre os mortos que uma cadeia de reações produziria fora d
 
 ##### 1 · Isótopo {#lachesis-hubur-1}
 
+**Descrição:** Isótopo
+
 **Fonte e Grau:** Fissão IV. **Uso:** Principal, 10 Karma. **Alcance e alvos:** 20 m.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 2d10 de dano Kármico. No total coloca um Contador de Decaimento, até dois por alvo; expiram no início do terceiro turno dela.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** No total coloca um Contador de Decaimento, até dois por alvo; expiram no início do terceiro turno dela.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ##### 2 · Meia-Vida {#lachesis-hubur-2}
 
+**Descrição:** Meia-Vida
+
 **Fonte e Grau:** Fissão IV. **Uso:** Principal, 11 Karma. **Alcance e alvos:** alvo com contador a 20 m.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 2d8 de dano Kármico. Consome um contador para reduzir à metade apenas o Escudo Temporário atual do alvo, arredondando para baixo, antes do dano. Se não houver Escudo, o alvo perde até 3 Karma, nunca metade do Karma máximo. Não altera Vida máxima nem CA-base.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Consome um contador para reduzir à metade apenas o Escudo Temporário atual do alvo, arredondando para baixo, antes do dano. Se não houver Escudo, o alvo perde até 3 Karma, nunca metade do Karma máximo. Não altera Vida máxima nem CA-base.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ##### 3 · Massa Crítica {#lachesis-hubur-3}
 
-**Fonte e Grau:** Fissão V. **Uso:** Principal, 15 Karma. **Alcance e alvos:** 20 m; alvo com dois contadores.
+**Descrição:** Massa Crítica
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Fonte e Grau:** Fissão IV. **Uso:** Principal, 15 Karma. **Alcance e alvos:** 20 m; alvo com dois contadores.
 
-**Efeito:** Dano-base 3d10 de dano Kármico. Consome ambos; no total, reação em cadeia atinge um segundo alvo a até 3 m por 1d6 adicional, com CA própria; ninguém é atingido duas vezes.
+**Preparação:** Sem preparação adicional.
+
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Consome ambos; no total, reação em cadeia atinge um segundo alvo a até 3 m por 1d6 adicional, com CA própria; ninguém é atingido duas vezes. Se o segundo alvo marcado sofrer Total, consuma um contador dele para +1d6 na descarga, sem novos saltos.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ##### 4 · Captura Neutrônica {#lachesis-hubur-4}
 
+**Descrição:** Captura Neutrônica
+
 **Fonte e Grau:** Fissão IV. **Uso:** Reação, 9 Karma. **Alcance e alvos:** si.
 
-**Preparação:** Sem preparação adicional. **Teste:** Automático; exige contador.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Consome um contador em inimigo visível a 20 m para reduzir 12 do dano de um ataque percebido; não retorna dano.
+**Teste e limiares:** Automático; exige contador.
+
+**Resolução mecânica:** Consome um contador em inimigo visível a 20 m para reduzir 12 do dano de um ataque percebido; não retorna dano.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ##### 5 · Separação de Massa {#lachesis-hubur-5}
 
+**Descrição:** Separação de Massa
+
 **Fonte e Grau:** Fissão IV. **Uso:** Principal, 11 Karma. **Alcance e alvos:** raio de 3 m a 15 m.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 2d10 de dano Kármico. No total aplica Lento por uma rodada; estruturas comuns da área perdem até 10 Vida, sem ruína automática.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** No total aplica Lento por uma rodada; estruturas comuns da área perdem até 10 Vida, sem ruína automática. Pode consumir um contador de um alvo atingido por Total para empurrá-lo 2 m por caminho livre.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ##### 6 · Janela de Decaimento {#lachesis-hubur-6}
 
+**Descrição:** Janela de Decaimento
+
 **Fonte e Grau:** Fissão IV. **Uso:** Principal, 10 Karma. **Alcance e alvos:** 20 m.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 2d10 de dano Kármico. No total impede recuperar Escudo até o próximo turno dela; cura de Vida continua possível.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** No total impede recuperar Escudo até o próximo turno dela; cura de Vida continua possível. Pode consumir um contador do alvo para prolongar até o início do segundo turno seguinte de Lachesis.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ##### 7 · Resíduo Físsil {#lachesis-hubur-7}
 
+**Descrição:** Resíduo Físsil
+
 **Fonte e Grau:** Fissão IV. **Uso:** Principal, 10 Karma. **Alcance e alvos:** linha de 10 m.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 2d8 de dano Kármico. No total coloca um contador; não existe radiação permanente de campanha nem dano oculto depois da cena.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** No total coloca um contador; não existe radiação permanente de campanha nem dano oculto depois da cena. Até o próximo turno de Lachesis, a primeira travessia voluntária da esteira aplica um contador sem dano.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ##### Assinatura · Prazo de Cisão {#lachesis-hubur-8}
 
-**Fonte e Grau:** Fissão V. **Uso:** Principal, 20 Karma. **Alcance e alvos:** raio de 5 m a 20 m.
+**Descrição:** Prazo de Cisão
 
-**Preparação:** Uma Principal; centro fixo e luminoso. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Fonte e Grau:** Fissão IV. **Uso:** Principal, 20 Karma. **Alcance e alvos:** raio de 5 m a 20 m.
 
-**Efeito:** Dano-base 3d10 de dano Kármico. Marca o centro por uma rodada inteira. Ao liberar, consome todos os contadores na área: causa 3d10 Kármico uma única vez e, no total, reduz pela metade o Escudo restante depois desse dano. Quem saiu evita tudo. Não reduz Vida máxima, não divide CA-base, não mata por proporção e não cria contadores novos.
+**Preparação:** Uma Principal; centro fixo e luminoso.
+
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Principal de preparo por 20 Karma anuncia um círculo fixo. Na Principal seguinte, registre e consuma as marcas ainda dentro. Uma rolagem contra cada CA, incluindo aliados. Total 3d10 kármico, Parcial metade. Cada Total contra uma criatura com duas marcas registradas emite pulso de 1d8 kármico contra a criatura mais próxima no círculo a até 3 m e em linha de efeito, usando a rolagem original contra sua CA (Parcial metade). Um pulso secundário por vítima e sem nova cadeia. Se perder a conclusão, o círculo se desfaz.
 
 **Limites:** Uma vez por combate; não soma o dano escrito no efeito ao dano-base novamente.
 
@@ -1472,15 +1554,15 @@ Prefere levar pequenos grupos até a superfície a vencer batalhas que obriguem 
 
 #### Ficha de Combate {#atropos-hubur-ficha}
 
-**Identidade:** Abissal · Duelista · Etapa VI · TERCEIRA PRINCESA ABISSAL · CHEFE. **Vida:** 320. **Karma:** 180. **CA:** 29. **Deslocamento:** 9 m. **Atributos:** Força 8 · Agilidade 12 · Constituição 8 · Intelecto 7 · Presença 5 · Espírito 8.
+**Identidade:** Abissal · Duelista · Etapa VI · TERCEIRA PRINCESA ABISSAL · CHEFE. **Vida:** 180. **Karma:** 220. **CA:** 30. **Deslocamento:** 13 m. **Atributos:** Força 8 · Agilidade 12 · Constituição 8 · Intelecto 7 · Presença 5 · Espírito 8.
 
-**Perícias:** Luta 3; Reflexos 3; Atletismo 3; Acrobacia 3; Canalização de Karma 3; Controle Elemental 2; Manifestação de Bênção 3; Percepção 3; demais 0.
+**Perícias:** Luta 2; Reflexos 2; Atletismo 2; Acrobacia 2; Canalização de Karma 2; Controle Elemental 2; Manifestação de Bênção 2; Percepção 2; Furtividade 2; Tática 2; demais 0.
 
-**Reações:** 3 Reações por rodada, recuperadas no início do próprio turno.
+**Reações:** 2 Reações por rodada, recuperadas no início do próprio turno. Uma defesa por ocorrência; retaliação é ataque, não outra defesa gratuita.
 
-**Domínios:** Velocidade, Técnica, Força e Resistência. Nível máximo: Essência e dois Refinamentos de Permanência; Manifestação custa 3 Karma, Ação Extra, dura seis rodadas. Não concede ações adicionais. Uma ativação por combate, salvo exceção expressa.
+**Domínios:** Velocidade, Técnica, e Força. Nível máximo: Essência e dois Refinamentos de Permanência; Manifestação custa 3 Karma, Ação Extra, dura seis rodadas. Não concede ações adicionais. Uma ativação por combate, salvo exceção expressa.
 
-**Resolução:** Uma Reação responde a um evento; não se acumulam duas defesas na mesma resolução. Ataques de área usam um teste contra cada CA; aliados também são atingidos, salvo seleção expressa. Parcial causa metade do dano, arredondada para baixo, sem efeito adicional; falha não causa dano nem condição. Um 20 natural que acerta dobra só os dados-base. Reduções de custo não reduzem custos extraordinários declarados.
+**Resolução do arsenal:** Pague ação e Karma conforme o perfil individual. Acerto Total exige superar a CA. Acerto Parcial vai do limiar Parcial até CA − 1. Na igualdade exata com a CA, compare o Atributo usado no ataque ao regente da CA do defensor: somente o atacante com Atributo maior obtém Total; menor ou igual produz Parcial. Um 20 natural que acerta dobra apenas os dados-base do ataque, salvo a vedação expressa do retorno de Reflexio; dano contínuo ambiental não tem crítico. Dados adicionais e bônus fixos entram uma vez. Área compara uma rolagem separadamente à defesa de cada alvo; não some os dados de modos alternativos no mesmo alvo.
 
 **Traço 1:** Blueshift e Redshift: Bênção de Cinemática Relativística e Óptica. Não usa Som ou Vibração como poder, não cria turnos entre turnos e não multiplica ataques pela quantidade de imagens.
 
@@ -1488,81 +1570,113 @@ Prefere levar pequenos grupos até a superfície a vencer batalhas que obriguem 
 
 ##### 1 · Blueshift {#atropos-hubur-1}
 
+**Descrição:** Blueshift
+
 **Fonte e Grau:** Cinemática IV. **Uso:** Principal, 10 Karma. **Alcance e alvos:** 2 m após mover ao menos 3 m.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 2d8 de dano Kármico. Comprime a aproximação em múltiplas imagens, mas resolve um único ataque e uma única aplicação de dano; no total reduz 2 de Resistência Marcial nesse golpe.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Comprime a aproximação em múltiplas imagens, mas resolve um único ataque e uma única aplicação de dano; no total reduz 2 de Resistência Kármica nesse golpe. No Total, após Ataque de Oportunidade do alvo durante a aproximação, pode dar um passo lateral de 1 m mantendo alcance.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ##### 2 · Redshift {#atropos-hubur-2}
 
+**Descrição:** Redshift
+
 **Fonte e Grau:** Cinemática IV. **Uso:** Reação, 9 Karma. **Alcance e alvos:** si; ataque percebido.
 
-**Preparação:** Sem preparação adicional. **Teste:** Automático; exige recuo válido.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Reação depois de recuar ao menos 3 m desde o último turno: reduz o dano em 12, sem alterar retrospectivamente o alcance do ataque.
+**Teste e limiares:** Automático; exige recuo válido.
+
+**Resolução mecânica:** Reação depois de recuar ao menos 3 m desde o último turno: reduz o dano em 12, sem alterar retrospectivamente o alcance do ataque. Se anular todo o dano, recua 2 m sem provocar resposta do agressor.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ##### 3 · Paralaxe {#atropos-hubur-3}
 
+**Descrição:** Paralaxe
+
 **Fonte e Grau:** Cinemática IV. **Uso:** Principal, 9 Karma. **Alcance e alvos:** 2 m.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 2d8 de dano Kármico. No total desloca o alvo 2 m lateralmente e pode ocupar o espaço que ele deixou se houver rota livre; não atravessa inimigos.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** No total desloca o alvo 2 m lateralmente e pode ocupar o espaço que ele deixou se houver rota livre; não atravessa inimigos. Se ocupar o espaço deixado, o primeiro ataque corpo a corpo do alvo contra ela até o fim do próximo turno dele sofre −2.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ##### 4 · Aberração Óptica {#atropos-hubur-4}
 
+**Descrição:** Aberração Óptica
+
 **Fonte e Grau:** Luz IV. **Uso:** Principal, 10 Karma. **Alcance e alvos:** 15 m.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Controle Elemental contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 2d10 de dano Elemental / Luz. No total aplica Ofuscado até seu próximo turno; Reflexos CD 21 ao iniciar o turno encerra.
+**Teste e limiares:** Espírito + Controle Elemental contra CA.
+
+**Resolução mecânica:** No total aplica Ofuscado até seu próximo turno; Reflexos CD 21 ao iniciar o turno encerra. Enquanto Ofuscado, o primeiro ataque à distância de outro personagem contra ele tem −2 CA.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ##### 5 · Referencial Inercial {#atropos-hubur-5}
 
+**Descrição:** Referencial Inercial
+
 **Fonte e Grau:** Cinemática IV. **Uso:** Extra, 8 Karma. **Alcance e alvos:** si.
 
-**Preparação:** Sem preparação adicional. **Teste:** Automático.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Até o próximo turno, ignora um empurrão de até 4 m; não cancela dano nem efeitos de queda de cenário.
+**Teste e limiares:** Automático.
+
+**Resolução mecânica:** Até o próximo turno, ignora um empurrão de até 4 m; não cancela dano nem efeitos de queda de cenário. Após cancelar, sobre apoio firme, pode dar um passo lateral de 1 m.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ##### 6 · Linha de Visada {#atropos-hubur-6}
 
+**Descrição:** Linha de Visada
+
 **Fonte e Grau:** Cinemática IV. **Uso:** Principal, 11 Karma. **Alcance e alvos:** 15 m.
 
-**Preparação:** Sem preparação adicional. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 2d10 de dano Kármico. No total desfaz a cobertura parcial de uma criatura até o próximo turno; cobertura total não é afetada.
+**Teste e limiares:** Espírito + Manifestação de Bênção contra CA.
+
+**Resolução mecânica:** Dano-base 2d12 kármico. No Total, marque a peça de Cobertura Parcial. O primeiro ataque aliado até o próximo turno de Atropos ignora aquela peça se o alvo permanecer atrás dela.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
 ##### 7 · Intervalo Próprio {#atropos-hubur-7}
 
+**Descrição:** Intervalo Próprio
+
 **Fonte e Grau:** Marcial IV. **Uso:** Principal, 9 Karma. **Alcance e alvos:** 2 m.
 
-**Preparação:** Sem preparação adicional. **Teste:** Agilidade + Luta contra CA.
+**Preparação:** Sem preparação adicional.
 
-**Efeito:** Dano-base 2d8 de dano Marcial. No total deixa o alvo sem Reação até o início do turno dele. O efeito não retira Reações já gastas nem persiste além disso.
+**Teste e limiares:** Agilidade + Luta contra CA.
+
+**Resolução mecânica:** No total deixa o alvo sem Reação até o início do turno dele. O efeito não retira Reações já gastas nem persiste além disso. Se o alvo usou Reação contra o golpe, pode mover 1 m após o Total.
 
 **Limites:** Uma vez por rodada; efeitos de mesmo nome não acumulam.
 
-##### Assinatura · Doppler — Limite de Aproximação {#atropos-hubur-8}
+##### Assinatura · Doppler — Duas Imagens, Uma Lâmina {#atropos-hubur-8}
 
-**Fonte e Grau:** Cinemática V. **Uso:** Principal, 20 Karma. **Alcance e alvos:** trajeto retilíneo de até 12 m.
+**Descrição:** Doppler — Duas Imagens, Uma Lâmina
 
-**Preparação:** Uma Principal; marca início, rota e destino. **Teste:** Espírito + Manifestação de Bênção contra CA.
+**Fonte e Grau:** Cinemática IV. **Uso:** Principal, 20 Karma. **Alcance e alvos:** alvo a 10 m; ângulos a até 2 m dele.
 
-**Efeito:** Dano-base 3d8 de dano Kármico. Exige uma Principal preparando e rota livre, descontada do deslocamento normal. Na liberação cruza o trajeto e escolhe até três inimigos adjacentes à rota: um teste contra cada CA e uma aplicação de 3d8 Marcial em cada. No total, −2 no próximo ataque deles até o turno seguinte. Imagens sucessivas não são ataques independentes. Se a rota for bloqueada, para antes do obstáculo e só alcança os alvos já cruzados.
+**Preparação:** Uma Principal de preparo e outra de conclusão.
 
-**Limites:** Uma vez por combate; exige Velocidade e Técnica manifestadas; não concede deslocamento além dos 12 m declarados nem ações extras.
+**Teste e limiares:** Agilidade + Luta contra CA.
+
+**Resolução mecânica:** Exige Técnica manifestada no preparo e na conclusão. Pague 20 Karma e marque dois espaços livres a até 2 m de um inimigo percebido a até 10 m, cada espaço a até 10 m por rota livre. Antes da conclusão, a vítima pode gastar Reação para guardar um dos ângulos ou deslocar-se para invalidá-los. Na Principal seguinte, Atropos percorre uma rota válida até um desses espaços ainda livre e a até 2 m do alvo, então ataca. Ângulo guardado dá +3 CA ao alvo. Se a vítima guardou o outro, Atropos recebe +2 no teste. Total: 3d10 kármico e pode recuar até a outra imagem por rota livre de até 4 m, sem Ataque de Oportunidade do alvo. Parcial: metade. Sem ângulo válido, perde o preparo sem reembolso.
+
+**Limites:** Uma vez por combate. Exige Técnica manifestada. As duas imagens são marcadores de um único ataque.
 

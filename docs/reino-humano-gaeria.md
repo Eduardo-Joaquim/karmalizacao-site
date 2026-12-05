@@ -40,25 +40,27 @@ Aveline quer deixar às filhas um reino que sobreviva à ausência de sua protet
 
 #### Ficha de Combate
 
-**Identidade:** Humana · Especialista · Etapa VII · chefe SSS. **Vida:** 200. **Karma:** 90. **CA:** 29. **Deslocamento:** 11 m. **Atributos:** Força 5 · Agilidade 7 · Constituição 10 · Intelecto 7 · Presença 5 · Espírito 10.
+**Identidade:** Humana · Especialista · Etapa VII · chefe SSS. **Vida:** 170. **Karma:** 150. **CA:** 32. **Deslocamento:** 11 m. **Atributos:** Força 5 · Agilidade 10 · Constituição 10 · Intelecto 7 · Presença 5 · Espírito 10.
 
-**Ações:** 1 Principal, 1 Movimento, 1 Livre e 2 Reações por rodada. Apenas uma Reação pode responder à mesma resolução hostil, mesmo quando mais de uma habilidade seria válida.
+**Ações:** 1 Principal, 1 Movimento, 1 Livre e 3 Reações por rodada. Apenas uma Reação pode responder à mesma resolução hostil, mesmo quando mais de uma habilidade seria válida.
 
-**Perícias:** Manifestação de Bênção 3; Controle de Água 3; Atletismo 3; Reflexos 2; Luta 1; Persuasão 2; Percepção 2; Canalização de Karma 1 (Espírito, maior de 5d20 +2). Bênção e Água: maior de 5d20 +10. Evasão: maior de 4d20 +5. Constituição + Atletismo: maior de 5d20 +10. Ataque básico: Principal, até 2 m, maior de 3d20 +2, 1d8 físico, sem Karma; parcial metade, falha nenhum dano. Perícias não indicadas são 0. Não possui imunidade, Resistência a dano ou Comunhão Divina implícitas.
+**Perícias:** Manifestação de Bênção 3; Controle de Água 3; Controle de Terra 3; Controle de Metal 3; Atletismo 3; Reflexos 2; Luta 1; Persuasão 2; Percepção 2; Canalização de Karma 1 (Espírito, maior de 5d20 +2). Bênção e Água: maior de 5d20 +10. Evasão: maior de 5d20 +5. Constituição + Atletismo: maior de 5d20 +10. Ataque básico: Principal, até 2 m, maior de 3d20 +2, 1d8 cortante, sem Karma; parcial metade, falha nenhum dano. Perícias não indicadas são 0. Não possui imunidade, Resistência a dano ou Comunhão Divina implícitas.
 
-**Arma principal:** Prumo de Aurival - lança de guarda com haste de freixo e ponta prismática, usada para firmar a linha entre a rainha e quem ela protege. Seu ataque básico é o já indicado: Principal, Força + Luta, maior de 3d20 +2, contato de 2 m, 1d8 físico; Parcial causa metade e Falha nada. A geometria da ponta não acrescenta dano divino. Desarmar a lança retira seus ataques e sua inscrição, mas não apaga a Geometria do Amparo.
+**Arma principal:** Prumo de Aurival, uma tesoura enorme de duas mãos com lâminas prismáticas. Principal, Força + Luta, maior de 3d20 +2 contra CA, contato de 2 m, 1d8 cortante. Parcial causa metade. Thurisaz está inscrita no Prumo.
 
-**Inscrições rúnicas:** Runa da Fenda de Guarda (Thurisaz) - Grau II. Retém 3 Karma e ocupa uma vaga pessoal; na reserva cheia de 90, são 87 livres e 3 retidos. Enquanto armada: Ataques com a arma reduzem em -1 a CA Parcial do alvo. Estouro: Causa +1d8 de dano e destrói até 7 pontos de Escudo Temporário do alvo antes de aplicar o dano. O Estouro acompanha a resolução indicada, sem ataque adicional; dados extras entram antes do Parcial, sem multiplicação por crítico. Falha não causa dano nem aplica condições. Condições seguem a gravidade do Capítulo 7. Estourar libera a vaga e encerra a passiva; o Karma retido só fica disponível ao fim da cena. Reinscrever exige Principal, contato com o suporte e nova retenção disponível, sem antecipar a liberação anterior. Inscrita somente em Prumo de Aurival; não altera as técnicas que não utilizem a lança.
+**Inscrições rúnicas:** Runa da Fenda de Guarda (Thurisaz) - Grau II. Retém 3 Karma e ocupa uma vaga pessoal; na reserva cheia de 150, são 147 livres e 3 retidos. Enquanto armada: Ataques com a arma reduzem em -1 a CA Parcial do alvo. Estouro: Causa +1d8 de dano e destrói até 7 pontos de Escudo Temporário do alvo antes de aplicar o dano. O Estouro acompanha a resolução indicada, sem ataque adicional; dados extras entram antes do Parcial, sem multiplicação por crítico. Falha não causa dano nem aplica condições. Condições seguem a gravidade do Capítulo 7. Estourar libera a vaga e encerra a passiva; o Karma retido só fica disponível ao fim da cena. Reinscrever exige Principal, contato com o suporte e nova retenção disponível, sem antecipar a liberação anterior. Inscrita somente em Prumo de Aurival; não altera técnicas que não utilizem a tesoura.
 
 **Resolução dos ataques:** Nos testes contra CA, superar o valor resulta em Acerto Total; abaixo dele e a partir da metade da CA, arredondada para baixo, resulta em Parcial. Na igualdade exata, compare o Atributo do ataque ao regente declarado da defesa: somente o atacante maior obtém Total; menor ou igual obtém Parcial. O dano Parcial é metade, arredondada para baixo, antes das proteções. Falha não causa dano nem aplica efeitos de acerto. Os dados da arma entram apenas em seu ataque básico ou quando uma técnica os mencionar expressamente; não se somam novamente a projéteis, reflexões ou manifestações.
 
-**Defesa e sinais:** O regente da CA é Constituição 10. A CA já inclui a proteção pessoal da bênção. Dois selos quadrados giram junto aos ombros, cada um com CA 18 e Vida 12. Atacá-los exige uma ação e um ataque próprio; não se retira Vida da rainha pelo mesmo golpe. Cada selo destruído reduz sua CA em 2, até 25; os selos não são recriados durante a cena. Destruí-los não remove a bênção ou as Expressões conhecidas.
+**Defesa e sinais:** O regente da CA é Constituição 10. A CA já inclui a proteção pessoal da bênção. Dois selos quadrados giram junto aos ombros, cada um com CA 18 e Vida 12. Atacá-los exige uma ação e um ataque próprio; não se retira Vida da rainha pelo mesmo golpe. Cada selo destruído reduz sua CA em 2, até 28; os selos não são recriados durante a cena. Destruí-los não remove a bênção ou as Expressões conhecidas.
 
 **Bênção hereditária — Geometria do Amparo:** <span data-divine-grant="quasimo">Outorgada por Quasimo · Asa da Reciprocidade</span><span data-world-blessing="outorga-1"></span> Quasimo entregou os seis ângulos do amparo à linhagem que sustentou uma cidade sitiada. Aveline guarda essa outorga hereditária em defesa de quem vive dentro das muralhas. Atributo regente: Espírito. Núcleo: dar existência a superfícies geométricas que separam espaços, interceptam trajetórias e redistribuem impactos. Dom Inicial: sustentar uma placa do tamanho da mão para aparar chuva, apoiar um objeto leve ou apresentar o brasão, sem benefício de combate. A Marca Divina são ângulos verdes luminosos nas íris. A bênção não cria matéria dentro de corpos, não corta almas, não produz ar respirável e não concede invulnerabilidade. Sua interdição proíbe manter deliberadamente uma pessoa indefesa presa numa barreira enquanto lhe nega água; a rainha precisa desfazer a prisão antes de violá-la.
 
 ##### 1 · Face do Juramento
 
 **Fonte e Grau:** Bênção IV; defesa. **Uso:** Reação defensiva, 7 Karma, rainha ou um aliado percebido a até 5 m; uma resolução imediata. Antes do dano de um ataque com trajetória identificável, Aveline escolhe o beneficiário antes de rolar, ergue uma face hexagonal entre ele e a origem percebida e rola maior de 5d20 +10 contra o resultado do ataque. Se superar, a face intercepta aquela parcela do ataque e impede seu dano e os efeitos que dependiam desse acerto. Em empate, aplica-se metade do dano que seria recebido e apenas a forma reduzida dos efeitos. Se ficar abaixo, nada é reduzido pela face. Não protege outros alvos da mesma área, não reflete e não é combinada com Evasão contra a mesma resolução. Pode proteger um aliado que esteja atrás de uma de suas passarelas, desde que ele permaneça percebido e dentro dos 5 m; a face não exige que a lança esteja empunhada.
+
+Após a interceptação completa, o protegido pode dar um passo livre de 1 m, se puder mover-se.
 
 **Composição de Karma:** 6 Base IV + 1 reação = 7 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -67,6 +69,8 @@ Aveline quer deixar às filhas um reino que sobreviva à ausência de sua protet
 
 **Fonte e Grau:** Bênção III; defesa. **Uso:** Principal, 9 Karma, até quatro criaturas voluntárias a até 5 m, por duas rodadas. Cada uma recebe 2d6 de escudo temporário, rolados separadamente, até o início do segundo turno seguinte de Aveline. Os escudos não se somam a outros escudos temporários: conserve o maior valor restante. Não aumentam a CA, não removem condições e não são renovados automaticamente. Aveline escolhe todos os beneficiários antes de rolar; cada um conserva seu próprio saldo, de modo que o dano sofrido por um não consome o escudo dos demais. Sem teste contra aliados voluntários; não possui parcial. Os escudos acompanham os beneficiários depois da criação; sair dos 5 m não os renova nem os transfere.
 
+Uma vez por ativação, como Livre, transfira até 4 pontos entre dois saldos do Pavilhão com consentimento de ambos os protegidos a até 5 m. A duração original permanece.
+
 **Composição de Karma:** 4 Base III + 4 área / destinatários + 1 duração = 9 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
@@ -74,17 +78,21 @@ Aveline quer deixar às filhas um reino que sobreviva à ausência de sua protet
 
 **Fonte e Grau:** Bênção IV; aprisionamento. **Uso:** Principal, 8 Karma, uma criatura a até 15 m, por no máximo duas rodadas. Aveline rola maior de 5d20 +10; o alvo opõe Força + Atletismo ou Espírito + Canalização de Karma, à sua escolha. Se Aveline superar, um prisma prende o alvo e aplica Imobilizado, sem suprimir sua Principal ou impedir ataques possíveis através da grade. Em empate, reduz o Deslocamento à metade apenas até o fim do próximo turno do alvo. Se perder, a cela não se fecha. A prisão tem CA 20 e Vida 25, não causa dano nem sufoca. Uma Principal permite repetir o confronto para rompê-la; dano externo também pode destruí-la. Termina se Aveline ficar Inconsciente, morrer ou se afastar mais de 15 m. Somente uma cela pode existir por vez; criar outra encerra a anterior. O alvo liberado não volta a ser preso pela mesma cela, e a rolagem de fuga usa o resultado original de Aveline. Aliados externos podem atacar as faces da cela sem ferir automaticamente quem está dentro.
 
-**Composição de Karma:** 6 Base IV + 2 alcance médio = 8 Karma. Manutenção e outros recursos são pagos separadamente.
-
-
-##### 4 · Agulha do Tetraedro
-
-**Fonte e Grau:** Bênção IV; ataque. **Uso:** Principal, 8 Karma, um alvo percebido a até 15 m; instantâneo. Maior de 5d20 +10 contra CA. Um vértice projetado causa 2d10 de dano divino no total; parcial metade, falha nenhum dano. Não ignora armadura ou cobertura e não causa ferimento adicional gratuito. A luz se concentra entre os dedos antes do disparo, permitindo reconhecer sua direção. Aveline pode mirar uma criatura, um objeto ou uma estrutura percebida, sempre contra a CA desse alvo; acertar o objeto não transfere o dano ao seu portador. A Agulha não transporta Elhaz nem o dano físico da lança.
+Uma face designada como porta pode ser aberta com Livre para libertar o prisioneiro e encerrar a técnica.
 
 **Composição de Karma:** 6 Base IV + 2 alcance médio = 8 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
-##### 5 · Lança das Comportas
+##### 4 · Vértice do Tetraedro {#agulha-do-tetraedro}
+
+**Fonte e Grau:** Bênção IV; ataque. **Uso:** Principal, 8 Karma, um alvo percebido a até 15 m; instantâneo. Maior de 5d20 +10 contra CA. Um vértice projetado causa 2d10 de dano divino no total; parcial metade, falha nenhum dano. Não ignora armadura ou cobertura e não causa ferimento adicional gratuito. A luz se concentra entre os dedos antes do disparo, permitindo reconhecer sua direção. Aveline pode mirar uma criatura, um objeto ou uma estrutura percebida, sempre contra a CA desse alvo; acertar o objeto não transfere o dano ao seu portador. O Vértice usa seu próprio dano.
+
+Ao destruir uma barreira, um aliado percebido a até 5 m dela pode dar um passo livre de 1 m pela abertura.
+
+**Composição de Karma:** 6 Base IV + 2 alcance médio = 8 Karma. Manutenção e outros recursos são pagos separadamente.
+
+
+##### 5 · Canal das Comportas {#lança-das-comportas}
 
 **Fonte e Grau:** Água conduzida pela bênção, III; ataque elemental. **Uso:** Principal, 7 Karma, um alvo a até 15 m; instantâneo. Exige pelo menos um litro de água disponível e uma trajetória desobstruída. Maior de 5d20 +10 contra CA; total 2d8 de dano elemental de Água e deslocamento de 2 m para trás por passagem possível; parcial metade do dano e 1 m; falha nenhum efeito. A água percorre um canal triangular visível. Aveline define a direção do empurrão ao declarar o ataque; o percurso afasta o alvo dela e não atravessa paredes ou ocupantes. Se não houver espaço, o movimento termina no último ponto livre, sem dano de colisão adicional. A geometria não acrescenta dano divino, ataque extra ou vantagem adicional de fonte.
 
@@ -94,6 +102,8 @@ Aveline quer deixar às filhas um reino que sobreviva à ausência de sua protet
 ##### 6 · Guilhotina do Rio Suspenso
 
 **Fonte e Grau:** Água e moldura de barreiras, IV; ataque elemental. **Uso:** Principal, 8 Karma, linha de 5 m de comprimento e 1 m de largura que começa a até 5 m, até dois alvos; instantâneo. Exige água disponível. Maior de 5d20 +10, comparado separadamente à CA de cada alvo; total 2d10 elemental de Água, parcial metade, falha nenhum dano. Não imobiliza, não atravessa cobertura total e não acumula bônus por ser uma combinação de fontes. Aveline define os dois extremos da linha antes de rolar, incluindo os aliados eventualmente alcançados; os dois alvos são resolvidos separadamente e não repartem uma reserva comum de dano. Um retângulo cheio de água anuncia o plano do corte antes de a lâmina descer.
+
+Escolha uma extremidade da linha. Total também pode mover 1 m pela linha em direção a essa extremidade se houver espaço.
 
 **Composição de Karma:** 6 Base IV + 2 área / destinatários = 8 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -106,8 +116,18 @@ Aveline quer deixar às filhas um reino que sobreviva à ausência de sua protet
 
 **Integridade:** CA 18, regente Constituição 10 de Aveline, e Vida 20 para a estrutura inteira. Ao chegar a 0 Vida, perder uma base de apoio, atingir o fim da duração ou se Aveline ficar Inconsciente, as placas se desfazem; ocupantes resolvem a queda ou a entrada na água pelas regras do terreno. Atacar a passarela não causa dano direto aos ocupantes. Uma passarela ativa por vez; criar outra encerra a anterior. A ponte não substitui a Face do Juramento nem devolve projéteis.
 
+Na criação, escolha travessia plana ou rampa com até 2 m de desnível dentro dos mesmos 5 m.
+
 **Composição de Karma:** 4 Base III + 2 área / destinatários + 1 duração = 7 Karma. Não possui manutenção.
 
+
+##### 8 · Bastião de Fundação
+
+**Fonte e Grau:** Terra IV. **Uso:** Principal, 11 Karma, a até 10 m, duas rodadas. Ergue parede de até 3 m por 1,5 m em solo desocupado. CA 18, 24 Vida, Cobertura Parcial quando intercepta a trajetória. Uma vez durante a duração, uma Livre abre ou fecha uma passagem de 1 m em trecho desocupado. Um Bastião por vez.
+
+##### 9 · Fecho de Aurival
+
+**Fonte e Grau:** Metal IV. **Uso:** Principal, 11 Karma, a até 10 m, Prumo empunhado. Metal exposto do alvo prende-se a apoio rígido adjacente. Controle de Metal oposto a Força + Atletismo ou Agilidade + Reflexos, à escolha do alvo. Vitória obriga a soltar a peça ou ficar Imobilizado até o fim do próximo turno da vítima. Uma Principal repete a oposição original. O fecho tem CA 17 e 12 Vida.
 
 ##### Assinatura · Três Rodadas sem Ferida {#três-rodadas-sem-ferida}
 
@@ -127,7 +147,7 @@ Aveline quer deixar às filhas um reino que sobreviva à ausência de sua protet
 
 **Retorno:** Um ataque devolvido conserva o resultado e o dano originais, comparados à CA do agressor, que ainda pode usar uma defesa legal se tiver Reação. Um efeito com resistência conserva a CD e permite ao agressor seu teste normal. Não duplica dano nem inverte cura. Contra área, apenas a parcela destinada à rainha retorna; os demais alvos resolvem seus próprios efeitos. Um efeito refletido não pode ser refletido novamente. A assinatura não cria dados próprios: devolve somente a parcela original, sem acrescentar os 3d10 de uma técnica ofensiva de Grau V.
 
-**Fronteiras e preço:** Não devolve clima, desabamento sem fonte ativa identificável, veneno já ingerido, doença instalada, juramento aceito ou o custo dos próprios poderes. Não atinge um agressor além de 30 m e não cancela automaticamente autoridade divina fora da escala mortal. Encerrada a barreira, perde as duas Reações até o início de seu turno seguinte; não pode reativá-la naquela cena. A rainha ainda precisa perceber a ameaça, conservar sua Reação comum e vencer o confronto: três rodadas de possibilidade de reflexão não são imunidade a todo o combate.
+**Fronteiras e preço:** Não devolve clima, desabamento sem fonte ativa identificável, veneno já ingerido, doença instalada, juramento aceito ou o custo dos próprios poderes. Não atinge um agressor além de 30 m e não cancela automaticamente autoridade divina fora da escala mortal. Encerrada a barreira, perde as três Reações até o início de seu turno seguinte; não pode reativá-la naquela cena. A rainha ainda precisa perceber a ameaça, conservar sua Reação comum e vencer o confronto: três rodadas de possibilidade de reflexão não são imunidade a todo o combate.
 
 **Composição de Karma:** 12 Base V + 1 reação de reflexão + 4 alcance longo + 2 duração três rodadas − 2 preparo e uso limitado = 17 Karma. Manutenção e outros recursos são pagos separadamente.
 

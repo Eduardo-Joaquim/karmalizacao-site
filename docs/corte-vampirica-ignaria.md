@@ -22,7 +22,7 @@ Grupos clandestinos ainda caçam ghouls e falsificam mandados de execução. Alg
 
 #### História e Origem {#nosferato-historia}
 
-Nosferato tem 1.767 anos e é a sexta rainha dos vampiros. Terceira filha da terceira soberana, cresceu distante da sucessão e escolheu servir à corte como mercenária. Conheceu seus limites nas marchas, nos cercos e nas escadarias da Torre, muito antes de conhecer o peso de uma coroa. Antes de subir ao trono, tornou-se a principal vanguarda contra a entidade do terceiro andar: um deus exterior que ajudou a eliminar ao lado da então primeira princesa tritã, que mais tarde assumiria a coroa de seu povo, e de duas Asas da Santa que exercia o cargo naquela época. Nosferato conduziu a investida com a própria lança. As marcas deixadas na haste permanecem sob o revestimento atual.
+Nosferato tem 1.767 anos e é a sexta rainha dos vampiros. Terceira filha da terceira soberana, cresceu distante da sucessão e escolheu servir à corte como mercenária. Conheceu seus limites nas marchas, nos cercos e nas escadarias da Torre, muito antes de conhecer o peso de uma coroa. Antes de subir ao trono, tornou-se a principal vanguarda contra a entidade do terceiro andar: um deus exterior que ajudou a eliminar ao lado da atual rainha tritã, e de duas Asas da Santa que exercia o cargo naquela época. Nosferato conduziu a investida com a própria lança. As marcas deixadas na haste permanecem sob o revestimento atual.
 
 Séculos de serviço permitiram que percebesse o mesmo conselheiro atravessando os reinados da quarta e da quinta soberanas e conduzindo a corte para um isolamento cada vez maior. As mortes dessas rainhas, sem herdeiras aptas a assumir, trouxeram a terceira filha da terceira soberana de volta à sucessão. Nosferato tornou-se a sexta rainha, destituiu o conselheiro e abriu seus arquivos. Nos documentos encontrou provas dos cativeiros protegidos pelo conselheiro, mas não uma resposta para as mortes das soberanas. O Édito dos Nomes nasceu das pessoas que encontrou neles, reduzidas a inventário.
 
@@ -30,15 +30,15 @@ Os dragões que matou lhe renderam temor; o deus exterior, uma reputação que a
 
 #### Ficha de Combate {#nosferato-combate}
 
-**Identidade:** Vampira · Mercenária · Etapa VII · chefe SSS · 1.767 anos. **Vida:** 200. **Karma:** 126. **CA:** 29. **Deslocamento:** 12 m. **Atributos:** Força 7 · Agilidade 7 · Constituição 7 · Intelecto 7 · Presença 7 · Espírito 7.
+**Identidade:** Vampira · Mercenária · Etapa VII · chefe SSS · 1.767 anos. **Vida:** 200. **Karma:** 126. **CA:** 29. **Deslocamento:** 15 m. **Atributos:** Força 7 · Agilidade 7 · Constituição 7 · Intelecto 7 · Presença 7 · Espírito 7.
 
 **Ações:** 1 Principal, 1 Movimento, 1 Livre e 2 Reações por rodada. Cada resolução aceita apenas uma Reação da rainha. Técnicas que concedem um ataque de resposta consomem a Reação indicada e não geram novas respostas entre si.
 
 **Perícias:** Luta 3, Reflexos 3, Atletismo 3, Controle de Água 3 e Canalização de Karma 3: maior de 4d20 +10. Tática 3 e Percepção 3: maior de 4d20 +14 com Analítico e a Essência de Técnica. História 2 e Investigação 2: maior de 4d20 +9 com Analítico e a Essência de Técnica. Liderança 3 e Intimidação 3: maior de 4d20 +10. Perícias não indicadas são 0.
 
-**Arma principal:** Asta - lança de haste negra e ponta estriada, empunhada com duas mãos. Ataque básico: Principal, alcance 3 m, Força + Luta contra CA, 2d10 perfurante no Total; Parcial causa metade e Falha não causa dano. A arma permite aparar, mas não concede ataques adicionais. Uma vez por rodada, o primeiro Total regido por Força ignora 1 de Resistência física pela Essência de Força. Hasta e Retorsio usam seus próprios dados em lugar dos 2d10 do ataque básico; Imperium conserva sua base única de 2d10 +1d12.
+**Arma principal:** Asta - lança de haste negra e ponta estriada, empunhada com duas mãos. Ataque básico: Principal, alcance 3 m, Força + Luta contra CA, 2d10 perfurante no Total; Parcial causa metade e Falha não causa dano. A arma permite aparar, mas não concede ataques adicionais. Uma vez por rodada, o primeiro Total regido por Força ignora 1 de Resistência física pela Essência de Força. Hasta e Retorsio usam seus próprios dados em lugar dos 2d10 do ataque básico; Imperium conserva sua base única de 3d12.
 
-**Runa da arma:** Runa do Dreno Espiritual (Othala) - Grau III. Retém 4 Karma e ocupa uma vaga pessoal; na reserva cheia de 126, são 122 livres e 4 retidos. Enquanto armada: Acertos Totais com a arma recuperam 1 de Karma para o portador. Estouro: Causa +2d6 de dano kármico e drena 3 de Karma do alvo atingido (transferindo-os para você). O Estouro acompanha a resolução indicada, sem ataque adicional; dados extras entram antes do Parcial, sem multiplicação por crítico. Falha não causa dano nem aplica condições. Condições seguem a gravidade do Capítulo 7. Estourar libera a vaga e encerra a passiva; o Karma retido só fica disponível ao fim da cena. Reinscrever exige Principal, contato com o suporte e nova retenção disponível, sem antecipar a liberação anterior. Inscrita em Asta. Recuperação limitada ao Karma máximo e à reserva livre; o dreno transfere apenas o Karma efetivamente retirado do alvo. Não se aplica a golpes que não usem a lança.
+**Runa das Coroas Depostas — Grau IV:** Inscrita em Asta. Retém 6 Karma e ocupa uma vaga pessoal, deixando 120 livres. Uma vez por rodada, um Total com Asta permite recuar 1 m sem provocar Reação do alvo, escolhendo esse passo ou o recuo de Retorsio. Estouro no Total: +2d8 kármico fora do crítico. A vítima perde Ataques de Oportunidade até o próximo turno da rainha. Em Imperium, esse Total pode aplicar um Estigma adicional mesmo se a marca da rodada já foi concedida, até o teto de três por alvo. O Estouro encerra a inscrição, libera a vaga e devolve o Karma retido ao fim da cena.
 
 **Regente da CA:** Constituição 7. Na igualdade exata com CA 29, somente um Atributo de ataque maior que 7 produz Acerto Total; menor ou igual produz Parcial.
 
@@ -60,9 +60,13 @@ Os dragões que matou lhe renderam temor; o deus exterior, uma reputação que a
 
 **Resolução:** Escolha o maior d20 e some apenas o bônus indicado, sem acrescentar atributo ao dano. Parcial reduz o dano à metade antes das reduções. Oposições favorecem o defensor em empate. Um 20 natural dobra apenas os dados de dano-base; um 1 natural selecionado falha. As rolagens escritas não incluem Manifestações temporárias dos Domínios.
 
+**Runa Elemental de Sangue — Selo da Maré Rubra:** Principal, 6 Karma e uma dose de sangue, uma vez por cena. Trace em chão a até 10 m. Raio de 10 m, três rodadas. Registre Espírito + Controle de Água. Na primeira entrada ou início de turno na área por rodada, cada inimigo opõe Agilidade + Reflexos. Em falha, sofre 1d8 de Sangue, perde 2 m até o fim do turno e deixa uma gota que serve de origem de Cruor até o próximo turno de Nosferato. Dissipar a inscrição encerra a zona e desfaz as gotas.
+
 ##### 1 · Hasta
 
-**Fonte e Grau:** Marcial IV; estocada de ruptura. **Uso:** Principal, 7 Karma, um alvo a até 3 m, lança empunhada com as duas mãos; Elhaz armada permite 4,5 m. Nosferato prende a haste sob o braço e concentra o peso numa única abertura; Força + Luta contra CA. **Total:** 2d8 perfurante, ignorando até 2 de Resistência física. **Parcial:** Metade do dano, sem ignorar Resistência. **Falha:** nenhum efeito. A técnica depende da lança e do apoio físico da rainha; não produz água ou projéteis. Um alvo contido por Rubedo continua defendendo-se normalmente; a contenção permite manter a distância da haste, sem transformar o ataque em Total automático. O dado do ataque básico não se soma a esta estocada.
+**Fonte e Grau:** Marcial IV; estocada de ruptura. **Uso:** Principal, 7 Karma, um alvo a até 3 m, lança empunhada com as duas mãos. Nosferato prende a haste sob o braço e concentra o peso numa única abertura; Força + Luta contra CA. **Total:** 2d8 perfurante, ignorando até 2 de Resistência física. **Parcial:** Metade do dano, sem ignorar Resistência. **Falha:** nenhum efeito. A técnica depende da lança e do apoio físico da rainha; não produz água ou projéteis. Um alvo contido por Rubedo continua defendendo-se normalmente; a contenção permite manter a distância da haste, sem transformar o ataque em Total automático. O dado do ataque básico não se soma a esta estocada.
+
+Contra alvo Imobilizado por Rubedo, um Total permite um passo livre de 1 m mantendo o alcance.
 
 **Composição de Karma:** 6 Base IV + 1 efeito menor = 7 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -71,6 +75,8 @@ Os dragões que matou lhe renderam temor; o deus exterior, uma reputação que a
 
 **Fonte e Grau:** Subdobra de Sangue IV; ataque e absorção. **Uso:** Principal, 13 Karma, um alvo vivo percebido a até 20 m. Exige sangue já exteriorizado a até 3 m da vítima, com trajetória desobstruída entre a matéria e o alvo. Pode usar o sangue de uma estaca de Imperium nessa distância sem mover nem danificar a estaca; sua destruição ou afastamento retira esse ponto de origem. Espírito + Controle de Água contra CA. **Total:** 2d10 de Sangue e Nosferato recupera metade do dano que efetivamente retirou da Vida, arredondada para baixo, máximo 15. **Parcial:** Metade do dano e nenhuma cura. **Falha:** nada. A cura ocorre uma vez por rodada; sangue armazenado serve de foco, não de alimento inesgotável. Dano absorvido por escudo ou Resistência não alimenta a cura, e acertar um corpo já sem Vida não a concede.
 
+O sangue escolhido é a origem para fins de cobertura.
+
 **Composição de Karma:** 6 Base IV + 4 alcance longo + 3 Função secundária III = 13 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
@@ -78,12 +84,16 @@ Os dragões que matou lhe renderam temor; o deus exterior, uma reputação que a
 
 **Fonte e Grau:** Elemental de Água IV; defesa. **Uso:** Reação, 9 Karma, quando um ataque percebido alcança Nosferato ou um aliado percebido a até 10 m; declare depois do acerto e antes de retirar Vida. Um escudo de água densa reduz em **2d10** o dano daquela resolução, após as reduções permanentes e antes de retirar Vida. Escolha um único beneficiário, mesmo que uma área alcance vários aliados. O excedente da barreira se perde. Não devolve dano, não cancela condições que independam do dano e não protege de um segundo ataque. A mesma ocorrência não permite somar Aegis a Evasão, Bloqueio ou Retorsio da rainha.
 
+Se absorver todo o dano, também cancela o empurrão associado ao golpe.
+
 **Composição de Karma:** 6 Base IV + 1 reação + 2 alcance médio = 9 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ##### 4 · Retorsio
 
-**Fonte e Grau:** Karma IV; contraestocada. **Uso:** Reação, 8 Karma, depois de um ataque corpo a corpo percebido contra a rainha ser resolvido, com o agressor a até 3 m; Elhaz armada permite a resposta a até 4,5 m. Asta precisa estar empunhada, e Nosferato precisa continuar capaz de agir após o golpe. Karma percorre a haste e prolonga o impulso do giro; Força + Luta contra CA. **Total:** 2d10 kármico e o agressor perde 2 m de Deslocamento até o fim do próximo turno dele. **Parcial:** Metade do dano, sem redução de Deslocamento. **Falha:** nenhum efeito. A redução não acumula consigo; renovar conserva apenas a aplicação mais recente. Não impede o ataque que a desencadeou, não responde a outro contra-ataque e não pode acompanhar outra Reação da rainha à mesma ocorrência.
+**Fonte e Grau:** Karma IV; contraestocada. **Uso:** Reação, 8 Karma, depois de um ataque corpo a corpo percebido contra a rainha ser resolvido, com o agressor a até 3 m. Asta precisa estar empunhada, e Nosferato precisa continuar capaz de agir após o golpe. Karma percorre a haste e prolonga o impulso do giro; Força + Luta contra CA. **Total:** 2d10 kármico e o agressor perde 2 m de Deslocamento até o fim do próximo turno dele. **Parcial:** Metade do dano, sem redução de Deslocamento. **Falha:** nenhum efeito. A redução não acumula consigo; renovar conserva apenas a aplicação mais recente. Não impede o ataque que a desencadeou, não responde a outro contra-ataque e não pode acompanhar outra Reação da rainha à mesma ocorrência.
+
+No Total, pode substituir a redução do Deslocamento por um recuo livre de 2 m sem provocar Reação do agressor.
 
 **Composição de Karma:** 6 Base IV + 1 reação + 1 efeito menor = 8 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -92,6 +102,8 @@ Os dragões que matou lhe renderam temor; o deus exterior, uma reputação que a
 
 **Fonte e Grau:** Subdobra de Sangue IV; controle de campo. **Uso:** Principal, 23 Karma, centro percebido a até 20 m, raio de 5 m, três rodadas; manutenção de 3 Karma no início dos turnos seguintes. Exige sangue exteriorizado na área ou uma dose carregada, consumida na ativação. O sangue se espalha em lâminas rasas e solidifica ao redor dos tornozelos. Registre Espírito + Controle de Água na ativação. Entrar na área pela primeira vez na rodada ou começar o turno nela exige Agilidade + Reflexos contra esse resultado, uma vez por alvo por rodada, sem pulso imediato por estar na área quando ela surge. Quem perder sofre **2d10 de Sangue** e fica Imobilizado até usar Movimento para vencer Força + Atletismo contra a mesma rolagem; empate favorece quem resiste. Sucesso evita dano e prisão. As estacas e a passagem de Imperium continuam funcionando dentro do campo, mas a passagem não desfaz uma contenção sofrida pela própria rainha. A área afeta aliados; sair dela após libertar-se, encerrar a técnica ou deixar de pagar a manutenção desfaz a prisão correspondente. Pode ser encerrada por Nosferato como Livre no próprio turno, sem recuperar o Karma gasto.
 
+Na criação, pode deixar uma faixa reta e visível de 1,5 m de largura livre do efeito até o fim da técnica.
+
 **Composição de Karma:** 6 Base IV + 4 alcance longo + 4 área / destinatários + 3 Função secundária III + 6 pulsos posteriores = 23 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
@@ -99,12 +111,16 @@ Os dragões que matou lhe renderam temor; o deus exterior, uma reputação que a
 
 **Fonte e Grau:** Karma IV; sustentação. **Uso:** Principal, 7 Karma, toque em si ou em um vivo voluntário ou incapaz de se opor, duas ativações por cena. Fecha lacerações e restaura **2d10 Vida**. Também encerra um Sangramento em curso, escolhido na ativação, mesmo que o alvo já esteja com Vida cheia. A resolução é automática e não produz crítico. Não regenera membros, não remove veneno ou Corrupção e não ressuscita. A reserva máxima de Vida nunca é ultrapassada; uma penalidade de cura em vigor afeta a Vida restaurada, sem impedir por si só o encerramento do Sangramento.
 
+Ao encerrar Sangramento em um aliado capaz de se mover, ele pode dar um passo livre de 1 m.
+
 **Composição de Karma:** 6 Base IV + 1 encerrar sangramento = 7 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ##### 7 · Coagulum
 
-**Fonte e Grau:** Subdobra de Sangue IV; armadura hemática. **Uso:** Principal, 14 Karma, si mesma ou um aliado voluntário tocado, por três rodadas. Consome uma dose de sangue exteriorizado. Placas de coágulo encaixam-se sobre roupas e pele, concedendo **24 de escudo**. A primeira vez em cada rodada que um agressor a até 3 m retira pontos desse escudo com um ataque corpo a corpo, espículas lhe causam **2d10 perfurante**, sem teste adicional. Esse gatilho é automático, não gasta a Reação do protegido e não atinge quem causou somente dano à distância ou contínuo. A resposta não ativa outra espícula ou contra-ataque, não recebe Elhaz e não produz Estigmas. Só uma armadura pode existir; substituí-la desfaz a anterior. Escudos temporários não se somam; mantenha apenas o maior saldo, com o prazo e o gatilho da fonte escolhida. Coagulum desaparece ao expirar, ao perder seus 24 pontos ou por dispensa como Livre no turno da rainha. Não aumenta CA e não restaura Vida.
+**Fonte e Grau:** Subdobra de Sangue IV; armadura hemática. **Uso:** Principal, 14 Karma, si mesma ou um aliado voluntário tocado, por três rodadas. Consome uma dose de sangue exteriorizado. Placas de coágulo encaixam-se sobre roupas e pele, concedendo **24 de escudo**. A primeira vez em cada rodada que um agressor a até 3 m retira pontos desse escudo com um ataque corpo a corpo, espículas lhe causam **2d10 perfurante**, sem teste adicional. Esse gatilho é automático, não gasta a Reação do protegido e não atinge quem causou somente dano à distância ou contínuo. A resposta não ativa outra espícula ou contra-ataque, e não produz Estigmas. Só uma armadura pode existir; substituí-la desfaz a anterior. Escudos temporários não se somam; mantenha apenas o maior saldo, com o prazo e o gatilho da fonte escolhida. Coagulum desaparece ao expirar, ao perder seus 24 pontos ou por dispensa como Livre no turno da rainha. Não aumenta CA e não restaura Vida.
+
+O protegido pode trocar a retaliação em dano por um empurrão livre de 1 m no agressor.
 
 **Composição de Karma:** 6 Base IV + 2 duração + 3 Função secundária III + 3 resposta das espículas = 14 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -117,19 +133,19 @@ Os dragões que matou lhe renderam temor; o deus exterior, uma reputação que a
 
 **Duração:** Duração até o fim do terceiro turno seguinte de Nosferato.
 
-**Pagamento e ativação:** O preço em Vida é pago diretamente e não pode ser reduzido por escudos ou Resistência; ela precisa permanecer com pelo menos 1 Vida. A rainha deixa seu sangue escorrer pela lança e ergue **três estacas hemáticas**, em pontos de chão percebidos a até 15 m. A ativação não causa dano. Elhaz não aumenta a distância das estacas, da passagem ou do recolhimento.
+**Pagamento e ativação:** O preço em Vida é pago diretamente e não pode ser reduzido por escudos ou Resistência; ela precisa permanecer com pelo menos 1 Vida. A rainha deixa seu sangue escorrer pela lança e ergue **três estacas hemáticas**, em pontos de chão percebidos a até 20 m. A ativação não causa dano.
 
-**As três estacas:** Cada uma tem CA 20, Vida 18 e ocupa um ponto fixo. Não age, não ataca e não impede passagem. Uma estaca destruída se desfaz, sem transferir dano à rainha. Se todas forem destruídas, Imperium termina. Nosferato precisa manter ao menos uma estaca a até 20 m; perder essa proximidade também encerra o território.
+**As três estacas:** Cada uma tem CA 20, Vida 18 e ocupa um ponto fixo. Não age, não ataca e não impede passagem. Uma estaca destruída se desfaz, sem transferir dano à rainha. Se todas forem destruídas, Imperium termina. Nosferato precisa manter ao menos uma estaca a até 25 m; perder essa proximidade também encerra o território.
 
-**Passagem régia:** Uma vez por turno, usando Movimento, Nosferato desfaz o corpo numa corrente de sangue e reaparece num espaço livre adjacente a uma estaca percebida a até 15 m. O trajeto precisa estar desobstruído; a corrente não atravessa paredes, barreiras fechadas ou prisões ancoradas. A passagem não provoca reações de saída de alcance, não concede ataque e não remove condições. Mantém as duas Reações habituais da rainha.
+**Passagem régia:** Uma vez por turno, usando Movimento, Nosferato desfaz o corpo numa corrente de sangue e reaparece num espaço livre adjacente a uma estaca percebida a até 20 m. O trajeto precisa estar desobstruído; a corrente não atravessa paredes, barreiras fechadas ou prisões ancoradas. A passagem não provoca reações de saída de alcance, não concede ataque e não remove condições. Mantém as duas Reações habituais da rainha.
 
-**Estigmas:** Uma vez por rodada, um acerto total direto da lança contra uma criatura viva a até 8 m de qualquer estaca deixa nela um Estigma visível de sangue. Cada criatura pode acumular até três. Dano de Rubedo, espículas, reflexos e respostas de outras criaturas não produz Estigmas. A vítima ou um aliado adjacente pode gastar Principal e vencer Medicina CD 17 para remover um Estigma. Todos se apagam quando Imperium termina.
+**Estigmas:** Uma vez por rodada, um acerto total direto da lança contra uma criatura viva a até 10 m de qualquer estaca deixa nela um Estigma visível de sangue. Cada criatura pode acumular até três. Dano de Rubedo, espículas, reflexos e respostas de outras criaturas não produz Estigmas. A vítima ou um aliado adjacente pode gastar Principal e vencer Medicina CD 17 para remover um Estigma. Todos se apagam quando Imperium termina.
 
-**Recolher o sangue:** Nosferato pode gastar Principal, sem novo custo-base além das Ampliações escolhidas, para encerrar Imperium sobre uma criatura com Estigmas, percebida a até 15 m de uma estaca restante.
+**Recolher o sangue:** Nosferato pode gastar Principal, sem novo custo-base além das Ampliações escolhidas, para encerrar Imperium sobre uma criatura com Estigmas, percebida a até 20 m de uma estaca restante.
 
 **Teste de recolhimento:** Controle de Água oposto a Força + Atletismo ou Espírito + Canalização de Karma da vítima.
 
-**Vitória da rainha:** As estacas desabam em fios que causam **2d10 +1d12 de Sangue** (Base V: o d12 da lança substitui um d10); pode gastar 3 Karma por Estigma para acrescentar 1d10, no máximo dois dados adicionais, e arrastam o alvo até 2 m em direção à estaca escolhida, por caminho livre. O alvo fica Imobilizado até gastar Principal para vencer novamente a oposição, ou até a estaca escolhida ser destruída; essa estaca permanece por uma rodada para sustentar os fios.
+**Vitória da rainha:** As estacas desabam em fios que causam **3d12 de Sangue**; pode gastar 3 Karma por Estigma para acrescentar 1d10, no máximo dois dados adicionais, e arrastam o alvo até 2 m em direção à estaca escolhida, por caminho livre. O alvo fica Imobilizado até gastar Principal para vencer novamente a oposição, ou até a estaca escolhida ser destruída; essa estaca permanece por uma rodada para sustentar os fios.
 
 **Empate:** metade do dano, sem arrasto ou prisão.
 

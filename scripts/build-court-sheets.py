@@ -52,7 +52,7 @@ records = re.split(r'^### ', source, flags=re.M)[1:]
 assert len(records) == len(profiles) == 8
 for profile, record in zip(profiles, records):
     profile['summons'] = json.loads((root / 'data/geppeto-summons.json').read_text()) if profile['slug'] == 'geppeto' else []
-    profile['pc'] = '20' if profile['slug'] == 'prorrogadora-da-extincao' else '18' if profile['slug'] == 'maelia-veyr' else ''
+    profile['pc'] = ''
     assert '{#'+profile['slug']+'}' in record.split('\n',1)[0]
     lore = re.split(r'^#### História e Origem[^\n]*\n', record, flags=re.M)[1]
     lore, combat = re.split(r'^#### Ficha de Combate[^\n]*\n', lore, flags=re.M)

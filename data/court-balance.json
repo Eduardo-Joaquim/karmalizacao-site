@@ -8,22 +8,22 @@
   "overrides": {},
   "base": {
     "euphere": {
-      "life": 180,
+      "life": 150,
       "karma": [
         126
       ],
-      "ca": 27,
+      "ca": 30,
       "forms": [
-        23,
-        27,
-        27
+        25,
+        30,
+        30
       ]
     },
     "joao-e-maria": {
-      "life": 120,
+      "life": 130,
       "karma": [
-        63,
-        55
+        65,
+        65
       ],
       "ca": 25,
       "forms": []

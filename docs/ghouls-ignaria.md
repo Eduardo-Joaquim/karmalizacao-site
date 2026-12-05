@@ -16,22 +16,28 @@ Ele recusa uma coroa que exigiria abandonar as ruas onde cresceu. Recebe pretend
 
 #### Ficha de Combate {#aqwa-combate}
 
-**Identidade:** Ghoul, Tanque VII, 20 anos, Ranque SSS. **Vida:** 280. **Karma:** 100. **CA:** 29. **Deslocamento:** 9 m. **Atributos:** Força 10 · Agilidade 3 · Constituição 14 · Intelecto 3 · Presença 5 · Espírito 3.
+**Identidade:** Ghoul, Tanque VII, 20 anos, Ranque SSS. **Vida:** 250. **Karma:** 140. **CA:** 35. **Deslocamento:** 20 m. **Atributos:** Força 10 · Agilidade 10 · Constituição 14 · Intelecto 1 · Presença 5 · Espírito 1.
 
 **Ações:** Principal, Movimento, Livre e 2 Reações por rodada. Uma mesma resolução admite uma única resposta dele.
 
-**Perícias:** Luta 3 — 5d20 + 10; Atletismo 3 — 7d20 + 10 com Constituição ou 5d20 + 10 com Força; Reflexos 2 — 2d20 + 5; Percepção 2 — 2d20 + 6; Intimidação 2 — 3d20 + 5; Canalização 2 — 2d20 + 5.
+**Perícias:** Luta 3 — 5d20 + 10; Atletismo 3 — 7d20 + 10 com Constituição ou 5d20 + 10 com Força; Reflexos 2 — 5d20 + 5; Percepção 2 — 1d20 + 5; Intimidação 2 — 3d20 + 5; Canalização 2 — 1d20 + 5.
 
-**Punhos:** Luta contra CA, alcance 2 m, dano base 2d10 físico. As técnicas substituem esse dano quando indicam outro valor. **Carne obstinada:** Redução 4 contra dano físico. Ferimentos continuam a afetá-lo normalmente; não regenera membros durante um confronto.
+**Punhos:** Luta contra CA, alcance 2 m, dano base 2d10 físico. As técnicas substituem esse dano quando indicam outro valor. **Carne obstinada:** Redução 3 contra dano não físico. Ferimentos continuam a afetá-lo normalmente; não regenera membros durante um confronto.
 
 **Arma principal:** Férulas de Qahir - reforços articulados de punho e antebraço, usados para quebrar linhas de defesa. Principal, Força + Luta, maior de 5d20 +10 contra CA, alcance 2 m, 2d10 físico; Parcial metade e Falha nada. O ataque equipado e os punhos livres são modos alternativos, sem somar seus dados. Técnicas conservam seus custos, fontes e dados próprios.
 
-**Runa da arma:** Runa da Ruptura de Essência (Hagalaz) - Grau IV. Retém 6 Karma e ocupa uma vaga pessoal; na reserva cheia de 100, são 94 livres e 6 retidos. Enquanto armada: A arma ignora até 2 pontos de Resistência física e elemental (Resistência Média). Estouro: Causa +2d8 de dano e aplica Sangramento e Abalado ignorando Resistência física. O Estouro acompanha a resolução indicada, sem ataque adicional; dados extras entram antes do Parcial, sem multiplicação por crítico. Falha não causa dano nem aplica condições. Condições seguem a gravidade do Capítulo 7. Estourar libera a vaga e encerra a passiva; o Karma retido só fica disponível ao fim da cena. Reinscrever exige Principal, contato com o suporte e nova retenção disponível, sem antecipar a liberação anterior. Inscrita nas Férulas de Qahir. Apenas golpes entregues por essa arma recebem a runa; punhos livres não a acionam.
+**Runa da arma:** Runa da Ruptura de Essência (Hagalaz) - Grau IV. Retém 6 Karma e ocupa uma vaga pessoal; na reserva cheia de 140, são 134 livres e 6 retidos. Enquanto armada: A arma ignora até 2 pontos de Resistência física e elemental (Resistência Média). Estouro: Causa +2d8 de dano e aplica Sangramento e Abalado ignorando Resistência física. O Estouro acompanha a resolução indicada, sem ataque adicional; dados extras entram antes do Parcial, sem multiplicação por crítico. Falha não causa dano nem aplica condições. Condições seguem a gravidade do Capítulo 7. Estourar libera a vaga e encerra a passiva; o Karma retido só fica disponível ao fim da cena. Reinscrever exige Principal, contato com o suporte e nova retenção disponível, sem antecipar a liberação anterior. Inscrita nas Férulas de Qahir. Apenas golpes entregues por essa arma recebem a runa; punhos livres não a acionam.
 
+
+**Domínios — Força, Resistência e Superação:** Força e Resistência têm dois Refinamentos de Eficiência, custando 1 Karma cada. Superação custa 3 Karma. Cada Manifestação usa Extra, dura quatro rodadas e tem um uso por cena. Força ignora 1 de Resistência física no primeiro Total corpo a corpo da rodada. Manifestada, dá +1d20 em Luta ou Atletismo com Força e, uma vez por rodada após Total, um dado-base após o crítico ou empurrão de 4 m. Use o maior deslocamento se o mesmo golpe já mover o alvo. Resistência dá 1 geral pela Essência. Manifestada, dá 3 física, mantém 1 nos demais tipos, concede +1d20 no esforço de Constituição e pode deixá-lo a 1 Vida uma vez quando sofreria dano letal. Carne Obstinada soma 3 contra dano não físico. Superação protege o vínculo de defender a liberdade política dos ghouls com +2d20 contra coerção pertinente. Manifestada, dá +1d20 a fontes regidas por Presença ou Espírito e +1, +2 ou +3 de dano e Resistência em até 187, 125 ou 62 Vida, respectivamente.
+
+**Caminho do Instinto de Presa:** Imposição: Extra, 8 Karma, uma vez por cena, manutenção 1 Karma no início dos turnos seguintes. Lei — Diante da minha presença, o corpo da presa hesita. Enquanto impõe a Lei, uma vez por rodada, gasta Reação contra uma ação voluntária de inimigo que o perceba no raio de 20 m. Compare Constituição + Atletismo a Presença + Atletismo da vítima. Vitória gasta a ação declarada sem efeito e deixa o alvo Imobilizado até o fim do turno em curso. Empate ou imunidade a Medo protege a vítima. Afirma a Lei uma vez por cena ao interromper um inimigo que já lhe tirou Vida. A Culminação consome a Afirmação e o Ápice, custa +4 Karma sobre Ananké e, no Total, também imobiliza até o início do próximo turno do ghoul enquanto o alvo o perceber e estiver a até 20 m. Ao concluir a Culminação, a Imposição termina e Al-Aqwa fica Exausto.
 
 ##### 1 · Ruína {#aqwa-ruina}
 
 **Fonte e Grau:** Marcial IV. **Uso:** Principal, 9 Karma, alvo a 2 m. Luta contra CA: total **2d8 físico** E Caído. Parcial causa metade, sem derrubar. Levantar consome Movimento.
+
+Se o alvo já estiver Caído, um Total permite deslocá-lo 1 m até espaço livre adjacente.
 
 **Composição de Karma:** 6 Base IV + 3 Função secundária III = 9 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -39,6 +45,8 @@ Ele recusa uma coroa que exigiria abandonar as ruas onde cresceu. Recebe pretend
 ##### 2 · Cerco {#aqwa-cerco}
 
 **Fonte e Grau:** Marcial IV. **Uso:** Principal, 9 Karma, alvo a 2 m. Luta contra Força + Atletismo. Vitória aplica Agarrado até o final do próximo turno de Al-Aqwa; enquanto mantém o agarrão, ele também não pode se afastar. A vítima pode gastar Principal para repetir a oposição. Não causa dano e só mantém um alvo.
+
+A vítima escapa em empate ou vitória. Al-Aqwa pode soltar a trava ao declarar Ananké para elevar a primeira CD de recuperação a 26.
 
 **Composição de Karma:** 6 Base IV + 3 Função secundária III = 9 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -54,6 +62,8 @@ Ele recusa uma coroa que exigiria abandonar as ruas onde cresceu. Recebe pretend
 
 **Fonte e Grau:** Marcial IV. **Uso:** Reação, 8 Karma, quando um ataque corpo a corpo percebido erra sua CA. Luta contra CA do atacante a 2 m: **2d8 físico** E empurrão de 4 m; se houver obstáculo antes dessa distância, o alvo fica Caído, sem dano adicional. Parcial metade sem deslocamento. Não responde a contra-ataques nem inicia ciclos de reação.
 
+Se o trajeto for interrompido, a queda ocorre no último espaço livre, sem dano de colisão.
+
 **Composição de Karma:** 6 Base IV + 1 reação + 1 efeito menor = 8 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
@@ -68,6 +78,8 @@ Ele recusa uma coroa que exigiria abandonar as ruas onde cresceu. Recebe pretend
 
 **Fonte e Grau:** Marcial IV. **Uso:** Principal, 9 Karma, alvo a 2 m. Luta contra CA: total **2d8 físico** E Braço Inerte, impondo −3 aos ataques que usem um braço escolhido até o final do próximo turno da vítima. Parcial metade sem penalidade. Não amputa nem destrói equipamentos.
 
+Escolha o braço na declaração. O −3 também atinge ataques que dependem das duas mãos.
+
 **Composição de Karma:** 6 Base IV + 3 Função secundária III = 9 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
@@ -75,12 +87,16 @@ Ele recusa uma coroa que exigiria abandonar as ruas onde cresceu. Recebe pretend
 
 **Fonte e Grau:** Marcial IV. **Uso:** Principal, 9 Karma, alvo a 2 m. Luta contra CA: total **2d8 físico** E Desorientado até o final do próximo turno da vítima; enquanto durar, ela não pode usar Reações. Parcial metade, sem condição. Não remove ações já resolvidas.
 
+Uma defesa declarada contra o próprio Interdito ainda é resolvida. A restrição começa após o golpe.
+
 **Composição de Karma:** 6 Base IV + 3 Função secundária III = 9 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ##### Assinatura · Ananké {#aqwa-ananke}
 
-**Fonte e Grau:** Marcial V. **Uso:** Principal, 19 Karma, uma vez por cena, alvo a 2 m. Al-Aqwa firma os pés e desfere um golpe curto contra o centro do corpo. Luta contra CA: total **3d8 físico** E Abalado Grave por duas rodadas: deslocamento reduzido à metade, sem Reações e −3 aos ataques. No início de cada turno, a vítima pode testar Constituição + Atletismo, CD 22; sucesso encerra a condição antes de agir. Parcial causa metade do dano, sem condição. O golpe não recebe os danos das outras técnicas nem exige que o alvo esteja previamente agarrado.
+**Fonte e Grau:** Marcial V. **Uso:** Principal, 19 Karma, uma vez por cena, alvo a 2 m. Al-Aqwa firma os pés e desfere um golpe curto contra o centro do corpo. Luta contra CA: total **3d8 físico** E Abalado Grave por duas rodadas: deslocamento reduzido à metade, sem Reações e −3 aos ataques. No início de cada turno, a vítima pode testar Constituição + Atletismo, CD 24; sucesso encerra a condição antes de agir. Parcial causa metade do dano, sem condição. O golpe não recebe os danos das outras técnicas nem exige que o alvo esteja previamente agarrado.
+
+Em falha em cada um dos dois testes de recuperação, o alvo sofre 1d4 físico após reduções. Sucesso encerra o estado antes do pulso. A primeira CD é 26 se Al-Aqwa soltou Cerco nesta assinatura. As demais são 24.
 
 **Composição de Karma:** 12 Base V + 1 duração + 6 Função secundária IV = 19 Karma. Manutenção e outros recursos são pagos separadamente.
 

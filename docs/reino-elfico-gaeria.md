@@ -34,7 +34,7 @@ Naerith quer que Ilyra possa aceitar ou recusar a sucessão antes do juramento d
 
 #### Ficha de Combate
 
-**Identidade:** Elfa · Ranger · Etapa VII · chefe SSS. **Vida:** 200. **Karma:** 100. **CA:** 29. **Deslocamento:** 13 m. **Atributos:** Força 5 · Agilidade 10 · Constituição 3 · Intelecto 10 · Presença 8 · Espírito 8.
+**Identidade:** Elfa · Ranger · Etapa VII · chefe SSS. **Vida:** 160. **Karma:** 175. **CA:** 29. **Deslocamento:** 18 m. **Atributos:** Força 5 · Agilidade 10 · Constituição 3 · Intelecto 10 · Presença 8 · Espírito 8.
 
 **Ações:** 1 Principal, 1 Movimento, 1 Livre e 3 Reações por rodada. Cada Reação precisa responder a uma resolução diferente; Naerith não combina duas Reações contra o mesmo ataque ou efeito.
 
@@ -44,11 +44,11 @@ Naerith quer que Ilyra possa aceitar ou recusar a sucessão antes do juramento d
 
 **Armas secundárias:** Duas pistolas vegetais, Principal, 20 m, maior de 5d20 +10 contra CA, 1d8 perfurante; cada pistola comporta um disparo e recarregar uma delas exige Movimento. Empunhar as duas não concede ataque adicional. Trocar o armamento não renova as Reações nem recarrega uma pistola já disparada.
 
-**Inscrições rúnicas:** Runa da Dissipação Prismática (Sowilo) - Grau IV. Retém 6 Karma e ocupa uma vaga pessoal; na reserva cheia de 100, são 94 livres e 6 retidos. Enquanto armada: Concede +1 na CA contra técnicas elementais, kármicas e divinas. Estouro: Ao ser atingido por técnica de área ou feixe: Reduz em um quarto o dano recebido, arredondando a redução para baixo, e concede imunidade à condição secundária do golpe. O Estouro acompanha a resolução indicada, sem ataque adicional; dados extras entram antes do Parcial, sem multiplicação por crítico. Falha não causa dano nem aplica condições. Condições seguem a gravidade do Capítulo 7. Estourar libera a vaga e encerra a passiva; o Karma retido só fica disponível ao fim da cena. Reinscrever exige Principal, contato com o suporte e nova retenção disponível, sem antecipar a liberação anterior. Inscrição na guarda da armadura. Heliánthos, as pistolas e munições permanecem sem runa. O +1 é condicional e não aumenta a CA-base 29. Declare o Estouro como Reação ao golpe elegível, sem outra defesa na mesma resolução; reduza o dano em um quarto, arredondando a redução para baixo, e ignore a condição secundária.
+**Inscrições rúnicas:** Runa da Dissipação Prismática (Sowilo) - Grau IV. Retém 6 Karma e ocupa uma vaga pessoal; na reserva cheia de 175, são 169 livres e 6 retidos. Enquanto armada: Concede +1 na CA contra técnicas elementais, kármicas e divinas. Estouro: Ao ser atingido por técnica de área ou feixe: Reduz em um quarto o dano recebido, arredondando a redução para baixo, e concede imunidade à condição secundária do golpe. O Estouro acompanha a resolução indicada, sem ataque adicional; dados extras entram antes do Parcial, sem multiplicação por crítico. Falha não causa dano nem aplica condições. Condições seguem a gravidade do Capítulo 7. Estourar libera a vaga e encerra a passiva; o Karma retido só fica disponível ao fim da cena. Reinscrever exige Principal, contato com o suporte e nova retenção disponível, sem antecipar a liberação anterior. Inscrição na guarda da armadura. Heliánthos, as pistolas e munições permanecem sem runa. O +1 é condicional e não aumenta a CA-base 29. Declare o Estouro como Reação ao golpe elegível, sem outra defesa na mesma resolução; reduza o dano em um quarto, arredondando a redução para baixo, e ignore a condição secundária.
 
 **Resolução dos ataques:** Nos testes contra CA, superar o valor resulta em Acerto Total; abaixo dele e a partir da metade da CA, arredondada para baixo, resulta em Parcial. Na igualdade exata, compare o Atributo do ataque ao regente declarado da defesa: somente o atacante maior obtém Total; menor ou igual obtém Parcial. O dano Parcial é metade, arredondada para baixo, antes das proteções. Falha não causa dano nem aplica efeitos de acerto. Os dados da arma entram apenas em seu ataque básico ou quando uma técnica os mencionar expressamente; não se somam novamente a projéteis, reflexões ou manifestações.
 
-**Defesa:** O regente da CA 29 é Agilidade 10. Os benefícios permanentes dos Domínios já estão incluídos; a guarda que recebe Laguz não acrescenta outro bônus de armadura.
+**Defesa:** O regente da CA 29 é Agilidade 10. Os benefícios permanentes dos Domínios já estão incluídos; a guarda que recebe Sowilo não acrescenta outro bônus de armadura.
 
 **Bênção hereditária — Nemeton:** <span data-divine-grant="anhangu">Outorgada por Anhangú · Asa do Mandato.</span><span data-world-blessing="outorga-3"></span> Anhangú confiou à coroa o santuário vivo da floresta. Naerith recebeu Nemeton na coroação; a outorga passa integralmente à sucessora, sem duas portadoras completas simultâneas. A soberana desperta formas vegetais completas a partir de sementes, raízes e solo fértil. Plantas simples florescem sem custo; manifestações de combate usam as técnicas abaixo. A bênção passa integralmente à herdeira durante a coroação e não permanece completa em duas rainhas ao mesmo tempo.
 
@@ -58,7 +58,7 @@ Naerith quer que Ilyra possa aceitar ou recusar a sucessão antes do juramento d
 
 ##### 1 · Sagitta
 
-**Fonte e Grau:** Bênção III; ataque. **Uso:** Principal, 9 Karma, um alvo a até 30 m. Naerith faz brotar uma flor balística e rola Manifestação de Bênção contra a CA. Total: **2d8 perfurante** E o alvo fica marcado por pólen até o início do próximo turno da rainha; o primeiro ataque de um aliado contra ele recebe +2. Parcial: metade do dano, sem marca. Falha: nenhum efeito. Apenas uma marca de Sagitta pode existir; acertar outro alvo substitui a anterior. O +2 é consumido na declaração do primeiro ataque aliado, mesmo que ele erre. A flor precisa de linha de efeito, e o pólen não revela alvos invisíveis nem transmite o dano de Dendron.
+**Fonte e Grau:** Bênção III; ataque. **Uso:** Principal, 9 Karma, um alvo a até 30 m. Naerith faz brotar uma flor balística e rola Manifestação de Bênção contra a CA. Total: **2d8 perfurante** E o alvo fica marcado por pólen até o início do próximo turno da rainha; o primeiro ataque de um aliado contra ele recebe +2. Parcial: metade do dano, sem marca. Falha: nenhum efeito. Apenas uma marca de Sagitta pode existir; acertar outro alvo substitui a anterior. O +2 é consumido na declaração do primeiro ataque aliado, mesmo que ele erre. A flor precisa de linha de efeito, e o pólen não revela alvos invisíveis nem transmite o dano de Heliánthos.
 
 **Composição de Karma:** 4 Base III + 4 alcance longo + 1 efeito menor = 9 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -107,7 +107,7 @@ Naerith quer que Ilyra possa aceitar ou recusar a sucessão antes do juramento d
 
 ##### Reação · Aegis
 
-**Fonte e Grau:** Bênção IV; reação. **Uso:** Reação, 9 Karma, Naerith ou aliado percebido a até 15 m, antes do dano de um ataque com trajetória. Uma folha colossal intercepta o golpe; Naerith opõe Manifestação de Bênção ao resultado do ataque. Vitória impede o dano e os efeitos dependentes do acerto; empate reduz o dano à metade e impede apenas os efeitos que exigem total. Falha não reduz o golpe. Não protege outros alvos da mesma área e não pode compartilhar a ocorrência com Laguz ou Ékdysis; a folha se desfaz após aquela resolução, sem se tornar uma barreira persistente.
+**Fonte e Grau:** Bênção IV; reação. **Uso:** Reação, 9 Karma, Naerith ou aliado percebido a até 15 m, antes do dano de um ataque com trajetória. Uma folha colossal intercepta o golpe; Naerith opõe Manifestação de Bênção ao resultado do ataque. Vitória impede o dano e os efeitos dependentes do acerto; empate reduz o dano à metade e impede apenas os efeitos que exigem total. Falha não reduz o golpe. Não protege outros alvos da mesma área e não pode compartilhar a ocorrência com Sowilo ou Ékdysis; a folha se desfaz após aquela resolução, sem se tornar uma barreira persistente.
 
 **Composição de Karma:** 6 Base IV + 1 reação + 2 alcance médio = 9 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -146,7 +146,7 @@ Naerith quer que Ilyra possa aceitar ou recusar a sucessão antes do juramento d
 
 **Falha:** Falha não causa dano ou perda de Reações.
 
-**Dados e defesas:** A fórmula própria de 2d10 +1d8 já é o dano completo da assinatura: não some os dados de Dendron ou das pistolas. Cobertura total interrompe a linha. O clarão conta como luz solar para características afetadas por ela até o fim da resolução, mas não se torna Poder Divino.
+**Dados e defesas:** A fórmula própria de 2d10 +1d8 já é o dano completo da assinatura: não some os dados de Heliánthos ou das pistolas. Cobertura total interrompe a linha. O clarão conta como luz solar para características afetadas por ela até o fim da resolução, mas não se torna Poder Divino.
 
 **Segunda coroa:** Ao chegar a 100 Vida, raízes brancas cobrem a cicatriz de Naerith. Plantas criadas por suas técnicas recebem +2 CA e pode pagar mais 3 Karma ao ativar uma nova manifestação para acrescentar um dado do mesmo tipo àquela execução, depois do crítico e dentro do teto de dois dados adicionais. A transformação ocorre uma vez, não recupera Vida ou Karma e não concede ação imediata.
 

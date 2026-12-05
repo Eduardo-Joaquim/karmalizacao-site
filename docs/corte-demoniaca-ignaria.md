@@ -32,39 +32,39 @@ O deus que lhe concedeu Desespero não recebeu um templo no palácio. Recebeu um
 
 #### Ficha de Combate {#valac-combate}
 
-**Identidade:** Demônia · Ocultista · Etapa VII · soberana SSS · 86 anos. **Vida:** 200. **Karma:** 180. **CA:** 29. **Deslocamento:** 12 m. **Atributos:** Força 6 · Agilidade 7 · Constituição 8 · Intelecto 5 · Presença 12 · Espírito 10.
+**Identidade:** Demônia · Ocultista · Etapa VII · soberana SSS · 86 anos. **Vida:** 200. **Karma:** 180. **CA:** 31. **Deslocamento:** 15 m. **Atributos:** Força 8 · Agilidade 7 · Constituição 8 · Intelecto 5 · Presença 12 · Espírito 8.
 
-**Ações:** 1 Principal, 1 Movimento, 1 Livre e 3 Reações por rodada, uma por resolução. Desespero dispõe de uma ativação Extra no próprio turno quando seu contador estiver completo; essa ativação não concede outra Principal.
+**Ações:** 1 Principal, 1 Movimento, 1 Livre e 2 Reações por rodada, uma por resolução. Desespero dispõe de uma ativação Extra no próprio turno quando seu contador estiver completo; essa ativação não concede outra Principal.
 
-**Perícias:** Controle de Trevas 3 e Manifestação de Bênção 3: maior de 5d20 +10 com Espírito. Ocultismo 3: maior de 5d20 +10 com Espírito. Controle da Corrupção 3 e Liderança 3: maior de 6d20 +10 com Presença. Tática 3 e Percepção 3: maior de 3d20 +13 com Analítico e Técnica. Reflexos 2: maior de 4d20 +5. Atletismo 2: maior de 4d20 +5 com Constituição. Luta 2: maior de 3d20 +5. Demais perícias 0.
+**Perícias:** Controle de Trevas, Manifestação de Bênção e Ocultismo 3: maior de 4d20 +10 com Espírito. Luta 3: maior de 4d20 +10 com Força. Controle da Corrupção e Liderança 3: maior de 6d20 +10 com Presença. Tática e Percepção 2: maior de 3d20 +7 com Analítico. Reflexos e Atletismo 2: maior de 4d20 +5. Demais 0.
 
 **Trevas e subdobra do Abismo:** Valac comprime suas próprias sombras em cavidades que puxam matéria ou absorvem impacto. A subdobra usa Controle de Trevas; não abre passagem para dentro de corpos, não apaga uma criatura da existência e não concede conhecimento sobre lugares que ela não percebe.
 
-**Bênção Verdadeira — Desespero, não hereditária:** <span data-divine-grant="kravak">Outorgada por Kravak · Asa da Glória</span><span data-world-blessing="outorga-6"></span> Kravak concedeu Desespero diretamente a Valac, reconhecendo a vontade que persistiu na noite de sua ascensão. A dádiva pertence à rainha e não se transmite às filhas. Some ao contador o dano que Valac efetivamente retira da Vida de inimigos e o dano que efetivamente perde de sua própria Vida por ações hostis. Escudos, custos voluntários, excesso além da Vida restante e dano entre cúmplices não alimentam o contador. O limite é **50**; excedentes se perdem. Limiar ou Legado consomem os 50 pontos e contam como uma ativação da bênção. Encerrar a cena zera contador e número de ativações.
+**Bênção Verdadeira — Desespero, não hereditária:** <span data-divine-grant="kravak">Outorgada por Kravak · Asa da Glória</span><span data-world-blessing="outorga-6"></span> Kravak concedeu Desespero diretamente a Valac, reconhecendo a vontade que persistiu na noite de sua ascensão. A dádiva pertence à rainha e não se transmite às filhas. Some ao contador o dano que Valac efetivamente retira da Vida de inimigos e o dano que efetivamente perde de sua própria Vida por ações hostis. Escudos, custos voluntários, excesso além da Vida restante e dano entre cúmplices não alimentam o contador. O contador guarda até **75**. Limiar e Legado normalmente debitam 50 e avançam a contagem. Após duas ativações, apenas Limiar pode disparar a terceira, por 25 Desespero. Encerrar a cena zera contador e número de ativações.
 
 **Exaltação do Desespero:** O beneficiário recebe **dois dados adicionais do mesmo tipo de dado do dano-base** de suas técnicas de dano direto e **+5 de Resistência contra todo dano**, até o final da rodada seguinte à ativação. Os dados entram uma vez por resolução, depois do crítico e antes do parcial; não ampliam cura, dano contínuo ou outro dado adicional. Se uma base misturar dados, use o maior dado presente. Exaltações não se acumulam; substituem-se.
 
-**Caminho — Terceiro Lamento:** A terceira ativação de Desespero na cena dobra os benefícios e a duração: **quatro dados adicionais**, **+10 de Resistência contra todo dano**, até o final da terceira rodada seguinte. A quarta ativação volta ao efeito normal. O Caminho não duplica alvos, ações, custos nem efeitos de outras fontes.
-
-**Domínio — Velocidade 2 manifestada:** **Ativação:** Livre, 2 Karma, quatro rodadas, uma vez por cena. **Manifestação:** +1d20 em ataques de Agilidade e testes de Reflexos ou Acrobacia regidos por Agilidade. Uma vez por rodada após um total ou Evasão bem-sucedida, move 2 m por passagem possível, sem novo ataque. **Essência:** CA e Deslocamento já incluídos.
+**Caminho — Terceiro Lamento:** Após duas ativações, no início do turno com até 100 Vida, eleve o contador a 25 se estiver abaixo disso. O Limiar seguinte debita 25. Crie duas Coroas de Sombra a até 6 m, cada uma CA 18 e 16 Vida. Cada Coroa destruída retira 5 da Resistência desta Exaltação. As Coroas somem ao terminar a Exaltação. A terceira ativação de Desespero na cena dobra os benefícios e a duração: **quatro dados adicionais**, **+10 de Resistência contra todo dano**, até o final da terceira rodada seguinte. A quarta ativação volta ao efeito normal. O Caminho não duplica alvos, ações, custos nem efeitos de outras fontes.
 
 **Domínio — Resistência 2 manifestada:** **Ativação:** Livre, 2 Karma, quatro rodadas, uma vez por cena. **Manifestação:** +1d20 em esforço físico de Constituição; Resistência física total 3 e 1 contra os demais tipos. Uma vez na Manifestação, permanece em 1 Vida quando dano a levaria a zero. Perda direta de Vida que ignora proteção não ativa a permanência. **Essência:** Redução 1 contra qualquer tipo de dano.
 
-**Domínio — Técnica 2 manifestada:** **Ativação:** Livre, 2 Karma, quatro rodadas, uma vez por cena. **Manifestação:** +1d20 ao teste principal de uma técnica contra alvo ou situação percebido. Uma vez por turno após total, pode Derrubar, Empurrar ou Desarmar um alvo atingido sem outra ação, com alcance, meio físico e teste oposto normais. **Essência:** Bônus de Intelecto já incluído nas rolagens.
-
 **Domínio — Superação 2 manifestada:** **Ativação:** Livre, 2 Karma, quatro rodadas, uma vez por cena. **Manifestação:** +1d20 em testes sobrenaturais regidos por Presença ou Espírito. Com Vida até 75%, 50% ou 25%, recebe respectivamente +1, +2 ou +3 de dano e Resistência; use apenas a maior faixa. **Essência:** +2d20 contra medo, coerção ou controle que ameacem diretamente sua identidade de soberana.
 
-**Corrupção e Voz:** Carga inicial 0; máximo 10. Cada técnica da Matriz Corrupta paga a Carga indicada e faz Controle CD 16 + Carga efetiva atual; os demais gatilhos da Marca usam CD 14 + Carga. Se o mesmo uso acionar ambos, faça um único Controle contra a maior CD aplicável. Familiaridade com a Voz concede Vantagem e +2 apenas nesse Controle, não ao ataque nem à Fome da arma. Falhar abre Intrusão; chegar a 10 aciona Ruptura, com Controle CD 24. A Carga não é restituída por errar. As técnicas abaixo não concedem imunidade à Voz.
+**Corrupção e Voz:** Carga inicial 0; máximo 10. Cada técnica da Matriz Corrupta paga a Carga indicada e faz Controle CD 16 + Carga efetiva atual; os demais gatilhos da Marca usam CD 14 + Carga. Se o mesmo uso acionar ambos, faça um único Controle contra a maior CD aplicável. Familiaridade com a Voz concede Vantagem e +2 apenas nesse Controle, não ao ataque nem à Fome da arma. Falhar abre Intrusão. Ao alcançar 10 Cargas pela primeira vez na cena, após resolver a técnica ou falha, manifesta o Anjo Caído por três rodadas, sem Ruptura nesta chegada. Recebe 30 de Escudo Temporário, CA 33 enquanto houver saldo e voo 20 m. Um Total com Sceptrum por rodada permite pousar 2 m sem Reação do alvo. Na forma, a Carga fica em 10 e a Matriz testa CD 26. A forma termina por duração ou inconsciência, volta a 7 Cargas e novos limiares de 10 voltam a acionar Ruptura CD 24. A Carga não é restituída por errar. As técnicas abaixo não concedem imunidade à Voz.
 
 **Arma principal:** Sceptrum - cetro de obsidiana com empunhadura de ferro, usado como arma de contato e foco exposto dos ritos. Ataque básico: Principal, 2 m, Força + Luta contra CA, 1d8 físico no Total, metade no Parcial e nenhum dano na Falha. O cetro não concede os benefícios de um Cetro de Comando nem aumenta Presença, Espírito, CA ou Karma. O foco de Oblatio e o trono de Miserere mantêm suas próprias estatísticas e podem ser atacados conforme as técnicas; empunhar Sceptrum não os torna indestrutíveis.
 
+**Sceptrum — formas:** Uma Livre por turno molda o cetro em espada (1d10 cortante, 2 m, um passo de 1 m em Total uma vez por rodada), lança (1d8 perfurante, 3 m) ou maça (1d12 contundente, 2 m, empurrão de até 1 m no Total). Use Força + Luta. As formas preservam as marcas da mesma arma, inclusive quando a lança marca a 3 m.
+
 **Runa da arma:** Trono de Ossos Vazios - Genuflexão pelo Peso, Maldição Soberana de cinco condições, sem Grau, Karma Retido ou vaga pessoal. Composição fixa: C1 - Restrição de Vetor Corpo a Corpo; C4 - Ciclo de 3 Marcas na Cena, persistentes no mesmo alvo; C5 - Selo de Precisão, Acerto Total para o estado; C6 - Fome Intacta, errar um ataque ou trocar de alvo antes de fechar o ciclo apaga as marcas acumuladas da arma; C8 - Dízimo de Carne, exige a portadora já ferida (Vida atual menor que a máxima) e cobra 4 Vida irreduzíveis no despertar. Só um golpe de contato com Sceptrum, resolvido por Força + Luta, marca; Parcial e Total contam uma marca, máximo uma por ataque. Ao fechar três marcas no mesmo alvo, pague o tributo e cause 1d20 Corrupto, com Resistência normal; se a sequência contiver ao menos um Total, o alvo também fica Caído e Imobilizado no solo. Libertar-se exige Principal e Força ou Constituição + Atletismo contra a CD de Escape; sucesso encerra a imobilização, mas levantar de Caído ainda usa o movimento normal. As três marcas se apagam após o disparo. O estado não se acumula consigo, e a runa não acrescenta outro estado da tabela de potência. A CD de Escape é 35, o maior entre 24 e (20 + Presença final 12 + nível de Controle 3). Gravar ou alterar exige 1 TE (2 horas) e Presença + Controle da Corrupção contra CD de forja 22. Um 1 natural selecionado num ataque do cetro exige Presença + Controle da Corrupção CD 19; Valac usa maior de 6d20 +10, sem o bônus de Familiaridade com a Voz. Na falha sofre 1d6 Corrupto direto, sem Carga Temporária alternativa. Tributo e mordida da própria arma não alimentam Desespero; o dano efetivo causado a inimigos segue o contador normal. A maldição ocupa toda a arma e não admite inscrições convencionais. Nadir, Nexum, Oblatio, Miserere e os demais ritos não são golpes do cetro, não aplicam marcas e não disparam a maldição; seus dados não multiplicam o 1d20 da runa.
 
-**Regente da CA:** Constituição 8. Na igualdade exata com CA 29, somente um Atributo de ataque maior que 8 produz Acerto Total; menor ou igual produz Parcial. Nos ataques contra outra CA, aplique o regente daquele defensor. Oposição empata em favor do defensor; dano parcial é dividido antes de Resistência e escudos. Dados de Exaltação e da maldição são adicionais e nunca dobram pelo crítico.
+**Regente da CA:** Constituição 8. Na igualdade exata com CA 31, somente um Atributo de ataque maior que 8 produz Acerto Total; menor ou igual produz Parcial. Nos ataques contra outra CA, aplique o regente daquele defensor. Oposição empata em favor do defensor; dano parcial é dividido antes de Resistência e escudos. Dados de Exaltação e da maldição são adicionais e nunca dobram pelo crítico.
 
 ##### 1 · Nadir {#valac-nadir}
 
 **Fonte e Grau:** Subdobra do Abismo IV. **Uso:** Principal, 15 Karma, centro percebido a até 20 m, raio de 3 m. Espírito + Controle de Trevas contra a CA de cada criatura na área; uma rolagem comparada separadamente a cada defesa. Total: **2d10 de Trevas** e arrasto de até 3 m em direção ao centro por caminho livre, sem fazer duas criaturas ocuparem o mesmo espaço. Parcial: metade do dano sem arrasto. Falha: nada. O centro precisa de trajetória aberta; cobertura total protege quem estiver atrás dela, sem ocultar os demais alvos da área. A rainha escolhe a distância de cada arrasto válido, podendo aproximar dois adversários para o alcance de Nexum num turno posterior. Essa aproximação não concede outra ação nem transforma o rito seguinte em acerto automático. Pode atingir aliados.
+
+O arrasto pode convergir em outro alvo atingido por Total, em vez do centro.
 
 **Composição de Karma:** 6 Base IV + 4 alcance longo + 4 área / destinatários + 1 efeito menor = 15 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -73,19 +73,25 @@ O deus que lhe concedeu Desespero não recebeu um templo no palácio. Recebeu um
 
 **Fonte e Grau:** Subdobra do Abismo IV. **Uso:** Reação, 9 Karma, contra ataque percebido em si ou em um aliado percebido a até 8 m, depois do acerto e antes da perda de Vida. Uma dobra escura recebe o impacto, reduzindo **2d12** do dano daquela resolução, depois das reduções permanentes. O excesso se perde. Escolha um único protegido, mesmo numa área. Não desvia condições sem dano nem absorve um segundo ataque, e não pode somar-se a outra Reação de Valac contra a mesma ocorrência. A redução não conta como Vida perdida para Desespero; apenas o dano que atravessar as proteções e atingir sua Vida alimenta o contador.
 
+Se absorver todo o dano, o protegido pode mover 2 m após a resolução sem provocar Reação do agressor.
+
 **Composição de Karma:** 6 Base IV + 1 reação + 2 alcance médio = 9 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ##### 3 · Limiar {#valac-limiar}
 
-**Fonte e Grau:** Bênção IV. **Uso:** Extra, 10 Karma e 50 Desespero, no próprio turno. Valac recebe Exaltação do Desespero. A ativação é automática, esvazia o contador e avança a contagem do Terceiro Lamento. A duração e os valores dobrados só se aplicam à terceira ativação da cena. Declare antes da técnica que receberá os dados adicionais; não recalcula um ataque já encerrado nem devolve dano absorvido anteriormente. Uma Exaltação ainda vigente é substituída, sem somar dados ou Resistência. O novo dano efetivo pode alimentar o contador conforme a regra da bênção, mas a ativação não cria dano por si só.
+**Fonte e Grau:** Bênção IV. **Uso:** Extra, 10 Karma e 50 Desespero (25 no Terceiro Lamento), no próprio turno. Valac recebe Exaltação do Desespero. A ativação é automática, debita o custo do contador e avança a contagem do Terceiro Lamento. A duração e os valores dobrados só se aplicam à terceira ativação da cena. Declare antes da técnica que receberá os dados adicionais; não recalcula um ataque já encerrado nem devolve dano absorvido anteriormente. Uma Exaltação ainda vigente é substituída, sem somar dados ou Resistência. O novo dano efetivo pode alimentar o contador conforme a regra da bênção, mas a ativação não cria dano por si só.
 
-**Composição de Karma:** 6 Base IV + 3 proteção secundária III + 1 duração = 10 Karma. Ação Extra é a ativação própria da Bênção Verdadeira; exige também 50 Desespero.
+Pode moldar Sceptrum na mesma Extra, inclusive se já o moldou nesse turno.
+
+**Composição de Karma:** 6 Base IV + 3 proteção secundária III + 1 duração = 10 Karma. Ação Extra é a ativação própria da Bênção Verdadeira; exige também o custo de Desespero do estágio.
 
 
 ##### 4 · Legado {#valac-legado}
 
-**Fonte e Grau:** Bênção IV. **Requisito:** Ao menos um dos quatro Domínios de Valac manifestado. **Uso:** Principal, 11 Karma e 50 Desespero, um aliado voluntário percebido a até 15 m. O escolhido recebe Exaltação no lugar da rainha, com os dados-base das próprias técnicas, sem teste ou acerto crítico. A bênção continua sendo dela: o aliado não ganha seu contador, Caminho ou Domínios, e o dano que ele infligir não preenche o contador pessoal de Valac. Conta para o Terceiro Lamento e termina imediatamente se Valac cair Inconsciente. Se o destinatário já estiver Exaltado, substitua a aplicação anterior, conservando somente a nova duração, sem acumular dados ou Resistência.
+**Fonte e Grau:** Bênção IV. **Requisito:** Ao menos um dos dois Domínios de Valac manifestado. **Uso:** Principal, 11 Karma e 50 Desespero, um aliado voluntário percebido a até 15 m. O escolhido recebe Exaltação no lugar da rainha, com os dados-base das próprias técnicas, sem teste ou acerto crítico. A bênção continua sendo dela: o aliado não ganha seu contador, Caminho ou Domínios, e o dano que ele infligir não preenche o contador pessoal de Valac. Conta para o Terceiro Lamento e termina imediatamente se Valac cair Inconsciente. Se o destinatário já estiver Exaltado, substitua a aplicação anterior, conservando somente a nova duração, sem acumular dados ou Resistência.
+
+Uma vez durante a Exaltação, após Total direto do aliado, pode gastar Reação para mover até 3 m em direção a ele.
 
 **Composição de Karma:** 6 Base IV + 2 alcance médio + 3 Função secundária III = 11 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -94,12 +100,16 @@ O deus que lhe concedeu Desespero não recebeu um templo no palácio. Recebeu um
 
 **Fonte e Grau:** Corrupção IV. **Requisito:** Ao menos um Domínio de Valac manifestado. **Uso:** Principal, 11 Karma e 1 Carga, alvo percebido a até 15 m; Controle contra CD 16 + Carga após pagar a Carga. Presença + Controle da Corrupção contra CA. Total: **2d10 corrupto** e −2 nos ataques feitos com um membro escolhido até o final do próximo turno da vítima. Escolha o membro na declaração: a penalidade acompanha o uso desse membro para atacar ou sustentar a arma, mas não afeta ataques feitos inteiramente por outra fonte ou outro membro. Parcial: metade do dano sem penalidade. Falha: nada, sem devolver a Carga ou o Karma. A penalidade não se acumula consigo. Não amputa automaticamente, não altera atributos e não atinge seres imunes à Corrupção.
 
+A primeira tentativa de Ataque de Oportunidade com o membro interditado gasta a Reação sem realizar o ataque.
+
 **Composição de Karma:** 6 Base IV + 2 alcance médio + 3 Função secundária III = 11 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ##### 6 · Mortis {#valac-mortis}
 
 **Fonte e Grau:** Corrupção IV. **Requisito:** Ao menos um Domínio de Valac manifestado. **Uso:** Principal, 11 Karma e 1 Carga, alvo percebido a até 15 m; Controle contra CD 16 + Carga após o pagamento. Presença + Controle da Corrupção oposto a Espírito + Ocultismo ou Presença + Liderança, escolhido pelo defensor antes de rolar. Vitória: **2d10 corrupto** e o próximo efeito de cura recebido antes do fim do próximo turno de Valac restaura metade da Vida, arredondada para baixo. Empate ou derrota: nada. O selo não acumula consigo e se encerra após afetar uma cura; não reduz escudos, drenagem de Karma ou remoção de condições. O alvo ainda pode escolher quando receber a cura, esperar o prazo ou usar uma proteção que não restaure Vida.
+
+Quando a cura for reduzida, a parcela impedida dá até 8 de Escudo Temporário a Valac até seu próximo turno.
 
 **Composição de Karma:** 6 Base IV + 2 alcance médio + 3 Função secundária III = 11 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -108,6 +118,8 @@ O deus que lhe concedeu Desespero não recebeu um templo no palácio. Recebeu um
 
 **Fonte e Grau:** Ocultismo IV. **Requisito:** Ao menos um Domínio de Valac manifestado. **Uso:** Principal, 12 Karma, alvo percebido a até 15 m. Espírito + Ocultismo contra Presença + Liderança ou Espírito + Ocultismo, escolhido pelo defensor antes de rolar. Vitória: **−3 em ataques e testes por duas rodadas**, até o fim do segundo turno seguinte do alvo, sem alterar CA ou dano. A vítima pode gastar Principal para romper contra CD 20, com a defesa escolhida; igualdade é sucesso, e a própria penalidade não se aplica a essa tentativa de libertação. Empate ou derrota não aplica efeito; maldições de Valac não acumulam suas penalidades. Uma nova aplicação renova o prazo sem transformar −3 em −6.
 
+A penalidade afeta ataques ou testes sobrenaturais que não sejam ataques, à escolha de Valac na declaração.
+
 **Composição de Karma:** 6 Base IV + 2 alcance médio + 1 duração + 3 Função secundária III = 12 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
@@ -115,12 +127,16 @@ O deus que lhe concedeu Desespero não recebeu um templo no palácio. Recebeu um
 
 **Fonte e Grau:** Ocultismo III. **Uso:** Principal, 10 Karma, até dois alvos percebidos a até 15 m, separados por no máximo 5 m. Uma rolagem de Espírito + Ocultismo contra suas CAs, com defesas individuais. Total: Lento e perda das Reações disponíveis, sem recuperá-las até o início do próximo turno de Valac. Parcial: somente Lento, expressamente permitido por este rito. Lento reduz Deslocamento à metade até esse mesmo início de turno. Falha: nada. A distância entre os alvos é exigida somente na declaração; afastar-se depois não transfere a perda de Reações a outra criatura. Cobertura total impede o vínculo com quem estiver protegido. Não causa dano, arrasto ou agarrão físico, e o alvo conserva sua Principal e seus demais recursos.
 
+Se ambos sofrerem Total, afastar-se mais de 5 m um do outro volta a liberar as Reações ainda disponíveis.
+
 **Composição de Karma:** 4 Base III + 2 alcance médio + 2 área / destinatários + 2 Função secundária II = 10 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ##### 9 · Oblatio {#valac-oblatio}
 
 **Fonte e Grau:** Ocultismo IV. **Uso:** Principal, 17 Karma e 1 Carga, uma vez por cena, alvo percebido a até 15 m do foco. O foco exige 1 TE de preparo ou uma Principal num turno anterior; CA 14, Vida 6, regente Constituição 0. Declare seu ponto físico de origem no preparo; ele precisa permanecer exposto e não acompanha a vítima. A Carga aciona o Controle comum da Marca, CD 14 + Carga após o pagamento; este rito não usa a Matriz Corrupta. Presença + Controle da Corrupção oposto a Presença + Liderança ou Espírito + Ocultismo, escolhido pela vítima antes de rolar. Vitória: **2d10 espiritual** no início dos próximos três turnos da vítima, sem dano imediato, novos ataques ou críticos. Empate ou derrota não cria o vínculo; custos permanecem gastos. Ela pode gastar Principal e alcançar o resultado inicial registrado com sua defesa para encerrar. Destruir ou cobrir completamente o foco, ou afastar-se mais de 15 m dele, encerra o ritual antes do próximo pulso. Exaltação não amplia os pulsos contínuos, e acertar o foco não dispara a maldição do cetro contra o atacante.
+
+Um aliado junto ao foco pode usar Reação antes do pulso para cobri-lo e encerrar o rito.
 
 **Composição de Karma:** 6 Base IV + 2 alcance médio + 3 Função secundária III + 6 pulsos posteriores, pagos na criação = 17 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -148,6 +164,8 @@ O deus que lhe concedeu Desespero não recebeu um templo no palácio. Recebeu um
 **Após a cobrança:** A técnica declarada ainda é resolvida se o personagem continuar capaz de agir; o tributo não a cancela automaticamente. Os pulsos não recebem crítico ou dados de Exaltação.
 
 **A abdicação:** Um Vinculado pode gastar Principal para repetir a defesa contra o resultado original registrado, encerrando o vínculo em igualdade ou sucesso. Destruir o trono, afastar a vítima mais de 15 m dele, ou deixar Valac Inconsciente também a liberta. A assinatura não transfere ações à rainha nem permite ordens sobre as escolhas dos jogadores.
+
+Durante o Terceiro Lamento, um Vinculado adjacente ao trono pode gastar Principal. Igualar ou superar a oposição original rompe o vínculo e retira 10 Vida do trono.
 
 **Composição de Karma:** 12 Base V + 2 alcance médio + 4 até seis alvos + 2 duração três rodadas + 6 controle secundário iv − 2 foco e dois domínios ativos = 24 Karma. Manutenção e outros recursos são pagos separadamente.
 
