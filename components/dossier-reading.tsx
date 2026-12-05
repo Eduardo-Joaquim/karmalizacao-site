@@ -30,7 +30,7 @@ export function DossierReading({
             {name}
           </button>
         ))}
-        <Link href="/mesa">Mestre em combate · duas fichas</Link>
+
       </nav>
       {children}
     </div>

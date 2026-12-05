@@ -336,7 +336,7 @@ export function InvocationEditor({
                   Fraturas{" "}
                   {draft.combatState?.summons?.[invocation.id]?.fractures ??
                     invocation.fractures}
-                  /3 · Registradas no Modo Combate.
+                  /3
                 </p>
               </div>
 

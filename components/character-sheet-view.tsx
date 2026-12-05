@@ -230,10 +230,6 @@ export function CharacterSheetView({
             );
           })}
       </div>
-
-      <p className="combat-entry-hint">
-        Use a barra inferior para abrir o Modo Combate.
-      </p>
       <SheetSection icon={UserRound} title="Essência e identidade">
         <div className="sheet-readonly-grid">
           <ReadonlyValue label="Nome">{draft.name}</ReadonlyValue>

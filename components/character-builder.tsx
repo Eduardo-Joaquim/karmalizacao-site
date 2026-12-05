@@ -49,7 +49,6 @@ import { initiateCommunion } from "@/lib/divine-points";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
 
-import { CharacterCombatShell } from "@/components/character-combat-shell";
 import { CharacterPowerEditor } from "@/components/character-power-editor";
 import {
   CharacterSheetView,
@@ -924,15 +923,7 @@ export function CharacterBuilder({
 
   return (
     <main className="site-shell character-main">
-      <CharacterCombatShell
-        draft={draft}
-        onChange={setDraft}
-        id={activeId}
-        storageScope={storageScope}
-        onShare={() => void enableOrCopySharing()}
-      >
-        {(send) => (
-          <>
+      <>
             {authenticated && (
               <aside className="guest-notice">
                 <button type="button" onClick={exportDraft}>
@@ -1982,7 +1973,7 @@ export function CharacterBuilder({
                       </div>
                     )}
                     <CharacterPowerEditor
-                      sendDivine={send}
+
                       draft={draft}
                       automatic={automatic}
                       onChange={commitDraft}
@@ -2082,7 +2073,7 @@ export function CharacterBuilder({
                       automatic={automatic}
                       derived={derived}
                       onChange={commitDraft}
-                      onCombatAction={send}
+
                     />
                   </TabsContent>
                 </Tabs>
@@ -2209,8 +2200,6 @@ export function CharacterBuilder({
               </AlertDialogContent>
             </AlertDialog>
           </>
-        )}
-      </CharacterCombatShell>
     </main>
   );
 }

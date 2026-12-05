@@ -343,12 +343,7 @@ export function CourtDossier({
           <h4 id={profile.combatId} className="sr-only">
             {profile.sheetLabel} de {profile.name}
           </h4>
-          <a
-            className="npc-combat-link"
-            href={`/mestre?npc=${encodeURIComponent(profile.id)}#gm-combat-title`}
-          >
-            Enviar para Combate do Mestre
-          </a>
+
           <dl
             className={
               "elven-resource-grid" +

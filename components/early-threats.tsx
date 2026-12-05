@@ -71,12 +71,7 @@ export function EarlyThreats({
               <p>{c.habitat}</p>
             </header>
             <p>{c.lore}</p>
-            <a
-              className="npc-combat-link"
-              href={`/mestre?npc=${encodeURIComponent(c.id)}#gm-combat-title`}
-            >
-              Enviar para Combate do Mestre
-            </a>
+
             <dl className="threat-resources">
               <div>
                 <dt>Vida</dt>

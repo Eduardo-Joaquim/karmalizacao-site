@@ -183,7 +183,7 @@ export function BestiaryReader({
       <div className="dossier-reading-nav">
         <Link href="/mundo/politica">Povos e soberanias · As nove raças</Link>
         <Link href="/bestiario/ameacas">Monstros e ameaças · Etapas I–IV</Link>
-        <Link href="/mesa">Mestre em combate · duas fichas</Link>
+
       </div>
       <nav className="atlas-regions" aria-label="Seções do Bestiário">
         {regions.map((item, index) => (

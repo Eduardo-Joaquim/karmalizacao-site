@@ -128,12 +128,7 @@ export function GeppetoSummons({ summons }: { summons: Summon[] }) {
                   </td>
                   <td>
                     {m.call} K / {m.maintenance} K{" "}
-                    <a
-                      className="npc-combat-link"
-                      href={`/mestre?npc=summon-${encodeURIComponent(m.id)}#gm-combat-title`}
-                    >
-                      Enviar para Combate do Mestre
-                    </a>
+
                   </td>
                 </tr>
               ))}

@@ -39,12 +39,7 @@ export function ContinentalMonstersSection({ region }: { region: string }) {
                   </div>
                 </header>
                 <p>{c.lore}</p>
-                <a
-                  className="npc-combat-link"
-                  href={`/mestre?npc=${encodeURIComponent(c.id)}#gm-combat-title`}
-                >
-                  Enviar para Combate do Mestre
-                </a>
+
                 <dl className="monster-vitals">
                   {[
                     ["Vida", c.life],

@@ -1923,3 +1923,68 @@
     display: block;
   }
 }
+
+/* Combat sheets in the bestiary */
+@media screen {
+  .bestiary-atlas .elven-identity {
+    border-bottom: 1px solid color-mix(in srgb, var(--elven-accent, #c5ab83) 42%, transparent);
+    background: radial-gradient(ellipse at 100% 0%, #413341 0%, transparent 65%), #16151d;
+    padding: clamp(1.1rem, 4vw, 2.8rem);
+  }
+  .bestiary-atlas .elven-combat {
+    min-width: 0;
+    background: #13121a;
+  }
+  .bestiary-atlas .elven-resource-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+    gap: .65rem;
+  }
+  .bestiary-atlas .elven-resource {
+    background: #201e29;
+    border: 1px solid #655569;
+    border-top: 3px solid var(--elven-accent, #c5ab83);
+    border-radius: .65rem;
+    min-width: 0;
+    padding: clamp(.65rem, 2vw, 1.1rem);
+  }
+  .bestiary-atlas .elven-resource dd {
+    color: #fff4e5;
+    font-variant-numeric: tabular-nums;
+    font-size: clamp(1.35rem, 4vw, 2.3rem);
+    overflow-wrap: anywhere;
+  }
+  .bestiary-atlas .elven-attribute-grid {
+    gap: .4rem;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  .bestiary-atlas .elven-attribute-grid > div {
+    background: #23202a;
+    border-radius: .5rem;
+    min-width: 0;
+  }
+  .bestiary-atlas :is(.elven-ability-grid, .elven-reaction-grid) {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+    gap: 1rem;
+  }
+  .bestiary-atlas .elven-ability {
+    min-width: 0;
+    background: #201d28;
+    border: 1px solid #625267;
+    border-inline-start: 3px solid var(--elven-accent, #c5ab83);
+    border-radius: .65rem;
+  }
+  .bestiary-atlas .elven-reaction { border-inline-start-color: #9db9cf; }
+  .bestiary-atlas .elven-ability-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .35rem;
+    padding-block: .6rem;
+    border-block: 1px solid #514558;
+  }
+  .bestiary-atlas .elven-ability-meta > span { color: #f3e6d9; }
+  .bestiary-atlas .elven-fields { overflow-wrap: anywhere; }
+}
+@media screen and (max-width: 620px) {
+  .bestiary-atlas .elven-attribute-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .bestiary-atlas .elven-resource-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
