@@ -7557,7 +7557,7 @@ A Torre mantém regras próprias de entrada, licença e exploração de seus and
 
 Gaéria depende das rotas marítimas para alcançar oficinas de Ignária e terminais de Aéria. Nidavellir vende máquinas e exige contratos verificáveis; Sárkora depende de abastecimento que não exponha seus cidadãos ao sol; Aqueronte tenta converter escoltas em influência. O bloqueio de Halikarnós encarece essas relações. Nammu pretende manter corredores de sobrevivência, enquanto Asteria evita que uma abertura diplomática entregue as coordenadas de Hubur. Nenhum acordo resolve todos esses interesses com uma assinatura única.
 
-As bênçãos conservam suas origens: Geometria do Amparo permanece com a linhagem de Quasimo; Desespero com Valac e Kravak; Sceleris com Belial e Marte; Concordato com Asmodeus e Thoth; Criação com Eirik e Hefesto. Atargatis recebe Ius Procellae de Galea e manifesta Vectis como herança Kalypso. Astrônoma, Fissão e Meia-Vida, Cinemática Relativística e Desastres Naturais possuem identidades próprias, sem copiar as dádivas registradas.
+As bênçãos conservam suas origens: Geometria do Amparo permanece com a linhagem de Quasimo; Desespero com Valac e Kravak; Sceleris com Belial e Gao-Zhan; Concordato com Asmodeus e Zalmon; Criação com Eirik e Gorja. Atargatis recebe Ius Procellae de Galea e manifesta Vectis como herança Kalypso. Astrônoma, Fissão e Meia-Vida, Cinemática Relativística e Desastres Naturais possuem identidades próprias, sem copiar as dádivas registradas.
 
 ### As duas potências de Thalassia
 
@@ -7727,7 +7727,7 @@ Alucard fala sem pressa e raramente eleva a voz. Antes de aceitar um testemunho,
 
 **Perícias:** Comunhão Divina 2 (Presença, maior de 4d20 +5); Luta 3, Reflexos 3 e Furtividade 3: maior de 5d20 +10. Acrobacia 2: maior de 5d20 +5. Manifestação de Bênção 3: maior de 4d20 +10. Atletismo 2: maior de 3d20 +5. Investigação 2 e Percepção 2: maior de 3d20 +9 com Analítico e a Essência de Técnica. Enganação 2: maior de 3d20 +5. Perícias não indicadas são 0.
 
-**Bênção — Haimaton:** <span divine-grant="sekhmet">Outorgada por Sekhmet, Leoa da Retribuição e da Cura - Egípcio — Asa da Balança.</span><span world-blessing="outorga-5"></span> Sekhmet concedeu Haimaton à linhagem régia. A outorga passou integralmente de Nosferato para Alucard no nascimento; a mãe conserva sua subdobra de Sangue, sem duplicar a Bênção. Alucard é a única portadora da bênção completa. Molda seu sangue exteriorizado ou sangue deixado por ferimentos; não controla corpos intactos nem adquire lembranças pela ingestão. Criar sangue de combate com a bênção exige o custo das técnicas, sem retirar Vida adicional.
+**Bênção — Haimaton:** <span divine-grant="sekhmet">Outorgada por Nefera · Asa da Balança.</span><span world-blessing="outorga-5"></span> Nefera concedeu Haimaton à linhagem régia. A outorga passou integralmente de Nosferato para Alucard no nascimento; a mãe conserva sua subdobra de Sangue, sem duplicar a Bênção. Alucard é a única portadora da bênção completa. Molda seu sangue exteriorizado ou sangue deixado por ferimentos; não controla corpos intactos nem adquire lembranças pela ingestão. Criar sangue de combate com a bênção exige o custo das técnicas, sem retirar Vida adicional.
 
 **Primeiro Sangue:** O primeiro ataque direto de Alucard contra cada inimigo que ainda não causou dano na cena recebe **1d6 adicional** se acertar. A oportunidade é consumida pela primeira tentativa, mesmo em falha. O dado entra depois do crítico e antes do parcial; ocultar-se novamente não renova o benefício. Áreas não o ativam.
 
@@ -7787,7 +7787,7 @@ Alucard fala sem pressa e raramente eleva a voz. Antes de aceitar um testemunho,
 
 **Composição de Karma:** 6 Base IV + 4 alcance longo + 1 efeito menor = 11 Karma. Manutenção e outros recursos são pagos separadamente.
 
-**Comunhão Divina — Sekhmet:** <span divine-grant="sekhmet">Outorga litúrgica de Sekhmet - Egípcio — Asa da Balança</span> Leoa da Retribuição e da Cura. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Contenha sua fúria quando o último agressor já tiver caído. Profanação: Fingir que a carnificina é cura é desprezar ambas as faces da leoa.
+**Comunhão Divina — Nefera:** <span divine-grant="sekhmet">Outorga litúrgica de Nefera · Asa da Balança</span> A Víbora dos Impérios. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Contenha sua fúria quando o último agressor já tiver caído. Profanação: Fingir que a carnificina é cura é desprezar ambas as faces da leoa.
 
 ###### Liturgia - Cálice da Herdeira Rubra
 
@@ -8147,7 +8147,7 @@ A bênção Sceleris endurece sua lâmina à medida que aceita o risco de um con
 
 **Perícias:** Comunhão Divina 2 (Presença, maior de 3d20 +5); Luta 3: maior de 4d20 +10 com Agilidade. Reflexos 2: maior de 4d20 +5. Controle de Fogo 2 e Manifestação de Bênção 2: maior de 3d20 +5. Atletismo 2: maior de 3d20 +5. Liderança 2: maior de 3d20 +5. Tática 2: maior de 2d20 +7 com Analítico. Demais 0.
 
-**Bênção — Sceleris:** <span divine-grant="marte">Outorgada por Marte - Romano — Asa da Autoridade</span><span world-blessing="outorga-7"></span> Marte concedeu Sceleris diretamente a Belial ao exigir que sua rivalidade tivesse rosto, palavra e risco assumido. A outorga é própria da princesa, independente de Desespero. Uma rivalidade precisa ser declarada diante da vítima; apenas um adversário pode ser escolhido. A bênção não força ninguém a aceitar um duelo, atacar ou permanecer perto. Belial não usa Corrupção neste repertório.
+**Bênção — Sceleris:** <span divine-grant="marte">Outorgada por Gao-Zhan · Asa da Autoridade</span><span world-blessing="outorga-7"></span> Gao-Zhan concedeu Sceleris diretamente a Belial ao exigir que sua rivalidade tivesse rosto, palavra e risco assumido. A outorga é própria da princesa, independente de Desespero. Uma rivalidade precisa ser declarada diante da vítima; apenas um adversário pode ser escolhido. A bênção não força ninguém a aceitar um duelo, atacar ou permanecer perto. Belial não usa Corrupção neste repertório.
 
 ###### 1 - Provocatio
 
@@ -8185,7 +8185,7 @@ A bênção Sceleris endurece sua lâmina à medida que aceita o risco de um con
 
 **Composição de Karma:** 6 Base IV + 3 Função secundária III = 9 Karma. Manutenção e outros recursos são pagos separadamente.
 
-**Comunhão Divina — Marte:** <span divine-grant="marte">Outorga litúrgica de Marte - Romano — Asa da Autoridade</span> Guardião da Vanguarda. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Comande de frente e partilhe o risco que ordena aos seus. Profanação: Abandonar quem manteve a linha sob suas ordens mancha a insígnia.
+**Comunhão Divina — Gao-Zhan:** <span divine-grant="marte">Outorga litúrgica de Gao-Zhan · Asa da Autoridade</span> O Juiz da Guerra. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Comande de frente e partilhe o risco que ordena aos seus. Profanação: Abandonar quem manteve a linha sob suas ordens mancha a insígnia.
 
 ###### Liturgia - Sceleris — Decreto da Lâmina Deposta
 
@@ -8261,7 +8261,7 @@ A princesa deseja uma corte em que ninguém consiga negar o que jurou diante del
 
 **Arma:** Florete, Luta 0, 1d20 contra CA, 1d6 perfurante; parcial metade.
 
-**Bênção — Concordato:** <span divine-grant="thoth">Outorgada por Thoth - Egípcio — Asa da Balança</span><span world-blessing="outorga-8"></span> Thoth concedeu Concordato diretamente a Asmodeus, fazendo da promessa aceita uma passagem entre duas vontades. A dádiva é própria da princesa e preserva o consentimento exigido por seus pactos. Um pacto exige uma promessa compreensível e aceitação voluntária em voz alta. Não transforma medo, encantamento ou simples conversa em consentimento. Os efeitos de combate vêm das técnicas abaixo.
+**Bênção — Concordato:** <span divine-grant="thoth">Outorgada por Zalmon · Asa da Autoridade</span><span world-blessing="outorga-8"></span> Zalmon concedeu Concordato diretamente a Asmodeus, fazendo da promessa aceita uma passagem entre duas vontades. A dádiva é própria da princesa e preserva o consentimento exigido por seus pactos. Um pacto exige uma promessa compreensível e aceitação voluntária em voz alta. Não transforma medo, encantamento ou simples conversa em consentimento. Os efeitos de combate vêm das técnicas abaixo.
 
 ###### 1 - Pactum
 
@@ -8299,7 +8299,7 @@ A princesa deseja uma corte em que ninguém consiga negar o que jurou diante del
 
 **Composição de Karma:** 6 Base IV + 2 alcance médio + 4 área / destinatários + 2 seleção de aliados + 3 Função secundária III = 17 Karma. Manutenção e outros recursos são pagos separadamente.
 
-**Comunhão Divina — Thoth:** <span divine-grant="thoth">Outorga litúrgica de Thoth - Egípcio — Asa da Balança</span> Escriba da Medida Sagrada. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Registre o que aconteceu, inclusive a linha que pesa contra você. Profanação: Apagar o testemunho de quem não pode contestá-lo falsifica a balança.
+**Comunhão Divina — Zalmon:** <span divine-grant="thoth">Outorga litúrgica de Zalmon · Asa da Autoridade</span> O Arquiteto das Correntes. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Registre o que aconteceu, inclusive a linha que pesa contra você. Profanação: Apagar o testemunho de quem não pode contestá-lo falsifica a balança.
 
 ###### Liturgia - Concordato — Cláusula de Travessia
 
@@ -8379,7 +8379,7 @@ A Casa Ducal Agares governa os canais do sul e conserva uma bênção que só pa
 
 **Arma:** Lança, Luta 2, maior de 3d20 +5 contra CA, 2d8 perfurante a 3 m; parcial metade.
 
-**Consanguis:** <span divine-grant="isis">Outorgada por Ísis - Egípcio — Asa da Balança.</span><span world-blessing="outorga-14"></span> Bênção hereditária de vínculo protetor; apenas Agares a porta integralmente. Sua subdobra de Sangue usa Controle de Água e sangue exteriorizado, sem controle de órgãos intactos. Não é um poder da família Drácula.
+**Consanguis:** <span divine-grant="isis">Outorgada por Aurelius · Asa da Glória.</span><span world-blessing="outorga-14"></span> Bênção hereditária de vínculo protetor; apenas Agares a porta integralmente. Sua subdobra de Sangue usa Controle de Água e sangue exteriorizado, sem controle de órgãos intactos. Não é um poder da família Drácula.
 
 ###### 1 - Hematis
 
@@ -8743,7 +8743,7 @@ Maximillian e Dominick são as pessoas diante de quem sua voz perde a dureza. Ca
 
 **Composição de Karma:** 6 Base IV + 3 Função secundária III + 3 resposta lunar reservada = 12 Karma. Manutenção e outros recursos são pagos separadamente.
 
-**Comunhão Divina — Tsukuyomi:** <span divine-grant="tsukuyomi">Outorga litúrgica de Tsukuyomi - Xintoísta — Asa da Pureza</span> Senhor da Lua Silenciosa. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Mantenha a medida da noite e respeite os silêncios que foram confiados a você. Profanação: Fazer do segredo alheio uma moeda de domínio quebra a ordem lunar.
+**Comunhão Divina — Somnia:** <span divine-grant="tsukuyomi">Outorga litúrgica de Somnia · Asa do Destino</span> A Tecelã do Sono Eterno. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Mantenha a medida da noite e respeite os silêncios que foram confiados a você. Profanação: Fazer do segredo alheio uma moeda de domínio quebra a ordem lunar.
 
 ###### Liturgia - Espelho da Lua Interrompida
 
@@ -9165,7 +9165,7 @@ Brígida não conspira contra a sucessora. Os conspiradores tentam falar por ela
 
 **Composição de Karma:** 4 Base III + 1 reação = 5 Karma. Manutenção e outros recursos são pagos separadamente.
 
-**Comunhão Divina — Marte:** <span divine-grant="marte">Outorga litúrgica de Marte - Romano — Asa da Autoridade</span> Guardião da Vanguarda. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Comande de frente e partilhe o risco que ordena aos seus. Profanação: Abandonar quem manteve a linha sob suas ordens mancha a insígnia.
+**Comunhão Divina — Gao-Zhan:** <span divine-grant="marte">Outorga litúrgica de Gao-Zhan · Asa da Autoridade</span> O Juiz da Guerra. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Comande de frente e partilhe o risco que ordena aos seus. Profanação: Abandonar quem manteve a linha sob suas ordens mancha a insígnia.
 
 ###### Liturgia - Juramento da Porta Acesa
 
@@ -9699,7 +9699,7 @@ Thaerion recebe visitantes diante de janelas altas, posicionando cada cadeira de
 
 **Perícias:** Controle de Luz 3: maior de 5d20 +10. Controle da Corrupção 3: maior de 4d20 +10. Manifestação de Bênção 2: maior de 5d20 +5. Reflexos 2: maior de 4d20 +5. Ocultismo 3: maior de 5d20 +14 com Analítico. Investigação 2: maior de 5d20 +9 com Analítico. Intimidação 2: maior de 4d20 +5. Resistência à Corrupção 3: maior de 5d20 +10. Perícias não indicadas são 0.
 
-**Bênção hereditária — Vitral do Meio-Dia:** <span divine-grant="surya">Outorgada por Surya, Olhar do Zênite - Hindu — Asa do Dharma.</span><span world-blessing="outorga-4"></span> Surya concedeu à linhagem Solvaldren a luz que atravessa os vitrais do zênite. Thaerion é seu portador hereditário; Vitral do Meio-Dia e a subdobra Heliose conservam naturezas distintas. Thaerion dobra a própria luz por superfícies, lâminas e selos transparentes. Os vitrais não criam ações independentes e precisam de uma técnica para interceptar ataques ou causar dano.
+**Bênção hereditária — Vitral do Meio-Dia:** <span divine-grant="surya">Outorgada por Ignis-Tatá · Asa do Ciclo.</span><span world-blessing="outorga-4"></span> Ignis-Tatá concedeu à linhagem Solvaldren a luz que atravessa os vitrais do zênite. Thaerion é seu portador hereditário; Vitral do Meio-Dia e a subdobra Heliose conservam naturezas distintas. Thaerion dobra a própria luz por superfícies, lâminas e selos transparentes. Os vitrais não criam ações independentes e precisam de uma técnica para interceptar ataques ou causar dano.
 
 **Subdobra — Heliose:** A radiação de Thaerion reproduz os efeitos mais cruéis da exposição solar. Uma vez por rodada, quando uma técnica de Luz alcançar acerto total, ele escolhe uma condição abaixo para o alvo até o início do próximo turno do duque. Condições iguais não se acumulam.
 
@@ -11667,7 +11667,7 @@ Seus agentes percorrem os portos e as estações que abastecem Miravéu, conferi
 
 **Ações:** 1 Principal, 1 Movimento, 1 Livre e 2 Reações por rodada. Cada resolução aceita uma defesa ativa.
 
-**Bênção hereditária — Bóreas:** <span divine-grant="boreas">Outorgada por Bóreas - Grego — Asa da Glória.</span><span world-blessing="outorga-13"></span> Tradição da Casa Corvel, regida por Espírito + Manifestação de Bênção 2, maior de 3d20 +5. Conduz correntes exteriores e sustentação, sem dominar mentes ou apagar tempestades. Pode coexistir em parentes portadores. **Arma e anatomia:** Carabina de resgate, Principal, 30 m, Pontaria, 2d8 perfurante; cinco tiros, recarga Movimento com munição em Prontidão. Asas raciais permitem voo 10 m somente com espaço para abertura e carga Confortável; não levam passageiros sem suporte.
+**Bênção hereditária — Bóreas:** <span divine-grant="boreas">Outorgada por Galea · Asa da Pureza.</span><span world-blessing="outorga-13"></span> Tradição da Casa Corvel, regida por Espírito + Manifestação de Bênção 2, maior de 3d20 +5. Conduz correntes exteriores e sustentação, sem dominar mentes ou apagar tempestades. Pode coexistir em parentes portadores. **Arma e anatomia:** Carabina de resgate, Principal, 30 m, Pontaria, 2d8 perfurante; cinco tiros, recarga Movimento com munição em Prontidão. Asas raciais permitem voo 10 m somente com espaço para abertura e carga Confortável; não levam passageiros sem suporte.
 
 **Resolução:** Ataques com total causam o dano escrito; parcial metade sem condição secundária; falha nenhum efeito. Oposição empata a favor de quem resiste, salvo resultado escrito. Escudos não se somam; munição e custos são pagos também na falha.
 
@@ -11877,9 +11877,9 @@ Eleito para seis mandatos ao longo da carreira, Eirik preside uma república que
 
 **Cargo — Prefeito-Geral da República:** Chamado presidente no uso nacional e prefeito-geral nos estatutos federativos; eleito por voto popular, não por herança. Os quatro reis são prefeitos das cidades, apelidos de autoridade local, sem coroas hereditárias. Cada mandato exige eleição; seu cargo permanece sujeito a nova votação e fiscalização.
 
-**Bênção — Magnetismo:** <span divine-grant="ogum">Outorgada por Ogum, Senhor da Forja e dos Caminhos de Ferro - Iorubá — Asa do Axé.</span><span world-blessing="outorga-9"></span> Ogum concedeu Magnetismo a Eirik para abrir caminhos com o ferro e conduzir o trabalho de suas oficinas. Esta outorga governa os campos magnéticos e permanece distinta de sua segunda Bênção. Eirik governa campos magnéticos. Ao abrir a mão, faz ferramentas orbitarem seus dedos; ao fechá-la, aproxima chapas e mantém peças suspensas com a precisão de uma bancada de montagem. Nas oficinas, essa Bênção é uma extensão de suas mãos. No combate, transforma o metal ao redor em pontos de apoio, obstáculos e instrumentos de força.
+**Bênção — Magnetismo:** <span divine-grant="ogum">Outorgada por Avaris · Asa do Destino.</span><span world-blessing="outorga-9"></span> Avaris concedeu Magnetismo a Eirik para abrir caminhos com o ferro e conduzir o trabalho de suas oficinas. Esta outorga governa os campos magnéticos e permanece distinta de sua segunda Bênção. Eirik governa campos magnéticos. Ao abrir a mão, faz ferramentas orbitarem seus dedos; ao fechá-la, aproxima chapas e mantém peças suspensas com a precisão de uma bancada de montagem. Nas oficinas, essa Bênção é uma extensão de suas mãos. No combate, transforma o metal ao redor em pontos de apoio, obstáculos e instrumentos de força.
 
-**Bênção — Criação de Matéria Inorgânica:** <span divine-grant="hefesto">Outorgada por Hefesto - Grego — Asa da Glória</span><span world-blessing="outorga-10"></span> Hefesto reconheceu nas mãos de Eirik a disciplina de quem sabe o que pretende construir antes de acender a forja. Com a segunda outorga, ferro, vidro, pedra, cerâmica e ligas surgem já moldados para o projeto. Uma Bênção lhe dá a matéria; o Magnetismo, concedido por Ogum, lhe permite conduzir a montagem.
+**Bênção — Criação de Matéria Inorgânica:** <span divine-grant="hefesto">Outorgada por Gorja · Asa do Assombro</span><span world-blessing="outorga-10"></span> Gorja reconheceu nas mãos de Eirik a disciplina de quem sabe o que pretende construir antes de acender a forja. Com a segunda outorga, ferro, vidro, pedra, cerâmica e ligas surgem já moldados para o projeto. Uma Bênção lhe dá a matéria; o Magnetismo, concedido por Avaris, lhe permite conduzir a montagem.
 
 **Elementos — Vapor e Combustão:** Controle de Água 2 e Fogo 2: subformas de Vapor e Combustão. O Vapor permite controlar pressão, expansão e condensação; a Combustão alimenta câmaras de ignição e impulsos dirigidos. Eirik incorpora ambos ao funcionamento de seus projetos.
 

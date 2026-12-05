@@ -42,7 +42,7 @@ A Torre mantém regras próprias de entrada, licença e exploração de seus and
 
 Gaéria depende das rotas marítimas para alcançar oficinas de Ignária e terminais de Aéria. Nidavellir vende máquinas e exige contratos verificáveis; Sárkora depende de abastecimento que não exponha seus cidadãos ao sol; Aqueronte tenta converter escoltas em influência. O bloqueio de Halikarnós encarece essas relações. Nammu pretende manter corredores de sobrevivência, enquanto Asteria evita que uma abertura diplomática entregue as coordenadas de Hubur. Nenhum acordo resolve todos esses interesses com uma assinatura única.
 
-As bênçãos conservam suas origens: Geometria do Amparo permanece com a linhagem de Quasimo; Desespero com Valac e Kravak; Sceleris com Belial e Marte; Concordato com Asmodeus e Thoth; Criação com Eirik e Hefesto. Atargatis recebe Ius Procellae de Galea e manifesta Vectis como herança Kalypso. Astrônoma, Fissão e Meia-Vida, Cinemática Relativística e Desastres Naturais possuem identidades próprias, sem copiar as dádivas registradas.
+As bênçãos conservam suas origens: Geometria do Amparo permanece com a linhagem de Quasimo; Desespero com Valac e Kravak; Sceleris com Belial e Gao-Zhan; Concordato com Asmodeus e Zalmon; Criação com Eirik e Gorja. Atargatis recebe Ius Procellae de Galea e manifesta Vectis como herança Kalypso. Astrônoma, Fissão e Meia-Vida, Cinemática Relativística e Desastres Naturais possuem identidades próprias, sem copiar as dádivas registradas.
 
 
 ## As duas potências de Thalassia

@@ -250,7 +250,7 @@ Seus agentes percorrem os portos e as estações que abastecem Miravéu, conferi
 
 **Ações:** 1 Principal, 1 Movimento, 1 Livre e 2 Reações por rodada. Cada resolução aceita uma defesa ativa.
 
-**Bênção hereditária — Bóreas:** <span data-divine-grant="boreas">Outorgada por Bóreas · Grego — Asa da Glória.</span><span data-world-blessing="outorga-13"></span> Tradição da Casa Corvel, regida por Espírito + Manifestação de Bênção 2, maior de 3d20 +5. Conduz correntes exteriores e sustentação, sem dominar mentes ou apagar tempestades. Pode coexistir em parentes portadores. **Arma e anatomia:** Carabina de resgate, Principal, 30 m, Pontaria, 2d8 perfurante; cinco tiros, recarga Movimento com munição em Prontidão. Asas raciais permitem voo 10 m somente com espaço para abertura e carga Confortável; não levam passageiros sem suporte.
+**Bênção hereditária — Bóreas:** <span data-divine-grant="galea">Outorgada por Galea · Asa da Pureza.</span><span data-world-blessing="outorga-13"></span> Tradição da Casa Corvel, regida por Espírito + Manifestação de Bênção 2, maior de 3d20 +5. Conduz correntes exteriores e sustentação, sem dominar mentes ou apagar tempestades. Pode coexistir em parentes portadores. **Arma e anatomia:** Carabina de resgate, Principal, 30 m, Pontaria, 2d8 perfurante; cinco tiros, recarga Movimento com munição em Prontidão. Asas raciais permitem voo 10 m somente com espaço para abertura e carga Confortável; não levam passageiros sem suporte.
 
 **Resolução:** Ataques com total causam o dano escrito; parcial metade sem condição secundária; falha nenhum efeito. Oposição empata a favor de quem resiste, salvo resultado escrito. Escudos não se somam; munição e custos são pagos também na falha.
 

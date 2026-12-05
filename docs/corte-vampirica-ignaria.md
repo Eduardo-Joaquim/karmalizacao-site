@@ -159,7 +159,7 @@ Alucard fala sem pressa e raramente eleva a voz. Antes de aceitar um testemunho,
 
 **Perícias:** Comunhão Divina 2 (Presença, maior de 4d20 +5); Luta 3, Reflexos 3 e Furtividade 3: maior de 5d20 +10. Acrobacia 2: maior de 5d20 +5. Manifestação de Bênção 3: maior de 4d20 +10. Atletismo 2: maior de 3d20 +5. Investigação 2 e Percepção 2: maior de 3d20 +9 com Analítico e a Essência de Técnica. Enganação 2: maior de 3d20 +5. Perícias não indicadas são 0.
 
-**Bênção — Haimaton:** <span data-divine-grant="sekhmet">Outorgada por Sekhmet, Leoa da Retribuição e da Cura · Egípcio — Asa da Balança.</span><span data-world-blessing="outorga-5"></span> Sekhmet concedeu Haimaton à linhagem régia. A outorga passou integralmente de Nosferato para Alucard no nascimento; a mãe conserva sua subdobra de Sangue, sem duplicar a Bênção. Alucard é a única portadora da bênção completa. Molda seu sangue exteriorizado ou sangue deixado por ferimentos; não controla corpos intactos nem adquire lembranças pela ingestão. Criar sangue de combate com a bênção exige o custo das técnicas, sem retirar Vida adicional.
+**Bênção — Haimaton:** <span data-divine-grant="nefera">Outorgada por Nefera · Asa da Balança.</span><span data-world-blessing="outorga-5"></span> Nefera concedeu Haimaton à linhagem régia. A outorga passou integralmente de Nosferato para Alucard no nascimento; a mãe conserva sua subdobra de Sangue, sem duplicar a Bênção. Alucard é a única portadora da bênção completa. Molda seu sangue exteriorizado ou sangue deixado por ferimentos; não controla corpos intactos nem adquire lembranças pela ingestão. Criar sangue de combate com a bênção exige o custo das técnicas, sem retirar Vida adicional.
 
 **Primeiro Sangue:** O primeiro ataque direto de Alucard contra cada inimigo que ainda não causou dano na cena recebe **1d6 adicional** se acertar. A oportunidade é consumida pela primeira tentativa, mesmo em falha. O dado entra depois do crítico e antes do parcial; ocultar-se novamente não renova o benefício. Áreas não o ativam.
 
@@ -226,7 +226,7 @@ Alucard fala sem pressa e raramente eleva a voz. Antes de aceitar um testemunho,
 **Composição de Karma:** 6 Base IV + 4 alcance longo + 1 efeito menor = 11 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
-**Comunhão Divina — Sekhmet:** <span data-divine-grant="sekhmet">Outorga litúrgica de Sekhmet · Egípcio — Asa da Balança</span> Leoa da Retribuição e da Cura. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Contenha sua fúria quando o último agressor já tiver caído. Profanação: Fingir que a carnificina é cura é desprezar ambas as faces da leoa.
+**Comunhão Divina — Nefera:** <span data-divine-grant="nefera">Outorga litúrgica de Nefera · Asa da Balança</span> A Víbora dos Impérios. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Contenha sua fúria quando o último agressor já tiver caído. Profanação: Fingir que a carnificina é cura é desprezar ambas as faces da leoa.
 
 
 ##### Liturgia · Cálice da Herdeira Rubra

@@ -12,8 +12,9 @@ export const PATCH_NOTES: readonly PatchNote[] = [
     id: "patch-2-4-0-patronos",
     version: "2.4.0",
     label: "Patch 2.4.0 - 05/12/2026",
-    title: "Bestiário — patronos das soberanas",
+    title: "Bestiário — patronos das bênçãos",
     highlights: [
+      "As fichas de todas as Etapas passam a usar patronos dos Nove Panteões nas outorgas antes ligadas aos deuses antigos. Bênçãos de origem primordial ou exterior seguem sua tradição própria.",
       "Quasimo concede Geometria do Amparo à linhagem de Aveline, Kravak concede Desespero a Valac, Anhangú guarda o vínculo de Naerith com Nemeton e Galea concede Ius Procellae a Atargatis.",
     ],
   },

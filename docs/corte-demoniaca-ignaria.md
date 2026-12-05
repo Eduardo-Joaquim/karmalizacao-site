@@ -169,7 +169,7 @@ A bênção Sceleris endurece sua lâmina à medida que aceita o risco de um con
 
 **Perícias:** Comunhão Divina 2 (Presença, maior de 3d20 +5); Luta 3: maior de 4d20 +10 com Agilidade. Reflexos 2: maior de 4d20 +5. Controle de Fogo 2 e Manifestação de Bênção 2: maior de 3d20 +5. Atletismo 2: maior de 3d20 +5. Liderança 2: maior de 3d20 +5. Tática 2: maior de 2d20 +7 com Analítico. Demais 0.
 
-**Bênção — Sceleris:** <span data-divine-grant="marte">Outorgada por Marte · Romano — Asa da Autoridade</span><span data-world-blessing="outorga-7"></span> Marte concedeu Sceleris diretamente a Belial ao exigir que sua rivalidade tivesse rosto, palavra e risco assumido. A outorga é própria da princesa, independente de Desespero. Uma rivalidade precisa ser declarada diante da vítima; apenas um adversário pode ser escolhido. A bênção não força ninguém a aceitar um duelo, atacar ou permanecer perto. Belial não usa Corrupção neste repertório.
+**Bênção — Sceleris:** <span data-divine-grant="gao-zhan">Outorgada por Gao-Zhan · Asa da Autoridade</span><span data-world-blessing="outorga-7"></span> Gao-Zhan concedeu Sceleris diretamente a Belial ao exigir que sua rivalidade tivesse rosto, palavra e risco assumido. A outorga é própria da princesa, independente de Desespero. Uma rivalidade precisa ser declarada diante da vítima; apenas um adversário pode ser escolhido. A bênção não força ninguém a aceitar um duelo, atacar ou permanecer perto. Belial não usa Corrupção neste repertório.
 
 ##### 1 · Provocatio {#belial-provocatio}
 
@@ -213,7 +213,7 @@ A bênção Sceleris endurece sua lâmina à medida que aceita o risco de um con
 **Composição de Karma:** 6 Base IV + 3 Função secundária III = 9 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
-**Comunhão Divina — Marte:** <span data-divine-grant="marte">Outorga litúrgica de Marte · Romano — Asa da Autoridade</span> Guardião da Vanguarda. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Comande de frente e partilhe o risco que ordena aos seus. Profanação: Abandonar quem manteve a linha sob suas ordens mancha a insígnia.
+**Comunhão Divina — Gao-Zhan:** <span data-divine-grant="gao-zhan">Outorga litúrgica de Gao-Zhan · Asa da Autoridade</span> O Juiz da Guerra. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Comande de frente e partilhe o risco que ordena aos seus. Profanação: Abandonar quem manteve a linha sob suas ordens mancha a insígnia.
 
 
 ##### Liturgia · Sceleris — Decreto da Lâmina Deposta
@@ -298,7 +298,7 @@ A princesa deseja uma corte em que ninguém consiga negar o que jurou diante del
 
 **Arma:** Florete, Luta 0, 1d20 contra CA, 1d6 perfurante; parcial metade.
 
-**Bênção — Concordato:** <span data-divine-grant="thoth">Outorgada por Thoth · Egípcio — Asa da Balança</span><span data-world-blessing="outorga-8"></span> Thoth concedeu Concordato diretamente a Asmodeus, fazendo da promessa aceita uma passagem entre duas vontades. A dádiva é própria da princesa e preserva o consentimento exigido por seus pactos. Um pacto exige uma promessa compreensível e aceitação voluntária em voz alta. Não transforma medo, encantamento ou simples conversa em consentimento. Os efeitos de combate vêm das técnicas abaixo.
+**Bênção — Concordato:** <span data-divine-grant="zalmon">Outorgada por Zalmon · Asa da Autoridade</span><span data-world-blessing="outorga-8"></span> Zalmon concedeu Concordato diretamente a Asmodeus, fazendo da promessa aceita uma passagem entre duas vontades. A dádiva é própria da princesa e preserva o consentimento exigido por seus pactos. Um pacto exige uma promessa compreensível e aceitação voluntária em voz alta. Não transforma medo, encantamento ou simples conversa em consentimento. Os efeitos de combate vêm das técnicas abaixo.
 
 ##### 1 · Pactum {#asmodeus-pactum}
 
@@ -342,7 +342,7 @@ A princesa deseja uma corte em que ninguém consiga negar o que jurou diante del
 **Composição de Karma:** 6 Base IV + 2 alcance médio + 4 área / destinatários + 2 seleção de aliados + 3 Função secundária III = 17 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
-**Comunhão Divina — Thoth:** <span data-divine-grant="thoth">Outorga litúrgica de Thoth · Egípcio — Asa da Balança</span> Escriba da Medida Sagrada. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Registre o que aconteceu, inclusive a linha que pesa contra você. Profanação: Apagar o testemunho de quem não pode contestá-lo falsifica a balança.
+**Comunhão Divina — Zalmon:** <span data-divine-grant="zalmon">Outorga litúrgica de Zalmon · Asa da Autoridade</span> O Arquiteto das Correntes. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Registre o que aconteceu, inclusive a linha que pesa contra você. Profanação: Apagar o testemunho de quem não pode contestá-lo falsifica a balança.
 
 
 ##### Liturgia · Concordato — Cláusula de Travessia
@@ -430,7 +430,7 @@ A Casa Ducal Agares governa os canais do sul e conserva uma bênção que só pa
 
 **Arma:** Lança, Luta 2, maior de 3d20 +5 contra CA, 2d8 perfurante a 3 m; parcial metade.
 
-**Consanguis:** <span data-divine-grant="isis">Outorgada por Ísis · Egípcio — Asa da Balança.</span><span data-world-blessing="outorga-14"></span> Bênção hereditária de vínculo protetor; apenas Agares a porta integralmente. Sua subdobra de Sangue usa Controle de Água e sangue exteriorizado, sem controle de órgãos intactos. Não é um poder da família Drácula.
+**Consanguis:** <span data-divine-grant="aurelius">Outorgada por Aurelius · Asa da Glória.</span><span data-world-blessing="outorga-14"></span> Bênção hereditária de vínculo protetor; apenas Agares a porta integralmente. Sua subdobra de Sangue usa Controle de Água e sangue exteriorizado, sem controle de órgãos intactos. Não é um poder da família Drácula.
 
 ##### 1 · Hematis {#agares-hematis}
 

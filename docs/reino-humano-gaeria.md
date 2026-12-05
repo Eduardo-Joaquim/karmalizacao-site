@@ -244,7 +244,7 @@ Brígida não conspira contra a sucessora. Os conspiradores tentam falar por ela
 **Composição de Karma:** 4 Base III + 1 reação = 5 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
-**Comunhão Divina — Marte:** <span data-divine-grant="marte">Outorga litúrgica de Marte · Romano — Asa da Autoridade</span> Guardião da Vanguarda. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Comande de frente e partilhe o risco que ordena aos seus. Profanação: Abandonar quem manteve a linha sob suas ordens mancha a insígnia.
+**Comunhão Divina — Gao-Zhan:** <span data-divine-grant="gao-zhan">Outorga litúrgica de Gao-Zhan · Asa da Autoridade</span> O Juiz da Guerra. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Comande de frente e partilhe o risco que ordena aos seus. Profanação: Abandonar quem manteve a linha sob suas ordens mancha a insígnia.
 
 ##### Liturgia · Juramento da Porta Acesa
 

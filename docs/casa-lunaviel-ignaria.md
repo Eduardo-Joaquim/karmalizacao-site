@@ -84,7 +84,7 @@ Maximillian e Dominick são as pessoas diante de quem sua voz perde a dureza. Ca
 **Composição de Karma:** 6 Base IV + 3 Função secundária III + 3 resposta lunar reservada = 12 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
-**Comunhão Divina — Tsukuyomi:** <span data-divine-grant="tsukuyomi">Outorga litúrgica de Tsukuyomi · Xintoísta — Asa da Pureza</span> Senhor da Lua Silenciosa. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Mantenha a medida da noite e respeite os silêncios que foram confiados a você. Profanação: Fazer do segredo alheio uma moeda de domínio quebra a ordem lunar.
+**Comunhão Divina — Somnia:** <span data-divine-grant="somnia">Outorga litúrgica de Somnia · Asa do Destino</span> A Tecelã do Sono Eterno. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Mantenha a medida da noite e respeite os silêncios que foram confiados a você. Profanação: Fazer do segredo alheio uma moeda de domínio quebra a ordem lunar.
 
 
 ##### Liturgia · Espelho da Lua Interrompida
