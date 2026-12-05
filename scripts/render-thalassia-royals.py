@@ -18,7 +18,7 @@ for p in data['people']:
   text+=f'**Regente da CA:** {regent} {value}. Na igualdade exata com a CA {p["ca"]}, somente um Atributo de ataque maior que {value} produz Acerto Total; menor ou igual produz Parcial.\n\n'
  for i,t in enumerate(p['traits']):
   label=f'Traço {i+1}'
-  if p['id']=='atargatis-kalypso' and i==1:label='Bênção Divina — Ius Procellae';t='<span data-divine-grant="susanoo">Outorgada por Susanoo.</span><span data-world-blessing="outorga-17"></span> '+t
+  if p['id']=='atargatis-kalypso' and i==1:label='Bênção Divina — Ius Procellae';t='<span data-divine-grant="galea">Outorgada por Galea.</span><span data-world-blessing="outorga-17"></span> '+t
   text+=f'**{label}:** {t}\n\n'
  for i,a in enumerate(p['arts']):
   prefix='Assinatura' if a['signature'] else str(i+1)

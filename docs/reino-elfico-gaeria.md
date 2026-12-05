@@ -50,7 +50,7 @@ Naerith quer que Ilyra possa aceitar ou recusar a sucessão antes do juramento d
 
 **Defesa:** O regente da CA 29 é Agilidade 10. Os benefícios permanentes dos Domínios já estão incluídos; a guarda que recebe Laguz não acrescenta outro bônus de armadura.
 
-**Bênção hereditária — Nemeton:** <span data-divine-grant="guaraci">Outorgada por Guaraci, Calor que Desperta a Mata · Lendas Tupi-Guarani — Asa do Assombro.</span><span data-world-blessing="outorga-3"></span> Guaraci confiou à coroa o santuário vivo da floresta. Naerith recebeu Nemeton na coroação; a outorga passa integralmente à sucessora, sem duas portadoras completas simultâneas. A soberana desperta formas vegetais completas a partir de sementes, raízes e solo fértil. Plantas simples florescem sem custo; manifestações de combate usam as técnicas abaixo. A bênção passa integralmente à herdeira durante a coroação e não permanece completa em duas rainhas ao mesmo tempo.
+**Bênção hereditária — Nemeton:** <span data-divine-grant="anhangu">Outorgada por Anhangú · Asa do Mandato.</span><span data-world-blessing="outorga-3"></span> Anhangú confiou à coroa o santuário vivo da floresta. Naerith recebeu Nemeton na coroação; a outorga passa integralmente à sucessora, sem duas portadoras completas simultâneas. A soberana desperta formas vegetais completas a partir de sementes, raízes e solo fértil. Plantas simples florescem sem custo; manifestações de combate usam as técnicas abaixo. A bênção passa integralmente à herdeira durante a coroação e não permanece completa em duas rainhas ao mesmo tempo.
 
 **Domínio — Técnica 3 manifestada:** **Ativação:** Extra, 2 Karma, cinco rodadas, uma vez por cena. **Manifestação:** +1d20 ao teste principal de suas técnicas. **Essência:** +1 em testes mentais ou sociais treinados regidos por Intelecto.
 
@@ -204,7 +204,7 @@ Ilyra fala com franqueza e escuta críticas que a corte preferiria esconder. Dia
 **Composição de Karma:** 6 Base IV + 4 alcance longo + 4 área / destinatários + 1 efeito menor = 15 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
-**Comunhão Divina — Guaraci:** <span data-divine-grant="guaraci">Outorga litúrgica de Guaraci · Lendas Tupi-Guarani — Asa do Assombro</span> Calor que Desperta a Mata. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Partilhe o calor que permite à mata e às pessoas atravessarem a estação fria. Profanação: Tomar para si toda a luz e deixar morrer aquilo que dela depende quebra o sustento.
+**Comunhão Divina — Anhangú:** <span data-divine-grant="anhangu">Outorga litúrgica de Anhangú · Asa do Mandato</span> O Juiz da Caçada. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Partilhe o calor que permite à mata e às pessoas atravessarem a estação fria. Profanação: Tomar para si toda a luz e deixar morrer aquilo que dela depende quebra o sustento.
 
 
 ##### Liturgia · Santuário da Primeira Folha

@@ -1,6 +1,11 @@
 import grants from "@/data/world-blessings.json";
 import { deities } from "@/lib/divine-blessings";
 import { Sparkles } from "lucide-react";
+const independentPatrons = [
+  { id: "tiamat", name: "Tiamat", epithet: "Mãe Ancestral dos Dragões", pantheon: "Entidade Primordial" },
+  { id: "tecela-exterior", name: "Tecelã Exterior", epithet: "", pantheon: "Entidade Exterior" },
+];
+
 export function WorldBlessingCard({
   id,
   children,
@@ -10,7 +15,7 @@ export function WorldBlessingCard({
 }) {
   const grant = grants.find((g) => g.id === id);
   if (!grant) return <>{children}</>;
-  const god = deities.find((g) => g.id === grant.deityId);
+  const god = deities.find((g) => g.id === grant.deityId) ?? independentPatrons.find((g) => g.id === grant.deityId);
   return (
     <section
       className="world-blessing noble-trait-blessing"

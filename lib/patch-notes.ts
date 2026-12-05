@@ -9,6 +9,15 @@ export type PatchNote = {
 // Mais recente primeiro. Não inventar datas ou versões para registros históricos.
 export const PATCH_NOTES: readonly PatchNote[] = [
   {
+    id: "patch-2-4-0-patronos",
+    version: "2.4.0",
+    label: "Patch 2.4.0 - 05/12/2026",
+    title: "Bestiário — patronos das soberanas",
+    highlights: [
+      "Quasimo concede Geometria do Amparo à linhagem de Aveline, Kravak concede Desespero a Valac, Anhangú guarda o vínculo de Naerith com Nemeton e Galea concede Ius Procellae a Atargatis.",
+    ],
+  },
+  {
     id: "patch-2-3-0-asas",
     version: "2.3.0",
     label: "Patch 2.3.0 - 04/12/2026",
