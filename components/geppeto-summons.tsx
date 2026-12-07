@@ -1,4 +1,5 @@
 "use client";
+import { DossierOrnament } from "@/components/dossier-ornament";
 import { SkillPanel } from "@/components/skill-panel";
 import { TechniqueCost } from "@/components/technique-cost";
 import {
@@ -61,6 +62,7 @@ export function GeppetoSummons({ summons }: { summons: Summon[] }) {
   const [selected, setSelected] = useState(0);
   const member = summons[selected];
   if (!member) return null;
+  const illustrated = member.id === "pinoquio";
   return (
     <section className="summon-archive" aria-labelledby="summon-archive-title">
       <header className="summon-archive-heading">
@@ -128,7 +130,6 @@ export function GeppetoSummons({ summons }: { summons: Summon[] }) {
                   </td>
                   <td>
                     {m.call} K / {m.maintenance} K{" "}
-
                   </td>
                 </tr>
               ))}
@@ -152,11 +153,14 @@ export function GeppetoSummons({ summons }: { summons: Summon[] }) {
         ))}
       </nav>
       <div
-        className="summon-sheet"
+        className={`summon-sheet${illustrated ? " summon-illustrated" : ""}`}
         id="summon-sheet"
         aria-labelledby="summon-name"
       >
         <header className="summon-sheet-heading">
+          {illustrated && (
+            <DossierOrnament owner={member.id} name={member.name} />
+          )}
           <div>
             <span className="atlas-overline">
               INVOCAÇÃO · GRAU {member.grade}
@@ -225,7 +229,15 @@ export function GeppetoSummons({ summons }: { summons: Summon[] }) {
         <SkillPanel html={member.skills} rolls={member.tests} />
         <section className="summon-basic">
           <header>
-            <Swords aria-hidden="true" />
+            {illustrated ? (
+              <DossierOrnament
+                owner={member.id}
+                name={member.attack.name}
+                kind="weapon"
+              />
+            ) : (
+              <Swords aria-hidden="true" />
+            )}
             <div>
               <small>ATAQUE BÁSICO · ORDEM ATACAR · 0 KARMA</small>
               <h5>{member.attack.name}</h5>
@@ -272,9 +284,18 @@ export function GeppetoSummons({ summons }: { summons: Summon[] }) {
           {member.abilities.map((ability, index) => (
             <section className="summon-ability" key={ability.name}>
               <header>
-                <span>{String(index + 1).padStart(2, "0")}</span>
+                {illustrated ? (
+                  <DossierOrnament
+                    owner={member.id}
+                    name={ability.name}
+                    kind="technique"
+                    index={index}
+                  />
+                ) : (
+                  <span>{String(index + 1).padStart(2, "0")}</span>
+                )}
                 <h5>{ability.name}</h5>
-                <Sparkles aria-hidden="true" />
+                {!illustrated && <Sparkles aria-hidden="true" />}
               </header>
               <dl>
                 {labels.map(([key, label]) =>

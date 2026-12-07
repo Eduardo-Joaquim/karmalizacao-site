@@ -1,3 +1,4 @@
+import { DossierOrnament } from "@/components/dossier-ornament";
 import { NobleTraitCards } from "@/components/noble-details";
 import { TechniqueCost } from "@/components/technique-cost";
 import court from "@/data/court-sheets.json";
@@ -6,6 +7,7 @@ import { costDisclosureHtml } from "@/lib/cost-disclosure";
 import { plainSkillText } from "@/lib/skill-display";
 import { Crown, HeartHandshake, Skull, Sparkles, Volume2 } from "lucide-react";
 type Block = (typeof court)[number]["blocks"][number];
+const owner = "prorrogadora-da-extincao";
 function Fields({ block }: { block: Block }) {
   return (
     <div className="saint-tech-fields">
@@ -85,6 +87,7 @@ export function FalseSaintRepertoire({
     <div className="saint-repertoire">
       {!hidePowers && (
         <NobleTraitCards
+          ownerId={owner}
           facts={powers.map((b) => ({
             fields: [
               { label: b.title, html: b.fields.map((f) => f.html).join(" ") },
@@ -96,13 +99,13 @@ export function FalseSaintRepertoire({
       <div className="saint-rules-grid">
         {notes
           .filter((b) => !powers.includes(b))
-          .map((block, i) => (
+          .map((block) => (
             <section
               key={block.title}
               className={`saint-rule saint-rule-${block.kind}`}
             >
               <header>
-                <span>{String(i + 1).padStart(2, "0")}</span>
+                <DossierOrnament owner={owner} name={block.title} />
                 <h3>{block.title}</h3>
               </header>
               <Fields block={block} />
@@ -134,18 +137,20 @@ export function FalseSaintRepertoire({
                   .split(/ (?:·|-) /)
                   .includes(group.match),
               )
-              .map((block, i) => {
+              .map((block) => {
                 const meta = plainSkillText(
                   block.fields.find((f) => f.label === "Uso")?.html ?? "",
                 ).split(/ (?:·|-) /);
                 return (
                   <section className="saint-tech-card" key={block.title}>
                     <header>
-                      <span className="saint-tech-number">
-                        {String(i + 1).padStart(2, "0")}
-                      </span>
+                      <DossierOrnament
+                        owner={owner}
+                        name={block.title}
+                        kind="technique"
+                        index={ordinary.indexOf(block)}
+                      />
                       <h4>{block.title}</h4>
-                      <group.Icon aria-hidden="true" />
                     </header>
                     <div className="saint-tech-meta">
                       {meta.slice(1).map((m, i) => (
@@ -176,7 +181,11 @@ export function FalseSaintRepertoire({
             key={block.title}
           >
             <header>
-              <Crown aria-hidden="true" />
+              <DossierOrnament
+                owner={owner}
+                name={block.title}
+                kind="signature"
+              />
               <div>
                 <p className="saint-signature-label">
                   ASSINATURA{" "}
@@ -224,7 +233,15 @@ export function FalseSaintRepertoire({
                 {["I", "II", "III", "IV", "V", "VI", "VII"][i]}
               </span>
               <div>
-                <h4>{b.title.replace(/^[IVX]+ (?:·|-) /, "")}</h4>
+                <div className="saint-trumpet-title">
+                  <DossierOrnament
+                    owner={owner}
+                    name={b.title}
+                    kind="technique"
+                    index={ordinary.length + i}
+                  />
+                  <h4>{b.title.replace(/^[IVX]+ (?:·|-) /, "")}</h4>
+                </div>
                 <p className="saint-trumpet-flavor">
                   {plainSkillText(b.fields[0]?.html ?? "")}
                 </p>

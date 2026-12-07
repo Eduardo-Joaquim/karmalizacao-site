@@ -2,20 +2,34 @@ import grants from "@/data/world-blessings.json";
 import { deities } from "@/lib/divine-blessings";
 import { Sparkles } from "lucide-react";
 const independentPatrons = [
-  { id: "tiamat", name: "Tiamat", epithet: "Mãe Ancestral dos Dragões", pantheon: "Entidade Primordial" },
-  { id: "tecela-exterior", name: "Tecelã Exterior", epithet: "", pantheon: "Entidade Exterior" },
+  {
+    id: "tiamat",
+    name: "Tiamat",
+    epithet: "Mãe Ancestral dos Dragões",
+    pantheon: "Entidade Primordial",
+  },
+  {
+    id: "tecela-exterior",
+    name: "Tecelã Exterior",
+    epithet: "",
+    pantheon: "Entidade Exterior",
+  },
 ];
 
 export function WorldBlessingCard({
   id,
   children,
+  ornament,
 }: {
   id: string;
   children: React.ReactNode;
+  ornament?: React.ReactNode;
 }) {
   const grant = grants.find((g) => g.id === id);
   if (!grant) return <>{children}</>;
-  const god = deities.find((g) => g.id === grant.deityId) ?? independentPatrons.find((g) => g.id === grant.deityId);
+  const god =
+    deities.find((g) => g.id === grant.deityId) ??
+    independentPatrons.find((g) => g.id === grant.deityId);
   return (
     <section
       className="world-blessing noble-trait-blessing"
@@ -31,8 +45,9 @@ export function WorldBlessingCard({
         <path d="M100 5v190M5 100h190M33 33l134 134M33 167L167 33M100 25l20 55 55 20-55 20-20 55-20-55-55-20 55-20Z" />
       </svg>
       <header>
+        {ornament}
         <span className="world-blessing-label">
-          <Sparkles aria-hidden="true" /> BÊNÇÃO · {grant.nature}
+          {!ornament && <Sparkles aria-hidden="true" />} BÊNÇÃO · {grant.nature}
         </span>
         <h5>{grant.name}</h5>
         <p>{god?.pantheon}</p>

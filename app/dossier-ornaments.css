@@ -1,0 +1,269 @@
+.dossier-illustrated {
+  --dossier-line: color-mix(in srgb, var(--aqwa-ink) 34%, #211e22);
+  --dossier-surface: color-mix(in srgb, var(--aqwa-ink) 5%, #19171b);
+  --dossier-heading:
+    radial-gradient(
+      ellipse at 4% 45%,
+      color-mix(in srgb, var(--aqwa-ink) 19%, transparent),
+      transparent 68%
+    ),
+    repeating-linear-gradient(120deg, transparent 0 7px, #ffffff04 7px 8px),
+    #211e24;
+}
+
+.dossier-illustrated
+  :is(
+    .elven-ability-grid,
+    .elven-reaction-grid,
+    .noble-trait-grid,
+    .saint-tech-grid,
+    .saint-rules-grid
+  ),
+.summon-illustrated .summon-abilities {
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(1rem, 2.5vw, 1.75rem);
+}
+
+.dossier-ornament {
+  color: var(--aqwa-ink);
+  flex-shrink: 0;
+  display: block;
+  width: clamp(3.4rem, 9vw, 5.8rem);
+  height: auto;
+  filter: drop-shadow(0 4px 7px #1110169c);
+}
+
+.dossier-illustrated .dossier-heraldry {
+  display: grid;
+  min-width: 0;
+  justify-items: center;
+}
+
+.dossier-illustrated .dossier-heraldry .dossier-ornament {
+  width: min(100%, 12rem);
+  filter: drop-shadow(
+    0 0 1rem color-mix(in srgb, var(--aqwa-ink) 28%, transparent)
+  );
+}
+
+@media (max-width: 700px) {
+  .dossier-illustrated .dossier-heraldry .dossier-ornament {
+    width: min(100%, 7rem);
+  }
+}
+
+.dossier-illustrated .aqwa-technique-header,
+.dossier-illustrated :is(.royal-armament-heading, .royal-signature-header) {
+  background: var(--dossier-heading);
+}
+
+.dossier-illustrated .dossier-art {
+  background: var(--dossier-surface);
+}
+
+.dossier-art .elven-field:has(> .ability-mechanics) > span {
+  display: none;
+}
+
+.dossier-art .aqwa-technique-specs {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+  background: #17161a;
+}
+
+.dossier-illustrated .dossier-signature.royal-signature {
+  border-color: var(--aqwa-ink) !important;
+  background: var(--dossier-surface) !important;
+  box-shadow:
+    inset 0 3px var(--aqwa-ink),
+    0 14px 32px #0004;
+}
+
+.dossier-signature .royal-signature-seal {
+  width: clamp(3.4rem, 9vw, 5.8rem);
+  height: auto;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  transform: none;
+}
+
+.dossier-signature .royal-signature-seal > svg.dossier-ornament {
+  width: 100%;
+  height: auto;
+  color: var(--aqwa-ink);
+}
+
+.dossier-illustrated .royal-signature-fields {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.dossier-illustrated .noble-trait {
+  padding: 0;
+  border: 1px solid var(--dossier-line);
+  border-radius: 0.8rem;
+  background: var(--dossier-surface);
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+.dossier-illustrated .noble-trait .aqwa-technique-header {
+  display: grid;
+  gap: clamp(0.75rem, 3vw, 1.5rem);
+  margin: 0;
+  letter-spacing: normal;
+}
+
+.dossier-illustrated .noble-trait .aqwa-technique-header svg {
+  width: clamp(3.4rem, 9vw, 5.8rem);
+  height: auto;
+}
+
+.dossier-illustrated .noble-trait h5 {
+  margin: 0;
+  color: #f3e7d5;
+  font:
+    600 clamp(1.2rem, 4vw, 1.65rem)/1.2 "Cinzel",
+    Georgia,
+    serif;
+}
+
+.dossier-illustrated .noble-trait-content {
+  padding: clamp(0.9rem, 3vw, 1.6rem);
+  max-width: 85ch;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.dossier-illustrated .noble-trait .divine-outgrant {
+  margin: 0.9rem clamp(0.9rem, 3vw, 1.6rem) 0;
+}
+
+.dossier-illustrated .armament-illustrated {
+  padding: 0;
+  border: 1px solid var(--dossier-line);
+  border-radius: 0.8rem;
+  background: var(--dossier-surface);
+  overflow: hidden;
+}
+
+.dossier-illustrated .armament-illustrated .royal-armament-heading {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: clamp(0.75rem, 3vw, 1.5rem);
+  align-items: center;
+  max-width: none;
+  padding: clamp(0.9rem, 3vw, 1.6rem);
+}
+
+.dossier-illustrated .armament-illustrated .royal-armament-heading > svg {
+  grid-row: 1 / 4;
+}
+
+.dossier-illustrated .armament-illustrated .royal-armament-heading h5 {
+  margin: 0.25rem 0 0.55rem;
+}
+
+.dossier-illustrated .armament-illustrated .royal-armament-basics {
+  margin: 0;
+  background: #17161a;
+}
+
+.dossier-illustrated
+  .armament-illustrated
+  :is(.royal-armament-basics, .royal-armament-inscription) {
+  padding: clamp(0.9rem, 3vw, 1.6rem);
+}
+
+.dossier-illustrated .armament-illustrated .royal-armament-inscription > svg {
+  float: inline-start;
+  width: 3rem;
+  margin: 0 0.7rem 0.55rem 0;
+}
+
+.dossier-illustrated .armament-illustrated .royal-armament-effects {
+  clear: both;
+}
+
+.dossier-illustrated .armament-illustrated .royal-armament-disclosures {
+  margin: 0 clamp(0.9rem, 3vw, 1.6rem) 0.45rem;
+}
+
+.dossier-illustrated .world-blessing > header > .dossier-ornament {
+  float: inline-start;
+  margin: 0 1rem 0.6rem 0;
+}
+
+.dossier-illustrated .world-blessing-story {
+  clear: both;
+}
+
+.dossier-illustrated .world-blessing-context {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.dossier-illustrated .saint-tech-card > header,
+.dossier-illustrated .saint-rule > header,
+.saint-trumpet-title {
+  display: flex;
+  gap: clamp(0.6rem, 2.5vw, 1.1rem);
+  align-items: center;
+}
+
+.dossier-illustrated
+  :is(.saint-tech-card, .saint-rule, .saint-trumpet-title)
+  .dossier-ornament {
+  color: #58363d;
+  width: clamp(2.4rem, 8vw, 4.5rem);
+  height: auto;
+  margin: 0;
+  filter: none;
+}
+
+.dossier-illustrated .saint-rule .dossier-ornament {
+  color: #ead0b8;
+}
+
+.dossier-illustrated .saint-trumpet-title .dossier-ornament {
+  color: #9a455b;
+  width: 2.5rem;
+}
+
+.dossier-illustrated :is(.saint-tech-card, .saint-rule) .saint-tech-fields {
+  max-width: 79ch;
+  overflow-wrap: anywhere;
+}
+
+.summon-illustrated {
+  --aqwa-ink: #e1be98;
+}
+
+.summon-illustrated
+  :is(.summon-sheet-heading, .summon-ability > header, .summon-basic > header) {
+  flex-wrap: wrap;
+}
+
+.summon-illustrated
+  :is(.summon-sheet-heading, .summon-ability > header, .summon-basic > header)
+  .dossier-ornament {
+  color: var(--aqwa-ink);
+  width: clamp(2.7rem, 9vw, 4.5rem);
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+}
+
+@media (max-width: 520px) {
+  .dossier-illustrated .dossier-art .aqwa-technique-specs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.dossier-illustrated .dossier-path {
+  border-color: var(--aqwa-ink);
+}
+
+.dossier-illustrated .dossier-path .aqwa-technique-header {
+  box-shadow: inset 0 3px var(--aqwa-ink);
+}

@@ -120,6 +120,40 @@ export function isRoyalArmamentOwner(ownerId: string) {
   return Object.hasOwn(LOADOUTS, ownerId);
 }
 
+const authoredInscriptionLabels: Partial<Record<string, string>> = {
+  "rainha-nosferato": "Runa das Coroas Depostas — Grau IV",
+  "rainha-sael": "Runa da arma — Dois Vulcões, Elemental IV",
+};
+
+export function hasAuthoredWeaponInscription(ownerId: string, facts: Fact[]) {
+  const expected = authoredInscriptionLabels[ownerId];
+  if (!expected) return false;
+  const fields = facts.flatMap((fact) => fact.fields);
+  const weapons = fields.filter((field) =>
+    /^Arma principal(?:\s|$)/i.test(plain(field.label)),
+  );
+  const inscriptions = fields.filter(
+    (field) =>
+      field.label === expected ||
+      (isRoyalArmamentField(field.label) && !weapons.includes(field)),
+  );
+  if (
+    weapons.length !== 1 ||
+    inscriptions.length !== 1 ||
+    inscriptions[0].label !== expected
+  ) {
+    return false;
+  }
+  const source = [weapons[0], inscriptions[0]]
+    .map((field) => plain(field.html))
+    .join(" ");
+  return (
+    !conventionalRunes.some((rune) => containsName(source, alias(rune.name))) &&
+    !cursedRunes.effects.some((effect) => containsName(source, effect.name)) &&
+    !/maldição\s+(?:latente|desperta|voraz|abissal|soberana)/i.test(source)
+  );
+}
+
 function conventionalSummary(
   config: ConventionalConfig,
   source: string,
@@ -276,12 +310,12 @@ export function getRoyalArmament(
     /^Arma principal\s*[-—–:]?\s*/i,
     "",
   );
-  const separator = weaponText.indexOf(" - ");
-  const name =
-    labelName || (separator > 0 ? weaponText.slice(0, separator) : "");
+  const [, embeddedName, embeddedDescription] =
+    weaponText.match(/^(.+?)(?: - |, (?=(?:um|uma)\s))(.+)$/i) ?? [];
+  const name = labelName || embeddedName;
   const descriptionSource = labelName
     ? weaponText
-    : weaponText.slice(separator + 3);
+    : (embeddedDescription ?? "");
   const description = descriptionSource.match(/^.*?[.!?](?:\s|$)/)?.[0].trim();
   const damage = weaponText.match(/\b\d+d(?:12|10|8|6|4)\b/)?.[0];
   const range = weaponText.match(/\b\d+(?:[,.]\d+)?\s*m\b/i)?.[0];

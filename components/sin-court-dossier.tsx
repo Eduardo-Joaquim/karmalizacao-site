@@ -141,7 +141,7 @@ export function SinCourtDossier({
       fields: [
         {
           label: "Os dois corpos",
-          html: "<p>As caixas de atributos representam João. Maria: Força 4, Agilidade 6, Constituição 4, Intelecto 5, Presença 3, Espírito 5. Ambos têm CA 25 e Deslocamento 9 m. A Vida 120 é compartilhada; Karma 63 de João e 55 de Maria não se transfere entre eles.</p>",
+          html: `<p>As caixas de atributos representam João. Maria: Força 4, Agilidade 6, Constituição 4, Intelecto 5, Presença 3, Espírito 5. CA de cada corpo: ${entry.ca}. Deslocamento: ${entry.movement}. A Vida é compartilhada. O Karma de um corpo não se transfere ao outro.</p>`,
         },
       ],
     });

@@ -1,5 +1,6 @@
 import type { RoyalArmament } from "@/lib/royal-armaments";
 import { ChevronDown, Swords } from "lucide-react";
+import type { ReactNode } from "react";
 
 function CompleteRules({ title, html }: { title: string; html: string }) {
   return (
@@ -16,18 +17,27 @@ function CompleteRules({ title, html }: { title: string; html: string }) {
   );
 }
 
-export function RoyalArmamentCard({ armament }: { armament: RoyalArmament }) {
+export function RoyalArmamentCard({
+  armament,
+  ornament,
+  runeOrnament,
+}: {
+  armament: RoyalArmament;
+  ornament?: ReactNode;
+  runeOrnament?: ReactNode;
+}) {
   const { rune } = armament;
   const headingId = `royal-armament-${armament.ownerId}`;
 
   return (
     <section
-      className={`royal-armament royal-armament-${rune.kind}`}
+      className={`royal-armament royal-armament-${rune.kind}${ornament ? " armament-illustrated" : ""}`}
       aria-labelledby={headingId}
     >
       <header className="royal-armament-heading">
+        {ornament}
         <p className="royal-armament-eyebrow">
-          <Swords aria-hidden="true" />
+          {!ornament && <Swords aria-hidden="true" />}
           Arma principal
         </p>
         <h5 id={headingId}>{armament.name}</h5>
@@ -52,6 +62,7 @@ export function RoyalArmamentCard({ armament }: { armament: RoyalArmament }) {
       <div className="royal-armament-inscription">
         {rune.kind === "conventional" ? (
           <>
+            {runeOrnament}
             <p className="royal-armament-rune-kind">
               {rune.support === "armor"
                 ? "Inscrição na armadura"
@@ -82,6 +93,7 @@ export function RoyalArmamentCard({ armament }: { armament: RoyalArmament }) {
           </>
         ) : (
           <>
+            {runeOrnament}
             <p className="royal-armament-rune-kind">
               {rune.classification} · {rune.conditionIds.length} condições
             </p>

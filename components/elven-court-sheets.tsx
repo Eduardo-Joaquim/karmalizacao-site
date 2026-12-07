@@ -1,4 +1,10 @@
+import {
+  AqwaOrnament,
+  aqwaTechniqueTypes,
+} from "@/components/aqwa-technique-ornament";
+import { AqwaTraitCards } from "@/components/aqwa-trait-cards";
 import { DiceRoller } from "@/components/dice-roller";
+import { DossierOrnament, dossierTheme } from "@/components/dossier-ornament";
 import { DossierReading } from "@/components/dossier-reading";
 import { RoyalSignatureCard } from "@/components/royal-signature-card";
 import { RoyalTechniqueTools } from "@/components/royal-technique-tools";
@@ -100,7 +106,13 @@ const identities = [
   },
 ];
 
-function Fields({ fields }: { fields: Ability["fields"] }) {
+function Fields({
+  fields,
+  useLabel = "Uso",
+}: {
+  fields: Ability["fields"];
+  useLabel?: string;
+}) {
   return (
     <div className="elven-fields">
       {fields
@@ -115,13 +127,17 @@ function Fields({ fields }: { fields: Ability["fields"] }) {
               }
               key={index}
             >
-              {field.label && <span>{field.label}</span>}
+              {field.label && (
+                <span>{field.label === "Uso" ? useLabel : field.label}</span>
+              )}
               <div
                 className={
                   field.label === "Uso" ? "ability-mechanics" : undefined
                 }
               >
-                {field.label === "Uso" && <small>EFEITO EM JOGO</small>}
+                {field.label === "Uso" && useLabel === "Uso" && (
+                  <small>EFEITO EM JOGO</small>
+                )}
                 <div
                   dangerouslySetInnerHTML={{
                     __html: costDisclosureHtml(field.html),
@@ -170,15 +186,26 @@ function AbilityCard({
   Mark = TreePine,
   showSource = false,
   owner,
+  artIndex,
 }: {
   owner: string;
   ability: Ability;
   index: number;
   Mark?: LucideIcon;
   showSource?: boolean;
+  artIndex?: number;
 }) {
   const signature = ability.kind === "signature";
   const reaction = ability.kind === "reaction";
+  const themed = dossierTheme(owner);
+  const ornament = themed ? (
+    <DossierOrnament
+      owner={owner}
+      name={ability.name}
+      kind={signature ? "signature" : "technique"}
+      index={artIndex}
+    />
+  ) : null;
   if (signature)
     return (
       <RoyalSignatureCard
@@ -190,10 +217,48 @@ function AbilityCard({
         action={ability.action}
         damageType={ability.damageType}
         showSource={showSource}
+        ornament={ornament}
         fields={abilityCostFields(owner, ability.name, ability.fields)}
       >
         <AbilityTools ability={ability} />
       </RoyalSignatureCard>
+    );
+  if (themed)
+    return (
+      <section
+        className="aqwa-technique dossier-art"
+        id={ability.id}
+        aria-labelledby={`${ability.id}-titulo`}
+      >
+        <header className="aqwa-technique-header">
+          {ornament}
+          <div>
+            <p>{reaction ? "Reação" : ability.source || "Técnica"}</p>
+            <h5 id={`${ability.id}-titulo`}>{ability.name}</h5>
+          </div>
+        </header>
+        <dl className="aqwa-technique-specs">
+          {[
+            ["Ação", ability.action],
+            ["Custo", ability.cost],
+            ["Dano", ability.damageType],
+            ["Grau", ability.grade],
+          ]
+            .filter(([, value]) => value !== undefined && value !== "")
+            .map(([label, value]) => (
+              <div key={label}>
+                <dt>{label}</dt>
+                <dd>{value}</dd>
+              </div>
+            ))}
+        </dl>
+        <div className="aqwa-technique-rules">
+          <Fields
+            fields={abilityCostFields(owner, ability.name, ability.fields)}
+          />
+          <AbilityTools ability={ability} />
+        </div>
+      </section>
     );
   return (
     <section
@@ -220,6 +285,75 @@ function AbilityCard({
       <Fields fields={abilityCostFields(owner, ability.name, ability.fields)} />
       <AbilityTools ability={ability} />
     </section>
+  );
+}
+
+function AqwaRepertoire({ abilities }: { abilities: Ability[] }) {
+  return (
+    <div className="elven-ability-grid aqwa-repertoire">
+      {abilities.map((ability, index) => {
+        const type =
+          aqwaTechniqueTypes[ability.id as keyof typeof aqwaTechniqueTypes];
+        if (!type) {
+          return (
+            <AbilityCard
+              key={ability.id}
+              owner="al-aqwa"
+              ability={ability}
+              index={index}
+              showSource
+            />
+          );
+        }
+        return (
+          <section
+            className="aqwa-technique"
+            key={ability.id}
+            id={ability.id}
+            data-signature={ability.kind === "signature"}
+            aria-labelledby={`${ability.id}-titulo`}
+            style={{ "--aqwa-ink": type.accent } as CSSProperties}
+          >
+            <header className="aqwa-technique-header">
+              <AqwaOrnament drawing={type.drawing} />
+              <div>
+                <p>{type.label}</p>
+                <h5 id={`${ability.id}-titulo`}>{ability.name}</h5>
+              </div>
+            </header>
+            <dl className="aqwa-technique-specs">
+              <div>
+                <dt>Ação</dt>
+                <dd>{ability.action}</dd>
+              </div>
+              <div>
+                <dt>Custo</dt>
+                <dd>{ability.cost}</dd>
+              </div>
+              <div>
+                <dt>Fonte</dt>
+                <dd>{ability.source}</dd>
+              </div>
+              <div>
+                <dt>Grau</dt>
+                <dd>{ability.grade}</dd>
+              </div>
+            </dl>
+            <div className="aqwa-technique-rules">
+              <Fields
+                fields={abilityCostFields(
+                  "al-aqwa",
+                  ability.name,
+                  ability.fields,
+                )}
+                useLabel="Efeito em jogo"
+              />
+              <AbilityTools ability={ability} />
+            </div>
+          </section>
+        );
+      })}
+    </div>
   );
 }
 
@@ -254,6 +388,7 @@ export function CourtDossier({
     throw new Error(`Identidade do dossiê ausente: ${profile.id}.`);
   }
   const Icon = identity.Icon;
+  const theme = dossierTheme(profile.id);
   const classification = bestiaryClassification(profile.identity, identity);
   const queen = index === 0;
   const shared = profile.id === "joao-e-maria";
@@ -267,6 +402,11 @@ export function CourtDossier({
   const techniques = profile.abilities.filter((a) => a.kind === "technique");
   const reactions = profile.abilities.filter((a) => a.kind === "reaction");
   const signatures = profile.abilities.filter((a) => a.kind === "signature");
+  const customRepertoire =
+    repertoire ??
+    (profile.id === "al-aqwa" ? (
+      <AqwaRepertoire abilities={profile.abilities} />
+    ) : null);
   const sources = techniques.reduce<Record<string, number>>((all, a) => {
     if (a.source) all[a.source] = (all[a.source] ?? 0) + 1;
     return all;
@@ -275,6 +415,7 @@ export function CourtDossier({
     <article
       className={
         "elven-sheet " +
+        (theme ? "dossier-illustrated " : "") +
         className +
         (queen ? " elven-sheet-queen" : "") +
         (duke ? " elven-sheet-solar" : "")
@@ -283,6 +424,7 @@ export function CourtDossier({
         {
           "--elven-accent": identity.accent,
           "--elven-jewel": identity.jewel,
+          ...(theme && { "--aqwa-ink": theme.accent }),
         } as CSSProperties
       }
       aria-labelledby={profile.id}
@@ -320,7 +462,17 @@ export function CourtDossier({
           </div>
           {queen && <p className="elven-motto">{motto}</p>}
         </div>
-        <NobleOrnament id={profile.id} />
+        {theme ? (
+          <div className="dossier-heraldry">
+            <DossierOrnament
+              owner={profile.id}
+              name={profile.name}
+              kind="crest"
+            />
+          </div>
+        ) : (
+          <NobleOrnament id={profile.id} />
+        )}
       </header>
       <DossierReading initialView={initialReading}>
         <section className="elven-lore" aria-labelledby={profile.loreId}>
@@ -415,7 +567,11 @@ export function CourtDossier({
               html={fact.fields.map((f) => f.html).join(" ")}
             />
           ))}
-          <NobleTraitCards facts={otherFacts} ownerId={profile.id} />
+          {profile.id === "al-aqwa" ? (
+            <AqwaTraitCards facts={otherFacts} />
+          ) : (
+            <NobleTraitCards facts={otherFacts} ownerId={profile.id} />
+          )}
           {profile.abilities.length > 0 && (
             <div className="elven-repertoire-heading">
               <Gem aria-hidden="true" />
@@ -439,7 +595,7 @@ export function CourtDossier({
               ))}
             </dl>
           )}
-          {repertoire ?? (
+          {customRepertoire ?? (
             <>
               <div className="elven-ability-grid">
                 {techniques.map((ability, i) => (
@@ -448,6 +604,9 @@ export function CourtDossier({
                     key={ability.id}
                     ability={ability}
                     index={i}
+                    artIndex={
+                      theme ? profile.abilities.indexOf(ability) : undefined
+                    }
                     Mark={Mark}
                     showSource={showSources}
                   />
@@ -466,6 +625,9 @@ export function CourtDossier({
                         key={ability.id}
                         ability={ability}
                         index={techniques.length + i}
+                        artIndex={
+                          theme ? profile.abilities.indexOf(ability) : undefined
+                        }
                       />
                     ))}
                   </div>
@@ -477,6 +639,9 @@ export function CourtDossier({
                   key={ability.id}
                   ability={ability}
                   index={techniques.length + reactions.length + i}
+                  artIndex={
+                    theme ? profile.abilities.indexOf(ability) : undefined
+                  }
                   Mark={Mark}
                   showSource={showSources}
                 />

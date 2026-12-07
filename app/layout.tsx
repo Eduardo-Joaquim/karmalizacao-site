@@ -1,6 +1,7 @@
 import { DiceRollerOverlay } from "@/components/dice-roller-overlay";
 import "@/styles/bestiary.css";
 import type { Metadata } from "next";
+import "./aqwa-repertoire.css";
 import "./bestiary.css";
 import "./combat-cinema.css";
 import "./cursed-runes.css";
@@ -12,6 +13,7 @@ import "./royal-armaments.css";
 import "./royal-signatures.css";
 import "./skills.css";
 import "./vampire.css";
+import "./dossier-ornaments.css";
 
 import { Toaster } from "@/components/ui/sonner";
 

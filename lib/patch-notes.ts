@@ -9,6 +9,17 @@ export type PatchNote = {
 // Mais recente primeiro. Não inventar datas ou versões para registros históricos.
 export const PATCH_NOTES: readonly PatchNote[] = [
   {
+    id: "patch-2-5-0-fichas-ilustradas",
+    version: "2.5.0",
+    label: "Patch 2.5.0 - 07/12/2026",
+    title: "Bestiário — fichas ilustradas",
+    highlights: [
+      "As 21 fichas revisadas no Patch 2.4.0 ganham cartões empilhados e ornamentos inspirados nas armas, técnicas, Domínios, Bênçãos e Caminhos de cada personagem.",
+      "Ação, grau, custo e efeito ficam mais fáceis de localizar nas técnicas. As assinaturas destacam o selo do personagem e preservam as rolagens e os detalhes expansíveis.",
+      "Pinóquio recebe a mesma apresentação no Teatro de Geppeto. Na ficha compartilhada de João e Maria, a descrição dos corpos segue os valores exibidos no cabeçalho.",
+    ],
+  },
+  {
     id: "patch-2-4-0-patronos",
     version: "2.4.0",
     label: "Patch 2.4.0 - 05/12/2026",

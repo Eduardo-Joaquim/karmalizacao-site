@@ -1,8 +1,10 @@
 import { WorldBlessingCard } from "@/components/world-blessing-card";
+import { DossierOrnament, dossierTheme } from "@/components/dossier-ornament";
 import { RoyalArmamentCard } from "@/components/royal-armament-card";
 import { deities } from "@/lib/divine-blessings";
 import {
   getRoyalArmament,
+  hasAuthoredWeaponInscription,
   isRoyalArmamentField,
   isRoyalArmamentOwner,
 } from "@/lib/royal-armaments";
@@ -16,21 +18,25 @@ export function NobleTraitCards({
   ownerId?: string;
 }) {
   const armament = ownerId ? getRoyalArmament(ownerId, facts) : undefined;
+  const illustrated = ownerId && dossierTheme(ownerId) ? ownerId : undefined;
   const hasRoyalWeapon =
     !!ownerId &&
     isRoyalArmamentOwner(ownerId) &&
     facts.some((fact) =>
       fact.fields.some((field) => /^Arma principal(?:\s|$)/i.test(field.label)),
     );
-  const remainingFacts = hasRoyalWeapon
-    ? facts
-        .map((fact) => ({
-          fields: fact.fields.filter(
-            (field) => !isRoyalArmamentField(field.label),
-          ),
-        }))
-        .filter((fact) => fact.fields.length > 0)
-    : facts;
+  const authoredInscription =
+    illustrated && hasAuthoredWeaponInscription(illustrated, facts);
+  const remainingFacts =
+    hasRoyalWeapon && !authoredInscription
+      ? facts
+          .map((fact) => ({
+            fields: fact.fields.filter(
+              (field) => !isRoyalArmamentField(field.label),
+            ),
+          }))
+          .filter((fact) => fact.fields.length > 0)
+      : facts;
   return (
     <div className="noble-trait-grid">
       {remainingFacts
@@ -39,9 +45,13 @@ export function NobleTraitCards({
           let current: Field[] = [];
           for (const field of fact.fields) {
             if (
-              /domínio|bênção|benção|^armas?$|^estilo|^arsenal/i.test(
+              (/domínio|bênção|benção|^armas?$|^estilo|^arsenal/i.test(
                 field.label,
-              ) &&
+              ) ||
+                (illustrated &&
+                  /^(?:caminho|runa|arma principal|passiva|transformação|fase)/i.test(
+                    field.label,
+                  ))) &&
               current.length
             ) {
               groups.push({ fields: current });
@@ -59,7 +69,19 @@ export function NobleTraitCards({
             .match(/data-world-blessing=["']([^"']+)["']/)?.[1];
           if (worldId)
             return (
-              <WorldBlessingCard id={worldId} key={worldId}>
+              <WorldBlessingCard
+                id={worldId}
+                key={worldId}
+                ornament={
+                  illustrated && (
+                    <DossierOrnament
+                      owner={illustrated}
+                      name={fact.fields[0]?.label ?? ""}
+                      kind="blessing"
+                    />
+                  )
+                }
+              >
                 {fact.fields.map((f, j) => (
                   <div key={j}>
                     {j > 0 && f.label && <b>{f.label}</b>}
@@ -75,7 +97,20 @@ export function NobleTraitCards({
                 ))}
               </WorldBlessingCard>
             );
-          const first = fact.fields.find((f) => f.label)?.label ?? "Traços";
+          const firstField = fact.fields.find((f) => f.label);
+          const label = firstField?.label ?? "Traços";
+          const namedTrait =
+            illustrated && /^Traço \d+$/u.test(label)
+              ? firstField?.html
+                  .trim()
+                  .match(/^([^\n<:]{3,55}?)(?:\s+[—–-]\s+|:\s+)/u)?.[1]
+              : undefined;
+          const first = namedTrait || label;
+          const special = /^caminho/i.test(first)
+            ? "Caminho"
+            : /^runa/i.test(first)
+              ? "Runa"
+              : undefined;
           const kind = /domínio/i.test(first)
             ? "domain"
             : /bênção|benção/i.test(first)
@@ -110,12 +145,42 @@ export function NobleTraitCards({
               ) ?? [],
             ),
           ].slice(0, 6);
+          const title =
+            /^(Arma principal|Inscrições rúnicas|Runa da arma)$/i.test(first)
+              ? first
+              : first.replace(
+                  /^(Domínios?|Bênçãos?|Bençãos?|Armas?|Estilo)\s*[—:–-]?\s*/i,
+                  "",
+                ) || first;
           return (
-            <section className={`noble-trait noble-trait-${kind}`} key={i}>
-              <header>
-                <Icon aria-hidden="true" />
-                <span>{category}</span>
-              </header>
+            <section
+              className={`noble-trait noble-trait-${kind}${illustrated && special === "Caminho" ? " dossier-path" : ""}`}
+              key={i}
+            >
+              {illustrated ? (
+                <header className="aqwa-technique-header">
+                  <DossierOrnament
+                    owner={illustrated}
+                    name={first}
+                    kind={
+                      special === "Runa"
+                        ? "rune"
+                        : kind === "weapon"
+                          ? "weapon"
+                          : "trait"
+                    }
+                  />
+                  <div>
+                    <p>{special || category}</p>
+                    <h5>{title}</h5>
+                  </div>
+                </header>
+              ) : (
+                <header>
+                  <Icon aria-hidden="true" />
+                  <span>{category}</span>
+                </header>
+              )}
               {kind === "blessing" && grant && (
                 <div className="divine-outgrant">
                   <small>{grant.pantheon}</small>
@@ -123,17 +188,8 @@ export function NobleTraitCards({
                   <span>{grant.epithet}</span>
                 </div>
               )}
-              <h5>
-                {/^(Arma principal|Inscrições rúnicas|Runa da arma)$/i.test(
-                  first,
-                )
-                  ? first
-                  : first.replace(
-                      /^(Domínios?|Bênçãos?|Bençãos?|Armas?|Estilo)\s*[—:–-]?\s*/i,
-                      "",
-                    ) || first}
-              </h5>
-              {tags.length > 0 && (
+              {!illustrated && <h5>{title}</h5>}
+              {!illustrated && tags.length > 0 && (
                 <div className="noble-trait-tags">
                   {tags.map((t) => (
                     <span key={t}>{t}</span>
@@ -160,8 +216,30 @@ export function NobleTraitCards({
             </section>
           );
         })}
-      {armament && <RoyalArmamentCard armament={armament} />}
-      {hasRoyalWeapon && !armament && (
+      {armament && (
+        <RoyalArmamentCard
+          armament={armament}
+          ornament={
+            illustrated && (
+              <DossierOrnament
+                owner={illustrated}
+                name={armament.name}
+                kind="weapon"
+              />
+            )
+          }
+          runeOrnament={
+            illustrated && (
+              <DossierOrnament
+                owner={illustrated}
+                name={armament.rune.name}
+                kind="rune"
+              />
+            )
+          }
+        />
+      )}
+      {hasRoyalWeapon && !armament && !authoredInscription && (
         <section className="noble-trait" role="status">
           <h5>Arma principal</h5>
           <p>A inscrição desta arma precisa ser conferida antes do uso.</p>

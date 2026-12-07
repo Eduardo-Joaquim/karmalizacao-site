@@ -15,6 +15,7 @@ export type RoyalSignatureCardProps = {
   damageType?: string;
   showSource?: boolean;
   fields: SignatureField[];
+  ornament?: ReactNode;
   children?: ReactNode;
 };
 
@@ -71,6 +72,7 @@ export function RoyalSignatureCard({
   damageType,
   showSource = false,
   fields,
+  ornament,
   children,
 }: RoyalSignatureCardProps) {
   const description = fields.filter((field) => /^Descrição$/.test(field.label));
@@ -91,13 +93,13 @@ export function RoyalSignatureCard({
 
   return (
     <section
-      className="elven-ability elven-signature royal-signature"
+      className={`elven-ability elven-signature royal-signature${ornament ? " dossier-signature" : ""}`}
       id={id}
       aria-labelledby={`${id}-titulo`}
     >
       <header className="royal-signature-header">
         <div className="royal-signature-seal" aria-hidden="true">
-          <Crown />
+          {ornament || <Crown />}
         </div>
         <div className="royal-signature-heading">
           <p>ASSINATURA</p>

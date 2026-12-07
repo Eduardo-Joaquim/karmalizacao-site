@@ -1,0 +1,300 @@
+.elven-ability-grid.aqwa-repertoire,
+.noble-trait-grid.aqwa-traits {
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(1.15rem, 3vw, 2rem);
+}
+
+.aqwa-technique,
+.aqwa-traits > .royal-armament {
+  min-width: 0;
+  overflow: hidden;
+  scroll-margin-top: 2rem;
+  color: #e3dbce;
+  border: 1px solid color-mix(in srgb, var(--aqwa-ink) 34%, #292520);
+  border-radius: 0.8rem;
+  background: #201e1b;
+  box-shadow: 0 12px 24px #0003;
+}
+
+.aqwa-technique-header,
+.aqwa-traits .royal-armament-heading {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(0.9rem, 4vw, 1.75rem);
+  min-height: 6.5rem;
+  padding: clamp(1rem, 3vw, 1.7rem);
+  border-bottom: 1px solid color-mix(in srgb, var(--aqwa-ink) 27%, #22201e);
+  background:
+    radial-gradient(
+      ellipse at 0% 50%,
+      color-mix(in srgb, var(--aqwa-ink) 16%, transparent),
+      transparent 60%
+    ),
+    repeating-linear-gradient(120deg, transparent 0 7px, #ffffff04 7px 8px),
+    #27231f;
+}
+
+.aqwa-technique-ornament {
+  width: clamp(3.75rem, 10vw, 6.35rem);
+  height: auto;
+  color: var(--aqwa-ink);
+  filter: drop-shadow(0 3px 5px #0008);
+}
+
+.aqwa-technique-header p,
+.aqwa-traits .royal-armament-eyebrow {
+  margin: 0 0 0.28rem;
+  color: var(--aqwa-ink);
+  font:
+    500 0.7rem/1.45 "JetBrains Mono",
+    monospace;
+  letter-spacing: 0.105em;
+  text-transform: uppercase;
+}
+
+.realm-content .aqwa-technique-header h5,
+.aqwa-traits .royal-armament .royal-armament-heading h5 {
+  margin: 0;
+  color: #f3e7d5;
+  font:
+    600 clamp(1.45rem, 4.5vw, 2.15rem)/1.13 "Cinzel",
+    Georgia,
+    serif;
+  letter-spacing: 0;
+  overflow-wrap: anywhere;
+}
+
+.aqwa-technique-specs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0;
+  background: #191816;
+  border-bottom: 1px solid #ffffff15;
+}
+
+.aqwa-technique-specs > div {
+  padding: 0.7rem clamp(0.75rem, 2.5vw, 1.4rem);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.aqwa-technique-specs > div + div {
+  border-inline-start: 1px solid #ffffff15;
+}
+
+.aqwa-technique-specs dt {
+  color: #bdb3a2;
+  font-size: 0.72rem;
+}
+
+.aqwa-technique-specs dd {
+  margin: 0.12rem 0 0;
+  color: #f6eadb;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.aqwa-technique-rules {
+  padding: clamp(0.9rem, 3vw, 1.65rem);
+}
+
+.elven-sheet .aqwa-technique .elven-field > span {
+  color: var(--aqwa-ink) !important;
+}
+
+.elven-sheet .aqwa-technique .elven-field > div {
+  max-width: 77ch;
+  color: #e3dbce;
+  font-size: clamp(0.94rem, 2.2vw, 1.03rem);
+  line-height: 1.7;
+}
+
+.elven-sheet .aqwa-technique .ability-mechanics {
+  padding: 0;
+  border: 0;
+}
+
+.aqwa-technique[data-signature="true"] {
+  border-color: color-mix(in srgb, var(--aqwa-ink) 60%, #332d23);
+  background: #28221a;
+}
+
+.aqwa-technique[data-signature="true"] .aqwa-technique-header {
+  position: relative;
+  background:
+    radial-gradient(ellipse at 5% 20%, #dbad5740, transparent 66%),
+    repeating-linear-gradient(120deg, transparent 0 7px, #ffffff05 7px 8px),
+    #30271a;
+  box-shadow: inset 0 3px var(--aqwa-ink);
+}
+
+.aqwa-traits > .royal-armament {
+  --aqwa-ink: #e1b390;
+  --armament-accent: var(--aqwa-ink);
+  margin: 0;
+  padding: 0;
+}
+
+.aqwa-traits .royal-armament-heading {
+  max-width: none;
+  column-gap: clamp(0.9rem, 4vw, 1.75rem);
+  row-gap: 0.25rem;
+}
+
+.aqwa-traits .royal-armament-heading > svg {
+  grid-row: 1 / 4;
+}
+
+.aqwa-traits .royal-armament-description {
+  max-width: 68ch;
+  line-height: 1.65;
+}
+
+.aqwa-traits .royal-armament-basics {
+  margin: 0;
+  padding: 0.8rem clamp(0.9rem, 3vw, 1.65rem);
+  border-top: 0;
+  background: #191816;
+}
+
+.aqwa-traits .royal-armament-inscription {
+  padding: clamp(0.9rem, 3vw, 1.65rem);
+}
+
+.aqwa-traits .royal-armament-inscription > .aqwa-technique-ornament {
+  --aqwa-ink: #ddc498;
+  float: inline-start;
+  width: 2.85rem;
+  margin: 0 0.8rem 0.45rem 0;
+}
+
+.aqwa-traits .royal-armament-effects {
+  clear: both;
+}
+
+.aqwa-traits .royal-armament-disclosures {
+  margin: 0 clamp(0.9rem, 3vw, 1.65rem) 0.5rem;
+}
+
+.aqwa-domains {
+  --aqwa-ink: #c4cba8;
+}
+
+.aqwa-trait-copy {
+  max-width: 77ch;
+  font-size: clamp(0.94rem, 2.2vw, 1.03rem);
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.aqwa-domain-list {
+  display: grid;
+  gap: 0.8rem;
+  margin-top: 1.2rem;
+}
+
+.aqwa-domain {
+  padding: clamp(0.8rem, 2vw, 1.15rem);
+  border: 1px solid color-mix(in srgb, var(--aqwa-ink) 26%, #24201b);
+  border-radius: 0.4rem;
+  background: linear-gradient(
+    115deg,
+    color-mix(in srgb, var(--aqwa-ink) 8%, #1b1916),
+    #1b1916 62%
+  );
+}
+
+.aqwa-domain > header {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.5rem;
+}
+
+.aqwa-domain .aqwa-technique-ornament {
+  width: 2.5rem;
+}
+
+.aqwa-domain > header h6 {
+  margin: 0;
+  font:
+    600 1.1rem/1.25 "Cinzel",
+    Georgia,
+    serif;
+  color: var(--aqwa-ink);
+}
+
+.aqwa-path {
+  --aqwa-ink: #dcc0e6;
+  background: #231e26;
+  border-color: #775f80;
+}
+
+.aqwa-path .aqwa-technique-header {
+  grid-template-columns: minmax(0, 1fr) minmax(7rem, 15rem);
+  background:
+    radial-gradient(ellipse at 86% 45%, #9d6a9f3b, transparent 68%),
+    repeating-linear-gradient(120deg, transparent 0 7px, #ffffff05 7px 8px),
+    #28212c;
+}
+
+.aqwa-path-ornament {
+  width: 100%;
+  height: auto;
+  color: var(--aqwa-ink);
+  filter: drop-shadow(0 0 10px #bd91ce55);
+}
+
+.aqwa-path .aqwa-path-law {
+  display: grid;
+  gap: 0.4rem;
+  max-width: 77ch;
+  margin: 0 0 1rem;
+  padding: 0.9rem 1.1rem;
+  border-inline-start: 2px solid var(--aqwa-ink);
+  background: #ffffff06;
+  color: #f0e5ef;
+  font:
+    500 clamp(1.1rem, 2.5vw, 1.4rem)/1.55 Georgia,
+    serif;
+}
+
+.aqwa-path-law > span {
+  color: var(--aqwa-ink);
+  font:
+    600 0.69rem/1.45 "JetBrains Mono",
+    monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.aqwa-path-rules {
+  display: grid;
+  gap: 0.75rem;
+}
+
+@media (max-width: 520px) {
+  .aqwa-technique-specs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .aqwa-technique-specs > div:nth-child(3) {
+    border-inline-start: 0;
+  }
+
+  .aqwa-technique-specs > div:nth-child(n + 3) {
+    border-top: 1px solid #ffffff15;
+  }
+
+  .aqwa-path .aqwa-technique-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.4rem;
+  }
+
+  .aqwa-path-ornament {
+    grid-row: 1;
+    justify-self: center;
+    width: min(100%, 11rem);
+  }
+}
