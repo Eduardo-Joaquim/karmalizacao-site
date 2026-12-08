@@ -1,3 +1,4 @@
+import { effectHints } from "@/lib/effect-hints";
 import {
   AqwaOrnament,
   AqwaPathOrnament,
@@ -60,7 +61,7 @@ function Copy({ html }: { html: string }) {
   return (
     <div
       className="aqwa-trait-copy"
-      dangerouslySetInnerHTML={{ __html: html }}
+      dangerouslySetInnerHTML={{ __html: effectHints(html) }}
     />
   );
 }

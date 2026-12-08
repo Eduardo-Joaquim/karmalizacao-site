@@ -1,0 +1,110 @@
+{
+  "Abalado": {
+    "type": "Condição simples",
+    "description": "Receba Desvantagem no próximo teste e encerre a condição depois da resolução. Sem teste até o fim da rodada seguinte, a condição termina."
+  },
+  "Agarrado": {
+    "type": "Condição grave",
+    "description": "Deslocamento 0, Desvantagem em Evasão e movimento apenas quando o agarrador o deslocar. Escapar exige Ação Principal e novo teste oposto. Forma reduzida: Lento."
+  },
+  "Amedrontado": {
+    "type": "Condição simples",
+    "description": "Não se aproxime voluntariamente da fonte e receba Desvantagem no primeiro teste diretamente contra ela. Perder a percepção da fonte não encerra a condição, mas impede a restrição de aproximação."
+  },
+  "Atordoado": {
+    "type": "Condição grave",
+    "description": "perca a Reação e não realize Ação Principal; Movimento e interação simples permanecem. Forma reduzida: Abalado e perda da Reação. Uma técnica que aplique Atordoado exige no mínimo Grau III e respeita a proteção contra supressão repetida."
+  },
+  "Caído": {
+    "type": "Condição simples",
+    "description": "ataques corpo a corpo contra você recebem +1 dado, e seus ataques corpo a corpo recebem Desvantagem. Levantar consome metade do Deslocamento dentro da sua Ação de Movimento; a outra metade continua disponível nessa mesma ação."
+  },
+  "Cego": {
+    "type": "Condição grave",
+    "description": "Testes dependentes de visão recebem Desvantagem; alvos não percebidos por outro sentido não podem ser escolhidos; ataques imperceptíveis não podem ser Evadidos. Forma reduzida: Desvantagem no próximo teste visual."
+  },
+  "Confuso": {
+    "type": "Condição grave",
+    "description": "Perca a Reação, não Prepare nem Ajude e receba Desvantagem para distinguir aliados, inimigos ou objetivos contraditórios. A condição não força ataque contra aliados. Forma reduzida: Abalado e perda da Reação."
+  },
+  "Desesperado": {
+    "type": "Condição grave",
+    "description": "Não recupere Karma e receba Desvantagem em ações que não busquem proteção, retirada ou defesa de um vínculo imediato. Forma reduzida: Amedrontado."
+  },
+  "Desorientado": {
+    "type": "Condição simples",
+    "description": "Não Prepare ações e receba Desvantagem em Reflexos e Percepção para localizar direção, origem ou distância. Orientação de um aliado adjacente encerra a condição com uma interação simples."
+  },
+  "Enfraquecido": {
+    "type": "Condição grave",
+    "description": "Testes de Força e Constituição recebem Desvantagem, e o dano-base físico perde um dado, mantendo ao menos um dado. Carga e CA não mudam. Forma reduzida: Desvantagem no próximo teste de Força ou Constituição."
+  },
+  "Ensurdecido": {
+    "type": "Condição simples",
+    "description": "Testes dependentes de audição recebem Desvantagem; fontes exclusivamente sonoras não são percebidas; comandos audíveis não podem ser recebidos. A condição não impede fala."
+  },
+  "Envenenado": {
+    "type": "Condição grave",
+    "description": "Testes físicos recebem Desvantagem e, depois de realizar Ação Principal, sofra 1d4 de dano, no máximo uma vez por rodada. Forma reduzida: Abalado, sem dano periódico."
+  },
+  "Exausto": {
+    "type": "Condição grave",
+    "description": "Subtraia 1 de cada dado rolado, mínimo 1, antes de selecionar ou somar. Afeta testes, dano, cura e recuperação, mas não valores fixos, CA ou nível de Perícia. Não acumula. Forma reduzida: Abalado."
+  },
+  "Incapacitado": {
+    "type": "Condição grave",
+    "description": "Não realize Ação Principal, Movimento ou Reação. Fala breve e percepção permanecem se a causa permitir. Invenções Incapacitadas não agem nem ativam módulos. Forma reduzida: perda da Reação e da Ação de Movimento."
+  },
+  "Inconsciente": {
+    "type": "Condição grave",
+    "description": "Fique Caído e Incapacitado, deixe de perceber ataques comuns, perca a CA de escudo e não possa Evadir. Recuperar Vida não encerra uma causa independente de inconsciência. Forma reduzida: Atordoado ao despertar."
+  },
+  "Indefeso": {
+    "type": "Condição grave",
+    "description": "Não use Reação ou Evasão, não receba CA de escudo e conceda +1 dado a ataques diretos contra você. Forma reduzida: Surpreso."
+  },
+  "Imobilizado": {
+    "type": "Condição grave",
+    "description": "Deslocamento 0 e impossibilidade de Evadir; ataques, defesa e manipulação continuam se os membros necessários estiverem livres. Forma reduzida: Lento."
+  },
+  "Lento": {
+    "type": "Condição simples",
+    "description": "Reduza o Deslocamento pela metade e não o aumente por corrida ou impulso comum. Bônus sobrenatural explícito continua válido."
+  },
+  "Oculto": {
+    "type": "Estado",
+    "description": "Não pode ser escolhido como alvo direto por quem desconhece sua posição. Atacar, produzir efeito evidente ou abandonar a ocultação revela a posição depois da resolução."
+  },
+  "Paralisado": {
+    "type": "Condição grave",
+    "description": "Fique Imobilizado e Incapacitado, mantendo apenas percepção se a causa permitir. Forma reduzida: Imobilizado."
+  },
+  "Queimando": {
+    "type": "Condição simples",
+    "description": "sofra 1d6 de Fogo no fim de cada um dos próximos dois turnos. Uma Ação Principal para extinguir, imersão adequada ou efeito de Água encerra a condição. Reaplicação não soma dano. No parcial, sofra 1d4 uma vez, sem receber a condição, salvo regra expressa."
+  },
+  "Sangramento": {
+    "type": "Condição simples",
+    "description": "sofra 1d4 de dano no fim do turno. Em Acerto Parcial, sofra somente um pulso no fim do seu próximo turno: role 1d4, divida por dois, arredonde para baixo e aplique mínimo 1 antes de Resistência e demais proteções; depois encerre a condição. Medicina CD 14, cura apropriada ou Ação Principal para estancar pode encerrá-la antes desse pulso. Reaplicações não somam dano."
+  },
+  "Silenciado": {
+    "type": "Condição grave",
+    "description": "Não fale nem use voz, canto ou comando audível. Técnicas sem componente verbal continuam possíveis. Forma reduzida: Desvantagem no próximo teste dependente de voz."
+  },
+  "Surpreso": {
+    "type": "Condição simples",
+    "description": "Não possua Reação até o fim do primeiro turno e não receba CA de escudo contra o ataque que produziu a surpresa."
+  },
+  "Vulnerável": {
+    "type": "Condição simples",
+    "description": "Uma fonte definida recebe +1 dado contra você. Vulnerabilidades diferentes coexistem, mas apenas uma acrescenta dado à mesma resolução."
+  },
+  "Hemorragia": {
+    "type": "Ferimento Grave",
+    "description": "Aplique Sangramento. Enquanto o Ferimento permanecer, estancar encerra o dano periódico, mas Sangramento retorna quando o alvo sofrer novo dano cortante ou perfurante."
+  },
+  "Membro comprometido": {
+    "type": "Ferimento Grave",
+    "description": "Escolha um braço ou uma perna. Um braço impõe Desvantagem em ações que dependam dele; uma perna aplica Lento. Prótese, apoio ou técnica compatível pode suspender a penalidade enquanto funcionar."
+  }
+}

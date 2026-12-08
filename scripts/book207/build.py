@@ -38,6 +38,33 @@ def index_chapter(item):
         item['sections'].append({'id': heading.get('id'), 'title': heading.text_content(), 'level': level, 'searchableText': re.sub(r'\s+', ' ', ' '.join(texts)).strip()})
 
 
+def manuscript_chapter(item):
+    source = re.sub(r'<!--.*?-->', '', item['html'], flags=re.S)
+    content = subprocess.check_output(
+        ['pandoc', '-f', 'html', '-t', 'gfm', '--wrap=none'], input=source, text=True,
+    )
+    return '# ' + item['title'] + '\n\n' + content
+
+
+def bestiary_chapter():
+    path = ROOT / 'data/bestiary.json'
+    bestiary = json.loads(path.read_text())
+    normalize_chapter(bestiary)
+    index_chapter(bestiary)
+    path.write_text(json.dumps(bestiary, ensure_ascii=False, indent=2) + '\n')
+    return bestiary
+
+
+def export_bestiary_only():
+    path = ROOT / 'docs/regras.md'
+    current = path.read_text()
+    heading = re.search(r'^# Capítulo 21\b[^\n]*$', current, re.M)
+    if not heading:
+        raise ValueError('Capítulo 21 ausente do manuscrito.')
+    path.write_text(current[:heading.start()] + manuscript_chapter(bestiary_chapter()))
+    print('Livro: Capítulo 21 sincronizado com o Bestiário.')
+
+
 def main():
     path = ROOT / 'data/rules.json'
     book = json.loads(path.read_text())
@@ -58,18 +85,9 @@ def main():
         normalize_chapter(item)
         index_chapter(item)
     path.write_text(json.dumps(book, ensure_ascii=False, indent=2) + '\n')
-    manuscript = []
-    # The book's unified manuscript now includes the Bestiary as chapter 21.
-    bestiary = json.loads((ROOT / 'data/bestiary.json').read_text())
-    normalize_chapter(bestiary)
-    index_chapter(bestiary)
-    (ROOT / 'data/bestiary.json').write_text(json.dumps(bestiary, ensure_ascii=False, indent=2) + '\n')
-    export_chapters = [item for item in book['chapters'] if item['number'] <= 20] + [bestiary]
+    export_chapters = [item for item in book['chapters'] if item['number'] <= 20] + [bestiary_chapter()]
     assert [item['number'] for item in export_chapters] == list(range(1, 22))
-    for item in export_chapters:
-        content = subprocess.check_output(['pandoc', '-f', 'html', '-t', 'gfm', '--wrap=none'], input=re.sub(r'<!--.*?-->', '', item['html'], flags=re.S), text=True)
-        manuscript.append('# ' + item['title'] + '\n\n' + content)
-    (ROOT / 'docs/regras.md').write_text('\n\n'.join(manuscript))
+    (ROOT / 'docs/regras.md').write_text('\n\n'.join(map(manuscript_chapter, export_chapters)))
     print('Livro: decisões autorais, catálogos, índices e manuscrito sincronizados.')
 
 

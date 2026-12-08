@@ -17,7 +17,7 @@
     ],
     "call": 8,
     "maintenance": 3,
-    "skills": "Luta 2; Conjuração Vincular 2; demais 0.",
+    "skills": "Luta 2; Conjuração 2 (Vincular); demais 0.",
     "attack": {
       "name": "Golpe de Madeira",
       "attribute": 1,
@@ -119,7 +119,7 @@
         "action": "Reação com ordem reservada",
         "cost": "8 Karma de Geppeto",
         "range": "15 m",
-        "effect": "Quando alguém quebra uma promessa voluntária feita na cena, conhecida pelo Grilo e com quebra observável, perde a Reação e fica Exausto até o fim de seu próximo turno. Exausto reduz cada d20 em 1, mínimo 1, antes de escolher o maior. O gatilho não causa dano e não exige ataque.",
+        "effect": "Quando alguém quebra uma promessa voluntária feita na cena, conhecida pelo Grilo e com quebra observável, perde a Reação e fica Exausto até o fim de seu próximo turno. Exausto reduz em 1 o resultado de cada dado rolado, mínimo 1, antes de escolher ou somar os resultados. Isso vale para testes, dano, cura e recuperação. O gatilho não causa dano e não exige ataque.",
         "limits": "Promessas impostas por controle mental não ativam o poder. Exausto não se acumula consigo.",
         "construction": "Grau II: 3 Base II, 1 Reação, 2 Médio, 2 Controle secundário I = 8 Karma."
       }
@@ -151,7 +151,7 @@
     ],
     "call": 5,
     "maintenance": 2,
-    "skills": "Conjuração Vincular 1; Percepção 1; demais 0.",
+    "skills": "Conjuração 1 (Vincular); Percepção 1; demais 0.",
     "attack": {
       "name": "Fagulha de Promessa",
       "attribute": 4,
@@ -409,7 +409,7 @@
     ],
     "call": 5,
     "maintenance": 2,
-    "skills": "Conjuração Vincular 1; Atuação 1; demais 0.",
+    "skills": "Conjuração 1 (Vincular); Atuação 1; demais 0.",
     "attack": {
       "name": "Laço de Abandono",
       "attribute": 4,
@@ -426,7 +426,7 @@
         "cost": "7 Karma de Geppeto",
         "range": "Um alvo que o ouça a até 5 m",
         "effect": "Oferece receber +2 no próximo teste até o fim do próximo turno ou adiar até 5 de um dano imediato até o fim do próximo turno da vítima. Antes da escolha, anuncia que aceitar concede uma Marca de Abandono e descreve o próximo estágio. Cada nova marca exige outra aceitação voluntária.",
-        "limits": "A Reação só pode ser recuperada uma vez por rodada. Dano adiado não é reduzido, não pode ser adiado de novo e ainda chega mesmo se as marcas forem removidas.",
+        "limits": "Dano adiado não é reduzido, não pode ser adiado de novo e ainda chega mesmo se as marcas forem removidas.",
         "construction": "Grau III: 4 Base III, 1 Duas rodadas, 2 Transformação secundária II = 7 Karma."
       },
       {

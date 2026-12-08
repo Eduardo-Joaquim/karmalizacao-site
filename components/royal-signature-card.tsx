@@ -1,3 +1,4 @@
+import { effectHints } from "@/lib/effect-hints";
 import { TechniqueCost } from "@/components/technique-cost";
 import { costDisclosureHtml } from "@/lib/cost-disclosure";
 import { Crown } from "lucide-react";
@@ -16,6 +17,7 @@ export type RoyalSignatureCardProps = {
   showSource?: boolean;
   fields: SignatureField[];
   ornament?: ReactNode;
+  showEffectHints?: boolean;
   children?: ReactNode;
 };
 
@@ -28,9 +30,11 @@ const compactField = (label: string) =>
 function SignatureFields({
   fields,
   id,
+  showEffectHints,
 }: {
   fields: SignatureField[];
   id: string;
+  showEffectHints: boolean;
 }) {
   return (
     <div className="royal-signature-fields">
@@ -53,7 +57,9 @@ function SignatureFields({
           <div
             className="royal-signature-copy"
             dangerouslySetInnerHTML={{
-              __html: costDisclosureHtml(field.html),
+              __html: costDisclosureHtml(
+                showEffectHints ? effectHints(field.html) : field.html,
+              ),
             }}
           />
         </div>
@@ -73,6 +79,7 @@ export function RoyalSignatureCard({
   showSource = false,
   fields,
   ornament,
+  showEffectHints = false,
   children,
 }: RoyalSignatureCardProps) {
   const description = fields.filter((field) => /^Descrição$/.test(field.label));
@@ -133,7 +140,11 @@ export function RoyalSignatureCard({
         </div>
       )}
 
-      <SignatureFields fields={mechanics} id={id} />
+      <SignatureFields
+        fields={mechanics}
+        id={id}
+        showEffectHints={showEffectHints}
+      />
 
       {children && <div className="royal-signature-tools">{children}</div>}
 

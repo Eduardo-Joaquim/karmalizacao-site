@@ -107,13 +107,10 @@ export function ContinentalMonstersSection({ region }: { region: string }) {
                       <h4>{t.name}</h4>
                       <p>{t.description}</p>
                       <p>
-                        {t.test.includes("contra CA")
-                          ? t.test
-                          : "Ativação direta, sem rolagem de ataque"}{" "}
-                        · {t.action}
+                        {t.test} · {t.action}
                       </p>
                       <p>{t.effect}</p>
-                      {t.test.includes("contra CA") && t.dice > 0 && (
+                      {t.dice > 0 && (
                         <DiceRoller
                           label={t.name}
                           dice={t.dice}

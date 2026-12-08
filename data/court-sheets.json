@@ -76,7 +76,7 @@
         "fields": [
           {
             "label": "",
-            "html": "<p><span data-divine-grant=\"tiamat\">Outorgada por Tiamat · Entidade\nPrimordial.</span><span data-world-blessing=\"outorga-15\"></span> O\nDragão Negro é uma carapaça viva, distribuída entre placas, garras e\nasas. Euphere molda essa presença com a massa disponível; Nadir reúne\nsua matéria, plasma e Karma em uma única assinatura.</p>"
+            "html": "<p><span data-divine-grant=\"tiamat\">Outorgada por Tiamat - Entidade\nPrimordial.</span><span data-world-blessing=\"outorga-15\"></span> O\nDragão Negro é uma carapaça viva, distribuída entre placas, garras e\nasas. Euphere molda essa presença com a massa disponível; Nadir reúne\nsua matéria, plasma e Karma em uma única assinatura.</p>"
           }
         ],
         "grade": "",
@@ -135,8 +135,8 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo · alcance",
-            "html": "<p>Grau III · Principal · 8 Karma · 15 m · 2 UM</p>"
+            "label": "Ação - custo - alcance",
+            "html": "<p>Grau III - Principal - 8 Karma - 15 m - 2 UM</p>"
           },
           {
             "label": "Efeito",
@@ -151,8 +151,8 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo · alcance",
-            "html": "<p>Grau III · Principal · 9 Karma · raio de 3 m · 3 UM</p>"
+            "label": "Ação - custo - alcance",
+            "html": "<p>Grau III - Principal - 9 Karma - raio de 3 m - 3 UM</p>"
           },
           {
             "label": "Efeito",
@@ -167,12 +167,12 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo · alcance",
-            "html": "<p>Grau III · Principal · 6 Karma · corpo a corpo · 3 UM</p>"
+            "label": "Ação - custo - alcance",
+            "html": "<p>Grau III - Principal - 6 Karma - corpo a corpo - 3 UM</p>"
           },
           {
             "label": "Efeito",
-            "html": "<p>Teste: Força + Luta contra CA. Total: 2d8 de impacto e desloca 4 m.\nParcial: metade e desloca 2 m. Custo: 4 Base III, 2 Movimento secundário\nII = 6 Karma.</p>"
+            "html": "<p>Teste: Força + Luta contra CA. Total: 2d8 de dano contundente e\ndesloca 4 m. Parcial: metade e desloca 2 m. Custo: 4 Base III, 2\nMovimento secundário II = 6 Karma.</p>"
           }
         ],
         "grade": "III",
@@ -183,12 +183,12 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo · alcance",
-            "html": "<p>Grau III · Principal · 5 Karma · corpo a corpo</p>"
+            "label": "Ação - custo - alcance",
+            "html": "<p>Grau III - Principal - 5 Karma - corpo a corpo</p>"
           },
           {
             "label": "Efeito",
-            "html": "<p>Teste: Força + Luta contra CA. Total: 2d8 de impacto e empurra 2 m.\nParcial: metade do dano, sem empurrão. Custo: 4 Base III, 1 Empurrão 2 m\n= 5 Karma.</p>"
+            "html": "<p>Teste: Força + Luta contra CA. Total: 2d8 de dano contundente e\nempurra 2 m. Parcial: metade do dano, sem empurrão. Custo: 4 Base III, 1\nEmpurrão 2 m = 5 Karma.</p>"
           }
         ],
         "grade": "III",
@@ -199,12 +199,12 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo · alcance",
-            "html": "<p>Grau III · Principal · 7 Karma · raio de 2 m centrado nela;\naproximação usa Movimento normal</p>"
+            "label": "Ação - custo - alcance",
+            "html": "<p>Grau III - Principal - 7 Karma - raio de 2 m centrado nela;\naproximação usa Movimento normal</p>"
           },
           {
             "label": "Efeito",
-            "html": "<p>Teste: Força + Luta contra CA. Total: 2d8 de impacto e Derrubado.\nParcial: metade, sem queda. Custo: 4 Base III, 2 Área pequena, 1 Caído =\n7 Karma.</p>"
+            "html": "<p>Teste: Força + Luta contra CA. Total: 2d8 de dano contundente e\nCaído. Parcial: metade, sem queda. Custo: 4 Base III, 2 Área pequena, 1\nCaído = 7 Karma.</p>"
           }
         ],
         "grade": "III",
@@ -215,8 +215,8 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo · alcance",
-            "html": "<p>Grau IV · Principal · 11 Karma · 15 m</p>"
+            "label": "Ação - custo - alcance",
+            "html": "<p>Grau IV - Principal - 11 Karma - 15 m</p>"
           },
           {
             "label": "Efeito",
@@ -231,8 +231,8 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo · alcance",
-            "html": "<p>Assinatura · Grau IV · Principal · 15 Karma · centro a até 15 m, raio\nde 2 m · requer Armadura Viva · ocupa 2 UM</p>"
+            "label": "Ação - custo - alcance",
+            "html": "<p>Assinatura - Grau IV - Principal - 15 Karma - centro a até 15 m, raio\nde 2 m - requer Armadura Viva - ocupa 2 UM</p>"
           },
           {
             "label": "Efeito",
@@ -281,7 +281,7 @@
     ],
     "facts": [
       {
-        "label": "Raça · classe · posição",
+        "label": "Raça - classe - posição",
         "value": "Abissal · Especialista · chefe SS, Etapa VI"
       },
       {
@@ -356,8 +356,8 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo",
-            "html": "<p>Grau II · Principal · 5 Karma · 15 m</p>"
+            "label": "Ação - custo",
+            "html": "<p>Grau II - Principal - 5 Karma - 15 m</p>"
           },
           {
             "label": "Resolução",
@@ -372,8 +372,8 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo",
-            "html": "<p>Grau III · Principal · 8 Karma · 15 m</p>"
+            "label": "Ação - custo",
+            "html": "<p>Grau III - Principal - 8 Karma - 15 m</p>"
           },
           {
             "label": "Resolução",
@@ -388,8 +388,8 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo",
-            "html": "<p>Grau IV · Principal · 10 Karma · uma vez por cena</p>"
+            "label": "Ação - custo",
+            "html": "<p>Grau IV - Principal - 10 Karma - uma vez por cena</p>"
           },
           {
             "label": "Resolução",
@@ -404,8 +404,8 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo",
-            "html": "<p>Assinatura IV · Principal · 15 Karma · uma vez por cena</p>"
+            "label": "Ação - custo",
+            "html": "<p>Assinatura IV - Principal - 15 Karma - uma vez por cena</p>"
           },
           {
             "label": "Resolução",
@@ -420,12 +420,12 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo",
-            "html": "<p>Grau IV · Principal · 9 Karma · 15 m</p>"
+            "label": "Ação - custo",
+            "html": "<p>Grau IV - Principal - 9 Karma - 15 m</p>"
           },
           {
             "label": "Resolução",
-            "html": "<p>Espírito + Controle de Trevas contra CA. Total: 2d10 de Trevas. Pode\nencerrar Lentidão das Correntes ou vínculo da Liturgia para +1d6 depois\ndo crítico. Parcial: metade, conserva o efeito.</p>"
+            "html": "<p>Espírito + Controle de Trevas contra CA. Total: 2d10 de Trevas. Pode\nencerrar Lento aplicado por Correntes da Garganta Vazia ou vínculo da\nLiturgia para +1d6 depois do crítico. Parcial: metade, conserva o\nefeito.</p>"
           }
         ],
         "grade": "",
@@ -436,8 +436,8 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo",
-            "html": "<p>Livre antes do disparo · 8 Karma · Grau II</p>"
+            "label": "Ação - custo",
+            "html": "<p>Livre antes do disparo - 8 Karma - Grau II</p>"
           },
           {
             "label": "Resolução",
@@ -452,8 +452,8 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo",
-            "html": "<p>Livre após ataque de Pontaria · 7 Karma · Grau II</p>"
+            "label": "Ação - custo",
+            "html": "<p>Livre após ataque de Pontaria - 7 Karma - Grau II</p>"
           },
           {
             "label": "Resolução",
@@ -468,8 +468,8 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo",
-            "html": "<p>Movimento · 9 Karma · Grau III · uma vez por cena</p>"
+            "label": "Ação - custo",
+            "html": "<p>Movimento - 9 Karma - Grau III - uma vez por cena</p>"
           },
           {
             "label": "Resolução",
@@ -484,8 +484,8 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo",
-            "html": "<p>Principal · 17 Karma · Assinatura IV · uma vez por cena</p>"
+            "label": "Ação - custo",
+            "html": "<p>Principal - 17 Karma - Assinatura IV - uma vez por cena</p>"
           },
           {
             "label": "Resolução",
@@ -522,7 +522,7 @@
     ],
     "facts": [
       {
-        "label": "Classe · Etapa",
+        "label": "Classe - Etapa",
         "value": "Ocultista · V · Ranger · V"
       },
       {
@@ -583,7 +583,7 @@
         ],
         "call": 8,
         "maintenance": 3,
-        "skills": "Luta 2; Conjuração Vincular 2; demais 0.",
+        "skills": "Luta 2; Conjuração 2 (Vincular); demais 0.",
         "attack": {
           "name": "Golpe de Madeira",
           "attribute": 1,
@@ -685,7 +685,7 @@
             "action": "Reação com ordem reservada",
             "cost": "8 Karma de Geppeto",
             "range": "15 m",
-            "effect": "Quando alguém quebra uma promessa voluntária feita na cena, conhecida pelo Grilo e com quebra observável, perde a Reação e fica Exausto até o fim de seu próximo turno. Exausto reduz cada d20 em 1, mínimo 1, antes de escolher o maior. O gatilho não causa dano e não exige ataque.",
+            "effect": "Quando alguém quebra uma promessa voluntária feita na cena, conhecida pelo Grilo e com quebra observável, perde a Reação e fica Exausto até o fim de seu próximo turno. Exausto reduz em 1 o resultado de cada dado rolado, mínimo 1, antes de escolher ou somar os resultados. Isso vale para testes, dano, cura e recuperação. O gatilho não causa dano e não exige ataque.",
             "limits": "Promessas impostas por controle mental não ativam o poder. Exausto não se acumula consigo.",
             "construction": "Grau II: 3 Base II, 1 Reação, 2 Médio, 2 Controle secundário I = 8 Karma."
           }
@@ -717,7 +717,7 @@
         ],
         "call": 5,
         "maintenance": 2,
-        "skills": "Conjuração Vincular 1; Percepção 1; demais 0.",
+        "skills": "Conjuração 1 (Vincular); Percepção 1; demais 0.",
         "attack": {
           "name": "Fagulha de Promessa",
           "attribute": 4,
@@ -975,7 +975,7 @@
         ],
         "call": 5,
         "maintenance": 2,
-        "skills": "Conjuração Vincular 1; Atuação 1; demais 0.",
+        "skills": "Conjuração 1 (Vincular); Atuação 1; demais 0.",
         "attack": {
           "name": "Laço de Abandono",
           "attribute": 4,
@@ -992,7 +992,7 @@
             "cost": "7 Karma de Geppeto",
             "range": "Um alvo que o ouça a até 5 m",
             "effect": "Oferece receber +2 no próximo teste até o fim do próximo turno ou adiar até 5 de um dano imediato até o fim do próximo turno da vítima. Antes da escolha, anuncia que aceitar concede uma Marca de Abandono e descreve o próximo estágio. Cada nova marca exige outra aceitação voluntária.",
-            "limits": "A Reação só pode ser recuperada uma vez por rodada. Dano adiado não é reduzido, não pode ser adiado de novo e ainda chega mesmo se as marcas forem removidas.",
+            "limits": "Dano adiado não é reduzido, não pode ser adiado de novo e ainda chega mesmo se as marcas forem removidas.",
             "construction": "Grau III: 4 Base III, 1 Duas rodadas, 2 Transformação secundária II = 7 Karma."
           },
           {
@@ -1024,7 +1024,7 @@
         "fields": [
           {
             "label": "",
-            "html": "<p>Conjuração Vincular 2 com Presença, Canalização de Karma 2 com\nEspírito, Reflexos 2, Ocultismo 2 e Tática 2. Demais 0.</p>"
+            "html": "<p>Conjuração 2 (Vincular) com Presença, Canalização de Karma 2 com\nEspírito, Reflexos 2, Ocultismo 2 e Tática 2. Demais 0.</p>"
           }
         ],
         "grade": "",
@@ -1095,7 +1095,7 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Vida · CA",
+            "label": "Vida - CA",
             "html": "<p>45 · 25</p>"
           },
           {
@@ -1104,7 +1104,7 @@
           },
           {
             "label": "Função",
-            "html": "<p>O Menino de Madeira · Grau IV.</p>"
+            "html": "<p>O Menino de Madeira - Grau IV.</p>"
           }
         ],
         "grade": "",
@@ -1115,7 +1115,7 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Vida · CA",
+            "label": "Vida - CA",
             "html": "<p>17 · 19</p>"
           },
           {
@@ -1124,7 +1124,7 @@
           },
           {
             "label": "Função",
-            "html": "<p>A Consciência · Grau II.</p>"
+            "html": "<p>A Consciência - Grau II.</p>"
           }
         ],
         "grade": "",
@@ -1135,7 +1135,7 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Vida · CA",
+            "label": "Vida - CA",
             "html": "<p>29 · 21</p>"
           },
           {
@@ -1144,7 +1144,7 @@
           },
           {
             "label": "Função",
-            "html": "<p>A Promessa · Grau III.</p>"
+            "html": "<p>A Promessa - Grau III.</p>"
           }
         ],
         "grade": "",
@@ -1155,7 +1155,7 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Vida · CA",
+            "label": "Vida - CA",
             "html": "<p>24 · 19</p>"
           },
           {
@@ -1164,7 +1164,7 @@
           },
           {
             "label": "Função",
-            "html": "<p>O Ladrão de Voz · Grau II.</p>"
+            "html": "<p>O Ladrão de Voz - Grau II.</p>"
           }
         ],
         "grade": "",
@@ -1175,7 +1175,7 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Vida · CA",
+            "label": "Vida - CA",
             "html": "<p>24 · 19</p>"
           },
           {
@@ -1184,7 +1184,7 @@
           },
           {
             "label": "Função",
-            "html": "<p>A Negociadora · Grau II.</p>"
+            "html": "<p>A Negociadora - Grau II.</p>"
           }
         ],
         "grade": "",
@@ -1195,7 +1195,7 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Vida · CA",
+            "label": "Vida - CA",
             "html": "<p>56 · 23</p>"
           },
           {
@@ -1204,7 +1204,7 @@
           },
           {
             "label": "Função",
-            "html": "<p>O Ventre do Mundo · Grau IV.</p>"
+            "html": "<p>O Ventre do Mundo - Grau IV.</p>"
           }
         ],
         "grade": "",
@@ -1215,7 +1215,7 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Vida · CA",
+            "label": "Vida - CA",
             "html": "<p>29 · 21</p>"
           },
           {
@@ -1224,7 +1224,7 @@
           },
           {
             "label": "Função",
-            "html": "<p>O Convite ao Abandono · Grau III.</p>"
+            "html": "<p>O Convite ao Abandono - Grau III.</p>"
           }
         ],
         "grade": "",
@@ -1248,7 +1248,7 @@
         "fields": [
           {
             "label": "",
-            "html": "<p>Silêncio interrompe comandos. Na segunda fase, Investigação ou\nOcultismo CD 18 revela um fio mestre: CA 12, Vida 8. Rompê-lo reduz as\nordens habituais de três para duas até Geppeto gastar Principal para\nrepará-lo. Só um fio fica exposto por vez.</p>"
+            "html": "<p>Geppeto, quando estiver Silenciado, não pode dar comandos audíveis.\nNa segunda fase, Investigação ou Ocultismo CD 18 revela um fio mestre:\nCA 12, Vida 8. Rompê-lo reduz as ordens habituais de três para duas até\nGeppeto gastar Principal para repará-lo. Só um fio fica exposto por\nvez.</p>"
           }
         ],
         "grade": "",
@@ -1281,7 +1281,7 @@
     ],
     "facts": [
       {
-        "label": "Classe · posição",
+        "label": "Classe - posição",
         "value": "Invocador · chefe S, Etapa V"
       }
     ]
@@ -1446,7 +1446,7 @@
     ],
     "facts": [
       {
-        "label": "Raça · classe · posição",
+        "label": "Raça - classe - posição",
         "value": "Vampiro · Ladrão com prática Elementalista · chefe S, Etapa V"
       },
       {
@@ -1525,8 +1525,8 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo",
-            "html": "<p>Grau III · Principal · 5 Karma · corpo a corpo</p>"
+            "label": "Ação - custo",
+            "html": "<p>Grau III - Principal - 5 Karma - corpo a corpo</p>"
           },
           {
             "label": "Efeito",
@@ -1541,8 +1541,8 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo",
-            "html": "<p>Grau IV · Movimento · 10 Karma</p>"
+            "label": "Ação - custo",
+            "html": "<p>Grau IV - Movimento - 10 Karma</p>"
           },
           {
             "label": "Efeito",
@@ -1557,8 +1557,8 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo",
-            "html": "<p>Grau IV · Principal · 15 Karma · 15 m, raio de 3 m</p>"
+            "label": "Ação - custo",
+            "html": "<p>Grau IV - Principal - 15 Karma - 15 m, raio de 3 m</p>"
           },
           {
             "label": "Efeito",
@@ -1573,12 +1573,12 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo",
-            "html": "<p>Grau III · Principal · 7 Karma · uma vez por fase</p>"
+            "label": "Ação - custo",
+            "html": "<p>Grau III - Principal - 7 Karma - uma vez por fase</p>"
           },
           {
             "label": "Efeito",
-            "html": "<p>Até dois cativos em altares recebem vínculos visíveis, CA 18 e Vida\n5. No início do próximo turno, faça uma única rolagem de ataque contra\ncada cativo ainda vinculado, que causa 2d10 de Terra no total, metade no\nparcial. Principal e Atletismo, Sobrevivência ou Canalização CD 18\nrompem um vínculo. Custo: 4 Base III, 2 Dois alvos, 2 Médio, -1 Preparo\nanunciado = 7 Karma.</p>"
+            "html": "<p>Até dois cativos em altares recebem vínculos visíveis, CA 18 e Vida\n5. No início do próximo turno, faça uma única rolagem de ataque contra\ncada cativo ainda vinculado, que causa 2d10 de Terra no total, metade no\nparcial. Uma Ação Principal permite tentar romper um vínculo, CD 18, com\nForça + Atletismo, Intelecto + Sobrevivência ou Espírito + Canalização\nde Karma. Custo: 4 Base III, 2 Dois alvos, 2 Médio, -1 Preparo anunciado\n= 7 Karma.</p>"
           }
         ],
         "grade": "III",
@@ -1589,12 +1589,12 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo",
-            "html": "<p>Grau IV · Principal · 19 Karma · segunda fase · uma vez por cena</p>"
+            "label": "Ação - custo",
+            "html": "<p>Grau IV - Principal - 19 Karma - segunda fase - uma vez por cena</p>"
           },
           {
             "label": "Efeito",
-            "html": "<p>Por três rodadas, raízes em raio de 10 m tornam o chão difícil para\ninimigos. Terminar o turno sem mover 3 m concede Torpor; mover 3 m\nremove uma marca. Uma marca: −3 m. Duas: Imobilizado e um dado a menos.\nUma ação de Movimento remove todas as marcas. O Santuário não causa dano\nnem suprime a Principal. Custo: 6 Base IV, 6 Área grande, 2 Três\nrodadas, 2 Poupar aliados, 3 Controle secundário III = 19 Karma.</p>"
+            "html": "<p>Por três rodadas, raízes em raio de 10 m tornam o chão difícil para\ninimigos. Ao fim do turno, cada inimigo na área que tenha se deslocado\nmenos de 3 m ganha uma marca de Torpor (máximo 2). Percorrer 3 m no\nturno remove uma marca ao fim dele. Uma marca reduz o Deslocamento em 3\nm, mínimo 0. Com duas, a vítima fica Imobilizada e rola um d20 a menos\nnos testes (mínimo 1d20) enquanto conservar ambas. Ela pode gastar uma\nAção de Movimento para se livrar de todas as marcas sem sair do lugar,\nmesmo Imobilizada. As marcas e seus efeitos expiram com o Santuário.\nCusto: 6 Base IV, 6 Área grande, 2 Três rodadas, 2 Poupar aliados, 3\nControle secundário III = 19 Karma.</p>"
           }
         ],
         "grade": "IV",
@@ -1605,8 +1605,8 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo",
-            "html": "<p>Grau I · Reação · 3 Karma</p>"
+            "label": "Ação - custo",
+            "html": "<p>Grau I - Reação - 3 Karma</p>"
           },
           {
             "label": "Efeito",
@@ -1621,8 +1621,8 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo",
-            "html": "<p>Grau I · Reação · 3 Karma</p>"
+            "label": "Ação - custo",
+            "html": "<p>Grau I - Reação - 3 Karma</p>"
           },
           {
             "label": "Efeito",
@@ -1671,7 +1671,7 @@
     ],
     "facts": [
       {
-        "label": "Posição · porte",
+        "label": "Posição - porte",
         "value": "Chefe S · Etapa V · 3 m"
       },
       {
@@ -1734,8 +1734,8 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo",
-            "html": "<p>Grau III · 5 Karma</p>"
+            "label": "Ação - custo",
+            "html": "<p>Grau III - 5 Karma</p>"
           },
           {
             "label": "Resolução",
@@ -1750,8 +1750,8 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo",
-            "html": "<p>Grau II · 8 Karma</p>"
+            "label": "Ação - custo",
+            "html": "<p>Grau II - 8 Karma</p>"
           },
           {
             "label": "Resolução",
@@ -1766,8 +1766,8 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo",
-            "html": "<p>Grau IV · 13 Karma</p>"
+            "label": "Ação - custo",
+            "html": "<p>Grau IV - 13 Karma</p>"
           },
           {
             "label": "Resolução",
@@ -1782,8 +1782,8 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo",
-            "html": "<p>Grau IV · 13 Karma</p>"
+            "label": "Ação - custo",
+            "html": "<p>Grau IV - 13 Karma</p>"
           },
           {
             "label": "Resolução",
@@ -1798,8 +1798,8 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo",
-            "html": "<p>Grau III · 7 Karma</p>"
+            "label": "Ação - custo",
+            "html": "<p>Grau III - 7 Karma</p>"
           },
           {
             "label": "Resolução",
@@ -1814,12 +1814,12 @@
         "kind": "ability",
         "fields": [
           {
-            "label": "Ação · custo",
-            "html": "<p>Grau IV · 15 Karma</p>"
+            "label": "Ação - custo",
+            "html": "<p>Grau IV - 15 Karma</p>"
           },
           {
             "label": "Resolução",
-            "html": "<p>Principal; uma vez por cena; centro a 15 m, raio 5 m; paga também 1\nCarga e faz Controle da Corrupção CD 16 + Carga efetiva após incremento.\nControle da Corrupção contra cada CA: total 3d8 corrupto e Cego até o\ninício do próximo turno dela; parcial metade e −2 ao próximo ataque\nvisual; falha nada. Atinge aliados, pode ser dispersa por vento forte e\nnão cancela técnicas alheias. Não existe execução automática. Custo: 6\nBase IV, 2 Médio, 4 Área média, 3 Controle secundário III = 15\nKarma.</p>"
+            "html": "<p>Principal; uma vez por cena; centro a 15 m, raio 5 m; paga também 1\nCarga efetiva e faz o Teste de Controle imediatamente, CD 14 + Carga\nefetiva após o pagamento + temporárias aplicáveis. Controle da Corrupção\ncontra cada CA: total 3d8 corrupto e Cego até o início do próximo turno\ndela; parcial metade e −2 ao próximo ataque visual; falha nada. Atinge\naliados, pode ser dispersa por vento forte e não cancela técnicas\nalheias. Não existe execução automática. Custo: 6 Base IV, 2 Médio, 4\nÁrea média, 3 Controle secundário III = 15 Karma.</p>"
           }
         ],
         "grade": "IV",
@@ -1864,7 +1864,7 @@
     ],
     "facts": [
       {
-        "label": "Classe · Etapa · ranque",
+        "label": "Classe - Etapa - ranque",
         "value": "Assassina · V · S"
       },
       {
@@ -1876,7 +1876,7 @@
         "value": "Água, Terra e Vento"
       },
       {
-        "label": "Subdobra",
+        "label": "Expressão elemental",
         "value": "Miasma Carmesim"
       },
       {
@@ -1931,7 +1931,7 @@
         "fields": [
           {
             "label": "",
-            "html": "<p>Medicina 2, Controle da Corrupção 2, Resistência à Corrupção 2,\nCanalização de Karma 2 e Ocultismo 2; Reflexos 1. Demais 0.</p>"
+            "html": "<p>Medicina 2, Controle da Corrupção 2, Canalização de Karma 2 e\nOcultismo 2; Reflexos 1. Demais 0.</p>"
           }
         ],
         "grade": "",
@@ -1955,7 +1955,7 @@
         "fields": [
           {
             "label": "",
-            "html": "<p>Subdobra avançada de Terra que molda ferramentas, barreiras e\nconstruções animadas. A Corrupção grava memórias na matéria. As cópias\nnão possuem alma.</p>"
+            "html": "<p>Expressão própria de Terra que molda ferramentas, barreiras e\nconstruções animadas. A Corrupção grava memórias na matéria. As cópias\nnão possuem alma.</p>"
           }
         ],
         "grade": "",
@@ -1967,7 +1967,7 @@
         "fields": [
           {
             "label": "",
-            "html": "<p>Principal, 11 Karma e 1 Carga, 15 m. Um acerto pessoal anterior\npermite marcar o Karma da vítima; a marca concede uma leitura no turno\nseguinte. Cada ativação revela um terço das memórias acessíveis.\nResistência espiritual à Corrupção CD 20 evita as penalidades; a leitura\nainda ocorre pelo Voto O Direito de Conhecer. Falha deixa Abalado e pode\ncausar 1d6 mental; a terceira leitura acrescenta 1d8 mental e\nDesorientado até o fim do próximo turno. Romper a marca exige Principal\ne resistência espiritual CD 18. <strong>Composição de Karma:</strong> 6\nBase IV, 2 Médio, 3 Controle secundário III = 11 Karma.</p>"
+            "html": "<p>Principal, 11 Karma e 1 Carga, 15 m. Um acerto pessoal anterior\npermite marcar o Karma da vítima; a marca concede uma leitura no turno\nseguinte. Cada ativação revela um terço das memórias acessíveis.\nEspírito + Ocultismo CD 20 evita as penalidades; a leitura ainda ocorre\npelo Voto O Direito de Conhecer. Falha deixa Abalado e pode causar 1d6\nmental; a terceira leitura acrescenta 1d8 mental e Desorientado até o\nfim do próximo turno. Romper a marca exige Principal e Espírito +\nOcultismo CD 18. <strong>Composição de Karma:</strong> 6 Base IV, 2\nMédio, 3 Controle secundário III = 11 Karma.</p>"
           }
         ],
         "grade": "IV",
@@ -2015,7 +2015,7 @@
         "fields": [
           {
             "label": "",
-            "html": "<p>Principal, 19 Karma e 2 Cargas; exige um terço de memória registrado,\nraio 10 m, três rodadas. Inimigos perdem 2 m de deslocamento. Alvos\nmarcados resistem à Corrupção CD 20 no início do turno: sucesso evita o\nefeito mental; falha impõe −2 no próximo teste sobrenatural, mais −2 m\nde movimento e 1d6 mental. Movimento de Maélia concede uma vez por\nrodada 6 de escudo temporário a uma construção, pagando 3 Karma por\nconcessão. Reação permite trocar de posição com um clone, uma vez por\nrodada. Duas bonecas-âncora, CA 12 e Vida 8 cada, sustentam a casa;\ndestruir ambas a encerra. A boneca azul de Eron nunca é uma dessas\nâncoras. <strong>Composição de Karma:</strong> 6 Base IV, 6 Área grande,\n2 Três rodadas, 2 Seleção de aliados, 3 Controle secundário III = 19\nKarma.</p>"
+            "html": "<p>Principal, 19 Karma e 2 Cargas; exige um terço de memória registrado,\nraio 10 m, três rodadas. Inimigos perdem 2 m de deslocamento. No início\ndo próprio turno, cada alvo marcado testa Espírito + Ocultismo CD 20:\nsucesso evita o efeito mental; falha impõe −2 no próximo teste\nsobrenatural, mais −2 m de movimento e 1d6 mental. Movimento de Maélia\nconcede uma vez por rodada 6 de escudo temporário a uma construção,\npagando 3 Karma por concessão. Reação permite trocar de posição com um\nclone, uma vez por rodada. Duas bonecas-âncora, CA 12 e Vida 8 cada,\nsustentam a casa; destruir ambas a encerra. A boneca azul de Eron nunca\né uma dessas âncoras. <strong>Composição de Karma:</strong> 6 Base IV, 6\nÁrea grande, 2 Três rodadas, 2 Seleção de aliados, 3 Controle secundário\nIII = 19 Karma.</p>"
           }
         ],
         "grade": "IV",
@@ -2051,7 +2051,7 @@
         "fields": [
           {
             "label": "",
-            "html": "<p>Com 60 Vida ou menos, Maélia pode usar Principal, 13 Karma e 2 Cargas\ne teste de Controle CD 14 + Carga efetiva para assumir a Mãe do Vazio.\nSe a boneca azul for tomada contra sua vontade, a transformação é\nimediata, sem ação ou teste, e ela perde o controle consciente. A forma\nconcede +2 Presença e Espírito, CA 25 e redução 3 contra dano não\ndivino. Costuras do Nunca Mais usa Reação e 1 Carga após a destruição de\num clone; o responsável resiste à imobilização com CD 18. Recuperar a\nboneca permite teste de controle CD 20 no início do turno para retomar a\nconsciência. Nenhuma transformação restaura reservas.</p>"
+            "html": "<p>Com 60 Vida ou menos, Maélia pode usar Principal, 13 Karma e 2 Cargas\ne Teste de Controle comum (CD 12 + Carga efetiva + temporárias\nelegíveis) para assumir a Mãe do Vazio. Se a boneca azul for tomada\ncontra sua vontade, a transformação é imediata, sem ação ou teste, e ela\nperde o controle consciente. A forma concede +2 Presença e Espírito, CA\n25 e redução 3 contra dano não divino. Costuras do Nunca Mais usa Reação\ne 1 Carga após a destruição de um clone; o responsável resiste à\nimobilização com CD 18. Recuperar a boneca permite teste de controle CD\n20 no início do turno para retomar a consciência. Nenhuma transformação\nrestaura reservas.</p>"
           }
         ],
         "grade": "",
@@ -2063,7 +2063,7 @@
         "fields": [
           {
             "label": "",
-            "html": "<p>A Matriz Corrupta usa CD 16 + Carga efetiva, após incrementar o\nmedidor. A boneca azul ancora a consciência. Transformação voluntária e\nRuptura do medidor têm gatilhos distintos. Reflexos de Argila copia uma\ntécnica I–III elegível, com uma Principal de Maélia e custo\noriginal.</p>"
+            "html": "<p>Técnicas da Matriz Corrupta usam CD 14 + Carga efetiva após o\npagamento + temporárias aplicáveis. A boneca azul ancora a consciência.\nTransformação voluntária e Ruptura do medidor têm gatilhos distintos.\nReflexos de Argila copia uma técnica I–III elegível, com uma Principal\nde Maélia e custo original.</p>"
           }
         ],
         "grade": "",
@@ -2084,7 +2084,7 @@
     ],
     "facts": [
       {
-        "label": "Classe · posição",
+        "label": "Classe - posição",
         "value": "Samaritano · chefe S, Etapa V"
       },
       {
@@ -2128,7 +2128,7 @@
         "fields": [
           {
             "label": "",
-            "html": "<p>Luta 2 e Atletismo 2: maior de 4d20 +5 com Força. Reflexos 2: maior\nde 4d20 +5 com Agilidade. Medicina, Religião, Ocultismo, História,\nInvestigação e Percepção 2: maior de 5d20 +8 com Intelecto, incluindo\nAnalítico. Persuasão, Enganação e Intimidação 2: maior de 5d20 +5 com\nPresença. Canalização de Karma, Resistência à Corrupção, Controle\nElemental e Manifestação de Bênção 3: maior de 5d20 +10 com Espírito.\nComunhão Divina, Controle da Corrupção e Conjuração Vincular 3: maior de\n5d20 +10 com Presença; o vínculo usa Conjuração. Demais perícias no\nnível 1 (+2), com a reserva do Atributo pertinente. Analítico só se\naplica a testes mentais ou sociais treinados efetivamente regidos por\nIntelecto, nunca ao dano, à cura ou às fontes de Presença.</p>"
+            "html": "<p>Luta 2 e Atletismo 2: maior de 4d20 +5 com Força. Reflexos 2: maior\nde 4d20 +5 com Agilidade. Medicina, Religião, Ocultismo, História,\nInvestigação e Percepção 2: maior de 5d20 +8 com Intelecto, incluindo\nAnalítico. Persuasão, Enganação e Intimidação 2: maior de 5d20 +5 com\nPresença. Canalização de Karma e Manifestação de Bênção 3: maior de 5d20\n+10 com Espírito. Comunhão Divina, Controle da Corrupção e Conjuração 3:\nmaior de 5d20 +10 com Presença. Demais perícias no nível 1 (+2), com a\nreserva do Atributo pertinente. Analítico só se aplica a testes mentais\nou sociais treinados efetivamente regidos por Intelecto, nunca ao dano,\nà cura ou às fontes de Presença.</p>"
           }
         ],
         "grade": "",
@@ -2188,7 +2188,7 @@
         "fields": [
           {
             "label": "",
-            "html": "<p><span data-divine-grant=\"tecela-exterior\">Outorgada pela Tecelã\nExterior · Entidade Exterior.</span><span\ndata-world-blessing=\"outorga-16\"></span> Bênção de uma entidade\nexterior, regida por Espírito + Manifestação de Bênção. Os fios costuram\ncarne e conduzem energia. Seus efeitos corruptos usam técnicas e custos\npróprios. A bênção não concede a autoridade da Santa legítima,\nressurreição automática ou controle permanente sobre quem foi\ncurado.</p>"
+            "html": "<p><span data-divine-grant=\"tecela-exterior\">Outorgada pela Tecelã\nExterior - Entidade Exterior.</span><span\ndata-world-blessing=\"outorga-16\"></span> Bênção de uma entidade\nexterior, regida por Espírito + Manifestação de Bênção. Os fios costuram\ncarne e conduzem energia. Seus efeitos corruptos usam técnicas e custos\npróprios. A bênção não concede a autoridade da Santa legítima,\nressurreição automática ou controle permanente sobre quem foi\ncurado.</p>"
           }
         ],
         "grade": "",
@@ -2260,7 +2260,7 @@
         "fields": [
           {
             "label": "",
-            "html": "<p>Agulha da Providência, Livre e 0,5 Carga adicional após Total de\nLinha da Mentira que imobilize a até 10 m. Uma vez por cena. Controle CD\n15; falha gasta Carga e conserva a duração normal. Vitória sustenta a\nImobilização por até duas rodadas. No início do turno do alvo, Espírito\n+ Resistência à Corrupção igual ou superior ao Controle rompe o fio.\nPerder a linha de efeito, ultrapassar 10 m ou inconsciência encerra a\nruna.</p>"
+            "html": "<p>Agulha da Providência, Livre e 0,5 Carga adicional após Total de\nLinha da Mentira que imobilize a até 10 m. Uma vez por cena. Controle CD\n15; falha gasta Carga e conserva a duração normal. Vitória sustenta a\nImobilização por até duas rodadas. No início do turno do alvo, Espírito\n+ Ocultismo igual ou superior ao Controle rompe o fio. Perder a linha de\nefeito, ultrapassar 10 m ou inconsciência encerra a runa.</p>"
           }
         ],
         "grade": "",
@@ -2296,7 +2296,7 @@
         "fields": [
           {
             "label": "",
-            "html": "<p>Técnicas que custam Cargas exigem Controle da Corrupção, maior de\n5d20 +10, contra a CD indicada. Este teste não substitui o ataque ou a\noposição do efeito. Em falha, o custo é perdido e a técnica não produz\nseu efeito; aplicam-se as consequências de falha de Controle da\nCorrupção. Não some o treinamento de Resistência à Corrupção ao de\nControle. Os custos abaixo são finais; ampliar uma técnica exige uma\nopção de ampliação expressamente permitida pelo livro, sem gerar efeitos\ngratuitos.</p>"
+            "html": "<p>Técnicas que custam Cargas exigem Controle da Corrupção, maior de\n5d20 +10, contra a CD indicada. Este teste não substitui o ataque ou a\noposição do efeito. Em falha, o custo é perdido e a técnica não produz\nseu efeito; aplicam-se as consequências de falha de Controle da\nCorrupção. As CDs fixas e a Carga fracionada são próprias do repertório\nda Falsa Santa. Os custos abaixo são finais; ampliar uma técnica exige\numa opção de ampliação expressamente permitida pelo livro, sem gerar\nefeitos gratuitos.</p>"
           }
         ],
         "grade": "",
@@ -2320,7 +2320,7 @@
         "fields": [
           {
             "label": "Uso",
-            "html": "<p>Grau IV · Bênção · Principal · 6 Karma · toque, até 2 m ·\ninstantânea</p>"
+            "html": "<p>Grau IV - Bênção - Principal - 6 Karma - toque, até 2 m - instantânea</p>"
           },
           {
             "label": "Resolução",
@@ -2340,7 +2340,7 @@
         "fields": [
           {
             "label": "Uso",
-            "html": "<p>Grau II · Bênção · Principal · 5 Karma · um alvo a até 15 m</p>"
+            "html": "<p>Grau II - Bênção - Principal - 5 Karma - um alvo a até 15 m</p>"
           },
           {
             "label": "Resolução",
@@ -2360,7 +2360,7 @@
         "fields": [
           {
             "label": "Uso",
-            "html": "<p>Grau IV · Corrupção · Principal · 11 Karma e 0,5 Carga · um ser vivo\na até 15 m · Controle CD 16</p>"
+            "html": "<p>Grau IV - Corrupção - Principal - 11 Karma e 0,5 Carga - um ser vivo\na até 15 m - Controle CD 16</p>"
           },
           {
             "label": "Resolução",
@@ -2380,7 +2380,7 @@
         "fields": [
           {
             "label": "Uso",
-            "html": "<p>Grau IV · Corrupção · Reação · 13 Karma e 0,5 Carga · uma criatura a\naté 15 m · Controle CD 13 · duas rodadas</p>"
+            "html": "<p>Grau IV - Corrupção - Reação - 13 Karma e 0,5 Carga - uma criatura a\naté 15 m - Controle CD 13 - duas rodadas</p>"
           },
           {
             "label": "Resolução",
@@ -2400,15 +2400,15 @@
         "fields": [
           {
             "label": "Uso",
-            "html": "<p>Grau III · Corrupção · Principal · 10 Karma e 0,5 Carga · um alvo a\naté 20 m · Controle CD 13</p>"
+            "html": "<p>Grau III - Corrupção - Principal - 10 Karma e 0,5 Carga - um alvo a\naté 20 m - Controle CD 13</p>"
           },
           {
             "label": "Resolução",
-            "html": "<p>Após o Controle, ataque com maior de 5d20 +10 contra CA. Total: 3d6\nde dano corrupto e uma condição escolhida na declaração: Cego,\nImobilizado ou Desorientado. Parcial: metade do dano, sem condição. Os\nfios costuram uma percepção falsa sobre o corpo.</p>"
+            "html": "<p>Após o Controle, ataque com maior de 5d20 +10 contra CA. Total: 3d6\nde dano corrupto e um efeito escolhido na declaração: Cego, Imobilizado\nou −2 no próximo teste do alvo. Parcial: metade do dano, sem condição.\nOs fios costuram uma percepção falsa sobre o corpo.</p>"
           },
           {
             "label": "Limites",
-            "html": "<p>A condição termina no início do próximo turno da Falsa Santa.\nDesorientado impõe −2 somente ao próximo teste feito nesse período,\nsendo consumido ao aplicá-lo. Condições iguais não se acumulam;\nImobilizado impede deslocamento, não todas as ações. Custo: 4 Base III,\n4 Longo, 2 Controle secundário II = 10 Karma.</p>"
+            "html": "<p>O efeito termina no início do próximo turno da Falsa Santa. A\npenalidade de −2 é consumida pelo primeiro teste e não se acumula\nconsigo mesma. Use as regras do Capítulo 7 para Cego e Imobilizado.\nCusto: 4 Base III, 4 Longo, 2 Controle secundário II = 10 Karma.</p>"
           }
         ],
         "grade": "III",
@@ -2420,7 +2420,7 @@
         "fields": [
           {
             "label": "Uso",
-            "html": "<p>Grau III · Corrupção · Principal · 9 Karma e 0,5 Carga · um alvo a\naté 20 m · Controle CD 12</p>"
+            "html": "<p>Grau III - Corrupção - Principal - 9 Karma e 0,5 Carga - um alvo a\naté 20 m - Controle CD 12</p>"
           },
           {
             "label": "Resolução",
@@ -2440,7 +2440,7 @@
         "fields": [
           {
             "label": "Uso",
-            "html": "<p>Grau IV · Divino · Principal · 11 Karma · alvo a até 30 m ou passagem\nde até 15 m</p>"
+            "html": "<p>Grau IV - Divino - Principal - 11 Karma - alvo a até 30 m ou passagem\nde até 15 m</p>"
           },
           {
             "label": "Resolução",
@@ -2460,7 +2460,7 @@
         "fields": [
           {
             "label": "Uso",
-            "html": "<p>Grau IV · Divino · Principal · 15 Karma · linha de até 20 m por 3 m a\npartir da Falsa Santa</p>"
+            "html": "<p>Grau IV - Divino - Principal - 15 Karma - linha de até 20 m por 3 m a\npartir da Falsa Santa</p>"
           },
           {
             "label": "Resolução",
@@ -2480,7 +2480,7 @@
         "fields": [
           {
             "label": "Uso",
-            "html": "<p>Grau III · Divino · Principal · 11 Karma · um alvo a até 30 m</p>"
+            "html": "<p>Grau III - Divino - Principal - 11 Karma - um alvo a até 30 m</p>"
           },
           {
             "label": "Resolução",
@@ -2500,7 +2500,7 @@
         "fields": [
           {
             "label": "Uso",
-            "html": "<p>Grau IV · Divino · Principal · 17 Karma · raio de 5 m, centro a até\n20 m</p>"
+            "html": "<p>Grau IV - Divino - Principal - 17 Karma - raio de 5 m, centro a até\n20 m</p>"
           },
           {
             "label": "Resolução",
@@ -2520,7 +2520,7 @@
         "fields": [
           {
             "label": "Uso",
-            "html": "<p>Grau IV · Divino · Principal · 17 Karma · até três criaturas\nvoluntárias a até 20 m · uma vez por cena</p>"
+            "html": "<p>Grau IV - Divino - Principal - 17 Karma - até três criaturas\nvoluntárias a até 20 m - uma vez por cena</p>"
           },
           {
             "label": "Resolução",
@@ -2540,11 +2540,11 @@
         "fields": [
           {
             "label": "Uso",
-            "html": "<p>Assinatura corrupta · Grau V · Principal · 21 Karma e 0,5 Carga · um\nser vivo a até 10 m · Controle CD 19 · ápice da cena</p>"
+            "html": "<p>Assinatura corrupta - Grau V - Principal - 21 Karma e 0,5 Carga - um\nser vivo a até 10 m - Controle CD 19 - ápice da cena</p>"
           },
           {
             "label": "Resolução",
-            "html": "<p>Em sucesso no Controle, um alvo voluntário recupera 3d10 Vida,\nregenera partes corporais perdidas ; a reconstrução restaura tecidos e\nmembros, mas não remove maldições ou outras condições por uma terceira\nfunção. Contra alvo involuntário, primeiro oponha Presença + Controle da\nCorrupção (maior de 5d20 +10) a Espírito + Resistência à Corrupção do\nalvo: somente se superar, aplica a reconstrução e assume controle\ncorporal por até duas rodadas. No início de cada turno da vítima, repita\nessa oposição; empate ou vitória da vítima encerra o controle antes de\nagir.</p>"
+            "html": "<p>Em sucesso no Controle, um alvo voluntário recupera 3d10 Vida,\nregenera partes corporais perdidas ; a reconstrução restaura tecidos e\nmembros, mas não remove maldições ou outras condições por uma terceira\nfunção. Contra alvo involuntário, primeiro oponha Presença + Controle da\nCorrupção (maior de 5d20 +10) a Espírito + Ocultismo do alvo: somente se\nsuperar, aplica a reconstrução e assume controle corporal por até duas\nrodadas. No início de cada turno da vítima, repita essa oposição; empate\nou vitória da vítima encerra o controle antes de agir.</p>"
           },
           {
             "label": "Limites",
@@ -2560,7 +2560,7 @@
         "fields": [
           {
             "label": "Uso",
-            "html": "<p>Assinatura divina · Grau V · Principal · 23 Karma · centro visível a\naté 30 m · raio de 10 m · ápice da cena</p>"
+            "html": "<p>Assinatura divina - Grau V - Principal - 23 Karma - centro visível a\naté 30 m - raio de 10 m - ápice da cena</p>"
           },
           {
             "label": "Resolução",
@@ -2587,7 +2587,7 @@
         "cost": ""
       },
       {
-        "title": "I · Soberba",
+        "title": "I - Soberba",
         "kind": "ability",
         "fields": [
           {
@@ -2603,7 +2603,7 @@
         "cost": ""
       },
       {
-        "title": "II · Avareza",
+        "title": "II - Avareza",
         "kind": "ability",
         "fields": [
           {
@@ -2619,7 +2619,7 @@
         "cost": ""
       },
       {
-        "title": "III · Luxúria",
+        "title": "III - Luxúria",
         "kind": "ability",
         "fields": [
           {
@@ -2635,7 +2635,7 @@
         "cost": ""
       },
       {
-        "title": "IV · Inveja",
+        "title": "IV - Inveja",
         "kind": "ability",
         "fields": [
           {
@@ -2651,7 +2651,7 @@
         "cost": ""
       },
       {
-        "title": "V · Gula",
+        "title": "V - Gula",
         "kind": "ability",
         "fields": [
           {
@@ -2667,7 +2667,7 @@
         "cost": ""
       },
       {
-        "title": "VI · Ira",
+        "title": "VI - Ira",
         "kind": "ability",
         "fields": [
           {
@@ -2683,7 +2683,7 @@
         "cost": ""
       },
       {
-        "title": "VII · Preguiça",
+        "title": "VII - Preguiça",
         "kind": "ability",
         "fields": [
           {
@@ -2701,11 +2701,11 @@
     ],
     "facts": [
       {
-        "label": "Raça · classe · posição",
+        "label": "Raça - classe - posição",
         "value": "Raça desconhecida; aparência humana · Suporte, Curandeiro · Etapa Kármica · ranque Kármico · senhora da Corte"
       },
       {
-        "label": "Cargas de Corrupção · PD",
+        "label": "Cargas de Corrupção - PD",
         "value": "10 · 10"
       },
       {

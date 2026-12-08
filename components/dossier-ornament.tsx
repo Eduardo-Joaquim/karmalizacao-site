@@ -366,6 +366,350 @@ const themes: Record<string, Theme> = {
       "hourglass",
     ],
   },
+  "candidata-sahar": {
+    accent: "#e8af86",
+    crest: "blade",
+    frame:
+      "M48.0 10.6L62.5 21.6L78.9 29.3L77.0 48.0L78.9 66.7L62.5 74.4L48.0 85.4L33.5 74.4L17.1 66.7L19.0 48.0L17.1 29.3L33.5 21.6Z",
+    sequence: ["blade", "drop", "vortex", "claw", "arrow", "moon", "crown"],
+  },
+  "candidata-naima": {
+    accent: "#c8dda5",
+    crest: "drop",
+    frame:
+      "M48.0 10.6L63.8 20.9L80.8 29.3L79.7 48.0L80.8 66.7L63.8 75.1L48.0 85.4L32.2 75.1L15.2 66.7L16.3 48.0L15.2 29.3L32.2 20.9Z",
+    sequence: ["bolt", "heart", "shield", "prism", "river", "eye"],
+  },
+  "candidata-zahra": {
+    accent: "#e1b8a5",
+    crest: "vortex",
+    frame:
+      "M48.0 10.6L65.2 20.1L82.6 29.3L82.4 48.0L82.6 66.7L65.2 75.9L48.0 85.4L30.8 75.9L13.4 66.7L13.6 48.0L13.4 29.3L30.8 20.1Z",
+    sequence: ["vortex", "shield", "wing", "gate", "eye", "eclipse"],
+  },
+  "princesa-alucard": {
+    accent: "#f4a7bb",
+    crest: "moon",
+    frame:
+      "M48.0 10.6L66.6 19.4L84.5 29.3L85.2 48.0L84.5 66.7L66.6 76.6L48.0 85.4L29.4 76.6L11.5 66.7L10.8 48.0L11.5 29.3L29.4 19.4Z",
+    sequence: [
+      "eye",
+      "blade",
+      "moon",
+      "drop",
+      "mask",
+      "gate",
+      "eclipse",
+      "halo",
+    ],
+  },
+  "princesa-savia": {
+    accent: "#b5dfcd",
+    crest: "heart",
+    frame:
+      "M48.0 9.7L64.2 17.9L78.9 28.9L80.4 48.0L78.9 67.1L64.2 78.1L48.0 86.3L31.8 78.1L17.1 67.1L15.6 48.0L17.1 28.9L31.8 17.9Z",
+    sequence: ["heart", "drop", "shield", "halo", "scales", "gate"],
+  },
+  "marquesado-dorne": {
+    accent: "#bdd3e5",
+    crest: "stone",
+    frame:
+      "M48.0 9.7L63.4 21.0L80.8 28.9L78.8 48.0L80.8 67.1L63.4 75.0L48.0 86.3L32.6 75.0L15.2 67.1L17.2 48.0L15.2 28.9L32.6 21.0Z",
+    sequence: ["shield", "stone", "gate", "prism", "book"],
+  },
+  "marquesado-kessel": {
+    accent: "#e8af86",
+    crest: "lance",
+    frame:
+      "M48.0 9.7L64.7 20.3L82.6 28.9L81.5 48.0L82.6 67.1L64.7 75.7L48.0 86.3L31.3 75.7L13.4 67.1L14.5 48.0L13.4 28.9L31.3 20.3Z",
+    sequence: ["blade", "arrow", "shield", "knot", "lance"],
+  },
+  "marques-andras": {
+    accent: "#c8dda5",
+    crest: "mask",
+    frame:
+      "M48.0 9.7L66.1 19.5L84.5 28.9L84.3 48.0L84.5 67.1L66.1 76.5L48.0 86.3L29.9 76.5L11.5 67.1L11.7 48.0L11.5 28.9L29.9 19.5Z",
+    sequence: ["eye", "blade", "moon", "drop", "arrow"],
+  },
+  "marquesa-marchosias": {
+    accent: "#e1b8a5",
+    crest: "claw",
+    frame:
+      "M48.0 8.9L63.8 18.1L78.9 28.4L79.5 48.0L78.9 67.6L63.8 77.9L48.0 87.1L32.2 77.9L17.1 67.6L16.5 48.0L17.1 28.4L32.2 18.1Z",
+    sequence: ["claw", "chain", "stone", "shield", "burst"],
+  },
+  "marquesa-iren": {
+    accent: "#f4a7bb",
+    crest: "book",
+    frame:
+      "M48.0 8.9L65.2 17.3L80.8 28.4L82.3 48.0L80.8 67.6L65.2 78.7L48.0 87.1L30.8 78.7L15.2 67.6L13.7 48.0L15.2 28.4L30.8 17.3Z",
+    sequence: ["book", "gate", "stitch", "scales", "rune"],
+  },
+  "marques-torren": {
+    accent: "#b5dfcd",
+    crest: "prism",
+    frame:
+      "M48.0 8.9L64.3 20.4L82.6 28.4L80.5 48.0L82.6 67.6L64.3 75.6L48.0 87.1L31.7 75.6L13.4 67.6L15.5 48.0L13.4 28.4L31.7 20.4Z",
+    sequence: ["shield", "burst", "chain", "stone", "gate"],
+  },
+  "condessa-octavia": {
+    accent: "#bdd3e5",
+    crest: "coin",
+    frame:
+      "M48.0 8.9L65.6 19.6L84.5 28.4L83.3 48.0L84.5 67.6L65.6 76.4L48.0 87.1L30.4 76.4L11.5 67.6L12.7 48.0L11.5 28.4L30.4 19.6Z",
+    sequence: ["coin", "moon", "hourglass", "heart", "arrow"],
+  },
+  "valentino-heathcliff": {
+    accent: "#e8af86",
+    crest: "shield",
+    frame:
+      "M48.0 8.0L63.4 18.2L78.9 28.0L78.7 48.0L78.9 68.0L63.4 77.8L48.0 88.0L32.6 77.8L17.1 68.0L17.3 48.0L17.1 28.0L32.6 18.2Z",
+    sequence: ["shield", "gate", "halo", "stone", "wing"],
+  },
+  "alaric-voss": {
+    accent: "#c8dda5",
+    crest: "stone",
+    frame:
+      "M48.0 8.0L64.7 17.4L80.8 28.0L81.4 48.0L80.8 68.0L64.7 78.6L48.0 88.0L31.3 78.6L15.2 68.0L14.6 48.0L15.2 28.0L31.3 17.4Z",
+    sequence: ["chain", "blade", "shield", "vortex", "claw", "mask", "halo"],
+  },
+  "princesa-brigida": {
+    accent: "#e1b8a5",
+    crest: "bolt",
+    frame:
+      "M48.0 8.0L66.1 16.6L82.6 28.0L84.3 48.0L82.6 68.0L66.1 79.4L48.0 88.0L29.9 79.4L13.4 68.0L11.7 48.0L13.4 28.0L29.9 16.6Z",
+    sequence: ["stone", "arrow", "shield", "blade", "chain", "wing", "fire"],
+  },
+  "conselheiro-tomas": {
+    accent: "#f4a7bb",
+    crest: "gate",
+    frame:
+      "M48.0 8.0L65.1 19.8L84.5 28.0L82.3 48.0L84.5 68.0L65.1 76.2L48.0 88.0L30.9 76.2L11.5 68.0L13.7 48.0L11.5 28.0L30.8 19.8Z",
+    sequence: ["shield", "gate", "blade", "heart", "stone", "knot", "arrow"],
+  },
+  "caelen-solvarden": {
+    accent: "#b5dfcd",
+    crest: "stars",
+    frame:
+      "M48.0 7.1L62.9 18.4L78.9 27.6L77.9 48.0L78.9 68.4L62.9 77.6L48.0 88.8L33.1 77.6L17.1 68.4L18.1 48.0L17.1 27.6L33.1 18.4Z",
+    sequence: ["blade", "lens", "shield", "burst", "prism"],
+  },
+  "glaukos-halikarnos": {
+    accent: "#bdd3e5",
+    crest: "anchor",
+    frame:
+      "M48.0 7.1L64.3 17.6L80.8 27.6L80.6 48.0L80.8 68.4L64.3 78.4L48.0 88.8L31.7 78.4L15.2 68.4L15.4 48.0L15.2 27.6L31.7 17.6Z",
+    sequence: ["chain", "shield", "gate", "stone", "scales", "prism", "knot"],
+  },
+  "phorcys-pelagia": {
+    accent: "#e8af86",
+    crest: "lance",
+    frame:
+      "M48.0 7.1L65.7 16.7L82.6 27.6L83.3 48.0L82.6 68.4L65.7 79.3L48.0 88.8L30.3 79.3L13.4 68.4L12.7 48.0L13.4 27.6L30.3 16.7Z",
+    sequence: ["lance", "vortex", "chain", "river", "eye", "drop", "arrow"],
+  },
+  "nereu-eclusa": {
+    accent: "#c8dda5",
+    crest: "knot",
+    frame:
+      "M48.0 7.1L67.1 15.9L84.5 27.6L86.2 48.0L84.5 68.4L67.1 80.1L48.0 88.8L28.9 80.1L11.5 68.4L9.8 48.0L11.5 27.6L28.9 15.9Z",
+    sequence: ["river", "chain", "stone", "gate", "vortex", "prism"],
+  },
+  "beroso-salmoura": {
+    accent: "#e1b8a5",
+    crest: "scales",
+    frame:
+      "M48.0 6.3L62.5 18.6L78.9 27.1L77.0 48.0L78.9 68.9L62.5 77.4L48.0 89.7L33.5 77.4L17.1 68.9L19.0 48.0L17.1 27.1L33.5 18.6Z",
+    sequence: ["book", "eye", "scales", "halo", "shield", "rune"],
+  },
+  "adapa-eclusa": {
+    accent: "#f4a7bb",
+    crest: "rune",
+    frame:
+      "M48.0 6.3L63.8 17.8L80.8 27.1L79.7 48.0L80.8 68.9L63.8 78.2L48.0 89.7L32.2 78.2L15.2 68.9L16.3 48.0L15.2 27.1L32.2 17.8Z",
+    sequence: ["vortex", "gate", "shield", "scales", "chain", "arrow"],
+  },
+  "princesa-isadora": {
+    accent: "#e8ba93",
+    crest: "horn",
+    frame:
+      "M48.0 5.0L65.0 24.5L88.9 34.7L75.6 57.0L73.3 82.8L48.0 77.0L22.7 82.8L20.4 57.0L7.1 34.7L31.0 24.5Z",
+    sequence: ["shield", "knot", "burst", "heart", "arrow", "gate", "halo"],
+  },
+  "princesa-belial": {
+    accent: "#c5d9a2",
+    crest: "blade",
+    frame:
+      "M48.0 5.0L64.2 22.8L87.1 30.1L77.7 52.3L80.5 76.2L56.5 76.8L35.9 89.3L25.3 67.6L5.4 54.1L20.7 35.5L24.8 11.8Z",
+    sequence: ["eye", "blade", "fire", "vortex", "chain", "crown", "halo"],
+  },
+  "princesa-astaroth": {
+    accent: "#b5d7ec",
+    crest: "drop",
+    frame:
+      "M48.0 5.0L63.5 21.2L85.2 26.5L79.0 48.0L85.2 69.5L63.5 74.8L48.0 91.0L32.5 74.8L10.8 69.5L17.0 48.0L10.8 26.5L32.5 21.2Z",
+    sequence: ["drop", "heart", "lens", "river", "shield", "volcano"],
+  },
+  "princesa-asmodeus": {
+    accent: "#e8aab9",
+    crest: "wing",
+    frame:
+      "M48.0 5.0L62.9 19.7L83.4 23.6L79.8 44.1L88.2 63.2L69.2 72.0L58.3 89.8L40.3 79.1L19.5 80.2L18.1 59.3L5.3 42.8L21.7 29.8L28.0 9.9Z",
+    sequence: ["chain", "horn", "wing", "burst", "shield", "crown", "gate"],
+  },
+  "princesa-bael": {
+    accent: "#d5b8ec",
+    crest: "stone",
+    frame:
+      "M48.0 5.0L62.3 18.3L81.6 21.2L80.2 40.7L89.9 57.6L73.8 68.6L66.7 86.7L48.0 81.0L29.3 86.7L22.2 68.6L6.1 57.6L15.8 40.7L14.4 21.2L33.7 18.3Z",
+    sequence: ["stone", "shield", "knot", "gate", "eye", "burst"],
+  },
+  "duque-agares": {
+    accent: "#e8ba93",
+    crest: "drop",
+    frame:
+      "M48.0 5.0L68.0 20.5L88.9 34.7L80.3 58.5L73.3 82.8L48.0 82.0L22.7 82.8L15.7 58.5L7.1 34.7L28.0 20.5Z",
+    sequence: ["drop", "stitch", "heart", "crown", "chain"],
+  },
+  "princesa-maelis": {
+    accent: "#c5d9a2",
+    crest: "shield",
+    frame:
+      "M48.0 5.0L66.9 18.6L87.1 30.1L82.6 53.0L80.5 76.2L57.9 81.6L35.9 89.3L21.5 70.9L5.4 54.1L16.2 33.5L24.8 11.8Z",
+    sequence: ["shield", "eye", "fire", "arrow", "gate", "stars", "wing"],
+  },
+  "duque-darian": {
+    accent: "#b5d7ec",
+    crest: "wing",
+    frame:
+      "M48.0 5.0L66.0 16.8L85.2 26.5L84.0 48.0L85.2 69.5L66.0 79.2L48.0 91.0L30.0 79.2L10.8 69.5L12.0 48.0L10.8 26.5L30.0 16.8Z",
+    sequence: ["vortex", "chain", "scissors", "wing"],
+  },
+  "baronesa-otilia": {
+    accent: "#e8aab9",
+    crest: "bow",
+    frame:
+      "M48.0 5.0L65.2 15.2L83.4 23.6L84.7 43.5L88.2 63.2L72.5 75.7L58.3 89.8L39.1 83.9L19.5 80.2L13.4 61.1L5.3 42.8L17.5 27.0L28.0 9.9Z",
+    sequence: ["bow", "gate", "chain"],
+  },
+  "condado-senn": {
+    accent: "#d5b8ec",
+    crest: "heart",
+    frame:
+      "M48.0 5.0L60.6 21.9L81.6 21.2L76.3 41.5L89.9 57.6L70.7 66.1L66.7 86.7L48.0 77.0L29.3 86.7L25.3 66.1L6.1 57.6L19.7 41.5L14.4 21.2L35.4 21.9Z",
+    sequence: ["heart", "stitch", "shield"],
+  },
+  "viscondado-kost": {
+    accent: "#e8ba93",
+    crest: "eye",
+    frame:
+      "M48.0 5.0L65.6 23.7L88.9 34.7L76.5 57.3L73.3 82.8L48.0 78.0L22.7 82.8L19.5 57.3L7.1 34.7L30.4 23.7Z",
+    sequence: ["eye", "bow", "arrow"],
+  },
+  "caroline-lunaviel": {
+    accent: "#c5d9a2",
+    crest: "moon",
+    frame:
+      "M48.0 5.0L64.8 21.9L87.1 30.1L78.7 52.4L80.5 76.2L56.7 77.7L35.9 89.3L24.6 68.3L5.4 54.1L19.8 35.1L24.8 11.8Z",
+    sequence: [
+      "moon",
+      "mask",
+      "blade",
+      "burst",
+      "claw",
+      "vortex",
+      "eclipse",
+      "crown",
+      "lens",
+    ],
+  },
+  "eirik-malm": {
+    accent: "#b5d7ec",
+    crest: "prism",
+    frame:
+      "M48.0 5.0L64.0 20.3L85.2 26.5L80.0 48.0L85.2 69.5L64.0 75.7L48.0 91.0L32.0 75.7L10.8 69.5L16.0 48.0L10.8 26.5L32.0 20.3Z",
+    sequence: [
+      "steam",
+      "drop",
+      "fire",
+      "arrow",
+      "planet",
+      "prism",
+      "bow",
+      "stone",
+      "bolt",
+    ],
+  },
+  "oren-damar": {
+    accent: "#e8aab9",
+    crest: "coin",
+    frame:
+      "M48.0 5.0L63.3 18.8L83.4 23.6L80.8 44.0L88.2 63.2L69.9 72.7L58.3 89.8L40.1 80.0L19.5 80.2L17.1 59.7L5.3 42.8L20.8 29.3L28.0 9.9Z",
+    sequence: ["mask", "stone", "coin", "chain", "blade", "gate", "crown"],
+  },
+  "haldor-rusk": {
+    accent: "#d5b8ec",
+    crest: "scales",
+    frame:
+      "M48.0 5.0L62.8 17.4L81.6 21.2L81.1 40.4L89.9 57.6L74.6 69.2L66.7 86.7L48.0 82.0L29.3 86.7L21.4 69.2L6.1 57.6L14.9 40.4L14.4 21.2L33.2 17.4Z",
+    sequence: ["scales", "gate", "chain", "prism", "shield", "blade", "arrow"],
+  },
+  "saira-namar": {
+    accent: "#e8ba93",
+    crest: "claw",
+    frame:
+      "M48.0 5.0L68.6 19.7L88.9 34.7L81.3 58.8L73.3 82.8L48.0 83.0L22.7 82.8L14.7 58.8L7.1 34.7L27.4 19.7Z",
+    sequence: ["eclipse", "eye", "blade", "vortex", "stitch", "lens", "book"],
+  },
+  "idris-khar": {
+    accent: "#c5d9a2",
+    crest: "halo",
+    frame:
+      "M48.0 5.0L67.5 17.7L87.1 30.1L83.6 53.1L80.5 76.2L58.1 82.5L35.9 89.3L20.8 71.6L5.4 54.1L15.3 33.0L24.8 11.8Z",
+    sequence: ["stars", "stone", "lance", "halo", "arrow", "shield", "fire"],
+  },
+  "galateia-kalypso": {
+    accent: "#b5d7ec",
+    crest: "lance",
+    frame:
+      "M48.0 5.0L66.5 16.0L85.2 26.5L85.0 48.0L85.2 69.5L66.5 80.0L48.0 91.0L29.5 80.0L10.8 69.5L11.0 48.0L10.8 26.5L29.5 16.0Z",
+    sequence: ["ice", "shield", "lance", "vortex", "gate", "crown"],
+  },
+  "cymopoleia-kalypso": {
+    accent: "#e8aab9",
+    crest: "steam",
+    frame:
+      "M48.0 5.0L61.5 22.3L83.4 23.6L76.8 44.5L88.2 63.2L67.2 69.7L58.3 89.8L41.1 76.2L19.5 80.2L20.9 58.3L5.3 42.8L24.1 31.5L28.0 9.9Z",
+    sequence: ["bolt", "steam", "vortex", "claw", "arrow", "burst"],
+  },
+  "proteus-bathys": {
+    accent: "#d5b8ec",
+    crest: "book",
+    frame:
+      "M48.0 5.0L61.0 21.0L81.6 21.2L77.2 41.3L89.9 57.6L71.5 66.7L66.7 86.7L48.0 78.0L29.3 86.7L24.5 66.7L6.1 57.6L18.8 41.3L14.4 21.2L35.0 21.0Z",
+    sequence: ["book", "gate", "arrow", "scales"],
+  },
+  "triton-apsu": {
+    accent: "#e8ba93",
+    crest: "heart",
+    frame:
+      "M48.0 5.0L66.2 22.9L88.9 34.7L77.5 57.6L73.3 82.8L48.0 79.0L22.7 82.8L18.5 57.6L7.1 34.7L29.8 22.9Z",
+    sequence: ["stitch", "chain", "shield", "halo"],
+  },
+  "princesa-ilyra": {
+    accent: "#c5d9a2",
+    crest: "bow",
+    frame:
+      "M48.0 5.0L65.3 21.1L87.1 30.1L79.7 52.6L80.5 76.2L57.0 78.7L35.9 89.3L23.8 69.0L5.4 54.1L18.9 34.7L24.8 11.8Z",
+    sequence: ["fire", "drop", "volcano", "stars", "flower"],
+  },
+  "duque-thaerion": {
+    accent: "#b5d7ec",
+    crest: "lens",
+    frame:
+      "M48.0 5.0L64.5 19.4L85.2 26.5L81.0 48.0L85.2 69.5L64.5 76.6L48.0 91.0L31.5 76.6L10.8 69.5L15.0 48.0L10.8 26.5L31.5 19.4Z",
+    sequence: ["halo", "lens", "prism", "drop", "eclipse"],
+  },
   pinoquio: {
     accent: "#e1be98",
     crest: "puppet",

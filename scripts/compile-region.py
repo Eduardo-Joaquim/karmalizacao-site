@@ -245,7 +245,7 @@ for heading in soup.findall("h2"):
 ids = soup.xpath(".//@id")
 assert len(ids) == len(set(ids))
 assert len(profiles) == (len(extension["characters"]) if extension else 7 if vampires else 4)
-assert [len(profile["abilities"]) for profile in profiles] == (extension["counts"] if extension else [8, 8, 4, 3, 3, 3, 3] if vampires else [11, 5, 5, 3]), [(p["id"],len(p["abilities"])) for p in profiles]
+assert [len(profile["abilities"]) for profile in profiles] == (extension["counts"] if extension else [8, 8, 6, 5, 5, 3, 3] if vampires else [11, 5, 5, 5]), [(p["id"],len(p["abilities"])) for p in profiles]
 if vampires:
     from collections import Counter
     assert Counter(a["source"] for a in profiles[0]["abilities"] if a["kind"] == "technique") == {"Elemental de Água": 1, "Subdobra de Sangue": 3, "Karma": 2, "Marcial": 1}

@@ -105,7 +105,7 @@
     ],
     "trait": {
       "name": "Carapaça vítrea",
-      "effect": "Resistência física 1. Um acerto total de impacto remove essa proteção até o início do próximo turno do besouro."
+      "effect": "Resistência física 1. Um Acerto Total de dano contundente remove essa proteção até o início do próximo turno do besouro."
     },
     "attack": {
       "name": "Mandíbulas",
@@ -126,12 +126,12 @@
           "value": 2
         },
         {
-          "label": "Lentidão simples",
+          "label": "Redução breve de Deslocamento",
           "value": 1
         }
       ],
       "description": "As pinças se fecham sobre o pé que interrompe sua passagem.",
-      "effect": "Um alvo em contato; total 1d8 de impacto e −2 m no próximo Movimento, até o início do turno seguinte do besouro; parcial metade, sem lentidão.",
+      "effect": "Um alvo em contato; total 1d8 de dano contundente e −2 m no próximo Movimento, até o início do turno seguinte do besouro; parcial metade, sem perda de Deslocamento.",
       "test": "Força + Luta contra CA",
       "dice": 1,
       "bonus": 2,
@@ -205,7 +205,7 @@
         }
       ],
       "description": "Lança o corpo contra o apoio do oponente.",
-      "effect": "Em contato; total 1d10 de impacto e empurra 2 m por trajeto livre; parcial metade, sem empurrão.",
+      "effect": "Em contato; total 1d10 de dano contundente e empurra 2 m por trajeto livre; parcial metade, sem empurrão.",
       "test": "Força + Luta contra CA",
       "dice": 2,
       "bonus": 2,
@@ -353,7 +353,7 @@
         }
       ],
       "description": "Trava o apoio e fecha as placas de uma prensa de construção.",
-      "effect": "Exige iniciar o turno adjacente e abrir mão do Movimento; total 2d10 de impacto e Derrubado, parcial metade sem queda; falha nada.",
+      "effect": "Exige iniciar o turno adjacente e abrir mão do Movimento; total 2d10 de dano contundente e Caído, parcial metade sem queda; falha nada.",
       "test": "Espírito + Canalização de Karma contra CA",
       "dice": 3,
       "bonus": 5,
@@ -428,9 +428,9 @@
       ],
       "description": "Baixa o corpo e corre entre pés e rodas.",
       "effect": "Movimento: desloca até 5 m adicionais ao deslocamento normal desta rodada, por trajeto livre e fisicamente acessível. Reações disparadas por movimento continuam sendo resolvidas normalmente; não atravessa criaturas ou barreiras nem concede ataque.",
-      "test": "Automático; sem teste",
-      "dice": 1,
-      "bonus": 2,
+      "test": "Ativação direta, sem teste",
+      "dice": 0,
+      "bonus": 0,
       "matrix": "Marcial",
       "damageType": "Mobilidade",
       "baseDamage": ""
@@ -487,7 +487,7 @@
     "technique": {
       "name": "Estilhaço",
       "grade": "I",
-      "source": "Quartzo",
+      "source": "Cristal",
       "action": "Principal",
       "cost": 2,
       "components": [
@@ -497,12 +497,12 @@
         }
       ],
       "description": "Parte a ponta mineral do ferrão contra uma superfície.",
-      "effect": "Um alvo a 5 m; total 1d10 de Quartzo, parcial metade; falha nada.",
+      "effect": "Um alvo a 5 m; total 1d10 de Cristal (quartzo), parcial metade; falha nada.",
       "test": "Espírito + Controle de Terra contra CA",
       "dice": 1,
       "bonus": 2,
       "matrix": "Elemental",
-      "damageType": "Elemental / Quartzo",
+      "damageType": "Elemental / Cristal",
       "baseDamage": "1d10"
     },
     "huntingDamage": "Elemental / Quartzo",
@@ -571,7 +571,7 @@
         }
       ],
       "description": "A haste se atravessa entre o peito e a ponta da arma.",
-      "effect": "Um alvo em contato; total 1d10 de impacto e empurra 2 m; parcial metade sem empurrão; falha nada.",
+      "effect": "Um alvo em contato; total 1d10 de dano contundente e empurra 2 m; parcial metade sem empurrão; falha nada.",
       "test": "Força + Luta contra CA",
       "dice": 2,
       "bonus": 2,
@@ -649,7 +649,7 @@
         }
       ],
       "description": "Uma raiz percebida se ergue diante das patas do alvo.",
-      "effect": "Um alvo a 15 m, apoiado em chão com vegetação; total 2d8 de Terra e Derrubado; parcial metade sem queda; falha nada.",
+      "effect": "Um alvo a 15 m, apoiado em chão com vegetação; total 2d8 de Terra e Caído; parcial metade sem queda; falha nada.",
       "test": "Espírito + Controle de Terra contra CA",
       "dice": 2,
       "bonus": 5,
@@ -724,9 +724,9 @@
       ],
       "description": "Afunda o piso solto numa faixa estreita diante do corpo.",
       "effect": "Principal: afunda solo solto em uma área adjacente de raio 2 m, tornando-a terreno difícil para todos até o início do próximo turno. Sem dano, teste ou captura; exige chão que possa ser deformado.",
-      "test": "Automático; sem teste",
-      "dice": 3,
-      "bonus": 5,
+      "test": "Ativação direta, sem teste",
+      "dice": 0,
+      "bonus": 0,
       "matrix": "Elemental",
       "damageType": "Suporte",
       "baseDamage": ""
@@ -798,9 +798,9 @@
       ],
       "description": "Corta a passagem num voo baixo e brusco.",
       "effect": "Movimento: desloca até 5 m adicionais ao deslocamento normal desta rodada, por trajeto aéreo livre. Reações disparadas por movimento continuam sendo resolvidas normalmente; não atravessa criaturas ou barreiras nem concede ataque.",
-      "test": "Força + Luta",
-      "dice": 1,
-      "bonus": 2,
+      "test": "Ativação direta, sem teste",
+      "dice": 0,
+      "bonus": 0,
       "matrix": "Marcial",
       "damageType": "Mobilidade",
       "baseDamage": ""
@@ -839,7 +839,7 @@
         "level": 1
       },
       {
-        "name": "Canalização de Karma",
+        "name": "Controle de Ar",
         "level": 1
       }
     ],
@@ -868,7 +868,7 @@
       ],
       "description": "Uma carga kármica salta entre o pelo e a superfície tocada.",
       "effect": "Um alvo em contato; total 1d10 de Raio, parcial metade; falha nada.",
-      "test": "Espírito + Canalização de Karma contra CA",
+      "test": "Espírito + Controle de Ar contra CA",
       "dice": 1,
       "bonus": 2,
       "matrix": "Elemental",
@@ -941,7 +941,7 @@
         }
       ],
       "description": "Usa o braço inteiro para arrancar um objeto da linha de guarda.",
-      "effect": "Um alvo em contato, objeto alcançável; total 1d10 de impacto e Desarmar; parcial metade sem desarme; falha nada.",
+      "effect": "Um alvo em contato, objeto alcançável; total 1d10 de dano contundente e desarma o alvo: escolha um objeto empunhado e deixe-o cair em um ponto livre a até 2 m da vítima; parcial metade sem desarme; falha nada.",
       "test": "Força + Luta contra CA",
       "dice": 2,
       "bonus": 2,
@@ -1088,12 +1088,12 @@
           "value": 4
         },
         {
-          "label": "Lentidão simples",
+          "label": "Redução breve de Deslocamento",
           "value": 1
         }
       ],
       "description": "A chave golpeia o apoio de quem invade sua linha de trabalho.",
-      "effect": "Um alvo em contato; total 2d8 de impacto e −2 m até o início do próximo turno; parcial metade sem lentidão.",
+      "effect": "Um alvo em contato; total 2d8 de dano contundente e −2 m até o início do próximo turno; parcial metade sem perda de Deslocamento.",
       "test": "Espírito + Canalização de Karma contra CA",
       "dice": 3,
       "bonus": 5,
@@ -1168,9 +1168,9 @@
       ],
       "description": "Solta o apoio e atravessa a quina de um degrau.",
       "effect": "Movimento: desloca até 5 m adicionais ao deslocamento normal desta rodada, por trajeto livre e fisicamente acessível. Reações disparadas por movimento continuam sendo resolvidas normalmente; não atravessa criaturas ou barreiras nem concede ataque.",
-      "test": "Força + Luta",
-      "dice": 1,
-      "bonus": 2,
+      "test": "Ativação direta, sem teste",
+      "dice": 0,
+      "bonus": 0,
       "matrix": "Marcial",
       "damageType": "Mobilidade",
       "baseDamage": ""
@@ -1311,7 +1311,7 @@
         }
       ],
       "description": "Fecha a distância e golpeia com a mão que parecia proteger o rosto.",
-      "effect": "Um alvo em contato; total 1d8 de impacto, parcial metade; falha nada.",
+      "effect": "Um alvo em contato; total 1d8 de dano contundente, parcial metade; falha nada.",
       "test": "Força + Luta contra CA",
       "dice": 1,
       "bonus": 2,
@@ -1386,9 +1386,9 @@
       ],
       "description": "Estica um fio entre dois apoios próximos e aguarda sua vibração.",
       "effect": "Principal: instala um alarme visível a curta distância, com até 5 m de fio por uma cena. Avisa apenas a tecedora quando tocado, sem dano ou contenção; uma Principal permite romper o fio alcançado.",
-      "test": "Automático; sem teste",
-      "dice": 2,
-      "bonus": 5,
+      "test": "Ativação direta, sem teste",
+      "dice": 0,
+      "bonus": 0,
       "matrix": "Kármico",
       "damageType": "Suporte",
       "baseDamage": ""
@@ -1458,12 +1458,12 @@
           "value": 2
         },
         {
-          "label": "Condição simples ou empurrão",
+          "label": "Penalidade visual breve",
           "value": 1
         }
       ],
       "description": "Inclina a galhada e concentra um único reflexo sobre os olhos do alvo.",
-      "effect": "Um alvo a 15 m; total 2d8 de Luz e Ofuscado até o início do próximo turno; parcial metade sem condição; falha nada.",
+      "effect": "Um alvo a 15 m; total 2d8 de Luz e −2 no próximo teste dependente de visão do alvo até o início do próximo turno dele; parcial metade, sem penalidade; falha nada.",
       "test": "Espírito + Controle de Luz contra CA",
       "dice": 3,
       "bonus": 5,

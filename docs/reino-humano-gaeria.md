@@ -44,7 +44,7 @@ Aveline quer deixar às filhas um reino que sobreviva à ausência de sua protet
 
 **Ações:** 1 Principal, 1 Movimento, 1 Livre e 3 Reações por rodada. Apenas uma Reação pode responder à mesma resolução hostil, mesmo quando mais de uma habilidade seria válida.
 
-**Perícias:** Manifestação de Bênção 3; Controle de Água 3; Controle de Terra 3; Controle de Metal 3; Atletismo 3; Reflexos 2; Luta 1; Persuasão 2; Percepção 2; Canalização de Karma 1 (Espírito, maior de 5d20 +2). Bênção e Água: maior de 5d20 +10. Evasão: maior de 5d20 +5. Constituição + Atletismo: maior de 5d20 +10. Ataque básico: Principal, até 2 m, maior de 3d20 +2, 1d8 cortante, sem Karma; parcial metade, falha nenhum dano. Perícias não indicadas são 0. Não possui imunidade, Resistência a dano ou Comunhão Divina implícitas.
+**Perícias:** Manifestação de Bênção 3; Controle de Água 3; Controle de Terra 3 (inclui a subdobra de Metal); Atletismo 3; Reflexos 2; Luta 1; Persuasão 2; Percepção 2; Canalização de Karma 1 (Espírito, maior de 5d20 +2). Bênção e Água: maior de 5d20 +10. Evasão: maior de 5d20 +5. Constituição + Atletismo: maior de 5d20 +10. Ataque básico: Principal, até 2 m, maior de 3d20 +2, 1d8 cortante, sem Karma; parcial metade, falha nenhum dano. Perícias não indicadas são 0. Não possui imunidade, Resistência a dano ou Comunhão Divina implícitas.
 
 **Arma principal:** Prumo de Aurival, uma tesoura enorme de duas mãos com lâminas prismáticas. Principal, Força + Luta, maior de 3d20 +2 contra CA, contato de 2 m, 1d8 cortante. Parcial causa metade. Thurisaz está inscrita no Prumo.
 
@@ -127,7 +127,7 @@ Na criação, escolha travessia plana ou rampa com até 2 m de desnível dentro 
 
 ##### 9 · Fecho de Aurival
 
-**Fonte e Grau:** Metal IV. **Uso:** Principal, 11 Karma, a até 10 m, Prumo empunhado. Metal exposto do alvo prende-se a apoio rígido adjacente. Controle de Metal oposto a Força + Atletismo ou Agilidade + Reflexos, à escolha do alvo. Vitória obriga a soltar a peça ou ficar Imobilizado até o fim do próximo turno da vítima. Uma Principal repete a oposição original. O fecho tem CA 17 e 12 Vida.
+**Fonte e Grau:** Metal IV. **Uso:** Principal, 11 Karma, a até 10 m, Prumo empunhado. Metal exposto do alvo prende-se a apoio rígido adjacente. Espírito + Controle de Terra contra Força + Atletismo ou Agilidade + Reflexos, à escolha do alvo. Vitória obriga a soltar a peça ou ficar Imobilizado até o fim do próximo turno da vítima. Uma Principal repete a oposição original. O fecho tem CA 17 e 12 Vida.
 
 ##### Assinatura · Três Rodadas sem Ferida {#três-rodadas-sem-ferida}
 
@@ -165,7 +165,7 @@ Em cena, Isadora afina o instrumento antes de responder a uma acusação. Quando
 
 #### Ficha de Combate
 
-**Identidade:** Humana · Bardo · Etapa V · chefe S. **Vida:** 120. **Karma:** 64. **CA:** 25. **Deslocamento:** 10 m. **Atributos:** Força 2 · Agilidade 5 · Constituição 5 · Intelecto 6 · Presença 7 · Espírito 7.
+**Identidade:** Humana · Bardo · Etapa V · chefe S. **Vida:** 112. **Karma:** 78. **CA:** 24. **Deslocamento:** 10 m. **Atributos:** Força 2 · Agilidade 5 · Constituição 5 · Intelecto 6 · Presença 7 · Espírito 7.
 
 **Perícias:** Comunhão Divina 2 (Presença, maior de 4d20 +5); Manifestação de Bênção 2 e Atuação 2, ambas com maior de 4d20 +5; Reflexos 2, maior de 3d20 +5; Atletismo 1, maior de 3d20 +2; Persuasão 2, maior de 4d20 +5. Demais 0. Ataque básico: Principal, 1d20 +0, até 2 m, 1d4 físico, sem Karma; parcial metade, falha nada. Sem Resistência ou imunidade adicional.
 
@@ -235,7 +235,7 @@ Brígida não conspira contra a sucessora. Os conspiradores tentam falar por ela
 
 #### Ficha de Combate
 
-**Identidade:** Humana · Pugilista · Etapa IV · chefe A. **Vida:** 100. **Karma:** 42. **CA:** 23. **Deslocamento:** 11 m. **Atributos:** Força 6 · Agilidade 6 · Constituição 6 · Intelecto 3 · Presença 4 · Espírito 4.
+**Identidade:** Humana · Pugilista · Etapa IV · chefe A. **Vida:** 105. **Karma:** 56. **CA:** 23. **Deslocamento:** 11 m. **Atributos:** Força 6 · Agilidade 6 · Constituição 6 · Intelecto 3 · Presença 4 · Espírito 4.
 
 **Perícias:** Comunhão Divina 2 (Presença, maior de 3d20 +5); Luta 2 e Reflexos 2, maior de 3d20 +5; Atletismo 1, maior de 3d20 +2. Demais 0. Ataque básico: Principal, até 2 m, maior de 3d20 +5, 1d10 físico; parcial metade, falha nada. A CA combina postura, treino e proteções de antebraço, sem camada sobrenatural removível. Não possui Bênção, Resistência a dano ou Grau IV. As quatro técnicas abaixo usam reforço de Karma e não acrescentam CA.
 
@@ -272,6 +272,17 @@ Brígida não conspira contra a sucessora. Os conspiradores tentam falar por ela
 
 **Composição de Karma:** 4 Base III + 1 Reação de amparo = 5 Karma.
 
+##### 5 · Gancho do Cais {#princesa-brigida-arte-nova-1}
+
+**Grau III. Uso:** Principal, 5 Karma. Brígida ganha +2 na próxima oposição de Derrubar neste turno, com ação e alcance normais.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
+
+##### 6 · Guarda de Antebraço {#princesa-brigida-arte-nova-2}
+
+**Grau III. Uso:** Principal, 5 Karma. Brígida recebe 1d6 de Escudo Temporário até o início do próximo turno dela.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
 
 ### Conselheiro Tomás Ardel · Ultima Ianua {#conselheiro-tomas}
 
@@ -285,7 +296,7 @@ Durante uma audiência, escolhe um lugar de onde enxergue as duas princesas. Enc
 
 #### Ficha de Combate
 
-**Identidade:** Humano · Tanque · Etapa V · chefe SS. **Vida:** 150. **Karma:** 56. **CA:** 27. **Deslocamento:** 9 m. **Atributos:** Força 8 · Agilidade 3 · Constituição 9 · Intelecto 5 · Presença 6 · Espírito 7.
+**Identidade:** Humano · Tanque · Etapa V · chefe SS. **Vida:** 138. **Karma:** 72. **CA:** 25. **Deslocamento:** 9 m. **Atributos:** Força 8 · Agilidade 3 · Constituição 9 · Intelecto 5 · Presença 6 · Espírito 7.
 
 **Perícias:** Luta 2, maior de 4d20 +5; Atletismo 2, maior de 4d20 +5 com Força ou 5d20 +5 com Constituição; Reflexos 1, maior de 2d20 +2; Persuasão 2, maior de 3d20 +5. Demais 0. Ataque básico: Principal, até 2 m, maior de 4d20 +5, 2d10 físicos; parcial metade, falha nada. Sem Resistência ou imunidade permanente. Sua Evasão sofre Desvantagem enquanto empunhar o escudo pesado.
 
@@ -320,6 +331,18 @@ Durante uma audiência, escolhe um lugar de onde enxergue as duas princesas. Enc
 **Grau IV; assinatura defensiva. Uso:** Principal, 10 Karma, uma vez por cena, até o início do segundo turno seguinte. Exige escudo funcional e Tomás ocupando uma passagem física de até 3 m de largura. Até quatro aliados indicados, atrás dele e a até 5 m, compartilham um único escudo temporário de 2d10 contra ataques que cruzem essa passagem. A reserva é única, não individual. Não protege contra ataque pelas costas, efeito originado do lado protegido ou trajeto que contorne a passagem. Não fecha outras entradas, não reflete e não imobiliza. Termina se Tomás sair da posição ou perder o escudo; excedentes atingem o alvo original.
 
 **Composição de Karma:** 6 Base IV + 4 área / destinatários = 10 Karma. Manutenção e outros recursos são pagos separadamente.
+
+##### 6 · Marco da Sentinela {#conselheiro-tomas-arte-nova-1}
+
+**Grau III. Uso:** Principal, 5 Karma. Tomás escolhe um espaço adjacente livre. O primeiro aliado que o ocupar até o próximo turno de Tomás recebe 1d6 de Escudo Temporário até o início do próprio turno seguinte.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
+
+##### 7 · Revezamento da Porta {#conselheiro-tomas-arte-nova-2}
+
+**Grau III. Uso:** Principal, 5 Karma. Um aliado adjacente voluntário pode gastar sua Reação para recuar até 2 m por caminho livre.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
 
 ## Os dois marquesados {#marquesados-valdaria}
 

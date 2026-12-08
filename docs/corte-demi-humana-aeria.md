@@ -49,11 +49,11 @@ O título Rainha Dracônica também nasceu dos ringues. Sael é o ápice dos Pug
 
 **Bênção hereditária — Tiamat:** <span data-divine-grant="tiamat">Outorgada por Tiamat, Mãe Ancestral dos Dragões · Entidade Primordial.</span><span data-world-blessing="outorga-11"></span> Outorga ancestral de Tiamat à linhagem Aruven. Sael e Maelis podem manifestá-la simultaneamente; a coroação transmite a custódia dos ritos, sem retirar a dádiva de outra portadora. rege-se por Espírito + Manifestação de Bênção. A forma parcial mantém braços, pernas e rosto reconhecíveis, com escamas de bronze escuro, chifres curtos e cauda de equilíbrio. A CA já inclui a proteção corporal; não se recebe bônus adicional por descrevê-la. Asas funcionais, escudos e rugido exigem as técnicas próprias. Não altera Atributos, concede imunidade, cria ações ou desperta a bênção em terceiros. Interdição: não pode negar deliberadamente socorro de passagem a uma criatura rendida sob a proteção de seu juramento. Descendentes não portadores conservam seus direitos civis, ainda que a rainha os rejeite pessoalmente.
 
-**Domínio — Força 3 manifestada:** **Ativação:** Livre, 2 Karma, cinco rodadas, uma vez por cena. **Manifestação:** +1d20 em Força com Luta ou Atletismo. Uma vez por rodada, após um total regido por Força, escolha um dado adicional do dano-base, rolado depois do crítico, ou empurrão de 4 m por trajetória possível. **Essência:** Primeiro total físico de Força da rodada ignora 1 de Resistência física.
+**Domínio — Força 3 manifestada:** **Ativação:** Ação Extra, 2 Karma, cinco rodadas, uma vez por cena, com um Refinamento de Eficiência e um de Permanência. **Manifestação:** +1d20 em Força com Luta ou Atletismo. Uma vez por rodada, após um total regido por Força, escolha um dado adicional do dano-base, rolado depois do crítico, ou empurrão de 4 m por trajetória possível. **Essência:** Primeiro total físico de Força da rodada ignora 1 de Resistência física.
 
-**Domínio — Velocidade 3 manifestada:** **Ativação:** Livre, 2 Karma, cinco rodadas, uma vez por cena. **Manifestação:** +1d20 em ataques de Agilidade e testes de Reflexos ou Acrobacia regidos por Agilidade. Uma vez por rodada após um total ou Evasão bem-sucedida, move 2 m por passagem possível, sem novo ataque. **Essência:** +3 m e +1 CA já contabilizados.
+**Domínio — Velocidade 3 manifestada:** **Ativação:** Ação Extra, 2 Karma, cinco rodadas, uma vez por cena, com um Refinamento de Eficiência e um de Permanência. **Manifestação:** +1d20 em ataques de Agilidade e testes de Reflexos ou Acrobacia regidos por Agilidade. Uma vez por rodada após um total ou Evasão bem-sucedida, move 2 m por passagem possível, sem novo ataque. **Essência:** +3 m e +1 CA já contabilizados.
 
-**Domínio — Resistência 3 manifestada:** **Ativação:** Livre, 2 Karma, cinco rodadas, uma vez por cena. **Manifestação:** +1d20 em esforço físico de Constituição; Resistência física total 4 e 1 contra os demais tipos. Uma vez na Manifestação, permanece em 1 Vida quando dano a levaria a zero. Perda direta de Vida que ignora proteção não ativa a permanência. **Essência:** Redução 1 contra dano. A redução física manifestada substitui a Essência, sem somá-la novamente.
+**Domínio — Resistência 3 manifestada:** **Ativação:** Ação Extra, 2 Karma, cinco rodadas, uma vez por cena, com um Refinamento de Eficiência e um de Permanência. **Manifestação:** +1d20 em esforço físico de Constituição; Resistência física total 4 e 1 contra os demais tipos. Uma vez na Manifestação, permanece em 1 Vida quando dano a levaria a zero. Perda direta de Vida que ignora proteção não ativa a permanência. **Essência:** Redução 1 contra dano. A redução física manifestada substitui a Essência, sem somá-la novamente.
 
 **Fogo e subdobra de Combustão:** Acelera uma ignição real ou concentra calor kármico nos pontos de impacto. Usa Espírito + Controle de Fogo; não controla oxigênio dentro de corpos, detona combustível através de barreiras ou faz um alvo arder sem a resolução da técnica. Fogo e Tiamat são fontes distintas; suprimir uma não extingue automaticamente a outra.
 
@@ -195,7 +195,7 @@ Maelis reconhece o poder da mãe e ainda deseja seu afeto. Quando encontram um d
 
 #### Ficha de Combate {#princesa-maelis-combate}
 
-**Identidade:** Demi-humana dracônica · Tanque · Etapa IV · herdeira A · 16 anos. **Vida:** 100. **Karma:** 66. **CA:** 23. **Deslocamento:** 9 m. **Atributos:** Força 5 · Agilidade 6 · Constituição 6 · Intelecto 5 · Presença 5 · Espírito 6.
+**Identidade:** Demi-humana dracônica · Tanque · Etapa IV · herdeira A · 16 anos. **Vida:** 108. **Karma:** 70. **CA:** 24. **Deslocamento:** 9 m. **Atributos:** Força 5 · Agilidade 6 · Constituição 6 · Intelecto 5 · Presença 5 · Espírito 6.
 
 **Perícias:** Comunhão Divina 2 (Presença, maior de 3d20 +5); Luta 2 e Reflexos 2: maior de 3d20 +5. Atletismo 2: maior de 3d20 +5 com Constituição. Manifestação de Bênção 2: maior de 3d20 +5 com Espírito. Medicina 1 e Percepção 2: maior de 3d20 +4 e +7 com Analítico. Persuasão 2: maior de 3d20 +5. Perícias não indicadas são 0.
 
@@ -284,7 +284,7 @@ Seus agentes percorrem os portos e as estações que abastecem Miravéu, conferi
 
 #### Ficha de Combate {#duque-darian-combate}
 
-**Identidade:** Demi-humano falconídeo · Ranger · Etapa VI · chefe SS. **Vida:** 158. **Karma:** 92. **CA:** 25. **Deslocamento:** 12 m. **Atributos:** Força 6 · Agilidade 8 · Constituição 6 · Intelecto 7 · Presença 6 · Espírito 6.
+**Identidade:** Demi-humano falconídeo · Ranger · Etapa VI · chefe SS. **Vida:** 140. **Karma:** 100. **CA:** 25. **Deslocamento:** 12 m. **Atributos:** Força 6 · Agilidade 8 · Constituição 6 · Intelecto 7 · Presença 6 · Espírito 6.
 
 **Perícias:** Luta 2: maior de 3d20 +5. Pontaria 2 e Reflexos 2: maior de 4d20 +5. Controle de Ar 2 e Manifestação de Bênção 2: maior de 3d20 +5. Tática 2 e Percepção 2: maior de 4d20 +8 com Analítico. Perícias não indicadas são 0.
 
@@ -333,7 +333,7 @@ Iren mantém cópias dos registros fora dos arquivos centrais. Recusa entregar a
 
 #### Ficha de Combate {#marquesa-iren-combate}
 
-**Identidade:** Demi-humana corvídea · Especialista · Etapa V · chefe S. **Vida:** 120. **Karma:** 68. **CA:** 25. **Deslocamento:** 10 m. **Atributos:** Força 4 · Agilidade 7 · Constituição 5 · Intelecto 8 · Presença 5 · Espírito 6.
+**Identidade:** Demi-humana corvídea · Especialista · Etapa V · chefe S. **Vida:** 108. **Karma:** 82. **CA:** 24. **Deslocamento:** 10 m. **Atributos:** Força 4 · Agilidade 7 · Constituição 5 · Intelecto 8 · Presença 5 · Espírito 6.
 
 **Perícias:** Pontaria 2 e Reflexos 2: maior de 4d20 +5. Investigação 2, Tática 2 e Percepção 2: maior de 4d20 +8 com Analítico. Luta 1: maior de 2d20 +2. Perícias não indicadas são 0.
 
@@ -357,6 +357,17 @@ Iren mantém cópias dos registros fora dos arquivos centrais. Recusa entregar a
 
 **Composição de Karma:** 4 Base III + 2 alcance médio + 1 efeito menor = 7 Karma. Manutenção e outros recursos são pagos separadamente.
 
+##### 3 · Cópia Autenticada {#marquesa-iren-arte-nova-1}
+
+**Fonte e Grau:** Karma III. **Uso:** Principal, 5 Karma. Examine um objeto visível a até 6 m. O próximo teste de Investigação de um aliado para examiná-lo recebe +2 até o próximo turno de Iren.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
+
+##### 4 · Margem Rasurada {#marquesa-iren-arte-nova-2}
+
+**Fonte e Grau:** Karma III. **Uso:** Principal, 5 Karma. Marque um quadrado livre a até 6 m. O primeiro aliado que o alcançar até o próximo turno de Iren recebe +2 no próximo teste para resistir a ser empurrado naquele espaço.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
 
 ##### Assinatura · Palimpsesto
 
@@ -375,7 +386,7 @@ Torren negocia com as Forjas Atlas o transporte de ligas e peças industriais. E
 
 #### Ficha de Combate {#marques-torren-combate}
 
-**Identidade:** Anão · Inventor · Etapa V · chefe S. **Vida:** 120. **Karma:** 70. **CA:** 25. **Deslocamento:** 8 m. **Atributos:** Força 6 · Agilidade 4 · Constituição 7 · Intelecto 8 · Presença 5 · Espírito 5.
+**Identidade:** Anão · Inventor · Etapa V · chefe S. **Vida:** 120. **Karma:** 84. **CA:** 25. **Deslocamento:** 8 m. **Atributos:** Força 6 · Agilidade 4 · Constituição 7 · Intelecto 8 · Presença 5 · Espírito 5.
 
 **Perícias:** Criação 2, Investigação 2 e Tática 2: maior de 4d20 +8 com Analítico. Luta 2: maior de 3d20 +5. Atletismo 2: maior de 4d20 +5 com Constituição. Reflexos 1: maior de 2d20 +2. Perícias não indicadas são 0.
 
@@ -388,7 +399,7 @@ Torren negocia com as Forjas Atlas o transporte de ligas e peças industriais. E
 
 ##### 1 · Escora
 
-**Fonte e Grau:** Karma III. **Uso:** Reação, 5 Karma, aliado adjacente antes de dano de impacto percebido. Uma escora portátil concede 2d6 de escudo apenas naquela incidência. Exige chão ou estrutura sólida; não detém calor, veneno ou ataque sem impacto.
+**Fonte e Grau:** Karma III. **Uso:** Reação, 5 Karma, aliado adjacente antes de sofrer dano contundente de um ataque percebido. Uma escora portátil concede 2d6 de escudo apenas naquela incidência. Exige chão ou estrutura sólida; não detém calor, veneno ou ataque sem impacto.
 
 **Composição de Karma:** 4 Base III + 1 reação = 5 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -399,6 +410,17 @@ Torren negocia com as Forjas Atlas o transporte de ligas e peças industriais. E
 
 **Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma. Manutenção e outros recursos são pagos separadamente.
 
+##### 3 · Calço de Emergência {#marques-torren-arte-nova-1}
+
+**Fonte e Grau:** Karma III. **Uso:** Principal, 5 Karma. Uma estrutura ou dispositivo adjacente ganha 1d6 de Escudo Temporário até o início do próximo turno de Torren.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
+
+##### 4 · Ponte de Oficina {#marques-torren-arte-nova-2}
+
+**Fonte e Grau:** Karma III. **Uso:** Principal, 5 Karma. Apoia uma placa em dois pontos firmes separados por até 2 m. Uma criatura de porte Médio ou menor pode cruzá-la. A placa tem CA 15 e 8 Vida e dura duas rodadas.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
 
 ##### Assinatura · Arco Catenário
 
@@ -417,7 +439,7 @@ A condessa sustenta sua influência por crédito, atendimento clínico e contrat
 
 #### Ficha de Combate {#condessa-octavia-combate}
 
-**Identidade:** Vampira · Bardo · Etapa IV · antagonista A · chefe A. **Vida:** 100. **Karma:** 72. **CA:** 23. **Deslocamento:** 9 m. **Atributos:** Força 3 · Agilidade 5 · Constituição 5 · Intelecto 8 · Presença 8 · Espírito 6.
+**Identidade:** Vampira · Bardo · Etapa IV · antagonista A · chefe A. **Vida:** 90. **Karma:** 80. **CA:** 23. **Deslocamento:** 9 m. **Atributos:** Força 3 · Agilidade 5 · Constituição 5 · Intelecto 8 · Presença 8 · Espírito 6.
 
 **Perícias:** Persuasão 2 e Enganação 2: maior de 4d20 +5. Investigação 2 e Percepção 2: maior de 4d20 +8 com Analítico. Reflexos 2: maior de 3d20 +5. Canalização de Karma 2: maior de 3d20 +5. Luta 1: maior de 2d20 +2. Perícias não indicadas são 0.
 
@@ -441,6 +463,17 @@ A condessa sustenta sua influência por crédito, atendimento clínico e contrat
 
 **Composição de Karma:** 3 Base II + 1 movimento = 4 Karma. Manutenção e outros recursos são pagos separadamente.
 
+##### 3 · Crédito de Fôlego {#condessa-octavia-arte-nova-1}
+
+**Fonte e Grau:** Karma III. **Uso:** Principal, 5 Karma. Um aliado a até 6 m recebe 1d6 de Escudo Temporário até o próximo turno de Octavia. Anote o beneficiário ao ativar.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
+
+##### 4 · Prazo de Retirada {#condessa-octavia-arte-nova-2}
+
+**Fonte e Grau:** Karma III. **Uso:** Principal, 5 Karma. Um aliado percebido a até 6 m pode gastar sua Reação para recuar 2 m por rota livre, com gatilhos de movimento normais.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
 
 ##### Assinatura · Vencimento
 
@@ -459,7 +492,7 @@ Otília conhece as balanças, os turnos e os operadores de sua estação. Confer
 
 #### Ficha de Combate {#baronesa-otilia-combate}
 
-**Identidade:** Humana · Ranger · Etapa III · combatente B · chefe B. **Vida:** 80. **Karma:** 42. **CA:** 21. **Deslocamento:** 9 m. **Atributos:** Força 3 · Agilidade 6 · Constituição 4 · Intelecto 6 · Presença 5 · Espírito 4.
+**Identidade:** Humana · Ranger · Etapa III · combatente B · chefe B. **Vida:** 75. **Karma:** 48. **CA:** 21. **Deslocamento:** 9 m. **Atributos:** Força 3 · Agilidade 6 · Constituição 4 · Intelecto 6 · Presença 5 · Espírito 4.
 
 **Perícias:** Pontaria 1 e Reflexos 1: maior de 3d20 +2. Investigação 1 e Percepção 1: maior de 3d20 +5 com Analítico. Atletismo 1: maior de 2d20 +2 com Constituição. Perícias não indicadas são 0.
 

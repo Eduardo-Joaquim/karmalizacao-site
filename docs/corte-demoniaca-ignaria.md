@@ -38,7 +38,7 @@ O deus que lhe concedeu Desespero não recebeu um templo no palácio. Recebeu um
 
 **Perícias:** Controle de Trevas, Manifestação de Bênção e Ocultismo 3: maior de 4d20 +10 com Espírito. Luta 3: maior de 4d20 +10 com Força. Controle da Corrupção e Liderança 3: maior de 6d20 +10 com Presença. Tática e Percepção 2: maior de 3d20 +7 com Analítico. Reflexos e Atletismo 2: maior de 4d20 +5. Demais 0.
 
-**Trevas e subdobra do Abismo:** Valac comprime suas próprias sombras em cavidades que puxam matéria ou absorvem impacto. A subdobra usa Controle de Trevas; não abre passagem para dentro de corpos, não apaga uma criatura da existência e não concede conhecimento sobre lugares que ela não percebe.
+**Trevas e expressão do Abismo:** Valac comprime suas próprias sombras em cavidades que puxam matéria ou absorvem impacto. A expressão usa Controle de Trevas; não abre passagem para dentro de corpos, não apaga uma criatura da existência e não concede conhecimento sobre lugares que ela não percebe.
 
 **Bênção Verdadeira — Desespero, não hereditária:** <span data-divine-grant="kravak">Outorgada por Kravak · Asa da Glória</span><span data-world-blessing="outorga-6"></span> Kravak concedeu Desespero diretamente a Valac, reconhecendo a vontade que persistiu na noite de sua ascensão. A dádiva pertence à rainha e não se transmite às filhas. Some ao contador o dano que Valac efetivamente retira da Vida de inimigos e o dano que efetivamente perde de sua própria Vida por ações hostis. Escudos, custos voluntários, excesso além da Vida restante e dano entre cúmplices não alimentam o contador. O contador guarda até **75**. Limiar e Legado normalmente debitam 50 e avançam a contagem. Após duas ativações, apenas Limiar pode disparar a terceira, por 25 Desespero. Encerrar a cena zera contador e número de ativações.
 
@@ -46,11 +46,11 @@ O deus que lhe concedeu Desespero não recebeu um templo no palácio. Recebeu um
 
 **Caminho — Terceiro Lamento:** Após duas ativações, no início do turno com até 100 Vida, eleve o contador a 25 se estiver abaixo disso. O Limiar seguinte debita 25. Crie duas Coroas de Sombra a até 6 m, cada uma CA 18 e 16 Vida. Cada Coroa destruída retira 5 da Resistência desta Exaltação. As Coroas somem ao terminar a Exaltação. A terceira ativação de Desespero na cena dobra os benefícios e a duração: **quatro dados adicionais**, **+10 de Resistência contra todo dano**, até o final da terceira rodada seguinte. A quarta ativação volta ao efeito normal. O Caminho não duplica alvos, ações, custos nem efeitos de outras fontes.
 
-**Domínio — Resistência 2 manifestada:** **Ativação:** Livre, 2 Karma, quatro rodadas, uma vez por cena. **Manifestação:** +1d20 em esforço físico de Constituição; Resistência física total 3 e 1 contra os demais tipos. Uma vez na Manifestação, permanece em 1 Vida quando dano a levaria a zero. Perda direta de Vida que ignora proteção não ativa a permanência. **Essência:** Redução 1 contra qualquer tipo de dano.
+**Domínio — Resistência 2 manifestada:** **Ativação:** Ação Extra, 2 Karma, quatro rodadas, uma vez por cena, com um Refinamento de Eficiência. **Manifestação:** +1d20 em esforço físico de Constituição; Resistência física total 3 e 1 contra os demais tipos. Uma vez na Manifestação, permanece em 1 Vida quando dano a levaria a zero. Perda direta de Vida que ignora proteção não ativa a permanência. **Essência:** Redução 1 contra qualquer tipo de dano.
 
-**Domínio — Superação 2 manifestada:** **Ativação:** Livre, 2 Karma, quatro rodadas, uma vez por cena. **Manifestação:** +1d20 em testes sobrenaturais regidos por Presença ou Espírito. Com Vida até 75%, 50% ou 25%, recebe respectivamente +1, +2 ou +3 de dano e Resistência; use apenas a maior faixa. **Essência:** +2d20 contra medo, coerção ou controle que ameacem diretamente sua identidade de soberana.
+**Domínio — Superação 2 manifestada:** **Ativação:** Ação Extra, 2 Karma, quatro rodadas, uma vez por cena, com um Refinamento de Eficiência. **Manifestação:** +1d20 em testes sobrenaturais regidos por Presença ou Espírito. Com Vida até 75%, 50% ou 25%, recebe respectivamente +1, +2 ou +3 de dano e Resistência; use apenas a maior faixa. **Essência:** +2d20 contra medo, coerção ou controle que ameacem diretamente sua identidade de soberana.
 
-**Corrupção e Voz:** Carga inicial 0; máximo 10. Cada técnica da Matriz Corrupta paga a Carga indicada e faz Controle CD 16 + Carga efetiva atual; os demais gatilhos da Marca usam CD 14 + Carga. Se o mesmo uso acionar ambos, faça um único Controle contra a maior CD aplicável. Familiaridade com a Voz concede Vantagem e +2 apenas nesse Controle, não ao ataque nem à Fome da arma. Falhar abre Intrusão. Ao alcançar 10 Cargas pela primeira vez na cena, após resolver a técnica ou falha, manifesta o Anjo Caído por três rodadas, sem Ruptura nesta chegada. Recebe 30 de Escudo Temporário, CA 33 enquanto houver saldo e voo 20 m. Um Total com Sceptrum por rodada permite pousar 2 m sem Reação do alvo. Na forma, a Carga fica em 10 e a Matriz testa CD 26. A forma termina por duração ou inconsciência, volta a 7 Cargas e novos limiares de 10 voltam a acionar Ruptura CD 24. A Carga não é restituída por errar. As técnicas abaixo não concedem imunidade à Voz.
+**Corrupção e Voz:** Carga inicial 0; máximo 10. Cada técnica da Matriz Corrupta paga a Carga indicada e exige Presença + Controle da Corrupção, CD 14 + Carga efetiva após o pagamento + temporárias aplicáveis. Outros gatilhos comuns da Marca usam CD 12 + Carga efetiva + temporárias elegíveis. Se o mesmo uso acionar os dois gatilhos, faça um único Teste de Controle pela maior CD aplicável. Familiaridade com a Voz concede Vantagem e +2 apenas nesse Controle, não ao ataque nem à Fome da arma. Falhar abre Intrusão. Ao alcançar 10 Cargas pela primeira vez na cena, após resolver a técnica ou falha, manifesta o Anjo Caído por três rodadas, sem Ruptura nesta chegada. Recebe 30 de Escudo Temporário, CA 33 enquanto houver saldo e voo 20 m. Um Total com Sceptrum por rodada permite pousar 2 m sem Reação do alvo. Na forma, a Carga fica em 10 e a Matriz testa CD 26. A forma termina por duração ou inconsciência, volta a 7 Cargas e novos limiares de 10 voltam a acionar Ruptura CD 24. A Carga não é restituída por errar. As técnicas abaixo não concedem imunidade à Voz.
 
 **Arma principal:** Sceptrum - cetro de obsidiana com empunhadura de ferro, usado como arma de contato e foco exposto dos ritos. Ataque básico: Principal, 2 m, Força + Luta contra CA, 1d8 físico no Total, metade no Parcial e nenhum dano na Falha. O cetro não concede os benefícios de um Cetro de Comando nem aumenta Presença, Espírito, CA ou Karma. O foco de Oblatio e o trono de Miserere mantêm suas próprias estatísticas e podem ser atacados conforme as técnicas; empunhar Sceptrum não os torna indestrutíveis.
 
@@ -62,7 +62,7 @@ O deus que lhe concedeu Desespero não recebeu um templo no palácio. Recebeu um
 
 ##### 1 · Nadir {#valac-nadir}
 
-**Fonte e Grau:** Subdobra do Abismo IV. **Uso:** Principal, 15 Karma, centro percebido a até 20 m, raio de 3 m. Espírito + Controle de Trevas contra a CA de cada criatura na área; uma rolagem comparada separadamente a cada defesa. Total: **2d10 de Trevas** e arrasto de até 3 m em direção ao centro por caminho livre, sem fazer duas criaturas ocuparem o mesmo espaço. Parcial: metade do dano sem arrasto. Falha: nada. O centro precisa de trajetória aberta; cobertura total protege quem estiver atrás dela, sem ocultar os demais alvos da área. A rainha escolhe a distância de cada arrasto válido, podendo aproximar dois adversários para o alcance de Nexum num turno posterior. Essa aproximação não concede outra ação nem transforma o rito seguinte em acerto automático. Pode atingir aliados.
+**Fonte e Grau:** Trevas (Abismo) IV. **Uso:** Principal, 15 Karma, centro percebido a até 20 m, raio de 3 m. Espírito + Controle de Trevas contra a CA de cada criatura na área; uma rolagem comparada separadamente a cada defesa. Total: **2d10 de Trevas** e arrasto de até 3 m em direção ao centro por caminho livre, sem fazer duas criaturas ocuparem o mesmo espaço. Parcial: metade do dano sem arrasto. Falha: nada. O centro precisa de trajetória aberta; cobertura total protege quem estiver atrás dela, sem ocultar os demais alvos da área. A rainha escolhe a distância de cada arrasto válido, podendo aproximar dois adversários para o alcance de Nexum num turno posterior. Essa aproximação não concede outra ação nem transforma o rito seguinte em acerto automático. Pode atingir aliados.
 
 O arrasto pode convergir em outro alvo atingido por Total, em vez do centro.
 
@@ -71,7 +71,7 @@ O arrasto pode convergir em outro alvo atingido por Total, em vez do centro.
 
 ##### 2 · Hiato {#valac-hiato}
 
-**Fonte e Grau:** Subdobra do Abismo IV. **Uso:** Reação, 9 Karma, contra ataque percebido em si ou em um aliado percebido a até 8 m, depois do acerto e antes da perda de Vida. Uma dobra escura recebe o impacto, reduzindo **2d12** do dano daquela resolução, depois das reduções permanentes. O excesso se perde. Escolha um único protegido, mesmo numa área. Não desvia condições sem dano nem absorve um segundo ataque, e não pode somar-se a outra Reação de Valac contra a mesma ocorrência. A redução não conta como Vida perdida para Desespero; apenas o dano que atravessar as proteções e atingir sua Vida alimenta o contador.
+**Fonte e Grau:** Trevas (Abismo) IV. **Uso:** Reação, 9 Karma, contra ataque percebido em si ou em um aliado percebido a até 8 m, depois do acerto e antes da perda de Vida. Uma dobra escura recebe o impacto, reduzindo **2d12** do dano daquela resolução, depois das reduções permanentes. O excesso se perde. Escolha um único protegido, mesmo numa área. Não desvia condições sem dano nem absorve um segundo ataque, e não pode somar-se a outra Reação de Valac contra a mesma ocorrência. A redução não conta como Vida perdida para Desespero; apenas o dano que atravessar as proteções e atingir sua Vida alimenta o contador.
 
 Se absorver todo o dano, o protegido pode mover 2 m após a resolução sem provocar Reação do agressor.
 
@@ -98,7 +98,7 @@ Uma vez durante a Exaltação, após Total direto do aliado, pode gastar Reaçã
 
 ##### 5 · Mutilatio {#valac-mutilatio}
 
-**Fonte e Grau:** Corrupção IV. **Requisito:** Ao menos um Domínio de Valac manifestado. **Uso:** Principal, 11 Karma e 1 Carga, alvo percebido a até 15 m; Controle contra CD 16 + Carga após pagar a Carga. Presença + Controle da Corrupção contra CA. Total: **2d10 corrupto** e −2 nos ataques feitos com um membro escolhido até o final do próximo turno da vítima. Escolha o membro na declaração: a penalidade acompanha o uso desse membro para atacar ou sustentar a arma, mas não afeta ataques feitos inteiramente por outra fonte ou outro membro. Parcial: metade do dano sem penalidade. Falha: nada, sem devolver a Carga ou o Karma. A penalidade não se acumula consigo. Não amputa automaticamente, não altera atributos e não atinge seres imunes à Corrupção.
+**Fonte e Grau:** Corrupção IV. **Requisito:** Ao menos um Domínio de Valac manifestado. **Uso:** Principal, 11 Karma e 1 Carga, alvo percebido a até 15 m; Teste de Controle imediato, conforme Corrupção e Voz. Presença + Controle da Corrupção contra CA. Total: **2d10 corrupto** e −2 nos ataques feitos com um membro escolhido até o final do próximo turno da vítima. Escolha o membro na declaração: a penalidade acompanha o uso desse membro para atacar ou sustentar a arma, mas não afeta ataques feitos inteiramente por outra fonte ou outro membro. Parcial: metade do dano sem penalidade. Falha: nada, sem devolver a Carga ou o Karma. A penalidade não se acumula consigo. Não amputa automaticamente, não altera atributos e não atinge seres imunes à Corrupção.
 
 A primeira tentativa de Ataque de Oportunidade com o membro interditado gasta a Reação sem realizar o ataque.
 
@@ -107,7 +107,7 @@ A primeira tentativa de Ataque de Oportunidade com o membro interditado gasta a 
 
 ##### 6 · Mortis {#valac-mortis}
 
-**Fonte e Grau:** Corrupção IV. **Requisito:** Ao menos um Domínio de Valac manifestado. **Uso:** Principal, 11 Karma e 1 Carga, alvo percebido a até 15 m; Controle contra CD 16 + Carga após o pagamento. Presença + Controle da Corrupção oposto a Espírito + Ocultismo ou Presença + Liderança, escolhido pelo defensor antes de rolar. Vitória: **2d10 corrupto** e o próximo efeito de cura recebido antes do fim do próximo turno de Valac restaura metade da Vida, arredondada para baixo. Empate ou derrota: nada. O selo não acumula consigo e se encerra após afetar uma cura; não reduz escudos, drenagem de Karma ou remoção de condições. O alvo ainda pode escolher quando receber a cura, esperar o prazo ou usar uma proteção que não restaure Vida.
+**Fonte e Grau:** Corrupção IV. **Requisito:** Ao menos um Domínio de Valac manifestado. **Uso:** Principal, 11 Karma e 1 Carga, alvo percebido a até 15 m; Teste de Controle imediato, conforme Corrupção e Voz. Presença + Controle da Corrupção oposto a Espírito + Ocultismo ou Presença + Liderança, escolhido pelo defensor antes de rolar. Vitória: **2d10 corrupto** e o próximo efeito de cura recebido antes do fim do próximo turno de Valac restaura metade da Vida, arredondada para baixo. Empate ou derrota: nada. O selo não acumula consigo e se encerra após afetar uma cura; não reduz escudos, drenagem de Karma ou remoção de condições. O alvo ainda pode escolher quando receber a cura, esperar o prazo ou usar uma proteção que não restaure Vida.
 
 Quando a cura for reduzida, a parcela impedida dá até 8 de Escudo Temporário a Valac até seu próximo turno.
 
@@ -134,7 +134,7 @@ Se ambos sofrerem Total, afastar-se mais de 5 m um do outro volta a liberar as R
 
 ##### 9 · Oblatio {#valac-oblatio}
 
-**Fonte e Grau:** Ocultismo IV. **Uso:** Principal, 17 Karma e 1 Carga, uma vez por cena, alvo percebido a até 15 m do foco. O foco exige 1 TE de preparo ou uma Principal num turno anterior; CA 14, Vida 6, regente Constituição 0. Declare seu ponto físico de origem no preparo; ele precisa permanecer exposto e não acompanha a vítima. A Carga aciona o Controle comum da Marca, CD 14 + Carga após o pagamento; este rito não usa a Matriz Corrupta. Presença + Controle da Corrupção oposto a Presença + Liderança ou Espírito + Ocultismo, escolhido pela vítima antes de rolar. Vitória: **2d10 espiritual** no início dos próximos três turnos da vítima, sem dano imediato, novos ataques ou críticos. Empate ou derrota não cria o vínculo; custos permanecem gastos. Ela pode gastar Principal e alcançar o resultado inicial registrado com sua defesa para encerrar. Destruir ou cobrir completamente o foco, ou afastar-se mais de 15 m dele, encerra o ritual antes do próximo pulso. Exaltação não amplia os pulsos contínuos, e acertar o foco não dispara a maldição do cetro contra o atacante.
+**Fonte e Grau:** Ocultismo IV. **Uso:** Principal, 17 Karma e 1 Carga, uma vez por cena, alvo percebido a até 15 m do foco. O foco exige 1 TE de preparo ou uma Principal num turno anterior; CA 14, Vida 6, regente Constituição 0. Declare seu ponto físico de origem no preparo; ele precisa permanecer exposto e não acompanha a vítima. A Carga aciona imediatamente o Controle comum da Marca, CD 12 + Carga efetiva após o pagamento + temporárias elegíveis. Presença + Controle da Corrupção oposto a Presença + Liderança ou Espírito + Ocultismo, escolhido pela vítima antes de rolar. Vitória: **2d10 de dano kármico** no início dos próximos três turnos da vítima, sem dano imediato, novos ataques ou críticos. Empate ou derrota não cria o vínculo; custos permanecem gastos. Ela pode gastar Principal e alcançar o resultado inicial registrado com sua defesa para encerrar. Destruir ou cobrir completamente o foco, ou afastar-se mais de 15 m dele, encerra o ritual antes do próximo pulso. Exaltação não amplia os pulsos contínuos, e acertar o foco não dispara a maldição do cetro contra o atacante.
 
 Um aliado junto ao foco pode usar Reação antes do pulso para cobri-lo e encerrar o rito.
 
@@ -153,13 +153,13 @@ Um aliado junto ao foco pode usar Reação antes do pulso para cobri-lo e encerr
 
 **O trono:** O foco torna-se um trono vazio, CA 20, regente Constituição 0 e Vida 28, até o fim do terceiro turno seguinte de Valac;
 
-**Controle de risco:** contra CD 16 + Carga após pagar as 2 Cargas.
+**Teste de Controle:** imediato, com Desvantagem, conforme Corrupção e Voz, após pagar as 2 Cargas.
 
 **Teste e vínculo:** Uma rolagem de Presença + Controle da Corrupção é oposta à defesa de cada alvo, Presença + Liderança ou Espírito + Ocultismo. Cada defensor escolhe sua defesa antes de rolar. Somente quem perder fica Vinculado ao trono; empate protege a vítima. Não há dano imediato, e a maldição de Sceptrum não se transfere ao trono.
 
 **O tributo:** A primeira vez em cada rodada que um Vinculado declarar uma técnica, antes de resolvê-la, escolhe perder uma Reação ainda disponível ou testar a mesma defesa contra CD 20.
 
-**Falha no tributo:** Se falhar no teste, sofre **3d10 espiritual**, com Resistência normal. Se não possuir Reação, precisa testar. Depois dessa primeira cobrança de dano, o vínculo daquela vítima se encerra.
+**Falha no tributo:** Se falhar no teste, sofre **3d10 de dano corrupto**, com Resistência normal. Se não possuir Reação, precisa testar. Depois dessa primeira cobrança de dano, o vínculo daquela vítima se encerra.
 
 **Após a cobrança:** A técnica declarada ainda é resolvida se o personagem continuar capaz de agir; o tributo não a cancela automaticamente. Os pulsos não recebem crítico ou dados de Exaltação.
 
@@ -181,7 +181,7 @@ A bênção Sceleris endurece sua lâmina à medida que aceita o risco de um con
 
 #### Ficha de Combate {#belial-combate}
 
-**Identidade:** Demônia · Duelista · Etapa V · herdeira S · Fogo. **Vida:** 120. **Karma:** 74. **CA:** 25. **Deslocamento:** 10 m. **Atributos:** Força 6 · Agilidade 8 · Constituição 6 · Intelecto 4 · Presença 6 · Espírito 6.
+**Identidade:** Demônia · Duelista · Etapa V · herdeira S · Fogo. **Vida:** 115. **Karma:** 82. **CA:** 25. **Deslocamento:** 10 m. **Atributos:** Força 6 · Agilidade 8 · Constituição 6 · Intelecto 4 · Presença 6 · Espírito 6.
 
 **Ações:** 1 Principal, 1 Movimento, 1 Livre e 2 Reações por rodada, uma por resolução. Não possui Domínio desperto. **Arma:** Espada longa, 2 m, Luta contra CA, 2d8 cortante; parcial metade.
 
@@ -236,7 +236,7 @@ A bênção Sceleris endurece sua lâmina à medida que aceita o risco de um con
 
 ##### Liturgia · Sceleris — Decreto da Lâmina Deposta
 
-**Fonte e Grau:** Divino IV. **Uso:** Principal, 8 Karma; 1 Favor adicional; Belial acusa um inimigo percebido a até 5 m que tenha causado dano desde o turno anterior. Presença + Comunhão Divina contra Presença + Religião do alvo. Vitória: o próximo ataque dele antes do fim de seu próximo turno sofre −1d20; se decidir não atacar, a sentença termina. Empate ou derrota: nenhum efeito. O decreto não obriga confissão, não inventa culpa e não suprime a Principal.
+**Fonte e Grau:** Divino IV. **Uso:** Principal, 8 Karma; 1 Ponto Divino adicional; Belial acusa um inimigo percebido a até 5 m que tenha causado dano desde o turno anterior. Presença + Comunhão Divina contra Presença + Religião do alvo. Vitória: o próximo ataque dele antes do fim de seu próximo turno sofre −1d20; se decidir não atacar, a sentença termina. Empate ou derrota: nenhum efeito. O decreto não obriga confissão, não inventa culpa e não suprime a Principal.
 
 **Composição de Karma:** 6 Base IV + 2 Decreto = 8 Karma.
 
@@ -251,7 +251,7 @@ Ela quer que a sucessora dependa de suas reservas médicas, mesmo que outra irm�
 
 #### Ficha de Combate {#astaroth-combate}
 
-**Identidade:** Demônia · Alquimista · Etapa V · herdeira S · Água. **Vida:** 120. **Karma:** 84. **CA:** 25. **Deslocamento:** 9 m. **Atributos:** Força 3 · Agilidade 6 · Constituição 5 · Intelecto 9 · Presença 6 · Espírito 7.
+**Identidade:** Demônia · Alquimista · Etapa V · herdeira S · Água. **Vida:** 105. **Karma:** 94. **CA:** 24. **Deslocamento:** 9 m. **Atributos:** Força 3 · Agilidade 6 · Constituição 5 · Intelecto 9 · Presença 6 · Espírito 7.
 
 **Ações:** 1 Principal, 1 Movimento, 1 Livre e 1 Reação por rodada. Sem Domínios ou bênção.
 
@@ -308,7 +308,7 @@ A princesa deseja uma corte em que ninguém consiga negar o que jurou diante del
 
 #### Ficha de Combate {#asmodeus-combate}
 
-**Identidade:** Demônia · Bardo · Etapa V · herdeira S · Ar. **Vida:** 120. **Karma:** 82. **CA:** 25. **Deslocamento:** 10 m. **Atributos:** Força 3 · Agilidade 6 · Constituição 5 · Intelecto 7 · Presença 9 · Espírito 7.
+**Identidade:** Demônia · Bardo · Etapa V · herdeira S · Ar. **Vida:** 110. **Karma:** 90. **CA:** 24. **Deslocamento:** 10 m. **Atributos:** Força 3 · Agilidade 6 · Constituição 5 · Intelecto 7 · Presença 9 · Espírito 7.
 
 **Ações:** 1 Principal, 1 Movimento, 1 Livre e 1 Reação. Sem Domínios.
 
@@ -355,7 +355,7 @@ A princesa deseja uma corte em que ninguém consiga negar o que jurou diante del
 
 ##### Assinatura · Dies Irae {#asmodeus-dies-irae}
 
-**Fonte e Grau:** Bênção IV. **Uso:** Principal, 17 Karma, uma vez por cena, até três inimigos que a ouçam a até 15 m. Manifestação de Bênção contra Espírito + Canalização de Karma ou Presença + Liderança. Quem perder sofre **2d10 espiritual** E não recebe bônus de ordens sonoras até o final do próximo turno de Asmodeus. Empate ou vitória defensiva: metade do dano, sem restrição. Não controla falas ou decisões e não impede técnicas pessoais.
+**Fonte e Grau:** Bênção IV. **Uso:** Principal, 17 Karma, uma vez por cena, até três inimigos que a ouçam a até 15 m. Manifestação de Bênção contra Espírito + Canalização de Karma ou Presença + Liderança. Quem perder sofre **2d10 de dano divino** e não recebe bônus de ordens sonoras até o final do próximo turno de Asmodeus. Empate ou vitória defensiva: metade do dano, sem restrição. Não controla falas ou decisões e não impede técnicas pessoais.
 
 **Composição de Karma:** 6 Base IV + 2 alcance médio + 4 área / destinatários + 2 seleção de aliados + 3 Função secundária III = 17 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -365,7 +365,7 @@ A princesa deseja uma corte em que ninguém consiga negar o que jurou diante del
 
 ##### Liturgia · Concordato — Cláusula de Travessia
 
-**Fonte e Grau:** Divino IV. **Uso:** Principal, 8 Karma; 1 Favor adicional; Dois aliados voluntários a até 5 m aceitam uma cláusula visível por duas rodadas: a primeira vez que cada um sair de uma área ameaçada, recebe 1d8 de Escudo Temporário antes da reação provocada. Cada reserva só aparece uma vez, não acumula e termina ao fim da cláusula. Recusar ou quebrar o acordo encerra o próprio benefício, sem dano punitivo. Não obriga inimigos a aceitar o pacto nem duplica uma defesa.
+**Fonte e Grau:** Divino IV. **Uso:** Principal, 8 Karma; 1 Ponto Divino adicional; Dois aliados voluntários a até 5 m aceitam uma cláusula visível por duas rodadas: a primeira vez que cada um sair de uma área ameaçada, recebe 1d8 de Escudo Temporário antes da reação provocada. Cada reserva só aparece uma vez, não acumula e termina ao fim da cláusula. Recusar ou quebrar o acordo encerra o próprio benefício, sem dano punitivo. Não obriga inimigos a aceitar o pacto nem duplica uma defesa.
 
 **Composição de Karma:** 6 Base IV + 2 Cláusula sagrada = 8 Karma.
 
@@ -380,7 +380,7 @@ Ela deseja uma sucessão em que a morte da rainha não seja seguida por mais qua
 
 #### Ficha de Combate {#bael-combate}
 
-**Identidade:** Demônia · Elementalista · Etapa V · herdeira S · Terra. **Vida:** 120. **Karma:** 86. **CA:** 25. **Deslocamento:** 9 m. **Atributos:** Força 4 · Agilidade 5 · Constituição 7 · Intelecto 6 · Presença 6 · Espírito 8.
+**Identidade:** Demônia · Elementalista · Etapa V · herdeira S · Terra. **Vida:** 128. **Karma:** 82. **CA:** 25. **Deslocamento:** 9 m. **Atributos:** Força 4 · Agilidade 5 · Constituição 7 · Intelecto 6 · Presença 6 · Espírito 8.
 
 **Ações:** 1 Principal, 1 Movimento, 1 Livre e 2 Reações, uma por resolução. Sem Domínios ou bênção.
 
@@ -440,7 +440,7 @@ A Casa Ducal Agares governa os canais do sul e conserva uma bênção que só pa
 
 #### Ficha de Combate {#agares-combate}
 
-**Identidade:** Demônio · Elementalista · Etapa VI · Casa Ducal Agares · SS. **Vida:** 154. **Karma:** 96. **CA:** 26. **Deslocamento:** 10 m. **Atributos:** Força 6 · Agilidade 6 · Constituição 8 · Intelecto 6 · Presença 7 · Espírito 9.
+**Identidade:** Demônio · Elementalista · Etapa VI · Casa Ducal Agares · SS. **Vida:** 145. **Karma:** 105. **CA:** 26. **Deslocamento:** 10 m. **Atributos:** Força 6 · Agilidade 6 · Constituição 8 · Intelecto 6 · Presença 7 · Espírito 9.
 
 **Ações:** 1 Principal, 1 Movimento, 1 Livre e 2 Reações.
 
@@ -493,34 +493,45 @@ A Casa Marquesal Andras mantém postos de correio e fortalezas nas gargantas do 
 
 #### Ficha de Combate {#andras-combate}
 
-**Identidade:** Demônio · Assassino · Etapa V · Casa Marquesal Andras · S · chefe S. **Vida:** 120. **Karma:** 68. **CA:** 25. **Deslocamento:** 11 m. **Atributos:** Força 5 · Agilidade 8 · Constituição 5 · Intelecto 5 · Presença 7 · Espírito 6.
+**Identidade:** Demônio · Assassino · Etapa V · Casa Marquesal Andras · S · chefe S. **Vida:** 105. **Karma:** 80. **CA:** 24. **Deslocamento:** 11 m. **Atributos:** Força 5 · Agilidade 8 · Constituição 5 · Intelecto 5 · Presença 7 · Espírito 6.
 
 **Ações:** 1 Principal, 1 Movimento, 1 Livre, 1 Reação.
 
 **Perícias:** Luta 3 e Furtividade 3: maior de 4d20 +10. Controle da Corrupção 2: maior de 4d20 +5. Reflexos 2: maior de 4d20 +5. Percepção 2: maior de 3d20 +7 com Analítico. Demais 0.
 
-**Arma:** Adaga: 2 m, 2d8 cortante, parcial metade. Carga inicial 0; Controle CD 14 + Carga após pagar cada uso; falha abre Intrusão, 10 aciona Ruptura com CD 24. Sem Domínios.
+**Arma:** Adaga: 2 m, 2d8 cortante, parcial metade. Carga inicial 0; Nas técnicas de Corrupção, pague a Carga indicada e teste Presença + Controle da Corrupção, CD 14 + Carga efetiva após o pagamento + temporárias aplicáveis. Teste no fim do turno no Grau III e imediatamente no Grau IV. Falha abre Intrusão. Ao atingir 10 Cargas, a Ruptura começa após a resolução. A CD para retomar o controle é 24. Sem Domínios.
 
 ##### 1 · Vestigium {#andras-vestigium}
 
-**Fonte e Grau:** Corrupção III. **Uso:** Movimento, 10 Karma e 1 Carga, Controle normal, vítima percebida a 15 m. Controle da Corrupção oposto a Espírito + Canalização. Vitória permite reconhecer o rastro dela por duas rodadas e concede +2 no próximo ataque direto contra ela. Não atravessa paredes com percepção nem renova o bônus.
+**Fonte e Grau:** Corrupção III. **Uso:** Movimento, 10 Karma e 1 Carga, Teste de Controle conforme a ficha, vítima percebida a 15 m. Controle da Corrupção oposto a Espírito + Canalização de Karma. Vitória permite reconhecer o rastro dela por duas rodadas e concede +2 no próximo ataque direto contra ela. Não atravessa paredes com percepção nem renova o bônus.
 
 **Composição de Karma:** 4 Base III + 1 movimento + 2 alcance médio + 1 duração + 2 Função secundária II = 10 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ##### 2 · Sectio {#andras-sectio}
 
-**Fonte e Grau:** Corrupção IV. **Uso:** Principal, 9 Karma e 1 Carga, Controle normal, adaga a 2 m. Luta contra CA: total **2d10 cortante** E Sangramento 1d6 no início dos próximos dois turnos. Parcial metade sem Sangramento. Medicina CD 15 com Principal encerra o Sangramento; renovar substitui, não acumula.
+**Fonte e Grau:** Corrupção IV. **Uso:** Principal, 9 Karma e 1 Carga, Teste de Controle conforme a ficha, adaga a 2 m. Luta contra CA: total **2d10 de dano cortante** e Sangramento, com pulso próprio de 1d6 de dano cortante no início de cada um dos próximos dois turnos do alvo. Parcial: metade do dano imediato, sem Sangramento. Uma Ação Principal e Intelecto + Medicina CD 15 podem encerrar este Sangramento. Reaplicar Sectio renova a duração, sem somar o dano periódico.
 
 **Composição de Karma:** 6 Base IV + 3 Função secundária III = 9 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ##### 3 · Pallor {#andras-pallor}
 
-**Fonte e Grau:** Corrupção III. **Uso:** Reação, 5 Karma e 1 Carga, Controle normal, ataque percebido contra si. Reduz **2d10** Do dano. Não oculta Andras, remove condições ou anula ataques posteriores.
+**Fonte e Grau:** Corrupção III. **Uso:** Reação, 5 Karma e 1 Carga, Teste de Controle conforme a ficha, ataque percebido contra si. Reduz **2d10** Do dano. Não oculta Andras, remove condições ou anula ataques posteriores.
 
 **Composição de Karma:** 4 Base III + 1 reação = 5 Karma. Manutenção e outros recursos são pagos separadamente.
 
+##### 4 · Véu de Ferrugem {#marques-andras-arte-nova-1}
+
+**Fonte e Grau:** Karma III. **Uso:** Principal, 5 Karma. Escolha uma cobertura percebida a até 6 m. Até o fim do turno, o primeiro teste de Furtividade de Andras nessa cobertura recebe +2.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
+
+##### 5 · Rastro Interrompido {#marques-andras-arte-nova-2}
+
+**Fonte e Grau:** Karma III. **Uso:** Principal, 5 Karma. Andras move até 3 m por rota livre; se terminar atrás de Cobertura Total em relação ao inimigo mais próximo, pode encerrar o movimento em silêncio, sem ganhar Oculto automaticamente.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
 
 ### Marquesa Marchosias · Dens Leonis {#marquesa-marchosias}
 
@@ -530,30 +541,42 @@ A Casa Marquesal Marchosias fornece as tropas que guardam o planalto. Sua senhor
 
 #### Ficha de Combate {#marchosias-combate}
 
-**Identidade:** Demônia · Pugilista · Etapa V · Casa Marquesal Marchosias · S · chefe S. **Vida:** 120. **Karma:** 64. **CA:** 25. **Deslocamento:** 10 m. **Atributos:** Força 8 · Agilidade 6 · Constituição 7 · Intelecto 4 · Presença 7 · Espírito 5.
+**Identidade:** Demônia · Pugilista · Etapa V · Casa Marquesal Marchosias · S · chefe S. **Vida:** 125. **Karma:** 76. **CA:** 25. **Deslocamento:** 10 m. **Atributos:** Força 8 · Agilidade 6 · Constituição 7 · Intelecto 4 · Presença 7 · Espírito 5.
 
 **Ações:** 1 Principal, 1 Movimento, 1 Livre, 1 Reação.
 
 **Perícias:** Luta 3: maior de 4d20 +10. Controle da Corrupção 2: maior de 4d20 +5. Atletismo 2: maior de 4d20 +5. Reflexos 2: maior de 3d20 +5. Liderança 2: maior de 4d20 +5. Demais 0.
 
-**Arma:** Punhos: 2 m, 2d8 físico; parcial metade. Carga inicial 0; Controle CD 14 + Carga atual após o preço; falha abre Intrusão, 10 aciona Ruptura e Controle CD 24. Sem Domínios.
+**Arma:** Punhos: 2 m, 2d8 físico; parcial metade. Carga inicial 0; Nas técnicas de Corrupção, pague a Carga indicada e teste Presença + Controle da Corrupção, CD 14 + Carga efetiva após o pagamento + temporárias aplicáveis. Teste no fim do turno no Grau III e imediatamente no Grau IV. Falha abre Intrusão. Ao atingir 10 Cargas, a Ruptura começa após a resolução. A CD para retomar o controle é 24. Sem Domínios.
 
 ##### 1 · Rictus {#marchosias-rictus}
 
-**Fonte e Grau:** Corrupção III. **Uso:** Principal, 5 Karma e 1 Carga, Controle normal, 2 m. Luta contra CA: total **2d8 físico** E empurra 3 m por trajetória livre. Parcial metade sem empurrão; falha nada.
+**Fonte e Grau:** Corrupção III. **Uso:** Principal, 5 Karma e 1 Carga, Teste de Controle conforme a ficha, 2 m. Luta contra CA: total **2d8 físico** E empurra 3 m por trajetória livre. Parcial metade sem empurrão; falha nada.
 
 **Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ##### 2 · Tenax {#marchosias-tenax}
 
-**Fonte e Grau:** Corrupção III. **Uso:** Principal, 6 Karma e 1 Carga, Controle normal, alvo a 2 m. Luta contra Força + Atletismo. Vitória aplica Agarrado até o final do próximo turno de Marchosias. A vítima pode gastar Principal para repetir a oposição. Não causa dano automático, e a pugilista só mantém uma criatura.
+**Fonte e Grau:** Corrupção III. **Uso:** Principal, 6 Karma e 1 Carga, Teste de Controle conforme a ficha, alvo a 2 m. Luta contra Força + Atletismo. Vitória aplica Agarrado até o final do próximo turno de Marchosias. A vítima pode gastar Principal para repetir a oposição. Não causa dano automático, e a pugilista só mantém uma criatura.
 
 **Composição de Karma:** 4 Base III + 2 Função secundária II = 6 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ##### 3 · Fractus {#marchosias-fractus}
 
-**Fonte e Grau:** Corrupção IV. **Uso:** Principal, 9 Karma e 1 Carga, Controle normal, alvo Agarrado por ela. Luta contra CA: total **2d10 físico** E −2 em testes físicos até o final do próximo turno da vítima. Parcial metade sem penalidade. O agarrão termina depois da tentativa; não quebra membros automaticamente.
+**Fonte e Grau:** Corrupção IV. **Uso:** Principal, 9 Karma e 1 Carga, Teste de Controle conforme a ficha, alvo Agarrado por ela. Luta contra CA: total **2d10 físico** E −2 em testes físicos até o final do próximo turno da vítima. Parcial metade sem penalidade. O agarrão termina depois da tentativa; não quebra membros automaticamente.
 
 **Composição de Karma:** 6 Base IV + 3 Função secundária III = 9 Karma. Manutenção e outros recursos são pagos separadamente.
+
+##### 4 · Base da Leoa {#marquesa-marchosias-arte-nova-1}
+
+**Fonte e Grau:** Karma III. **Uso:** Principal, 5 Karma. Marchosias recebe +2 no próximo teste para resistir a Agarrado ou Caído antes do próprio turno.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
+
+##### 5 · Retomada do Centro {#marquesa-marchosias-arte-nova-2}
+
+**Fonte e Grau:** Karma III. **Uso:** Principal, 5 Karma. Se estiver Caída, levanta pagando o custo normal e recebe 1d6 de Escudo Temporário até o início do próximo turno.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.

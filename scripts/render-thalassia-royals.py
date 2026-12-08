@@ -3,7 +3,7 @@ from pathlib import Path
 import json,re
 root=Path(__file__).resolve().parents[1];data=json.loads((root/'data/thalassia-source.json').read_text());path=root/'docs/thalassia.md';doc=path.read_text()
 for p in data['people']:
- if p['id'] not in ['atargatis-kalypso','nammu-salacia','ummu-hubur','asteria-hubur','lachesis-hubur','atropos-hubur']:continue
+ if p['id'] not in ['atargatis-kalypso','nammu-salacia','ummu-hubur','asteria-hubur','lachesis-hubur','atropos-hubur','glaukos-halikarnos','phorcys-pelagia','nereu-eclusa','beroso-salmoura','adapa-eclusa','galateia-kalypso','cymopoleia-kalypso','proteus-bathys','triton-apsu']:continue
  text=f"### {p['name']} · {p['title']} {{#{p['id']}}}\n\n#### História e Origem {{#{p['id']}-historia}}\n\n"+'\n\n'.join(p['lore'])+f"\n\n#### Ficha de Combate {{#{p['id']}-ficha}}\n\n"
  attrs=' · '.join(f'{k} {v}' for k,v in zip(['Força','Agilidade','Constituição','Intelecto','Presença','Espírito'],p['attrs']))
  text+=f"**Identidade:** {'Tritã' if p['zone'] in ['halikarnos','apsu'] else 'Abissal'} · {p['cls']} · Etapa {p['stage']} · {p['role']}. **Vida:** {p['life']}. **Karma:** {p['karma']}. **CA:** {p['ca']}. **Deslocamento:** {p.get('movement', '9 m; natação 9 m' if p['zone'] in ['halikarnos','apsu'] else '9 m')}. **Atributos:** {attrs}.\n\n**Perícias:** {p['skills']}\n\n**Reações:** {p['reactions']} Reações por rodada, recuperadas no início do próprio turno. Uma defesa por ocorrência; retaliação é ataque, não outra defesa gratuita.\n\n**Domínios:** {p['domains']}\n\n"
@@ -22,7 +22,10 @@ for p in data['people']:
   text+=f'**{label}:** {t}\n\n'
  for i,a in enumerate(p['arts']):
   prefix='Assinatura' if a['signature'] else str(i+1)
-  text+=f"##### {prefix} · {a['name']} {{#{p['id']}-{i+1}}}\n\n**Descrição:** {a.get('description') or a['name']}\n\n**Fonte e Grau:** {a['source']} {a['grade']}. **Uso:** {a['action']}, {a['cost']} Karma. **Alcance e alvos:** {a['range']}.\n\n**Preparação:** {a['prep']}\n\n**Teste e limiares:** {a['test']}.\n\n"
+  source_and_grade = f"{a['source']} {a['grade']}" if a['grade'] != 'Especial' else f"{a['source']}, técnica exclusiva"
+  text+=f"##### {prefix} · {a['name']} {{#{p['id']}-{i+1}}}\n\n**Descrição:** {a.get('description') or a['name']}\n\n**Fonte e Grau:** {source_and_grade}. **Uso:** {a['action']}, {a['cost']} Karma. **Alcance e alvos:** {a['range']}.\n\n**Preparação:** {a['prep']}\n\n**Teste e limiares:** {a['test']}.\n\n"
+  if re.fullmatch(r'\d+d\d+', a['damage']) and a['damage'] not in a['effect']:
+   text+=f"**Dano-base:** {a['damage']} ({a['damageType']}) no Acerto Total.\n\n"
   if a['signature'] and a['effect'].startswith('**'):
    text+=a['effect']+'\n\n'
   else:

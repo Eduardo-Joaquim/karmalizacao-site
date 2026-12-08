@@ -1,3 +1,4 @@
+import { effectHints } from "@/lib/effect-hints";
 import type { RoyalArmament } from "@/lib/royal-armaments";
 import { ChevronDown, Swords } from "lucide-react";
 import type { ReactNode } from "react";
@@ -153,13 +154,21 @@ export function RoyalArmamentCard({
       <div className="royal-armament-disclosures">
         <CompleteRules
           title="Regras completas da arma"
-          html={armament.weaponDetailsHtml}
+          html={
+            ornament
+              ? effectHints(armament.weaponDetailsHtml)
+              : armament.weaponDetailsHtml
+          }
         />
         <CompleteRules
           title={
             rune.kind === "cursed" ? "Condições e Fome" : "Inscrição e Estouro"
           }
-          html={armament.runeDetailsHtml}
+          html={
+            runeOrnament
+              ? effectHints(armament.runeDetailsHtml)
+              : armament.runeDetailsHtml
+          }
         />
       </div>
     </section>

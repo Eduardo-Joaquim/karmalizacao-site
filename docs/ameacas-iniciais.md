@@ -20,7 +20,7 @@ Fios minerais crescem nos incisivos e ficam presos nas dobradiças dos portões.
 
 **Incisivos:** Principal, sem Karma, 2 m; maior de 1d20 +2 contra CA, 1d6 físico. Parcial metade antes das proteções; falha nada.
 
-**Disparada — Grau II:** Baixa o corpo e corre entre pés e rodas. Movimento, 4 Karma. Ativação direta, sem rolagem de ataque. Movimento: desloca até 5 m adicionais ao deslocamento normal desta rodada, por trajeto livre e fisicamente acessível. Reações disparadas por movimento continuam sendo resolvidas normalmente; não atravessa criaturas ou barreiras nem concede ataque.
+**Disparada — Grau II:** Baixa o corpo e corre entre pés e rodas. Movimento, 4 Karma. Ativação direta, sem teste. Movimento: desloca até 5 m adicionais ao deslocamento normal desta rodada, por trajeto livre e fisicamente acessível. Reações disparadas por movimento continuam sendo resolvidas normalmente; não atravessa criaturas ou barreiras nem concede ataque.
 
 **Composição de Karma:** 3 Base II + 1 Ação de Movimento = 4 Karma.
 
@@ -38,7 +38,7 @@ O abdômen ressoa contra cristais soltos antes de o enxame mudar de direção.
 
 **Ferrão:** Principal, sem Karma, 2 m; maior de 1d20 +2 contra CA, 1d6 físico. Parcial metade antes das proteções; falha nada.
 
-**Estilhaço — Grau I:** Parte a ponta mineral do ferrão contra uma superfície. Principal, 2 Karma. Espírito + Controle de Terra contra CA: maior de 1d20 +2. Um alvo a 5 m; total 1d10 de Quartzo, parcial metade; falha nada.
+**Estilhaço — Grau I:** Parte a ponta mineral do ferrão contra uma superfície. Principal, 2 Karma. Espírito + Controle de Terra contra CA: maior de 1d20 +2. Um alvo a 5 m; total 1d10 de Cristal (quartzo), parcial metade; falha nada.
 
 **Composição de Karma:** 2 Base I = 2 Karma.
 
@@ -56,7 +56,7 @@ Carrega uma lança curta e observa o grupo antes de decidir se exige pedágio ou
 
 **Lança curta:** Principal, sem Karma, 2 m; maior de 2d20 +2 contra CA, 1d8 físico. Parcial metade antes das proteções; falha nada.
 
-**Afastar — Grau II:** A haste se atravessa entre o peito e a ponta da arma. Principal, 4 Karma. Força + Luta contra CA: maior de 2d20 +2. Um alvo em contato; total 1d10 de impacto e empurra 2 m; parcial metade sem empurrão; falha nada.
+**Afastar — Grau II:** A haste se atravessa entre o peito e a ponta da arma. Principal, 4 Karma. Força + Luta contra CA: maior de 2d20 +2. Um alvo em contato; total 1d10 de dano contundente e empurra 2 m; parcial metade sem empurrão; falha nada.
 
 **Composição de Karma:** 3 Base II + 1 Empurrão 2 m = 4 Karma.
 
@@ -74,7 +74,7 @@ Os pelos carregam sementes; a alcateia atravessa caminhos que desaparecem sob a 
 
 **Mordida:** Principal, sem Karma, 2 m; maior de 2d20 +5 contra CA, 1d10 físico. Parcial metade antes das proteções; falha nada.
 
-**Laço rasteiro — Grau III:** Uma raiz percebida se ergue diante das patas do alvo. Principal, 9 Karma. Espírito + Controle de Terra contra CA: maior de 2d20 +5. Um alvo a 15 m, apoiado em chão com vegetação; total 2d8 de Terra e Derrubado; parcial metade sem queda; falha nada.
+**Laço rasteiro — Grau III:** Uma raiz percebida se ergue diante das patas do alvo. Principal, 9 Karma. Espírito + Controle de Terra contra CA: maior de 2d20 +5. Um alvo a 15 m, apoiado em chão com vegetação; total 2d8 de Terra e Caído; parcial metade sem queda; falha nada.
 
 **Composição de Karma:** 4 Base III + 2 Alcance médio + 3 Controle secundário III = 9 Karma.
 
@@ -92,7 +92,7 @@ O corpo é moldado em torno de uma roda de comporta; defende o leito seco de um 
 
 **Mão de argila:** Principal, sem Karma, 2 m; maior de 3d20 +5 contra CA, 2d6 físico. Parcial metade antes das proteções; falha nada.
 
-**Vala — Grau II:** Afunda o piso solto numa faixa estreita diante do corpo. Principal, 5 Karma. Ativação direta, sem rolagem de ataque. Principal: afunda solo solto em uma área adjacente de raio 2 m, tornando-a terreno difícil para todos até o início do próximo turno. Sem dano, teste ou captura; exige chão que possa ser deformado.
+**Vala — Grau II:** Afunda o piso solto numa faixa estreita diante do corpo. Principal, 5 Karma. Ativação direta, sem teste. Principal: afunda solo solto em uma área adjacente de raio 2 m, tornando-a terreno difícil para todos até o início do próximo turno. Sem dano, teste ou captura; exige chão que possa ser deformado.
 
 **Composição de Karma:** 3 Base II + 2 Área pequena = 5 Karma.
 
@@ -126,13 +126,13 @@ Carrega placas de resíduo endurecido e rói os encaixes dos carrinhos de minér
 
 **Perícias:** Luta 1 · Reflexos 1 · Atletismo 1. Demais 0.
 
-**Carapaça vítrea:** Resistência física 1. Um acerto total de impacto remove essa proteção até o início do próximo turno do besouro.
+**Carapaça vítrea:** Resistência física 1. Um Acerto Total de dano contundente remove essa proteção até o início do próximo turno do besouro.
 
 **Mandíbulas:** Principal, sem Karma, 2 m; maior de 1d20 +2 contra CA, 1d6 físico. Parcial metade antes das proteções; falha nada.
 
-**Tranca de pinça — Grau I:** As pinças se fecham sobre o pé que interrompe sua passagem. Principal, 3 Karma. Força + Luta contra CA: maior de 1d20 +2. Um alvo em contato; total 1d8 de impacto e −2 m no próximo Movimento, até o início do turno seguinte do besouro; parcial metade, sem lentidão.
+**Tranca de pinça — Grau I:** As pinças se fecham sobre o pé que interrompe sua passagem. Principal, 3 Karma. Força + Luta contra CA: maior de 1d20 +2. Um alvo em contato; total 1d8 de dano contundente e −2 m no próximo Movimento, até o início do turno seguinte do besouro; parcial metade, sem perda de Deslocamento.
 
-**Composição de Karma:** 2 Base I + 1 Lentidão simples = 3 Karma.
+**Composição de Karma:** 2 Base I + 1 Redução breve de Deslocamento = 3 Karma.
 
 #### Batedor Ghoul Raso {#batedor-ghoul-raso}
 
@@ -148,7 +148,7 @@ Carrega placas de resíduo endurecido e rói os encaixes dos carrinhos de minér
 
 **Cutelo:** Principal, sem Karma, 2 m; maior de 2d20 +2 contra CA, 1d8 físico. Parcial metade antes das proteções; falha nada.
 
-**Fechar a rota — Grau II:** Lança o corpo contra o apoio do oponente. Principal, 4 Karma. Força + Luta contra CA: maior de 2d20 +2. Em contato; total 1d10 de impacto e empurra 2 m por trajeto livre; parcial metade, sem empurrão.
+**Fechar a rota — Grau II:** Lança o corpo contra o apoio do oponente. Principal, 4 Karma. Força + Luta contra CA: maior de 2d20 +2. Em contato; total 1d10 de dano contundente e empurra 2 m por trajeto livre; parcial metade, sem empurrão.
 
 **Composição de Karma:** 3 Base II + 1 Empurrão 2 m = 4 Karma.
 
@@ -184,7 +184,7 @@ Ainda executa a ordem de prensar material, mesmo quando não existe carga sobre 
 
 **Braço de prensa:** Principal, sem Karma, 2 m; maior de 3d20 +5 contra CA, 2d6 físico. Parcial metade antes das proteções; falha nada.
 
-**Prensagem — Grau IV:** Trava o apoio e fecha as placas de uma prensa de construção. Principal, 9 Karma. Espírito + Canalização de Karma contra CA: maior de 3d20 +5. Exige iniciar o turno adjacente e abrir mão do Movimento; total 2d10 de impacto e Derrubado, parcial metade sem queda; falha nada.
+**Prensagem — Grau IV:** Trava o apoio e fecha as placas de uma prensa de construção. Principal, 9 Karma. Espírito + Canalização de Karma contra CA: maior de 3d20 +5. Exige iniciar o turno adjacente e abrir mão do Movimento; total 2d10 de dano contundente e Caído, parcial metade sem queda; falha nada.
 
 **Composição de Karma:** 6 Base IV + 3 Controle secundário III = 9 Karma.
 
@@ -204,7 +204,7 @@ Faz ninhos com arames e rouba peças que refletem a luz das oficinas.
 
 **Bico:** Principal, sem Karma, 2 m; maior de 1d20 +2 contra CA, 1d6 físico. Parcial metade antes das proteções; falha nada.
 
-**Voo de través — Grau II:** Corta a passagem num voo baixo e brusco. Movimento, 4 Karma. Ativação direta, sem rolagem de ataque. Movimento: desloca até 5 m adicionais ao deslocamento normal desta rodada, por trajeto aéreo livre. Reações disparadas por movimento continuam sendo resolvidas normalmente; não atravessa criaturas ou barreiras nem concede ataque.
+**Voo de través — Grau II:** Corta a passagem num voo baixo e brusco. Movimento, 4 Karma. Ativação direta, sem teste. Movimento: desloca até 5 m adicionais ao deslocamento normal desta rodada, por trajeto aéreo livre. Reações disparadas por movimento continuam sendo resolvidas normalmente; não atravessa criaturas ou barreiras nem concede ataque.
 
 **Composição de Karma:** 3 Base II + 1 Ação de Movimento = 4 Karma.
 
@@ -216,13 +216,13 @@ O pelo estala perto de motores ligados. Busca abrigo quente, e ataca quando acua
 
 **Atributos:** Força 1 · Agilidade 4 · Constituição 2 · Intelecto 2 · Presença 1 · Espírito 2.
 
-**Perícias:** Luta 1 · Reflexos 1 · Canalização de Karma 1. Demais 0.
+**Perícias:** Luta 1 · Reflexos 1 · Controle de Ar 1. Demais 0.
 
 **Carga residual:** Recebe Resistência 1 contra dano kármico e ilumina fracamente até 2 m ao redor do próprio corpo; não abastece máquinas.
 
 **Garras:** Principal, sem Karma, 2 m; maior de 1d20 +2 contra CA, 1d6 físico. Parcial metade antes das proteções; falha nada.
 
-**Estalo — Grau I:** Uma carga kármica salta entre o pelo e a superfície tocada. Principal, 2 Karma. Espírito + Canalização de Karma contra CA: maior de 1d20 +2. Um alvo em contato; total 1d10 de Raio, parcial metade; falha nada.
+**Estalo — Grau I:** Uma carga kármica salta entre o pelo e a superfície tocada. Principal, 2 Karma. Espírito + Controle de Ar contra CA: maior de 1d20 +2. Um alvo em contato; total 1d10 de Raio, parcial metade; falha nada.
 
 **Composição de Karma:** 2 Base I = 2 Karma.
 
@@ -240,7 +240,7 @@ Um cobrador de quadrilha acostumado a vigiar escadas de emergência.
 
 **Cassetete:** Principal, sem Karma, 2 m; maior de 2d20 +2 contra CA, 1d8 físico. Parcial metade antes das proteções; falha nada.
 
-**Travessa — Grau II:** Usa o braço inteiro para arrancar um objeto da linha de guarda. Principal, 5 Karma. Força + Luta contra CA: maior de 2d20 +2. Um alvo em contato, objeto alcançável; total 1d10 de impacto e Desarmar; parcial metade sem desarme; falha nada.
+**Travessa — Grau II:** Usa o braço inteiro para arrancar um objeto da linha de guarda. Principal, 5 Karma. Força + Luta contra CA: maior de 2d20 +2. Um alvo em contato, objeto alcançável; total 1d10 de dano contundente e desarma o alvo: escolha um objeto empunhado e deixe-o cair em um ponto livre a até 2 m da vítima; parcial metade sem desarme; falha nada.
 
 **Composição de Karma:** 3 Base II + 2 Desarmar secundário II = 5 Karma.
 
@@ -276,9 +276,9 @@ Caminha repetindo os sinais de um antigo sinaleiro; o rosto de metal está volta
 
 **Chave longa:** Principal, sem Karma, 2 m; maior de 3d20 +5 contra CA, 2d6 físico. Parcial metade antes das proteções; falha nada.
 
-**Sinal vermelho — Grau III:** A chave golpeia o apoio de quem invade sua linha de trabalho. Principal, 5 Karma. Espírito + Canalização de Karma contra CA: maior de 3d20 +5. Um alvo em contato; total 2d8 de impacto e −2 m até o início do próximo turno; parcial metade sem lentidão.
+**Sinal vermelho — Grau III:** A chave golpeia o apoio de quem invade sua linha de trabalho. Principal, 5 Karma. Espírito + Canalização de Karma contra CA: maior de 3d20 +5. Um alvo em contato; total 2d8 de dano contundente e −2 m até o início do próximo turno; parcial metade sem perda de Deslocamento.
 
-**Composição de Karma:** 4 Base III + 1 Lentidão simples = 5 Karma.
+**Composição de Karma:** 4 Base III + 1 Redução breve de Deslocamento = 5 Karma.
 
 ### Ameaças · Torre
 
@@ -296,7 +296,7 @@ Carrega placas arrancadas dos degraus e troca de carapaça nas poças junto às 
 
 **Pinça:** Principal, sem Karma, 2 m; maior de 1d20 +2 contra CA, 1d6 físico. Parcial metade antes das proteções; falha nada.
 
-**Passo lateral — Grau II:** Solta o apoio e atravessa a quina de um degrau. Movimento, 4 Karma. Ativação direta, sem rolagem de ataque. Movimento: desloca até 5 m adicionais ao deslocamento normal desta rodada, por trajeto livre e fisicamente acessível. Reações disparadas por movimento continuam sendo resolvidas normalmente; não atravessa criaturas ou barreiras nem concede ataque.
+**Passo lateral — Grau II:** Solta o apoio e atravessa a quina de um degrau. Movimento, 4 Karma. Ativação direta, sem teste. Movimento: desloca até 5 m adicionais ao deslocamento normal desta rodada, por trajeto livre e fisicamente acessível. Reações disparadas por movimento continuam sendo resolvidas normalmente; não atravessa criaturas ou barreiras nem concede ataque.
 
 **Composição de Karma:** 3 Base II + 1 Ação de Movimento = 4 Karma.
 
@@ -332,7 +332,7 @@ Cobra passagem junto de uma fogueira e esconde os suprimentos dos viajantes que 
 
 **Faca:** Principal, sem Karma, 2 m; maior de 1d20 +2 contra CA, 1d6 físico. Parcial metade antes das proteções; falha nada.
 
-**Punho de retorno — Grau I:** Fecha a distância e golpeia com a mão que parecia proteger o rosto. Principal, 2 Karma. Força + Luta contra CA: maior de 1d20 +2. Um alvo em contato; total 1d8 de impacto, parcial metade; falha nada.
+**Punho de retorno — Grau I:** Fecha a distância e golpeia com a mão que parecia proteger o rosto. Principal, 2 Karma. Força + Luta contra CA: maior de 1d20 +2. Um alvo em contato; total 1d8 de dano contundente, parcial metade; falha nada.
 
 **Composição de Karma:** 2 Base I = 2 Karma.
 
@@ -350,7 +350,7 @@ Os fios quase invisíveis prendem poeira nas frestas, revelando a passagem de al
 
 **Quelíceras:** Principal, sem Karma, 2 m; maior de 2d20 +5 contra CA, 1d10 físico. Parcial metade antes das proteções; falha nada.
 
-**Fio de aviso — Grau II:** Estica um fio entre dois apoios próximos e aguarda sua vibração. Principal, 7 Karma. Ativação direta, sem rolagem de ataque. Principal: instala um alarme visível a curta distância, com até 5 m de fio por uma cena. Avisa apenas a tecedora quando tocado, sem dano ou contenção; uma Principal permite romper o fio alcançado.
+**Fio de aviso — Grau II:** Estica um fio entre dois apoios próximos e aguarda sua vibração. Principal, 7 Karma. Ativação direta, sem teste. Principal: instala um alarme visível a curta distância, com até 5 m de fio por uma cena. Avisa apenas a tecedora quando tocado, sem dano ou contenção; uma Principal permite romper o fio alcançado.
 
 **Composição de Karma:** 3 Base II + 4 Duração de cena = 7 Karma.
 
@@ -368,6 +368,6 @@ A luz atravessa seus chifres e muda de direção quando o corpo se volta para qu
 
 **Galhada:** Principal, sem Karma, 2 m; maior de 3d20 +5 contra CA, 2d6 físico. Parcial metade antes das proteções; falha nada.
 
-**Clarão — Grau III:** Inclina a galhada e concentra um único reflexo sobre os olhos do alvo. Principal, 7 Karma. Espírito + Controle de Luz contra CA: maior de 3d20 +5. Um alvo a 15 m; total 2d8 de Luz e Ofuscado até o início do próximo turno; parcial metade sem condição; falha nada.
+**Clarão — Grau III:** Inclina a galhada e concentra um único reflexo sobre os olhos do alvo. Principal, 7 Karma. Espírito + Controle de Luz contra CA: maior de 3d20 +5. Um alvo a 15 m; total 2d8 de Luz e −2 no próximo teste dependente de visão do alvo até o início do próximo turno dele; parcial metade, sem penalidade; falha nada.
 
-**Composição de Karma:** 4 Base III + 2 Alcance médio + 1 Condição simples ou empurrão = 7 Karma.
+**Composição de Karma:** 4 Base III + 2 Alcance médio + 1 Penalidade visual breve = 7 Karma.

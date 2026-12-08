@@ -9,6 +9,39 @@ export type PatchNote = {
 // Mais recente primeiro. Não inventar datas ou versões para registros históricos.
 export const PATCH_NOTES: readonly PatchNote[] = [
   {
+    id: "patch-2-5-3-terminologia-bestiario",
+    version: "2.5.3",
+    label: "Patch 2.5.3 - 07/12/2026",
+    title: "Bestiário — técnicas e condições",
+    highlights: [
+      "O Bestiário alinha os nomes de condições, perícias, ações e recursos às regras do livro.",
+      "Técnicas, assinaturas e invocações com efeitos próprios passam a explicar a resolução, a duração ou o modo de encerramento quando esses detalhes faltavam.",
+      "As fichas de Thalassia mostram dados-base antes ausentes no texto, e as ameaças iniciais só exibem rolagem nas técnicas que pedem teste.",
+    ],
+  },
+  {
+    id: "patch-2-5-2-fichas-regionais",
+    version: "2.5.2",
+    label: "Patch 2.5.2 - 07/12/2026",
+    title: "Bestiário — fichas regionais",
+    highlights: [
+      "As 23 fichas regionais restantes recebem ajustes de Vida, Karma e defesa conforme seu papel no encontro.",
+      "As fichas regionais passam a usar o layout ilustrado com técnicas em coluna única e ornamentos para armas, poderes e assinaturas.",
+    ],
+  },
+  {
+    id: "patch-2-5-1-bestiario-r3",
+    version: "2.5.1",
+    label: "Patch 2.5.1 - 07/12/2026",
+    title: "Bestiário — revisão de repertórios",
+    highlights: [
+      "As 22 fichas revisadas neste lote recebem cartões empilhados e ornamentos nas técnicas, armas e traços.",
+      "Atargatis passa a ter 180 Vida, CA 27, 18 m de deslocamento e natação e duas Reações por rodada.",
+      "Sahar, Naima, Zahra e Alucard recebem revisões de combate. Dezenove fichas de Etapa IV ou V ganham duas técnicas cada.",
+      "Termos de condições e efeitos nas fichas contempladas pelo glossário abrem uma explicação ao passar o mouse, focar com o teclado ou tocar.",
+    ],
+  },
+  {
     id: "patch-2-5-0-fichas-ilustradas",
     version: "2.5.0",
     label: "Patch 2.5.0 - 07/12/2026",

@@ -138,23 +138,16 @@ export function EarlyThreats({
               </summary>
               <p>{c.technique.description}</p>
               <p>
-                {c.technique.action} · {c.technique.source} · {c.technique.test}{" "}
-                contra CA quando houver ataque. Sem teste apenas quando
-                declarado automático.
+                {c.technique.action} · {c.technique.source} · {c.technique.test}
               </p>
               <p>{c.technique.effect}</p>
-              <p>
-                Falha não causa dano ou condição. Restrições de habitat e meios
-                físicos continuam necessárias.
-              </p>
-              {!c.technique.effect.includes("Automático") &&
-                !["Vala", "Fio de aviso"].includes(c.technique.name) && (
-                  <DiceRoller
-                    label={`${c.name} · ${c.technique.name}`}
-                    dice={c.technique.dice}
-                    bonus={c.technique.bonus}
-                  />
-                )}
+              {c.technique.dice > 0 && (
+                <DiceRoller
+                  label={`${c.name} · ${c.technique.name}`}
+                  dice={c.technique.dice}
+                  bonus={c.technique.bonus}
+                />
+              )}
               <TechniqueCost>
                 {c.technique.components
                   .map((p) => `${p.value} ${p.label}`)

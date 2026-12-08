@@ -64,8 +64,8 @@ const collections = {
         "#b99565",
       ),
       role("PRETENDENTE À REALEZA", "VI", "SS", Swords, "#d8c6a8", "#b98c65"),
-      role("PRETENDENTE À REALEZA", "VI", "SS", Sparkles, "#d4d3ad", "#a9a16f"),
-      role("PRETENDENTE À REALEZA", "VI", "SS", Flame, "#d6c5a9", "#b89975"),
+      role("PRETENDENTE À REALEZA", "V", "SS", Sparkles, "#d4d3ad", "#a9a16f"),
+      role("PRETENDENTE À REALEZA", "V", "SS", Flame, "#d6c5a9", "#b89975"),
     ],
   },
   lunaviel: {

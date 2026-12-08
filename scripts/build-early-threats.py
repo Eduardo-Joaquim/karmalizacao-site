@@ -9,6 +9,8 @@ for region in regions:
 for c in threats:
     assert c['attack']['damage']=={'I':'1d6','II':'1d8','III':'1d10','IV':'2d6'}[c['stage']], f'Dano básico divergente: {c["id"]}'
     assert c['attack']['dice']==(c['attributes'][0]+1)//2, f'Reserva básica divergente: {c["id"]}'
+    t = c['technique']
+    assert (t['dice'] == 0) == ('sem teste' in t['test'].casefold()), f'Rolagem da técnica divergente: {c["id"]}'
 
 text = '## 06 · Monstros e ameaças de rota {#ameacas-iniciais}\n\n[Consultar as fichas e filtrar por região ou Etapa](/bestiario/ameacas).\n\nAs indicações de andar descrevem habitats destas criaturas; não tornam todo habitante de um andar igualmente poderoso. Cada criatura tem uma Principal, um Movimento, uma Livre e uma Reação por rodada. As fichas usam Vida e CA da referência de ameaça; condições e alcance continuam exigindo meios físicos.\n\n'
 for key, name in regions.items():
@@ -20,7 +22,9 @@ for key, name in regions.items():
         text += '**Atributos:** ' + ' · '.join(f'{n} {v}' for n,v in zip(['Força','Agilidade','Constituição','Intelecto','Presença','Espírito'],c['attributes'])) + '.\n\n'
         text += '**Perícias:** ' + ' · '.join(f'{s["name"]} {s["level"]}' for s in c['skills']) + '. Demais 0.\n\n'
         text += f'**{c["trait"]["name"]}:** {c["trait"]["effect"]}\n\n**{a["name"]}:** Principal, sem Karma, {a["range"]}; maior de {a["dice"]}d20 +{a["bonus"]} contra CA, {a["damage"]} físico. Parcial metade antes das proteções; falha nada.\n\n'
-        test='Ativação direta, sem rolagem de ataque' if 'sem teste' in t['test'].lower() or 'contra CA' not in t['test'] else f'{t["test"]}: maior de {t["dice"]}d20 +{t["bonus"]}'
+        test = t['test']
+        if t['dice']:
+            test += f': maior de {t["dice"]}d20 +{t["bonus"]}'
         text += f'**{t["name"]} — Grau {t["grade"]}:** {t["description"]} {t["action"]}, {t["cost"]} Karma. {test}. {t["effect"]}\n\n**Composição de Karma:** ' + ' + '.join(f'{v["value"]} {v["label"]}' for v in t['components']) + f' = {t["cost"]} Karma.\n\n'
 text = text.rstrip() + '\n'
 (root / 'docs/ameacas-iniciais.md').write_text(text)

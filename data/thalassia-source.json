@@ -35,7 +35,7 @@
       ],
       "life": 180,
       "karma": 220,
-      "ca": 28,
+      "ca": 27,
       "lore": [
         "Atargatis cresceu entre mapas de comportas e atas de naufrágio. Aprendeu cedo que um porto aberto podia alimentar uma cidade e entregar sua posição a uma frota. A antecessora aceitou o desafio mortal de Al-Aqwa · Qahir há quatro anos e morreu no confronto. Seguiram-se três anos de crise sucessória. Atargatis assumiu há um ano; não herdou a vitória que o ghoul conquistara, mas as dívidas deixadas pela morte.",
         "Depois da posse, enfrentou forças de Aqueronte numa disputa por passagens marítimas. Valac Lucifero arrancou-lhe o braço esquerdo em combate direto. A derrota não depôs Atargatis. Ela fechou as eclusas a esquadras estrangeiras e submeteu as entradas civis a licença, inspeção e responsabilidade nominal. O braço de pressão que hoje ocupa a manga vazia não esconde a mutilação: torna pública a obrigação de continuar governando depois dela.",
@@ -59,7 +59,7 @@
           "range": "30 m; uma criatura visível, trajetória retilínea",
           "description": "A pele do oceano perde a transparência ao redor da mão direita. A umidade se fecha em lâminas tão compactas que o gelo parece guardar uma veia de metal azul. Atargatis alinha cada cristal ao eixo do alvo; então Vectis retira do disparo a demora entre intenção e impacto. O dardo não deixa uma chuva de neve: deixa uma passagem estreita de ar mordido e uma ferida que endurece antes de sangrar.",
           "effect": "Calcule a CA Parcial como máximo entre 0 e metade da CA arredondada para baixo menos 2; a CA Total permanece intacta. No Acerto Total, cause 2d6 Elemental / Gelo, com descritor perfurante. No Acerto Parcial, cause metade do dano, arredondada para baixo. Em qualquer acerto, o próximo deslocamento do alvo fica reduzido em 3 m, mínimo 0, até o início do próximo turno de Atargatis. Falha não causa dano nem redução. A redução não acumula consigo mesma; uma nova aplicação renova o prazo. Cobertura total bloqueia a trajetória.",
-          "test": "Espírito + Controle Elemental: maior de 6d20 +10 contra a CA de cada alvo; Acerto Total exige superar a CA; Acerto Parcial vai de metade da CA, arredondada para baixo, até CA − 1; na igualdade exata com a CA, compare Espírito do ataque ao Atributo regente da CA do defensor: Espírito maior produz Total, menor ou igual produz Parcial",
+          "test": "Espírito + Controle de Água: maior de 6d20 +10 contra a CA de cada alvo; Acerto Total exige superar a CA; Acerto Parcial vai de metade da CA, arredondada para baixo, até CA − 1; na igualdade exata com a CA, compare Espírito do ataque ao Atributo regente da CA do defensor: Espírito maior produz Total, menor ou igual produz Parcial",
           "prep": "Sem turno de preparação; declare antes da rolagem.",
           "action": "Principal",
           "limit": "Uma execução por Ação Principal; pagar novamente exige outra ação disponível.",
@@ -81,9 +81,9 @@
           "damage": "",
           "range": "20 m; domo de até 25 m de raio e 5 m de altura",
           "description": "O chão embranquece como os lábios de um afogado. Costelas de gelo sobem pelas bordas da área e se encontram acima das cabeças, fechando um mausoléu cuja espessura engole os contornos do mundo exterior. Na junção entre a parede e o solo, o frio se agarra a tornozelos, tendões e juntas; quem tenta saltar descobre que o próprio corpo chegou tarde ao movimento.",
-          "effect": "Crie uma barreira contínua com 150 PV e CA 18; um único reservatório de PV atende todo o domo. Ela fornece cobertura total, bloqueia passagem física e linha de efeito, mas não teleporte que dispense trajetória. Sua superfície pode ser atacada por qualquer lado; dano que a destrói não transborda automaticamente para ocupantes. Criaturas cuja base toca a borda fazem Agilidade + Reflexos CD 20 ao surgir a parede: sucesso escolhe o lado livre mais próximo e não recebe condição; falha recebe Congelamento Parcial por duas rodadas. Essa condição impede gastar Reação em Evasão, esquiva rápida ou deslocamento reativo; ainda permite Defender e reações sem movimento. A vítima pode gastar Principal em Força + Atletismo CD 20 para quebrar o gelo antes do prazo. Não há dado de dano na criação. A barreira permanece três rodadas, até 0 PV ou dissipação voluntária como Ação Livre no turno dela; não existem portas implícitas. Alvos totalmente dentro ou fora, sem tocar a borda, não recebem Congelamento Parcial. No próprio turno, Atargatis pode gastar uma Ação Extra para abrir ou fechar uma passagem de 1 m na parede, desde que a veja e esteja a até 20 m dela. A abertura dura até o início do próximo turno dela e pode ser atravessada por qualquer criatura. Fechar não esmaga nem desloca ocupantes: uma criatura no vão mantém esse trecho aberto até sair. A passagem não repara PV nem cria outro domo.",
-          "test": "Criação automática; apenas as criaturas na borda realizam a resistência indicada",
-          "prep": "Sem turno de preparação; declare antes da rolagem.",
+          "effect": "Crie uma barreira contínua com 150 de Vida e CA 18; um único reservatório de Vida atende todo o domo. Ela fornece cobertura total, bloqueia passagem física e linha de efeito, mas não teleporte que dispense trajetória. Sua superfície pode ser atacada por qualquer lado; dano que a destrói não transborda automaticamente para ocupantes. Criaturas cuja base toca a borda fazem Agilidade + Reflexos CD 20 ao surgir a parede: sucesso escolhe o lado livre mais próximo e escapa do gelo. Em falha, o gelo impede Evasão e outras Reações que exijam deslocamento por duas rodadas. A vítima pode Defender e usar Reações que não exijam se mover. A vítima pode gastar Principal em Força + Atletismo CD 20 para quebrar o gelo antes do prazo. Não há dado de dano na criação. A barreira permanece três rodadas, até chegar a 0 Vida ou dissipação voluntária como Ação Livre no turno dela; não existem portas implícitas. Alvos totalmente dentro ou fora, sem tocar a borda, não sofrem a restrição de Reações. No próprio turno, Atargatis pode gastar uma Ação Extra para abrir ou fechar uma passagem de 1 m na parede, desde que a veja e esteja a até 20 m dela. A abertura dura até o início do próximo turno dela e pode ser atravessada por qualquer criatura. Fechar não esmaga nem desloca ocupantes: uma criatura no vão mantém esse trecho aberto até sair. A passagem não restaura a Vida do domo nem cria outro domo.",
+          "test": "A criação é automática. Ao surgir o domo, quem tocar a borda testa Agilidade + Reflexos CD 20",
+          "prep": "Ativação direta no gatilho indicado.",
           "action": "Principal",
           "limit": "Um mausoléu ativo; erguer outro desfaz o anterior. Requer água ou superfície úmida no perímetro; terreno seco recebe condensação visível durante a declaração.",
           "signature": false,
@@ -104,7 +104,7 @@
           "range": "20 m; cilindro de 4 m de raio e 6 m de altura",
           "description": "A água acumulada entre lajes, couro e terra é comprimida até que a superfície pareça respirar. O primeiro sinal é o chão cedendo sob os pés; o segundo já é a coluna branca que sobe carregando poeira, ferrugem e fragmentos de rebite. O vapor rouba o fôlego no instante do impacto e aquece o metal por dentro, de modo que a armadura parece ter escolhido abraçar a carne que deveria proteger.",
           "effect": "Escolha um centro sobre água, solo molhado ou superfície previamente umedecida; a coluna atinge as criaturas no volume, poupando os aliados escolhidos na declaração. Para esta rolagem, ignore até 5 pontos do bônus de CA proveniente de armadura natural ou metálica: desconte apenas essa contribuição, depois recalcule a CA Parcial pela metade da CA resultante. Não remova CA de Agilidade, tamanho, classe, escudo físico ou cobertura. Total causa 2d8 Elemental / Vapor; parcial metade; falha nada. A proteção elemental contra Vapor usa metade da maior defesa parental de Água e Fogo; não se subtraem outros 5 pontos de Resistência além da exclusão de armadura já descrita. O calor deforma rebites e revestimentos na prosa, mas não destrói permanentemente uma ficha de equipamento sem regra específica. Um impacto único: não reaplique dano no turno seguinte. A superfície do próprio Mausoléu e a área de Vapor Caligo contam como umidade para escolher o centro. Essa combinação não atravessa cobertura total do domo nem repete dano já aplicado pela névoa.",
-          "test": "Espírito + Controle Elemental: maior de 6d20 +10 contra a CA de cada alvo; Acerto Total exige superar a CA; Acerto Parcial vai de metade da CA, arredondada para baixo, até CA − 1; na igualdade exata com a CA, compare Espírito do ataque ao Atributo regente da CA do defensor: Espírito maior produz Total, menor ou igual produz Parcial",
+          "test": "Espírito + Controle de Água: maior de 6d20 +10 contra a CA de cada alvo; Acerto Total exige superar a CA; Acerto Parcial vai de metade da CA, arredondada para baixo, até CA − 1; na igualdade exata com a CA, compare Espírito do ataque ao Atributo regente da CA do defensor: Espírito maior produz Total, menor ou igual produz Parcial",
           "prep": "Sem turno de preparação; declare antes da rolagem.",
           "action": "Principal",
           "limit": "Uma execução por Ação Principal; pagar novamente exige outra ação disponível.",
@@ -127,7 +127,7 @@
           "description": "Atargatis fecha a mão e o horizonte se aproxima do rosto dos combatentes. A névoa não flutua leve: escorre sobre ombreiras, entra pelas costuras e se acumula no fundo das gargantas como um tecido encharcado. Peles descobertas ruborizam antes de empolar; o ar que deveria aliviar o peito devolve a queimadura para dentro. Só a rainha enxerga os corredores cianos que seu braço de pressão mantém abertos naquele sudário.",
           "effect": "A névoa dura três rodadas, até o início do quarto turno de Atargatis após a criação. Todos os demais combatentes, aliados incluídos, têm a linha de visão bloqueada além de 3 m quando o segmento visual atravessa a névoa; estar fora não permite enxergar através dela. Até 3 m a visão permanece possível. Isso impede escolher alvos que exijam vê-los, sem conceder imunidade contra áreas de centro conhecido. No início de cada turno próprio dentro da névoa, a criatura sofre uma rolagem de 2d8 Elemental / Vapor; não há ataque contra CA para esse dano contínuo. Entrar e sair não cria aplicações extras e a criação não dá um pulso imediato. Atargatis mantém um canal frio junto ao corpo e não sofre a própria névoa. Aplique a defesa parental de Vapor e o Escudo normalmente. Uma área de vento que dissipe neblina pode abrir passagem por sua regra expressa; movimentar-se não dissipa o campo. Não há condição Queimando residual fora da névoa. No próprio turno, uma Ação Extra permite abrir um único corredor de 2 m de largura dentro da névoa, em linha reta a partir dela até a borda. Até o início do próximo turno, esse corredor permite visão e não aplica o pulso de Vapor Caligo; qualquer criatura pode usá-lo. Uma nova abertura substitui a anterior, sem mover a névoa nem devolver dano já sofrido.",
           "test": "Criação automática; dano contínuo ambiental no início dos turnos, sem crítico e sem parcial por CA",
-          "prep": "Sem turno de preparação; declare antes da rolagem.",
+          "prep": "Ativação direta no gatilho indicado.",
           "action": "Principal",
           "limit": "Uma névoa própria ativa; uma nova substitui a anterior. Não custa manutenção adicional. Pode dissipar como Ação Livre no próprio turno.",
           "signature": false,
@@ -142,23 +142,20 @@
         },
         {
           "name": "Lâmina de Salmoura Cortante — Gladius Salis",
-          "source": "Pressão / Salmoura",
+          "source": "Água (pressão ou salmoura)",
           "grade": "II",
           "cost": 18,
           "damage": "1d10",
           "range": "18 m; um alvo, lâmina retilínea de água salina",
           "description": "A salmoura se alonga até perder a aparência de líquido. Uma linha pálida, mais fina que a borda de uma moeda, atravessa o ar enquanto os cristais de sal circulam dentro do jato como dentes de uma serra. O corte continua depois que a lâmina passa: tecido se abre, selos de metal se soltam e uma junta artificial verte seu fluido pelo mesmo caminho que o sangue encontraria numa criatura viva. Não existe domínio sobre o sangue; existe matéria que deixou de conseguir manter suas partes unidas.",
-          "effect": "Total: 1d10 Marcial/cortante e Sangramento Profundo por três turnos, 1d8 no início de cada turno. Se após um pulso o alvo se mover voluntariamente mais de 3 m, o próximo pulso sobe a 1d10. Parcial: metade, sem Sangramento. Uma Principal de Medicina CD 19, ou Criação CD 19 em constructo, encerra o estado. Reaplicar renova a duração.",
-          "test": "Espírito + Controle Elemental: maior de 6d20 +10 contra a CA de cada alvo; Acerto Total exige superar a CA; Acerto Parcial vai de metade da CA, arredondada para baixo, até CA − 1; na igualdade exata com a CA, compare Espírito do ataque ao Atributo regente da CA do defensor: Espírito maior produz Total, menor ou igual produz Parcial",
+          "effect": "Total: 1d10 de dano cortante e Sangramento pelos próximos três turnos do alvo. Nesta aplicação, substitua o pulso habitual por 1d8 de dano cortante no início de cada um desses turnos. Se, depois de um pulso, o alvo se deslocar voluntariamente mais de 3 m antes do seguinte, o próximo pulso sobe para 1d10. Parcial: metade do dano imediato, sem Sangramento. Uma Ação Principal e Intelecto + Medicina CD 19 podem encerrar este Sangramento. Para um constructo, use Intelecto + Criação CD 19. Reaplicar renova a duração. A regra de dano periódico desta técnica substitui a do Capítulo 7.",
+          "test": "Espírito + Controle de Água: maior de 6d20 +10 contra a CA de cada alvo; Acerto Total exige superar a CA; Acerto Parcial vai de metade da CA, arredondada para baixo, até CA − 1; na igualdade exata com a CA, compare Espírito do ataque ao Atributo regente da CA do defensor: Espírito maior produz Total, menor ou igual produz Parcial",
           "prep": "Sem turno de preparação; declare antes da rolagem.",
           "action": "Principal",
           "limit": "Uma execução por Ação Principal; pagar novamente exige outra ação disponível.",
           "signature": false,
           "matrix": "Marcial",
           "damageType": "Marcial",
-          "chancePercent": 30,
-          "chanceSuccessLabel": "Sangramento Profundo aplicado",
-          "chanceFailureLabel": "Sem Sangramento Profundo",
           "secondaryDice": [
             "1d100",
             "1d8"
@@ -167,20 +164,20 @@
         },
         {
           "name": "Esmagamento de Fossa — Compressio Barometrica",
-          "source": "Pressão / Salmoura",
+          "source": "Água (pressão ou salmoura)",
           "grade": "IV",
           "cost": 35,
           "damage": "2d10",
           "range": "18 m; um alvo visível",
           "description": "O sal suspenso ao redor da vítima desaparece, arrastado para um contorno que ninguém consegue enxergar. Atargatis transfere para aquele espaço o peso imaginado de dez mil metros de oceano. O peito não é atingido por um projétil: é obrigado a se tornar menor. Fivelas mordem, placas arqueiam e o corpo procura um intervalo para respirar onde a pressão já não deixou lugar para o ar.",
-          "effect": "Total: 2d10 Pressão. Parcial: metade. Após qualquer acerto, Constituição + Atletismo CD 19. Em falha, Fratura de Compressão impõe −2 nos próximos dois testes regidos por Força, Agilidade ou Constituição; cada teste consome uma aplicação. Não acumula.",
-          "test": "Espírito + Controle Elemental: maior de 6d20 +10 contra a CA de cada alvo; Acerto Total exige superar a CA; Acerto Parcial vai de metade da CA, arredondada para baixo, até CA − 1; na igualdade exata com a CA, compare Espírito do ataque ao Atributo regente da CA do defensor: Espírito maior produz Total, menor ou igual produz Parcial",
+          "effect": "Total: 2d10 de dano de Água. Parcial: metade do dano. Após qualquer acerto, o alvo testa Constituição + Atletismo CD 19. Em falha, sofre −2 nos próximos dois testes regidos por Força, Agilidade ou Constituição até o fim da cena. Cada teste consome uma aplicação. A penalidade não se acumula consigo mesma.",
+          "test": "Espírito + Controle de Água: maior de 6d20 +10 contra a CA de cada alvo; Acerto Total exige superar a CA; Acerto Parcial vai de metade da CA, arredondada para baixo, até CA − 1; na igualdade exata com a CA, compare Espírito do ataque ao Atributo regente da CA do defensor: Espírito maior produz Total, menor ou igual produz Parcial",
           "prep": "Sem turno de preparação; declare antes da rolagem.",
           "action": "Principal",
           "limit": "Uma execução por Ação Principal; pagar novamente exige outra ação disponível.",
           "signature": false,
           "matrix": "Elemental",
-          "damageType": "Elemental / Água / Subdobras",
+          "damageType": "Elemental / Água",
           "resistanceCd": 19,
           "duration": 2,
           "parentElements": [
@@ -251,7 +248,7 @@
           "description": "O tecido das roupas se cola ao corpo da rainha antes que a água ao redor saiba para onde correr. Vectis elimina a resistência no eixo escolhido e o braço hidrostático se estende numa cicatriz ciana. Não há o clarão de uma travessia entre dimensões: há um corpo que ocupou todos os pontos do trajeto rápido demais para que uma lâmina encontrasse o intervalo de interceptá-lo.",
           "effect": "Gaste Ação de Movimento e 25 Karma para percorrer imediatamente até 18 m por um segmento retilíneo escolhido na declaração. Esse trajeto substitui, não soma, o deslocamento dessa Ação de Movimento; independe dos 9 m normais da ficha. Não provoca ataques de oportunidade ou Reações disparadas apenas por entrar ou sair de alcance. Não é teleporte: exige destino livre, passagem física e altura transitável; termina antes do primeiro obstáculo ou criatura que vede a rota. Não atravessa parede, não remove Agarrado ou Imobilizado e não ignora dano de um campo já existente no trajeto. Pode ser usado em ar ou água desde que haja apoio ou meio de deslocamento compatível; não concede voo.",
           "test": "Automático; sem rolagem e sem Acerto Parcial",
-          "prep": "Sem turno de preparação; declare antes da rolagem.",
+          "prep": "Ativação direta no gatilho indicado.",
           "action": "Movimento",
           "limit": "Uma vez no próprio turno; não usa Reação e não concede uma ação adicional.",
           "signature": false,
@@ -262,12 +259,12 @@
         {
           "name": "Vectis Thalassae — O Martelo das Três Eclusas",
           "source": "Vectis",
-          "grade": "Assinatura Suprema",
+          "grade": "Especial",
           "cost": 60,
           "damage": "6d12",
           "range": "centro a até 30 m; esfera de impacto com raio de 10 m",
           "description": "A esfera nasce junto à manga vazia e cresce em torno de um eixo que o mundo não consegue desenhar. Por dentro, o gelo gira sem derreter; entre suas placas, o vapor se comprime até perder espaço; a salmoura reveste tudo com a densidade de uma coluna oceânica. Atargatis arremessa o conjunto como quem fecha três comportas sobre a mesma garganta. O primeiro impacto implodente toma o calor do campo, o segundo devolve uma caldeira ao ar, e o terceiro descarrega o peso da fossa. Antes que os estilhaços escapem, Vectis os puxa de volta ao centro. A explosão final chega de dentro daquilo que todos haviam acabado de tentar evitar.",
-          "effect": "**Requisitos:** Requer os três Domínios de Onisciência, Resistência e Superação manifestados na liberação.\n\n**Preparação e liberação:** Uma Principal prepara a massa, paga 60 Karma e marca o centro; a Principal seguinte a lança.\n\n**Teste:** Uma única rolagem de Espírito + Manifestação de Bênção, maior de 6d20 +10, é comparada com a CA de cada criatura no raio, sem excluir aliados ou a própria rainha.\n\n**Acerto Total:** Total causa 6d12 Elemental misto de Água / Subdobras, aplica Estado Grave e Caído.\n\n**Parcial e Falha:** Parcial causa metade do dano, sem condições; falha nada.\n\n**Natureza do dano:** O dano é uma única parcela: para defesa parental use metade da maior defesa entre Água e Fogo, arredondada para baixo, uma vez.\n\n**Estado Grave e Caído:** Estado Grave impõe −2 em testes físicos e metade do deslocamento por duas rodadas; Constituição + Atletismo CD 22 no início do turno encerra esse Estado em sucesso. Caído exige o Movimento habitual para levantar e não é removido pelo teste do Estado Grave.\n\n**Cobertura e resolução:** Cobertura total válida ainda interfere no acerto; gelo, calor e pressão não são três ataques separados.",
+          "effect": "**Requisitos:** Requer os três Domínios de Onisciência, Resistência e Superação manifestados na liberação.\n\n**Preparação e liberação:** Uma Principal prepara a massa, paga 60 Karma e marca o centro; a Principal seguinte a lança.\n\n**Teste:** Uma única rolagem de Espírito + Manifestação de Bênção, maior de 6d20 +10, é comparada com a CA de cada criatura no raio, sem excluir aliados ou a própria rainha.\n\n**Acerto Total:** Total causa 6d12 Elemental misto de Água / Subdobras, aplica Caído e Lento e impõe −2 em testes físicos.\n\n**Parcial e Falha:** Parcial causa metade do dano, sem condições; falha nada.\n\n**Natureza do dano:** O dano é uma única parcela: para defesa parental use metade da maior defesa entre Água e Fogo, arredondada para baixo, uma vez.\n\n**Recuperação:** Lento e a penalidade de −2 duram até o fim do segundo turno do alvo. No início de cada um desses dois turnos, a vítima pode testar Constituição + Atletismo CD 22 para encerrar ambos. Ela ainda precisa gastar metade do Deslocamento em sua Ação de Movimento para se levantar de Caído.\n\n**Cobertura e resolução:** Cobertura total válida ainda interfere no acerto; gelo, calor e pressão não são três ataques separados.",
           "test": "O teste de manifestação contra as CAs é feito na liberação, depois de validar os três Domínios",
           "prep": "Uma Principal de preparação e outra de liberação; centro anunciado e fixo, água condensada visível.",
           "action": "Principal",
@@ -285,7 +282,7 @@
       "zone": "halikarnos",
       "reactions": 2,
       "domains": "Espírito (Onisciência), Resistência e Superação. Nível máximo: Essência e dois Refinamentos de Permanência; Manifestação custa 3 Karma, Ação Extra, dura seis rodadas. Não concede ações adicionais. Uma ativação por combate, salvo exceção expressa.",
-      "skills": "Luta 3; Reflexos 3; Atletismo 2; Canalização de Karma 3; Controle Elemental 3; Manifestação de Bênção 3; Comunhão Divina 2; Liderança 3; Percepção 2; demais 0.",
+      "skills": "Luta 3; Reflexos 3; Atletismo 2; Canalização de Karma 3; Controle de Água 3; Manifestação de Bênção 3; Comunhão Divina 2; Liderança 3; Percepção 2; demais 0.",
       "weapon": {
         "name": "Clavis Pelagi",
         "itemId": "cetro-de-combate",
@@ -319,9 +316,9 @@
         5,
         7
       ],
-      "life": 155,
-      "karma": 100,
-      "ca": 24,
+      "life": 125,
+      "karma": 90,
+      "ca": 25,
       "lore": [
         "Galateia serviu na guarda das comportas durante a crise. Sua legitimidade nasceu de manter abertas as cozinhas militares quando os pretendentes cortaram o abastecimento uns dos outros. Reconhece a sucessão da mãe, mas se recusa a transformar toda tripulação estrangeira em refém.",
         "Treina com uma lança curta sobre pontes estreitas. A mãe lhe confiou as listas de entrada; Galateia conserva nelas nomes que os comandantes gostariam de apagar. Não possui Vectis: a hereditariedade não garante manifestação em cada descendente."
@@ -336,13 +333,13 @@
           "grade": "III",
           "cost": 7,
           "range": "15 m",
-          "effect": "No total, o alvo fica Ofuscado até seu próximo turno.",
+          "effect": "No Total, o clarão ofusca o alvo: ele recebe −2 no próximo teste dependente de visão até o início do próximo turno dele. A penalidade é consumida ao aplicar-se ao teste.",
           "damage": "2d8",
           "action": "Principal",
           "limit": "Uma vez por rodada; efeitos de mesmo nome não acumulam.",
           "prep": "Sem preparação adicional.",
           "signature": false,
-          "test": "Espírito + Controle Elemental contra CA",
+          "test": "Espírito + Controle de Água contra CA",
           "matrix": "Elemental",
           "damageType": "Elemental / Gelo"
         },
@@ -430,7 +427,7 @@
       "zone": "halikarnos",
       "reactions": 2,
       "domains": "Velocidade e Técnica; Nível máximo: Essência e dois Refinamentos de Permanência; Manifestação custa 3 Karma, Ação Extra, dura seis rodadas. Não concede ações adicionais. Uma ativação por combate, salvo exceção expressa.",
-      "skills": "Luta 2; Reflexos 2; Atletismo 2; Canalização de Karma 2; Percepção 2; Controle Elemental 2; demais 0."
+      "skills": "Luta 2; Reflexos 2; Atletismo 2; Canalização de Karma 2; Percepção 2; Controle de Água 2; demais 0."
     },
     {
       "id": "cymopoleia-kalypso",
@@ -447,9 +444,9 @@
         5,
         5
       ],
-      "life": 175,
-      "karma": 90,
-      "ca": 24,
+      "life": 135,
+      "karma": 85,
+      "ca": 25,
       "lore": [
         "Cymopoleia acompanhou os feridos do confronto com Aqueronte. Detesta o modo como a corte reduziu cada morto ao argumento de um discurso. Defende o fechamento militar, mas escolta pessoalmente as permissões de passagem assinadas por Galateia.",
         "Seus punhos trabalham onde uma arma longa não cabe. Dentro das eclusas, conhece cada parede que pode receber um corpo sem romper o canal. Se a mãe ordenar uma represália contra as cidades de Ápsu, Cymopoleia exigirá a ordem por escrito."
@@ -512,7 +509,7 @@
           "grade": "III",
           "cost": 7,
           "range": "2 m",
-          "effect": "No total deixa Agarrado até seu próximo turno; Principal e Atletismo CD 18 libertam.",
+          "effect": "No total deixa Agarrado até o início do próximo turno de Cymopoleia; uma Ação Principal e Força + Atletismo CD 18 permitem escapar.",
           "damage": "2d6",
           "action": "Principal",
           "limit": "Uma vez por rodada; efeitos de mesmo nome não acumulam.",
@@ -534,7 +531,7 @@
           "limit": "Uma vez por rodada; efeitos de mesmo nome não acumulam.",
           "prep": "Sem preparação adicional.",
           "signature": false,
-          "test": "Espírito + Controle Elemental contra CA",
+          "test": "Espírito + Controle de Água contra CA",
           "matrix": "Elemental",
           "damageType": "Elemental / Vapor"
         },
@@ -558,7 +555,7 @@
       "zone": "halikarnos",
       "reactions": 2,
       "domains": "Força e Resistência; Nível máximo: Essência e dois Refinamentos de Permanência; Manifestação custa 3 Karma, Ação Extra, dura seis rodadas. Não concede ações adicionais. Uma ativação por combate, salvo exceção expressa.",
-      "skills": "Luta 2; Reflexos 2; Atletismo 2; Canalização de Karma 2; Percepção 2; Controle Elemental 2; demais 0."
+      "skills": "Luta 2; Reflexos 2; Atletismo 2; Canalização de Karma 2; Percepção 2; Controle de Água 2; demais 0."
     },
     {
       "id": "glaukos-halikarnos",
@@ -575,8 +572,8 @@
         5,
         4
       ],
-      "life": 215,
-      "karma": 95,
+      "life": 145,
+      "karma": 86,
       "ca": 26,
       "lore": [
         "O ducado de Glaukos guarda a maior sequência de eclusas da superfície. Durante a crise, suas guarnições aceitaram apenas ordens que mantivessem o abastecimento das cidades; essa recusa lhe custou parentes entre as facções derrotadas.",
@@ -636,19 +633,19 @@
         },
         {
           "name": "Calço de Halikarnós",
-          "source": "Pressão / Salmoura",
+          "source": "Água (pressão ou salmoura)",
           "grade": "III",
           "cost": 8,
           "range": "10 m",
-          "effect": "No total Enraíza até o próximo turno; Principal e Atletismo CD 18 encerram.",
+          "effect": "No Total, as pernas do alvo ficam presas. Ele fica Imobilizado até o início do próximo turno de Glaukos. Pode usar uma Ação Principal e Força + Atletismo CD 18 para se libertar antes.",
           "damage": "2d8",
           "action": "Principal",
           "limit": "Uma vez por rodada; efeitos de mesmo nome não acumulam.",
           "prep": "Sem preparação adicional.",
           "signature": false,
-          "test": "Espírito + Controle Elemental contra CA",
+          "test": "Espírito + Controle de Água contra CA",
           "matrix": "Elemental",
-          "damageType": "Elemental / Pressão / Salmoura"
+          "damageType": "Elemental / Água"
         },
         {
           "name": "Phalanx",
@@ -665,12 +662,44 @@
           "test": "Automático",
           "matrix": "Kármico",
           "damageType": "Suporte"
+        },
+        {
+          "name": "Degrau de Bronze",
+          "source": "Karma",
+          "grade": "III",
+          "cost": 6,
+          "range": "Pessoal ou alvo indicado no efeito",
+          "effect": "Cria um apoio de 1 m que permite a um aliado voluntário subir 1 m usando seu próprio Deslocamento.",
+          "damage": "",
+          "action": "Principal",
+          "limit": "Uma vez por rodada. Reaplicar não acumula benefícios.",
+          "prep": "O alvo ou espaço precisa ser percebido.",
+          "signature": false,
+          "test": "Automático",
+          "matrix": "Kármico",
+          "damageType": "Suporte"
+        },
+        {
+          "name": "Tranca de Fundo",
+          "source": "Karma",
+          "grade": "III",
+          "cost": 6,
+          "range": "Pessoal ou alvo indicado no efeito",
+          "effect": "Glaukos recebe +2 no próximo teste para resistir a deslocamento forçado até o início do próprio turno.",
+          "damage": "",
+          "action": "Principal",
+          "limit": "Uma vez por rodada. Reaplicar não acumula benefícios.",
+          "prep": "O alvo ou espaço precisa ser percebido.",
+          "signature": false,
+          "test": "Automático",
+          "matrix": "Kármico",
+          "damageType": "Suporte"
         }
       ],
       "zone": "halikarnos",
       "reactions": 2,
       "domains": "Resistência e Força; Nível máximo: Essência e dois Refinamentos de Permanência; Manifestação custa 3 Karma, Ação Extra, dura seis rodadas. Não concede ações adicionais. Uma ativação por combate, salvo exceção expressa.",
-      "skills": "Luta 2; Reflexos 2; Atletismo 2; Canalização de Karma 2; Percepção 2; Controle Elemental 2; demais 0."
+      "skills": "Luta 2; Reflexos 2; Atletismo 2; Canalização de Karma 2; Percepção 2; Controle de Água 2; demais 0."
     },
     {
       "id": "phorcys-pelagia",
@@ -687,9 +716,9 @@
         4,
         7
       ],
-      "life": 150,
-      "karma": 110,
-      "ca": 23,
+      "life": 120,
+      "karma": 90,
+      "ca": 24,
       "lore": [
         "Phorcys patrulha os canais onde a licença de superfície termina e a jurisdição submersa começa. Foi o primeiro a registrar que certas embarcações desapareciam sem deixar destroços; recusou a explicação cômoda de uma invasão abissal.",
         "Não negocia a segurança das cidades por prestígio militar. Entrega cópias de seus relatórios às duas coroas e, por isso, nenhuma delas lhe concede confiança inteira."
@@ -716,7 +745,7 @@
         },
         {
           "name": "Remoinho de Interdição",
-          "source": "Pressão / Salmoura",
+          "source": "Água (pressão ou salmoura)",
           "grade": "III",
           "cost": 8,
           "range": "raio de 2 m a 15 m",
@@ -726,9 +755,9 @@
           "limit": "Uma vez por rodada; efeitos de mesmo nome não acumulam.",
           "prep": "Sem preparação adicional.",
           "signature": false,
-          "test": "Espírito + Controle Elemental contra CA",
+          "test": "Espírito + Controle de Água contra CA",
           "matrix": "Elemental",
-          "damageType": "Elemental / Pressão / Salmoura"
+          "damageType": "Elemental / Água"
         },
         {
           "name": "Linha de Retenção",
@@ -736,7 +765,7 @@
           "grade": "III",
           "cost": 7,
           "range": "15 m",
-          "effect": "No total impede atravessar uma linha de 3 m até o próximo turno; o alvo pode gastar Principal e Atletismo CD 18 para romper.",
+          "effect": "No total impede atravessar uma linha de 3 m até o próximo turno; o alvo pode gastar uma Ação Principal e Força + Atletismo CD 18 para romper.",
           "damage": "2d8",
           "action": "Principal",
           "limit": "Uma vez por rodada; efeitos de mesmo nome não acumulam.",
@@ -768,7 +797,7 @@
           "grade": "V",
           "cost": 14,
           "range": "30 m; alvo marcado",
-          "effect": "No total fixa o cabo num ponto livre a até 2 m do alvo, impondo Enraizado por uma rodada; Principal e Atletismo CD 20 rompem.",
+          "effect": "No Total, Phorcys fixa o cabo a um ponto livre a até 2 m do alvo. Por uma rodada, o cabo mantém o alvo Imobilizado. O alvo pode gastar uma Ação Principal e vencer Força + Atletismo CD 20 para soltar o cabo e encerrar a condição.",
           "damage": "3d8",
           "action": "Principal",
           "limit": "Uma vez por combate.",
@@ -777,12 +806,44 @@
           "test": "Agilidade + Luta contra CA",
           "matrix": "Marcial",
           "damageType": "Marcial"
+        },
+        {
+          "name": "Boia Sentinela",
+          "source": "Karma",
+          "grade": "III",
+          "cost": 6,
+          "range": "Pessoal ou alvo indicado no efeito",
+          "effect": "O primeiro aliado que investigar um espaço marcado a até 10 m recebe +2 no teste antes do próximo turno de Phorcys.",
+          "damage": "",
+          "action": "Principal",
+          "limit": "Uma vez por rodada. Reaplicar não acumula benefícios.",
+          "prep": "O alvo ou espaço precisa ser percebido.",
+          "signature": false,
+          "test": "Automático",
+          "matrix": "Kármico",
+          "damageType": "Suporte"
+        },
+        {
+          "name": "Retorno pela Corrente",
+          "source": "Karma",
+          "grade": "III",
+          "cost": 6,
+          "range": "Pessoal ou alvo indicado no efeito",
+          "effect": "Phorcys pode mover 3 m por rota livre. Se terminar junto a uma estrutura fixa, ganha +2 no próximo teste contra deslocamento forçado até o próprio turno.",
+          "damage": "",
+          "action": "Principal",
+          "limit": "Uma vez por rodada. Reaplicar não acumula benefícios.",
+          "prep": "O alvo ou espaço precisa ser percebido.",
+          "signature": false,
+          "test": "Automático",
+          "matrix": "Kármico",
+          "damageType": "Suporte"
         }
       ],
       "zone": "halikarnos",
       "reactions": 2,
       "domains": "Nenhum Domínio despertado.",
-      "skills": "Luta 2; Reflexos 2; Atletismo 2; Canalização de Karma 2; Percepção 2; Pontaria 3; Controle Elemental 2; demais 0."
+      "skills": "Luta 2; Reflexos 2; Atletismo 2; Canalização de Karma 2; Percepção 2; Pontaria 3; Controle de Água 2; demais 0."
     },
     {
       "id": "proteus-bathys",
@@ -799,9 +860,9 @@
         4,
         5
       ],
-      "life": 95,
-      "karma": 65,
-      "ca": 19,
+      "life": 82,
+      "karma": 60,
+      "ca": 21,
       "lore": [
         "Proteus mantém os registros que distinguem desaparecimento, morte e mudança de residência. Seus escrivães foram os primeiros a notar que a população hadal não desaparecera por completo. Ele guarda as cópias fora dos arquivos militares, sem divulgar as coordenadas que elas permitem deduzir.",
         "Comparece ao Sinédrio como testemunha dos custos da política de superfície. Sua casa emprega cidadãos de várias linhagens; a nobreza não autoriza recrutamento pela raça."
@@ -895,9 +956,9 @@
         5,
         6
       ],
-      "life": 95,
-      "karma": 65,
-      "ca": 19,
+      "life": 85,
+      "karma": 68,
+      "ca": 21,
       "lore": [
         "Triton pertence a uma casa que conserva propriedades nos dois estratos. No ano da fome, abriu os depósitos sem aguardar uma licença de Atargatis. Responde hoje a um processo de desobediência, enquanto seus barcos continuam abastecendo os hospitais de Nammu.",
         "Comparece ao Sinédrio como testemunha dos custos da política de superfície. Sua casa emprega cidadãos de várias linhagens; a nobreza não autoriza recrutamento pela raça."
@@ -934,7 +995,7 @@
           "limit": "Uma vez por rodada; efeitos de mesmo nome não acumulam.",
           "prep": "Sem preparação adicional.",
           "signature": false,
-          "test": "Espírito + Controle Elemental contra CA",
+          "test": "Espírito + Controle de Água contra CA",
           "matrix": "Elemental",
           "damageType": "Elemental / Água"
         },
@@ -974,7 +1035,7 @@
       "zone": "halikarnos",
       "reactions": 2,
       "domains": "Nenhum Domínio despertado.",
-      "skills": "Luta 2; Reflexos 2; Atletismo 2; Canalização de Karma 2; Percepção 2; Medicina 2; Controle Elemental 2; demais 0."
+      "skills": "Luta 2; Reflexos 2; Atletismo 2; Canalização de Karma 2; Percepção 2; Medicina 2; Controle de Água 2; demais 0."
     },
     {
       "id": "nereu-eclusa",
@@ -991,9 +1052,9 @@
         4,
         6
       ],
-      "life": 120,
-      "karma": 80,
-      "ca": 21,
+      "life": 100,
+      "karma": 76,
+      "ca": 23,
       "lore": [
         "Nereu conhece o preço de cada fechamento porque recolhe os tributos e inspeciona as válvulas que os justificam. A baronia lhe deu acesso a contratos que nenhuma das coroas quer ver examinados. Ele começou cobrando indenizações por contrabando; terminou pagando advogados às famílias dos estivadores.",
         "Comparece ao Sinédrio como testemunha dos custos da política de superfície. Sua casa emprega cidadãos de várias linhagens; a nobreza não autoriza recrutamento pela raça."
@@ -1065,12 +1126,44 @@
           "test": "Automático",
           "matrix": "Kármico",
           "damageType": "Suporte"
+        },
+        {
+          "name": "Dreno de Bancada",
+          "source": "Karma",
+          "grade": "III",
+          "cost": 6,
+          "range": "Pessoal ou alvo indicado no efeito",
+          "effect": "Remove o custo extra de Terreno Difícil causado por água rasa num quadrado adjacente até o início do próximo turno.",
+          "damage": "",
+          "action": "Principal",
+          "limit": "Uma vez por rodada. Reaplicar não acumula benefícios.",
+          "prep": "O alvo ou espaço precisa ser percebido.",
+          "signature": false,
+          "test": "Automático",
+          "matrix": "Kármico",
+          "damageType": "Suporte"
+        },
+        {
+          "name": "Pino de Sacrifício",
+          "source": "Karma",
+          "grade": "III",
+          "cost": 6,
+          "range": "Pessoal ou alvo indicado no efeito",
+          "effect": "Um dispositivo adjacente recebe 1d6 de Escudo Temporário até o início do próximo turno de Nereu.",
+          "damage": "",
+          "action": "Principal",
+          "limit": "Uma vez por rodada. Reaplicar não acumula benefícios.",
+          "prep": "O alvo ou espaço precisa ser percebido.",
+          "signature": false,
+          "test": "Automático",
+          "matrix": "Kármico",
+          "damageType": "Suporte"
         }
       ],
       "zone": "halikarnos",
       "reactions": 2,
       "domains": "Nenhum Domínio despertado.",
-      "skills": "Luta 2; Reflexos 2; Atletismo 2; Canalização de Karma 2; Percepção 2; Criação 3; Controle Elemental 2; demais 0."
+      "skills": "Luta 2; Reflexos 2; Atletismo 2; Canalização de Karma 2; Percepção 2; Criação 3; Controle de Água 2; demais 0."
     },
     {
       "id": "nammu-salacia",
@@ -1119,19 +1212,19 @@
         },
         {
           "name": "Sentença Isobárica",
-          "source": "Pressão / Salmoura",
+          "source": "Água (pressão ou salmoura)",
           "grade": "III",
           "cost": 11,
           "range": "um alvo a até 15 m",
-          "effect": "Faça Espírito + Controle Elemental contra CA. Total: 2d8 de Água / Subdobras e Enraizado até o início do próximo turno de Nammu. Parcial: metade do dano, sem Enraizado; falha: nada. O alvo pode gastar Movimento e superar Constituição + Atletismo CD 18 para encerrar Enraizado antes disso. Enraizado impede deslocamento voluntário, sem retirar ataques ou Reações. Não renova a duração sobre um alvo já Enraizado por esta técnica. A compressão precisa de um ponto de apoio: se o alvo estiver nadando ou suspenso sem tocar o chão, Enraizado o prende à posição ocupada, sem fazê-lo afundar nem cancelar a respiração. Teleporte válido pode deixá-la; imunidade a deslocamento forçado não concede imunidade a esta condição.",
+          "effect": "Total: 2d8 de dano de Água. A pressão mantém o alvo preso ao lugar até o início do próximo turno de Nammu, impedindo deslocamento voluntário. A vítima conserva ataques e Reações que não exijam deslocamento. Pode gastar a Ação de Movimento sem sair do lugar e vencer Constituição + Atletismo CD 18 para se soltar. Nadadores e criaturas suspensas ficam retidos na posição em que foram acertados. Teleporte válido encerra o efeito. Imunidade a deslocamento forçado não impede a contenção. Reaplicar a técnica enquanto a vítima ainda estiver presa não renova o prazo. Parcial: metade do dano, sem contenção. Falha: nenhum efeito.",
           "damage": "2d8",
           "action": "Principal",
           "limit": "Uma vez por rodada; efeitos de mesmo nome não acumulam.",
           "prep": "Sem preparação adicional.",
           "signature": false,
-          "test": "Espírito + Controle Elemental contra CA",
+          "test": "Espírito + Controle de Água contra CA",
           "matrix": "Elemental",
-          "damageType": "Elemental / Pressão / Salmoura",
+          "damageType": "Elemental / Água",
           "description": "A água prende os tornozelos do alvo numa compressão baixa, firme como uma comporta fechada. Nammu precisa sustentar o ponto de contato; a sentença segura uma posição, sem esmagar todo o campo."
         },
         {
@@ -1157,13 +1250,13 @@
           "grade": "III",
           "cost": 10,
           "range": "15 m",
-          "effect": "Espírito + Controle Elemental contra CA de um alvo. Total: 2d8 de Gelo e Caído; parcial: metade sem queda; falha: nada. Em Total ou Parcial, uma faixa de 3 m junto ao alvo torna-se terreno difícil para todos até o início do próximo turno de Nammu, sem dano repetido. Falha não forma a escarpa. Levantar consome metade do deslocamento de uma Ação de Movimento; a metade restante pode ser percorrida nessa mesma ação.",
+          "effect": "Espírito + Controle de Água contra CA de um alvo. Total: 2d8 de Gelo e Caído; parcial: metade sem queda; falha: nada. Em Total ou Parcial, uma faixa de 3 m junto ao alvo torna-se terreno difícil para todos até o início do próximo turno de Nammu, sem dano repetido. Falha não forma a escarpa. Levantar consome metade do deslocamento de uma Ação de Movimento; a metade restante pode ser percorrida nessa mesma ação.",
           "damage": "2d8",
           "action": "Principal",
           "limit": "Uma vez por rodada; efeitos de mesmo nome não acumulam.",
           "prep": "Sem preparação adicional.",
           "signature": false,
-          "test": "Espírito + Controle Elemental contra CA",
+          "test": "Espírito + Controle de Água contra CA",
           "matrix": "Elemental",
           "damageType": "Elemental / Gelo",
           "description": "O gelo sobe numa crista curta, quebradiça nas bordas. Seu impacto procura o apoio do inimigo; depois de atingi-lo, sobra uma faixa irregular que também obriga os aliados a medir o passo."
@@ -1174,7 +1267,7 @@
           "grade": "III",
           "cost": 11,
           "range": "si e/ou até dois aliados vivos a até 10 m; no máximo dois beneficiários",
-          "effect": "Role uma única cura de 1d8 e distribua seus pontos inteiros entre no máximo dois beneficiários vivos, escolhidos entre si e os aliados voluntários a até 10 m; o total compartilhado nunca excede o resultado. Não ultrapassa Vida máxima, não ressuscita, não remove Ferimento Grave nem Estado Grave. Cada criatura só pode receber Quota de Socorro uma vez por combate, mesmo de outra cópia da técnica.",
+          "effect": "Role uma única cura de 1d8 e distribua seus pontos inteiros entre no máximo dois beneficiários vivos, escolhidos entre si e os aliados voluntários a até 10 m; o total compartilhado nunca excede o resultado. Não ultrapassa Vida máxima, não ressuscita, não remove condições, penalidades ou Ferimentos Graves. Cada criatura só pode receber Quota de Socorro uma vez por combate, mesmo de outra cópia da técnica.",
           "damage": "",
           "action": "Principal",
           "limit": "Uma vez por rodada; efeitos de mesmo nome não acumulam.",
@@ -1240,7 +1333,7 @@
       "zone": "apsu",
       "reactions": 2,
       "domains": "Resistência. Nível máximo: Essência e um Refinamento de Permanência; Manifestação custa 3 Karma e Ação Extra, dura cinco rodadas. Uma ativação por combate. Não concede Reações ou ações adicionais.",
-      "skills": "Luta 2; Reflexos 2; Atletismo 2; Canalização de Karma 2; Controle Elemental 2; Liderança 2; Investigação 2; Percepção 2; demais 0.",
+      "skills": "Luta 2; Reflexos 2; Atletismo 2; Canalização de Karma 2; Controle de Água 2; Liderança 2; Investigação 2; Percepção 2; demais 0.",
       "weapon": {
         "name": "Haste da Válvula",
         "itemId": "lanca",
@@ -1273,9 +1366,9 @@
         6,
         7
       ],
-      "life": 165,
-      "karma": 120,
-      "ca": 23,
+      "life": 120,
+      "karma": 95,
+      "ca": 24,
       "lore": [
         "Beroso foi escolhido por assembleias que raramente concordavam entre si. Lê cada licença em voz alta diante dos representantes e registra o nome de quem pretende abrir uma exceção. Sua aliança com Nammu depende dessa prática, não de uma dívida de família.",
         "Guarda o corredor de mantimentos com placas kármicas numeradas. Cada placa pode ser destruída; um registro não torna uma ordem inviolável."
@@ -1338,15 +1431,47 @@
           "grade": "V",
           "cost": 15,
           "range": "raio de 4 m",
-          "effect": "Por duas rodadas, uma criatura que prepare técnica na área deve torná-la visível; não revela sua fórmula nem impede a execução. Uma vez no período, Beroso pode interromper uma técnica comum por teste oposto de Canalização, gastando Reação; empate preserva a técnica.",
+          "effect": "Por duas rodadas, uma criatura que prepare técnica na área deve torná-la visível; não revela sua fórmula nem impede a execução. Uma vez no período, Beroso pode interromper uma técnica comum pela oposição indicada, gastando Reação; empate preserva a técnica.",
           "damage": "",
           "action": "Principal",
           "limit": "Uma vez por combate.",
           "prep": "Sem preparação adicional.",
           "signature": true,
-          "test": "Espírito + Canalização em oposição",
+          "test": "Espírito + Canalização de Karma contra o mesmo teste da criatura que prepara a técnica",
           "matrix": "Kármico",
           "damageType": "Kármico"
+        },
+        {
+          "name": "Voto de Cautela",
+          "source": "Karma",
+          "grade": "III",
+          "cost": 6,
+          "range": "Pessoal ou alvo indicado no efeito",
+          "effect": "Um aliado voluntário a até 6 m recebe +2 no próximo teste para resistir a Amedrontado até o próximo turno de Beroso.",
+          "damage": "",
+          "action": "Principal",
+          "limit": "Uma vez por rodada. Reaplicar não acumula benefícios.",
+          "prep": "O alvo ou espaço precisa ser percebido.",
+          "signature": false,
+          "test": "Automático",
+          "matrix": "Kármico",
+          "damageType": "Suporte"
+        },
+        {
+          "name": "Prova de Campo",
+          "source": "Karma",
+          "grade": "III",
+          "cost": 6,
+          "range": "Pessoal ou alvo indicado no efeito",
+          "effect": "Anote um objeto visível. O primeiro aliado que examiná-lo recebe +2 em Investigação até o próximo turno de Beroso.",
+          "damage": "",
+          "action": "Principal",
+          "limit": "Uma vez por rodada. Reaplicar não acumula benefícios.",
+          "prep": "O alvo ou espaço precisa ser percebido.",
+          "signature": false,
+          "test": "Automático",
+          "matrix": "Kármico",
+          "damageType": "Suporte"
         }
       ],
       "zone": "apsu",
@@ -1369,8 +1494,8 @@
         5,
         7
       ],
-      "life": 155,
-      "karma": 125,
+      "life": 115,
+      "karma": 96,
       "ca": 24,
       "lore": [
         "Adapa mede o que as coroas preferem descrever em metáforas: vazão, alimento e tempo até uma vedação ceder. Sua magistratura condenou oficiais das duas cidades; recebeu ameaças dos dois lados e manteve o cargo por voto público.",
@@ -1382,7 +1507,7 @@
       "arts": [
         {
           "name": "Furo de Alívio",
-          "source": "Pressão / Salmoura",
+          "source": "Água (pressão ou salmoura)",
           "grade": "IV",
           "cost": 9,
           "range": "15 m",
@@ -1392,9 +1517,9 @@
           "limit": "Uma vez por rodada; efeitos de mesmo nome não acumulam.",
           "prep": "Sem preparação adicional.",
           "signature": false,
-          "test": "Espírito + Controle Elemental contra CA",
+          "test": "Espírito + Controle de Água contra CA",
           "matrix": "Elemental",
-          "damageType": "Elemental / Pressão / Salmoura"
+          "damageType": "Elemental / Água"
         },
         {
           "name": "Comporta de Serviço",
@@ -1430,7 +1555,7 @@
         },
         {
           "name": "Metron",
-          "source": "Pressão / Salmoura",
+          "source": "Água (pressão ou salmoura)",
           "grade": "V",
           "cost": 15,
           "range": "cone de 10 m",
@@ -1440,15 +1565,47 @@
           "limit": "Uma vez por combate.",
           "prep": "Uma Principal; direção fixa e medidor exposto.",
           "signature": true,
-          "test": "Espírito + Controle Elemental contra CA",
+          "test": "Espírito + Controle de Água contra CA",
           "matrix": "Elemental",
-          "damageType": "Elemental / Pressão / Salmoura"
+          "damageType": "Elemental / Água"
+        },
+        {
+          "name": "Vedação de Serviço",
+          "source": "Karma",
+          "grade": "III",
+          "cost": 6,
+          "range": "Pessoal ou alvo indicado no efeito",
+          "effect": "Um dispositivo adjacente ganha 1d6 de Escudo Temporário até o início do próximo turno de Adapa.",
+          "damage": "",
+          "action": "Principal",
+          "limit": "Uma vez por rodada. Reaplicar não acumula benefícios.",
+          "prep": "O alvo ou espaço precisa ser percebido.",
+          "signature": false,
+          "test": "Automático",
+          "matrix": "Kármico",
+          "damageType": "Suporte"
+        },
+        {
+          "name": "Passagem de Inspeção",
+          "source": "Karma",
+          "grade": "III",
+          "cost": 6,
+          "range": "Pessoal ou alvo indicado no efeito",
+          "effect": "Marca uma faixa de 3 m. O primeiro aliado a cruzá-la pode ignorar 1 m de custo adicional de Terreno Difícil.",
+          "damage": "",
+          "action": "Principal",
+          "limit": "Uma vez por rodada. Reaplicar não acumula benefícios.",
+          "prep": "O alvo ou espaço precisa ser percebido.",
+          "signature": false,
+          "test": "Automático",
+          "matrix": "Kármico",
+          "damageType": "Suporte"
         }
       ],
       "zone": "apsu",
       "reactions": 2,
       "domains": "Técnica; Nível máximo: Essência e dois Refinamentos de Permanência; Manifestação custa 3 Karma, Ação Extra, dura seis rodadas. Não concede ações adicionais. Uma ativação por combate, salvo exceção expressa.",
-      "skills": "Luta 2; Reflexos 2; Atletismo 2; Canalização de Karma 2; Percepção 2; Criação 3; Controle Elemental 2; demais 0."
+      "skills": "Luta 2; Reflexos 2; Atletismo 2; Canalização de Karma 2; Percepção 2; Criação 3; Controle de Água 2; demais 0."
     },
     {
       "id": "ummu-hubur",
@@ -1541,7 +1698,7 @@
           "grade": "V",
           "cost": 20,
           "range": "raio de 6 m a 30 m",
-          "effect": "Sinaliza o terreno por uma rodada; no total Queimando por duas rodadas, 1d4 por início de turno. Não acumula aplicações. Acerto Parcial causa metade do dano, arredondada para baixo, sem o deslocamento ou condição do Acerto Total; Falha nada. A área inclui aliados e a própria emissora quando estiverem no volume. Aplique apenas a defesa da expressão elemental indicada e o Escudo; Magma usa metade da maior defesa entre Terra e Fogo. O fenômeno tem um único impacto de dano, sem reaplicação nos turnos seguintes. As duas rodadas de terreno ou vento persistente contam até o início do terceiro turno dela; não prolongam o dano. A crosta vermelha fixa o centro durante a preparação. Criaturas podem abandonar a área antes da liberação. Se Ummu ficar inconsciente ou não puder gastar a Principal seguinte, a preparação se desfaz sem explosão e sem reembolso; os escombros não prolongam Queimando.",
+          "effect": "Sinaliza o terreno por uma rodada; no total Queimando com um pulso próprio de 1d4 de Fogo no início de cada um dos próximos dois turnos da vítima, em lugar do pulso comum. Aplique os meios de extinção do Capítulo 7. Não acumula aplicações. Acerto Parcial causa metade do dano, arredondada para baixo, sem o deslocamento ou condição do Acerto Total; Falha nada. A área inclui aliados e a própria emissora quando estiverem no volume. Aplique apenas a defesa da expressão elemental indicada e o Escudo; Magma usa metade da maior defesa entre Terra e Fogo. O fenômeno tem um único impacto de dano, sem reaplicação nos turnos seguintes. As duas rodadas de terreno ou vento persistente contam até o início do terceiro turno dela; não prolongam o dano. A crosta vermelha fixa o centro durante a preparação. Criaturas podem abandonar a área antes da liberação. Se Ummu ficar inconsciente ou não puder gastar a Principal seguinte, a preparação se desfaz sem explosão e sem reembolso; os escombros não prolongam Queimando.",
           "damage": "3d10",
           "action": "Principal",
           "limit": "Uma vez por rodada; efeitos de mesmo nome não acumulam. Não somar dano pela prosa de escombros, calor ou colisão. Condição de mesma origem não acumula.",
@@ -1594,7 +1751,7 @@
         {
           "name": "Entropia de Hubur — Podridão do Vácuo",
           "source": "Corrupção",
-          "grade": "VI",
+          "grade": "Especial",
           "cost": 56,
           "damage": "5d12",
           "range": "25 m; uma criatura visível",
@@ -1603,7 +1760,7 @@
           "test": "Presença + Controle da Corrupção, maior de 6d20 +10; quatro Domínios na liberação",
           "prep": "Sem turno de preparação; declare antes da rolagem.",
           "action": "Principal",
-          "limit": "Uma marca de Entropia por alvo; custo 56 Karma a cada execução. Sem duração em rodadas e sem cura por descanso comum.",
+          "limit": "Técnica exclusiva de Ummu, com acesso e requisitos próprios. Uma marca de Entropia por alvo; custo 56 Karma a cada execução. Sem duração em rodadas e sem cura por descanso comum.",
           "signature": false,
           "matrix": "Corrupto",
           "damageType": "Corrupto",
@@ -1615,16 +1772,16 @@
         {
           "name": "Singularidade de Bolso — O Olho de Hubur",
           "source": "Karma",
-          "grade": "VII",
+          "grade": "Especial",
           "cost": 72,
           "damage": "4d12",
           "range": "centro a até 30 m; esfera de atração com raio de 15 m",
           "description": "Um ponto do tamanho de uma semente nasce suspenso entre os combatentes. A luz ao redor se dobra para dentro dele; poeira, água e objetos soltos começam a riscar trajetórias que terminam no mesmo lugar. O campo perde seus ruídos sob um silêncio de pressão. Então o puxão chega aos corpos: roupas esticam, dedos procuram fendas e a matéria inteira parece recordar que já esteve comprimida antes de receber um nome. A gravidade é apresentada como infinita ao olhar, mas cada consequência em jogo tem medida e instante definidos.",
           "effect": "Exige cinco Domínios manifestados na criação. O campo dura dois ciclos completos, até o início do terceiro turno de Ummu após a criação; seu centro não se move. No início de cada turno próprio dentro do raio, a criatura é puxada 6 m em direção ao centro e sofre 4d12 Kármico/força de esmagamento. Resolva primeiro a atração e depois o dano; uma parede ou espaço ocupado interrompe a aproximação no último ponto livre, sem cancelar o dano enquanto o alvo estiver no campo. O ponto não é ocupado nem alcançável: pare a 1 m dele. Movimento voluntário para se afastar custa 2 m por metro efetivamente percorrido, inclusive movimento de Celeritas; movimento tangencial conserva seu custo. Atração não provoca ataques de oportunidade. Não há pulso extra na entrada ou na saída e não há dano imediato na criação: são no máximo dois pulsos por criatura. Todos os presentes, incluindo aliados e Ummu, seguem a mesma regra. Dano ambiental sem ataque contra CA e sem crítico; Resistência Kármica e Escudo são aplicados normalmente. Sair do raio antes do início do turno evita esse pulso; teleporte válido pode sair do campo.",
           "test": "Criação automática; dano e atração no início do turno de cada ocupante",
-          "prep": "Sem turno de preparação; declare antes da rolagem.",
+          "prep": "Ativação direta no gatilho indicado.",
           "action": "Principal",
-          "limit": "Uma singularidade própria ativa; criar outra encerra a anterior. Inconsciência ou dissipação voluntária encerra o campo, sem reembolso; a expiração dos Domínios depois da criação não o encerra.",
+          "limit": "Técnica exclusiva de Ummu, com acesso e requisitos próprios. Uma singularidade própria ativa; criar outra encerra a anterior. Inconsciência ou dissipação voluntária encerra o campo, sem reembolso; a expiração dos Domínios depois da criação não o encerra.",
           "signature": false,
           "matrix": "Kármico",
           "damageType": "Kármico",
@@ -1638,16 +1795,16 @@
         {
           "name": "Aniquilação do Céu Morto — Corte do Horizonte",
           "source": "Karma",
-          "grade": "VII",
+          "grade": "Especial",
           "cost": 88,
           "damage": "6d20",
           "range": "linha retilínea de 40 m de comprimento e 2 m de largura",
           "description": "Os olhos de Ummu deixam de devolver a claridade que recebem. Entre eles e o destino escolhido, surge uma faixa cinzenta onde a paisagem perde contorno, textura e profundidade. O feixe não queima a matéria para fazê-la desaparecer: impõe uma ausência que a atravessa antes que qualquer superfície consiga recebê-la. Depois do disparo, o ar conserva uma cicatriz sem brilho. Por horas, quem olha através dela sente que a distância foi cortada e recolocada sem encaixar por inteiro.",
-          "effect": "Exige cinco Domínios manifestados. Uma Principal paga 88 Karma e anuncia com uma fenda cinzenta o segmento de 40 m; a Principal seguinte libera na mesma direção. Um teste de Espírito + Canalização, maior de 6d20 +10, é comparado individualmente à CA de cada criatura atravessada, incluindo aliados. Total causa 6d20 de dano puro de aniquilação; parcial metade; falha nada. Registre natureza Kármica/espacial com as flags de ignorar Resistência, reduções numéricas de dano e Escudo, descontando a parcela diretamente da Vida. Não subtraia essas proteções e não consuma o Escudo ultrapassado. A CA e a Evasão ainda resolvem se o alvo foi atingido; a descrição de apagar existência não executa automaticamente uma criatura com Vida restante. A cicatriz dura três horas como vestígio visual sem novo dano, sem portal e sem repetir a técnica. Objetos no traçado perdem Vida pelo mesmo dado se houver ficha estrutural; estruturas não são apagadas sem limite por analogia.",
+          "effect": "Exige cinco Domínios manifestados. Uma Principal paga 88 Karma e anuncia com uma fenda cinzenta o segmento de 40 m; a Principal seguinte libera na mesma direção. Um teste de Espírito + Canalização de Karma, maior de 6d20 +10, é comparado individualmente à CA de cada criatura atravessada, incluindo aliados. Total: 6d20 de dano kármico. Parcial: metade do dano. Falha: nenhum efeito. O dano ignora Resistência, reduções numéricas e Escudo Temporário e é descontado diretamente da Vida. Não subtraia essas proteções e não consuma o Escudo ultrapassado. A CA e a Evasão ainda resolvem se o alvo foi atingido; a descrição de apagar existência não executa automaticamente uma criatura com Vida restante. A cicatriz dura três horas como vestígio visual sem novo dano, sem portal e sem repetir a técnica. Objetos no traçado perdem Vida pelo mesmo dado se houver ficha estrutural; estruturas não são apagadas sem limite por analogia.",
           "test": "Espírito + Canalização de Karma, maior de 6d20 +10 contra cada CA",
           "prep": "Uma Principal de preparação, trajetória anunciada e fixa; outra Principal libera.",
           "action": "Principal",
-          "limit": "Uma vez por combate. Interromper a preparação por inconsciência, perda da Principal ou ausência dos cinco Domínios na liberação cancela sem reembolso.",
+          "limit": "Técnica exclusiva de Ummu, com acesso e requisitos próprios. Uma vez por combate. Interromper a preparação por inconsciência, perda da Principal ou ausência dos cinco Domínios na liberação cancela sem reembolso.",
           "signature": false,
           "matrix": "Kármico",
           "damageType": "Kármico",
@@ -1660,19 +1817,19 @@
         {
           "name": "Vitrum Fractum — O Desastre Primordial / Fratura Vítrea",
           "source": "Karma",
-          "grade": "Assinatura Divina",
+          "grade": "Especial",
           "cost": 120,
           "damage": "",
           "range": "linha 50 m × 10 m ou alvo a 2 m com área adjacente de raio 10 m",
           "description": "A verdadeira natureza de Kenoma deixa de caber sob a forma que a cidade chama de corpo. Uma fissura atravessa o céu sem procurar nuvens; outra se abre no chão, e as duas passam a refletir a mesma imagem quebrada. Os ruídos se afundam num abafamento impossível, substituídos por um zumbido estelar que parece vir de dentro dos ossos. Armas, rostos e distâncias adquirem bordas de vidro espacial; não são cobertos por uma ilusão, mas alcançados por uma geometria que está ruindo. Ummu ergue a mão, e o campo compreende que a próxima fratura não precisa ocorrer na matéria para atravessar quem a ocupa.",
-          "effect": "**Requisitos e escolha do modo:** Exige os cinco Domínios manifestados em ambos os modos. Pague 120 Karma e escolha o modo na preparação, sem poder trocá-lo na liberação.\n\n**Modo Longo:** Modo Longo: linha de 50 m de comprimento e 10 m de largura, origem na soberana, um teste de Espírito + Canalização, maior de 6d20 +10, contra cada CA; total 6d12 de dano espacial irreduzível e Caído, parcial metade, falha nada.\n\n**Terreno fraturado:** A faixa é Terreno Difícil para todos até o início do segundo turno seguinte de Ummu.\n\n**Proteções no Modo Longo:** Essa parcela ignora Resistência, reduções numéricas e Escudo, chegando diretamente à Vida sem consumir o Escudo ultrapassado.\n\n**Modo Curto:** Modo Curto: alvo principal a até 2 m recebe 2d30 Kármico/catastrófico e Estado Grave imediatamente no Acerto Total; criaturas restantes num raio de 10 m do alvo recebem 2d20 Kármico por estilhaços dimensionais.\n\n**Resolução por alvo:** A CA de cada alvo é comparada à mesma rolagem; parcial metade da sua parcela sem Estado Grave; falha nada. O principal não recebe também os 2d20. A Área 2 pode atingir a própria Ummu e seus aliados; não há seleção gratuita de vítimas.\n\n**Proteções no Modo Curto:** No modo curto, Resistência Kármica e Escudo funcionam normalmente, mas absorver o dano não cancela o Estado Grave já imposto pelo Acerto Total.\n\n**Estado Grave:** Estado Grave: −2 em testes físicos e metade do deslocamento por duas rodadas; Constituição + Atletismo CD 24 no início de cada turno encerra em sucesso.\n\n**Defesas e limites:** A defesa por CA e a Evasão cabível continuam existindo nos dois modos; irreduzível descreve a mitigação depois de acertar, não um acerto automático. Nenhum modo converte a prosa dimensional em morte imediata, teleporte, dano repetido ou quebra de toda a campanha.",
+          "effect": "**Requisitos e escolha do modo:** Exige os cinco Domínios manifestados em ambos os modos. Pague 120 Karma e escolha o modo na preparação, sem poder trocá-lo na liberação.\n\n**Modo Longo:** linha de 50 m de comprimento e 10 m de largura, origem na soberana, um teste de Espírito + Canalização de Karma, maior de 6d20 +10, contra cada CA; total 6d12 de dano espacial irreduzível e Caído, parcial metade, falha nada.\n\n**Terreno fraturado:** A faixa é Terreno Difícil para todos até o início do segundo turno seguinte de Ummu.\n\n**Proteções no Modo Longo:** Essa parcela ignora Resistência, reduções numéricas e Escudo, chegando diretamente à Vida sem consumir o Escudo ultrapassado.\n\n**Modo Curto:** alvo principal a até 2 m recebe 2d30 Kármico/catastrófico no Acerto Total, além de Lento e −2 em testes físicos; criaturas restantes num raio de 10 m do alvo recebem 2d20 Kármico por estilhaços dimensionais.\n\n**Resolução por alvo:** A CA de cada alvo é comparada à mesma rolagem; Parcial: metade da sua parcela, sem Lento ou penalidade; falha nada. O principal não recebe também os 2d20. A área de estilhaços pode atingir a própria Ummu e seus aliados; não há seleção gratuita de vítimas.\n\n**Proteções no Modo Curto:** No modo curto, Resistência Kármica e Escudo funcionam normalmente, mas absorver o dano não cancela o Lento e a penalidade já impostos pelo Acerto Total.\n\n**Recuperação do alvo principal:** Lento e −2 em testes físicos duram até o fim do segundo turno do alvo. No início de cada um desses turnos, Constituição + Atletismo CD 24 encerra os dois efeitos em sucesso.\n\n**Defesas e limites:** A defesa por CA e a Evasão cabível continuam existindo nos dois modos; irreduzível descreve a mitigação depois de acertar, não um acerto automático. Nenhum modo converte a prosa dimensional em morte imediata, teleporte, dano repetido ou quebra de toda a campanha.",
           "test": "Espírito + Canalização de Karma, maior de 6d20 +10; cinco Domínios distintos na liberação",
           "prep": "Uma Principal inteira prepara e anuncia linha ou alvo/raio; a Principal seguinte libera. Fraturas visíveis revelam a área e o modo.",
           "action": "Principal",
           "limit": "Um único uso por combate, compartilhado entre os modos. Se interrompida, os 120 Karma não retornam. Não existe mais ativação parcial sem os cinco Domínios.",
           "signature": true,
           "matrix": "Kármico",
-          "damageType": "Controle",
+          "damageType": "Kármico",
           "requiredDomains": 5,
           "modeFormulas": [
             "5d12",
@@ -1688,7 +1845,7 @@
       "zone": "hubur",
       "reactions": 3,
       "domains": "Força, Velocidade, Resistência, Superação e Técnica. Nível máximo: Essência e dois Refinamentos de Permanência; Manifestação custa 3 Karma, Ação Extra, dura seis rodadas. Não concede ações adicionais. Uma ativação por combate, salvo exceção expressa. Exceção: três ativações de cada Domínio por combate, em vez de uma.",
-      "skills": "Luta 3; Reflexos 3; Atletismo 3; Canalização de Karma 3; Controle Elemental 3; Manifestação de Bênção 3; Controle da Corrupção 3; Investigação 3; Percepção 3; demais 0.",
+      "skills": "Luta 3; Reflexos 3; Atletismo 3; Canalização de Karma 3; Controle de Água 3; Manifestação de Bênção 3; Controle da Corrupção 3; Investigação 3; Percepção 3; demais 0.",
       "weapon": {
         "name": "Limiar de Kenoma",
         "itemId": "lamina-runica",
@@ -1854,7 +2011,7 @@
           "grade": "IV",
           "cost": 9,
           "range": "20 m; um alvo",
-          "effect": "Total: 2d8 kármico. Ofuscado e −2 CA contra o primeiro ataque à distância até o fim do próximo turno do alvo. Agilidade + Reflexos CD 20 no início do turno encerra ambos. Parcial: metade sem efeito adicional.",
+          "effect": "Total: 2d8 de dano kármico. O brilho impõe −2 ao primeiro teste dependente de visão do alvo e −2 à CA dele contra o primeiro ataque à distância. Cada penalidade é consumida quando aplicada e expira até o fim do próximo turno do alvo. No início desse turno, Agilidade + Reflexos CD 20 encerra as duas. Parcial: metade do dano, sem penalidades.",
           "damage": "2d8",
           "action": "Principal",
           "limit": "Uma vez por rodada; um astro de até 3 m por técnica, duração máxima duas rodadas; não acumula reduções de movimento acima de 6 m por turno; destruir astro CA 20, Vida 15 encerra seu controle.",
@@ -1886,7 +2043,7 @@
           "grade": "V",
           "cost": 24,
           "range": "raio de 20 m centrado nela",
-          "effect": "Inclui a princesa e todas as criaturas na área. Espírito + Manifestação de Bênção contra Espírito + Ocultismo ou Presença + Liderança, escolha de cada defensor; empate preserva o defensor na realidade. Não existe parcial. Cada criatura capturada pode tentar romper na primeira Principal por nova oposição; vitória a liberta na posição de entrada. O interior parece infinito, mas o espaço de jogo e a saída obedecem ao percurso descrito. Nas rodadas 1 a 7 os astros se desfazem: técnicas planetárias ganham +1d6 de dano adicional, uma vez por execução, sem ampliar penalidades ou impedir saída. Ao fim da 7ª rodada de Asteria, todos os ainda presentes, inclusive ela, são colocados num ponto comum a 30 m de um portal visível. Rodadas 8, 9 e 10 oferecem três turnos completos de fuga antes do 11º início do turno dela. Durante o colapso, a partir desse reposicionamento, qualquer ocupante pode gastar Principal em Atletismo, Acrobacia ou Canalização de Karma (Controle de Karma), CD 18: sucesso avança +6 m, falha não avança por esse impulso. Movimento normal continua permitido. A rota não pode ser alongada, fechada ou soterrada; restrições planetárias de movimento somadas limitam-se a 6 m por turno. Asteria também deve atravessar o portal. Cair a 0 Vida ou dissipar a fronteira por oposição de Canalização, CD 24 e Principal, devolve todos sem explosão.",
+          "effect": "Inclui a princesa e todas as criaturas na área. Espírito + Manifestação de Bênção contra Espírito + Ocultismo ou Presença + Liderança, escolha de cada defensor; empate preserva o defensor na realidade. Não existe parcial. Cada criatura capturada pode tentar romper na primeira Principal por nova oposição; vitória a liberta na posição de entrada. O interior parece infinito, mas o espaço de jogo e a saída obedecem ao percurso descrito. Nas rodadas 1 a 7 os astros se desfazem: técnicas planetárias ganham +1d6 de dano adicional, uma vez por execução, sem ampliar penalidades ou impedir saída. Ao fim da 7ª rodada de Asteria, todos os ainda presentes, inclusive ela, são colocados num ponto comum a 30 m de um portal visível. Rodadas 8, 9 e 10 oferecem três turnos completos de fuga antes do 11º início do turno dela. Durante o colapso, a partir desse reposicionamento, qualquer ocupante pode gastar Principal em Força + Atletismo, Agilidade + Acrobacia ou Espírito + Canalização de Karma, CD 18: sucesso avança +6 m, falha não avança por esse impulso. Movimento normal continua permitido. A rota não pode ser alongada, fechada ou soterrada; restrições planetárias de movimento somadas limitam-se a 6 m por turno. Asteria também deve atravessar o portal. Cair a 0 Vida ou dissipar a fronteira com uma Principal e Espírito + Canalização de Karma CD 24, devolve todos sem explosão.",
           "damage": "",
           "action": "Principal",
           "limit": "Uma vez por combate; manter custa 2 Karma a cada início de turno a partir do segundo. Se não pagar, devolve todos. O relógio começa no turno da captura, rodada 1; nenhuma manobra reinicia a contagem.",
@@ -2163,13 +2320,13 @@
           "grade": "IV",
           "cost": 10,
           "range": "15 m",
-          "effect": "No total aplica Ofuscado até seu próximo turno; Reflexos CD 21 ao iniciar o turno encerra. Enquanto Ofuscado, o primeiro ataque à distância de outro personagem contra ele tem −2 CA.",
+          "effect": "No Total, a imagem falsa impõe −2 ao próximo teste visual do alvo e −2 à CA dele contra o primeiro ataque à distância de outra criatura. Cada penalidade é consumida quando aplicada. No início do próximo turno, o alvo pode testar Agilidade + Reflexos CD 21 para encerrar ambas. Em falha, elas duram até o fim desse turno.",
           "damage": "2d12",
           "action": "Principal",
           "limit": "Uma vez por rodada; efeitos de mesmo nome não acumulam.",
           "prep": "Sem preparação adicional.",
           "signature": false,
-          "test": "Espírito + Controle Elemental contra CA",
+          "test": "Espírito + Controle de Luz contra CA",
           "matrix": "Elemental",
           "damageType": "Elemental / Luz"
         },
@@ -2241,7 +2398,7 @@
       "zone": "hubur",
       "reactions": 2,
       "domains": "Velocidade, Técnica, e Força. Nível máximo: Essência e dois Refinamentos de Permanência; Manifestação custa 3 Karma, Ação Extra, dura seis rodadas. Não concede ações adicionais. Uma ativação por combate, salvo exceção expressa.",
-      "skills": "Luta 2; Reflexos 2; Atletismo 2; Acrobacia 2; Canalização de Karma 2; Controle Elemental 2; Manifestação de Bênção 2; Percepção 2; Furtividade 2; Tática 2; demais 0.",
+      "skills": "Luta 2; Reflexos 2; Atletismo 2; Acrobacia 2; Canalização de Karma 2; Controle de Luz 2; Manifestação de Bênção 2; Percepção 2; Furtividade 2; Tática 2; demais 0.",
       "movement": "13 m"
     }
   ]

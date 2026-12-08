@@ -65,7 +65,7 @@ Naerith quer que Ilyra possa aceitar ou recusar a sucessão antes do juramento d
 
 ##### 2 · Rhíza
 
-**Fonte e Grau:** Bênção IV; contenção em área. **Uso:** Principal, 20 Karma, centro a até 25 m, raio de 4 m, por duas rodadas. Naerith rola Manifestação de Bênção uma vez; cada inimigo na área opõe Força + Atletismo ou Espírito + Canalização. Quem perder sofre **2d10 de Terra** E fica Imobilizado até usar uma Principal para repetir a oposição. Em empate, sofre metade do dano e perde 3 m de Deslocamento até o fim do próximo turno. Se Naerith perder a oposição, o alvo não sofre dano ou contenção. As raízes têm CA 20 e Vida 24 por alvo; destruí-las liberta apenas a criatura correspondente. A repetição usa o resultado inicial da rainha, e a contenção termina, no máximo, no início do segundo turno seguinte de Naerith. A área não volta a agarrar quem escapou; aliados são excluídos na declaração, conforme o custo de seleção já pago.
+**Fonte e Grau:** Bênção IV; contenção em área. **Uso:** Principal, 20 Karma, centro a até 25 m, raio de 4 m, por duas rodadas. Naerith rola Manifestação de Bênção uma vez; cada inimigo na área opõe Força + Atletismo ou Espírito + Canalização de Karma. Quem perder sofre **2d10 de Terra** E fica Imobilizado até usar uma Principal para repetir a oposição. Em empate, sofre metade do dano e perde 3 m de Deslocamento até o fim do próximo turno. Se Naerith perder a oposição, o alvo não sofre dano ou contenção. As raízes têm CA 20 e Vida 24 por alvo; destruí-las liberta apenas a criatura correspondente. A repetição usa o resultado inicial da rainha, e a contenção termina, no máximo, no início do segundo turno seguinte de Naerith. A área não volta a agarrar quem escapou; aliados são excluídos na declaração, conforme o custo de seleção já pago.
 
 **Composição de Karma:** 6 Base IV + 4 alcance longo + 4 área / destinatários + 2 seleção de aliados + 1 duração + 3 Função secundária III = 20 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -100,7 +100,7 @@ Naerith quer que Ilyra possa aceitar ou recusar a sucessão antes do juramento d
 
 ##### 7 · Nepénthes
 
-**Fonte e Grau:** Bênção IV; captura. **Uso:** Principal, 14 Karma, um alvo de porte Grande ou menor a até 15 m, por até duas rodadas. Manifestação de Bênção contra CA. Total: a planta causa **2d10 de impacto**, arrasta o alvo 3 m por rota livre e o aprisiona; parcial causa metade do dano, sem captura. Preso, o alvo fica Imobilizado e sofre 1d10 kármico no início do próprio turno. Uma Principal e Força + Atletismo ou Agilidade + Acrobacia contra o resultado inicial permitem escapar. Falha não causa dano, arrasto ou captura. A fuga usa o resultado inicial de Manifestação de Bênção, com empate a favor de quem resiste; vencer o teste ou destruir a planta encerra os pulsos antes do próximo início de turno. Nepénthes tem CA 21 e Vida 35; sua destruição liberta o alvo. Apenas uma captura ativa; criar outra desfaz a anterior. A planta também se desfaz no início do segundo turno seguinte de Naerith, sem nova parcela de dano ao terminar.
+**Fonte e Grau:** Bênção IV; captura. **Uso:** Principal, 14 Karma, um alvo de porte Grande ou menor a até 15 m, por até duas rodadas. Manifestação de Bênção contra CA. Total: a planta causa **2d10 de dano contundente**, arrasta o alvo 3 m por rota livre e o aprisiona; parcial causa metade do dano, sem captura. Preso, o alvo fica Imobilizado e sofre 1d10 kármico no início do próprio turno. Uma Principal e Força + Atletismo ou Agilidade + Acrobacia contra o resultado inicial permitem escapar. Falha não causa dano, arrasto ou captura. A fuga usa o resultado inicial de Manifestação de Bênção, com empate a favor de quem resiste; vencer o teste ou destruir a planta encerra os pulsos antes do próximo início de turno. Nepénthes tem CA 21 e Vida 35; sua destruição liberta o alvo. Apenas uma captura ativa; criar outra desfaz a anterior. A planta também se desfaz no início do segundo turno seguinte de Naerith, sem nova parcela de dano ao terminar.
 
 **Composição de Karma:** 6 Base IV + 2 alcance médio + 3 Função secundária III + 3 pulso de captura = 14 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -166,7 +166,7 @@ Ilyra fala com franqueza e escuta críticas que a corte preferiria esconder. Dia
 
 #### Ficha de Combate
 
-**Identidade:** Elfa · Ranger · Etapa VI · chefe S. **Vida:** 120. **Karma:** 76. **CA:** 25. **Deslocamento:** 12 m. **Atributos:** Força 3 · Agilidade 8 · Constituição 4 · Intelecto 7 · Presença 6 · Espírito 8.
+**Identidade:** Elfa · Ranger · Etapa VI · chefe S. **Vida:** 125. **Karma:** 88. **CA:** 25. **Deslocamento:** 12 m. **Atributos:** Força 3 · Agilidade 8 · Constituição 4 · Intelecto 7 · Presença 6 · Espírito 8.
 
 **Ações:** 1 Principal, 1 Movimento, 1 Livre e 1 Reação por rodada.
 
@@ -209,7 +209,7 @@ Ilyra fala com franqueza e escuta críticas que a corte preferiria esconder. Dia
 
 ##### Liturgia · Santuário da Primeira Folha
 
-**Fonte e Grau:** Divino IV. **Uso:** Principal, 8 Karma; 1 Favor adicional; Consagre uma raiz viva a até 5 m por duas rodadas. Um aliado voluntário tocando a raiz recebe 2d10 de Escudo Temporário; somente um beneficiário e uma reserva, que não se renovam. O brilho solar delineia quem atravessa a raiz, sem revelar invisíveis ou conceder Nemeton. Destruir ou abandonar a raiz encerra o amparo. Sem teste em voluntário; nenhuma aplicação sobre inimigos.
+**Fonte e Grau:** Divino IV. **Uso:** Principal, 8 Karma; 1 Ponto Divino adicional; Consagre uma raiz viva a até 5 m por duas rodadas. Um aliado voluntário tocando a raiz recebe 2d10 de Escudo Temporário; somente um beneficiário e uma reserva, que não se renovam. O brilho solar delineia quem atravessa a raiz, sem revelar invisíveis ou conceder Nemeton. Destruir ou abandonar a raiz encerra o amparo. Sem teste em voluntário; nenhuma aplicação sobre inimigos.
 
 **Composição de Karma:** 6 Base IV + 2 Santuário = 8 Karma.
 
@@ -226,19 +226,19 @@ Thaerion recebe visitantes diante de janelas altas, posicionando cada cadeira de
 
 #### Ficha de Combate
 
-**Identidade:** Elfo · Elementalista · Etapa VI · chefe SS. **Vida:** 170. **Karma:** 96. **Pontos Corruptos:** 18. **CA:** 26. **Deslocamento:** 12 m. **Atributos:** Força 4 · Agilidade 8 · Constituição 6 · Intelecto 9 · Presença 8 · Espírito 9.
+**Identidade:** Elfo · Elementalista · Etapa VI · chefe SS. **Vida:** 150. **Karma:** 110. **CA:** 26. **Deslocamento:** 12 m. **Atributos:** Força 4 · Agilidade 8 · Constituição 6 · Intelecto 9 · Presença 8 · Espírito 9.
 
 **Ações:** 1 Principal, 1 Movimento, 1 Livre e 2 Reações por rodada. Apenas uma Reação pode responder à mesma resolução.
 
-**Perícias:** Controle de Luz 3: maior de 5d20 +10. Controle da Corrupção 3: maior de 4d20 +10. Manifestação de Bênção 2: maior de 5d20 +5. Reflexos 2: maior de 4d20 +5. Ocultismo 3: maior de 5d20 +14 com Analítico. Investigação 2: maior de 5d20 +9 com Analítico. Intimidação 2: maior de 4d20 +5. Resistência à Corrupção 3: maior de 5d20 +10. Perícias não indicadas são 0.
+**Perícias:** Controle de Luz 3: maior de 5d20 +10. Controle da Corrupção 3: maior de 4d20 +10. Manifestação de Bênção 2: maior de 5d20 +5. Reflexos 2: maior de 4d20 +5. Ocultismo 3: maior de 5d20 +14 com Analítico. Investigação 2: maior de 5d20 +9 com Analítico. Intimidação 2: maior de 4d20 +5. Perícias não indicadas são 0.
 
-**Bênção hereditária — Vitral do Meio-Dia:** <span data-divine-grant="ignis-tata">Outorgada por Ignis-Tatá · Asa do Ciclo.</span><span data-world-blessing="outorga-4"></span> Ignis-Tatá concedeu à linhagem Solvaldren a luz que atravessa os vitrais do zênite. Thaerion é seu portador hereditário; Vitral do Meio-Dia e a subdobra Heliose conservam naturezas distintas. Thaerion dobra a própria luz por superfícies, lâminas e selos transparentes. Os vitrais não criam ações independentes e precisam de uma técnica para interceptar ataques ou causar dano.
+**Bênção hereditária — Vitral do Meio-Dia:** <span data-divine-grant="ignis-tata">Outorgada por Ignis-Tatá · Asa do Ciclo.</span><span data-world-blessing="outorga-4"></span> Ignis-Tatá concedeu à linhagem Solvaldren a luz que atravessa os vitrais do zênite. Thaerion é seu portador hereditário; Vitral do Meio-Dia e a expressão Heliose conservam naturezas distintas. Thaerion dobra a própria luz por superfícies, lâminas e selos transparentes. Os vitrais não criam ações independentes e precisam de uma técnica para interceptar ataques ou causar dano.
 
-**Subdobra — Heliose:** A radiação de Thaerion reproduz os efeitos mais cruéis da exposição solar. Uma vez por rodada, quando uma técnica de Luz alcançar acerto total, ele escolhe uma condição abaixo para o alvo até o início do próximo turno do duque. Condições iguais não se acumulam.
+**Expressão de Luz — Heliose:** A radiação de Thaerion reproduz os efeitos mais cruéis da exposição solar. Uma vez por rodada, quando uma técnica de Luz alcançar acerto total, ele escolhe um dos efeitos próprios abaixo para o alvo até o início do próximo turno do duque. Um mesmo efeito não se acumula.
 
-**Ofuscado:** −2 em ataques e Percepção que dependam de visão. **Insolado:** −2 em testes de Força e Constituição e −2 m de Deslocamento. **Ressequido:** A próxima cura de Vida recebida é reduzida em 1d8, mínimo 0, e então a condição termina.
+**Ofuscado:** −2 em ataques e Percepção que dependam de visão. **Insolado:** −2 em testes de Força e Constituição e −2 m de Deslocamento. **Ressequido:** A próxima cura de Vida recebida é reduzida em 1d8, mínimo 0. O efeito termina na primeira cura recebida ou no início do próximo turno do duque, o que ocorrer primeiro.
 
-Essas condições são efeitos elementais de Luz. Proteção capaz de bloquear integralmente luz solar impede a condição, mas não anula o dano da técnica sem uma regra própria. A luz conta como solar somente quando a habilidade declara.
+Ofuscado, Insolado e Ressequido são efeitos exclusivos de Heliose. Uma proteção que bloqueie luz solar integralmente evita esses efeitos. Aplique o dano da técnica normalmente, salvo se a proteção também o reduzir ou impedir. A luz conta como solar somente quando a habilidade declara.
 
 **Domínio — Técnica 3 manifestada:** **Ativação:** Extra, 3 Karma, quatro rodadas, uma vez por cena. **Manifestação:** +1d20 a testes de técnicas. **Essência:** Benefícios permanentes já incluídos na ficha.
 
@@ -267,14 +267,14 @@ Essas condições são efeitos elementais de Luz. Proteção capaz de bloquear i
 
 ##### 4 · Leucosis
 
-**Fonte e Grau:** Corrupção III. **Uso:** Principal, 6 Karma e 4 Pontos Corruptos, um alvo a até 15 m, Controle CD 15. Após vencer o Controle, Thaerion opõe Presença + Controle da Corrupção a Espírito + Resistência à Corrupção. Se superar, manchas claras atravessam a visão e o alvo recebe as três condições de Heliose até o início do próximo turno do duque. Empate ou derrota não aplicam as condições. Leucosis não causa dano, não se acumula consigo e não conta como luz solar.
+**Fonte e Grau:** Corrupção III. **Uso:** Principal, 6 Karma, um alvo a até 15 m. Thaerion começa a cena com 0 Cargas efetivas. Na ativação, ganha 1 Carga temporária e quita 2 pontos da dívida da Marca, conforme o Capítulo 10. O Controle é feito no fim do turno: Presença + Controle da Corrupção, CD 14 + Carga efetiva + temporárias aplicáveis. Para resolver a técnica, oponha Presença + Controle da Corrupção a Espírito + Ocultismo do alvo. Em vitória, aplique os três efeitos de Heliose até o início do próximo turno do duque, observando o encerramento antecipado de Ressequido. Em empate ou derrota, nenhum efeito. Leucosis não causa dano, não se acumula consigo e não conta como luz solar.
 
 **Composição de Karma:** 4 Base III + 2 alcance médio = 6 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ##### Assinatura · Sol Niger
 
-**Fonte e Grau:** Assinatura de Luz IV. **Uso:** Principal, 15 Karma, centro a até 25 m, raio de 4 m, uma vez por cena. Uma esfera branca, cercada por um halo negro, permanece até o início do próximo turno do duque. Na criação, Controle de Luz é comparado à CA de cada criatura na área: total causa **2d10 de Luz**, parcial metade. Em total, Thaerion pode aplicar **duas condições diferentes de Heliose**.
+**Fonte e Grau:** Assinatura de Luz IV. **Uso:** Principal, 15 Karma, centro a até 25 m, raio de 4 m, uma vez por cena. Uma esfera branca, cercada por um halo negro, permanece até o início do próximo turno do duque. Na criação, Controle de Luz é comparado à CA de cada criatura na área: total causa **2d10 de Luz**, parcial metade. Em total, Thaerion pode aplicar **dois efeitos diferentes de Heliose**.
 
 A área conta como luz solar verdadeira enquanto a esfera permanecer. Entrar ou começar o turno nela não repete o dano, mas mantém expostas características que reagem ao sol. Cobertura total bloqueia a radiação; dissipação bem-sucedida contra o Controle de Luz encerra a esfera.
 
@@ -293,7 +293,7 @@ Caelen mantém as janelas abertas mesmo durante reuniões formais. Antes de saca
 
 #### Ficha de Combate
 
-**Identidade:** Elfo · Duelista · Etapa IV · combatente A · chefe A. **Vida:** 100. **Karma:** 54. **CA:** 23. **Deslocamento:** 11 m. **Atributos:** Força 5 · Agilidade 7 · Constituição 5 · Intelecto 5 · Presença 5 · Espírito 6.
+**Identidade:** Elfo · Duelista · Etapa IV · combatente A · chefe A. **Vida:** 95. **Karma:** 62. **CA:** 23. **Deslocamento:** 11 m. **Atributos:** Força 5 · Agilidade 7 · Constituição 5 · Intelecto 5 · Presença 5 · Espírito 6.
 
 **Ações:** 1 Principal, 1 Movimento, 1 Livre e 1 Reação por rodada.
 
@@ -325,3 +325,15 @@ Caelen mantém as janelas abertas mesmo durante reuniões formais. Antes de saca
 
 
 **Dados da assinatura:** Base de Grau V (3d10), substituindo um d10 pelo d8 do arco que conduz a descarga: 2d10 +1d8. Não soma o dano integral da arma nem dados adicionais gratuitos.
+
+##### 4 · Clarão de Esgrima {#caelen-solvarden-arte-nova-1}
+
+**Fonte e Grau:** Karma III. **Uso:** Principal, 5 Karma. Um inimigo percebido a até 6 m opõe Reflexos a Controle de Luz. Em vitória, sofre −2 no próximo ataque visual antes do próximo turno de Caelen.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
+
+##### 5 · Reflexo de Guarda {#caelen-solvarden-arte-nova-2}
+
+**Fonte e Grau:** Karma III. **Uso:** Principal, 5 Karma. Caelen recebe 1d6 de Escudo Temporário até o início do próprio turno seguinte.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.

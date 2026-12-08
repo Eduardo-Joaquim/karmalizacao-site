@@ -20,7 +20,7 @@ Maximillian e Dominick são as pessoas diante de quem sua voz perde a dureza. Ca
 
 #### Ficha de Combate {#caroline-combate}
 
-**Identidade:** Humana · Duelista · Etapa V · A Patriarca da Casa Marquesal Lunaviel · Ranque SS. **Vida:** 168. **Karma:** 84. **CA:** 26. **Deslocamento:** 10 m. **Atributos:** Força 6 · Agilidade 7 · Constituição 6 · Intelecto 5 · Presença 7 · Espírito 5.
+**Identidade:** Humana · Duelista · Etapa V · A Patriarca da Casa Marquesal Lunaviel · Ranque SS. **Vida:** 155. **Karma:** 96. **CA:** 26. **Deslocamento:** 10 m. **Atributos:** Força 6 · Agilidade 7 · Constituição 6 · Intelecto 5 · Presença 7 · Espírito 5.
 
 **Ações:** Principal, Movimento, Livre e 2 Reações por rodada. Cada gatilho admite uma única resposta; contra-ataques não geram outros contra-ataques. **Armas:** Duas espadas, 2d6 cortante cada, alcance 2 m, Médias e Precisas. Um ataque comum usa apenas uma espada; empunhar duas não concede ações ou ataques gratuitos.
 
@@ -89,7 +89,7 @@ Maximillian e Dominick são as pessoas diante de quem sua voz perde a dureza. Ca
 
 ##### Liturgia · Espelho da Lua Interrompida
 
-**Fonte e Grau:** Divino IV. **Uso:** Reação, 8 Karma; 1 Favor adicional; Quando um ataque percebido a até 5 m tiver sua trajetória definida contra Caroline, ela vira o espelho lunar para essa incidência. Presença + Comunhão Divina contra o ataque. Vitória: reduza o dano em 2d10 antes do Escudo e da Vida. Empate: metade dessa redução. Derrota: nada. A imagem se estilhaça após a resolução; não reflete dano, não cancela a técnica e não usa outra defesa com a mesma Reação.
+**Fonte e Grau:** Divino IV. **Uso:** Reação, 8 Karma; 1 Ponto Divino adicional; Quando um ataque percebido a até 5 m tiver sua trajetória definida contra Caroline, ela vira o espelho lunar para essa incidência. Presença + Comunhão Divina contra o ataque. Vitória: reduza o dano em 2d10 antes do Escudo e da Vida. Empate: metade dessa redução. Derrota: nada. A imagem se estilhaça após a resolução; não reflete dano, não cancela a técnica e não usa outra defesa com a mesma Reação.
 
 **Composição de Karma:** 6 Base IV + 1 Reação + 1 Espelho litúrgico = 8 Karma.
 
@@ -104,7 +104,7 @@ Conhece o peso de promessas feitas em nome de pessoas ausentes. Antes de aceitar
 
 #### Ficha de Combate {#valentino-combate}
 
-**Identidade:** Humano · Tanque · Etapa V · protetor da Casa Marquesal Lunaviel · Ranque S · chefe S. **Vida:** 120. **Karma:** 68. **CA:** 25. **Deslocamento:** 9 m. **Atributos:** Força 6 · Agilidade 6 · Constituição 7 · Intelecto 6 · Presença 7 · Espírito 6.
+**Identidade:** Humano · Tanque · Etapa V · protetor da Casa Marquesal Lunaviel · Ranque S · chefe S. **Vida:** 130. **Karma:** 75. **CA:** 26. **Deslocamento:** 9 m. **Atributos:** Força 6 · Agilidade 6 · Constituição 7 · Intelecto 6 · Presença 7 · Espírito 6.
 
 **Ações:** Principal, Movimento, Livre e 2 Reações por rodada. Uma mesma resolução admite uma única resposta dele. **Armas:** Espada, Luta contra CA, 2d8 cortante, alcance 2 m; escudo incluído na CA.
 
@@ -130,6 +130,17 @@ Conhece o peso de promessas feitas em nome de pessoas ausentes. Antes de aceitar
 
 **Composição de Karma:** 4 Base III + 1 duração = 5 Karma. Manutenção e outros recursos são pagos separadamente.
 
+##### 4 · Guarda da Soleira {#valentino-heathcliff-arte-nova-1}
+
+**Fonte e Grau:** Karma III. **Uso:** Principal, 5 Karma. Valentino recebe +2 no próximo teste para resistir a deslocamento forçado até o início do próprio turno.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
+
+##### 5 · Escolta do Solar {#valentino-heathcliff-arte-nova-2}
+
+**Fonte e Grau:** Karma III. **Uso:** Principal, 5 Karma. Um aliado voluntário adjacente recebe 1d6 de Escudo Temporário até o início do próximo turno de Valentino.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
 
 ### Alaric Voss · Punho de Ébano {#alaric-voss}
 
@@ -141,7 +152,7 @@ Antes de vestir a casaca, combateu nos ringues dos bairros industriais de Ignár
 
 #### Ficha de Combate {#alaric-combate}
 
-**Identidade:** Humano · Pugilista · Etapa V · mordomo da Casa Marquesal Lunaviel · Ranque S · chefe S. **Vida:** 120. **Karma:** 76. **CA:** 25. **Deslocamento:** 10 m. **Atributos:** Força 7 · Agilidade 8 · Constituição 7 · Intelecto 6 · Presença 6 · Espírito 5.
+**Identidade:** Humano · Pugilista · Etapa V · mordomo da Casa Marquesal Lunaviel · Ranque S · chefe S. **Vida:** 120. **Karma:** 82. **CA:** 25. **Deslocamento:** 10 m. **Atributos:** Força 7 · Agilidade 8 · Constituição 7 · Intelecto 6 · Presença 6 · Espírito 5.
 
 **Ações:** Principal, Movimento, Livre e 2 Reações por rodada. Um mesmo gatilho admite uma única resposta; contra-ataques não geram outros contra-ataques. **Armas:** Manoplas, 2d8 contundente, alcance 1 m, Leves. Ataques comuns não concedem sequências gratuitas.
 
@@ -176,6 +187,17 @@ Antes de vestir a casaca, combateu nos ringues dos bairros industriais de Ignár
 
 **Composição de Karma:** 4 Base III + 1 reação = 5 Karma. Manutenção e outros recursos são pagos separadamente.
 
+##### 5 · Base de Ébano {#alaric-voss-arte-nova-1}
+
+**Fonte e Grau:** Karma III. **Uso:** Principal, 5 Karma. Alaric escolhe um inimigo adjacente. Até o próximo turno, recebe +2 no primeiro teste para resistir a Agarrado provocado por ele.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
+
+##### 6 · Serviço sem Ruído {#alaric-voss-arte-nova-2}
+
+**Fonte e Grau:** Karma III. **Uso:** Principal, 5 Karma. Alaric move até 3 m por rota livre e pode terminar adjacente a um aliado. O próximo teste de Furtividade de Alaric neste turno recebe +2 se o destino oferecer ocultação real.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
 
 ##### Assinatura · Réquiem {#alaric-requiem}
 

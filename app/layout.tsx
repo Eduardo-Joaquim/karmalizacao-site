@@ -1,5 +1,7 @@
 import { DiceRollerOverlay } from "@/components/dice-roller-overlay";
 import "@/styles/bestiary.css";
+import { EffectTooltip } from "@/components/effect-tooltip";
+import "./effect-tooltip.css";
 import type { Metadata } from "next";
 import "./aqwa-repertoire.css";
 import "./bestiary.css";
@@ -40,6 +42,7 @@ export default function RootLayout({
       <body className="antialiased">
         {children}
         <DiceRollerOverlay />
+        <EffectTooltip />
         <Toaster theme="dark" richColors position="top-right" />
       </body>
     </html>

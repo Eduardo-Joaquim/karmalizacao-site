@@ -1,3 +1,4 @@
+import { effectHints } from "@/lib/effect-hints";
 import {
   AqwaOrnament,
   aqwaTechniqueTypes,
@@ -36,8 +37,9 @@ import elven from "@/data/elven-gaeria.json";
 
 export type CourtProfile = Omit<
   (typeof elven.courtProfiles)[number],
-  "abilities"
+  "abilities" | "pc"
 > & {
+  pc: number | null;
   abilities: Array<{
     id: string;
     name: string;
@@ -109,9 +111,11 @@ const identities = [
 function Fields({
   fields,
   useLabel = "Uso",
+  showEffectHints = false,
 }: {
   fields: Ability["fields"];
   useLabel?: string;
+  showEffectHints?: boolean;
 }) {
   return (
     <div className="elven-fields">
@@ -140,7 +144,9 @@ function Fields({
                 )}
                 <div
                   dangerouslySetInnerHTML={{
-                    __html: costDisclosureHtml(field.html),
+                    __html: costDisclosureHtml(
+                      showEffectHints ? effectHints(field.html) : field.html,
+                    ),
                   }}
                 />
               </div>
@@ -218,6 +224,7 @@ function AbilityCard({
         damageType={ability.damageType}
         showSource={showSource}
         ornament={ornament}
+        showEffectHints={Boolean(themed) || owner === "candidata-sahar"}
         fields={abilityCostFields(owner, ability.name, ability.fields)}
       >
         <AbilityTools ability={ability} />
@@ -242,7 +249,7 @@ function AbilityCard({
             ["Ação", ability.action],
             ["Custo", ability.cost],
             ["Dano", ability.damageType],
-            ["Grau", ability.grade],
+            [ability.grade === "Especial" ? "Natureza" : "Grau", ability.grade],
           ]
             .filter(([, value]) => value !== undefined && value !== "")
             .map(([label, value]) => (
@@ -254,6 +261,7 @@ function AbilityCard({
         </dl>
         <div className="aqwa-technique-rules">
           <Fields
+            showEffectHints
             fields={abilityCostFields(owner, ability.name, ability.fields)}
           />
           <AbilityTools ability={ability} />
@@ -278,11 +286,20 @@ function AbilityCard({
         {showSource && ability.source && (
           <span className="ability-source">{ability.source}</span>
         )}
-        {ability.grade && <span>Grau {ability.grade}</span>}
+        {ability.grade && (
+          <span>
+            {ability.grade === "Especial"
+              ? "Técnica exclusiva"
+              : "Grau " + ability.grade}
+          </span>
+        )}
         <span>{ability.cost}</span>
         <span>{ability.action}</span>
       </div>
-      <Fields fields={abilityCostFields(owner, ability.name, ability.fields)} />
+      <Fields
+        showEffectHints={owner === "candidata-sahar"}
+        fields={abilityCostFields(owner, ability.name, ability.fields)}
+      />
       <AbilityTools ability={ability} />
     </section>
   );
@@ -347,6 +364,7 @@ function AqwaRepertoire({ abilities }: { abilities: Ability[] }) {
                   ability.fields,
                 )}
                 useLabel="Efeito em jogo"
+                showEffectHints
               />
               <AbilityTools ability={ability} />
             </div>

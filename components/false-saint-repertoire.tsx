@@ -1,3 +1,4 @@
+import { effectHints } from "@/lib/effect-hints";
 import { DossierOrnament } from "@/components/dossier-ornament";
 import { NobleTraitCards } from "@/components/noble-details";
 import { TechniqueCost } from "@/components/technique-cost";
@@ -23,7 +24,9 @@ function Fields({ block }: { block: Block }) {
             >
               {f.label && <h5>{f.label}</h5>}
               <div
-                dangerouslySetInnerHTML={{ __html: costDisclosureHtml(f.html) }}
+                dangerouslySetInnerHTML={{
+                  __html: effectHints(costDisclosureHtml(f.html)),
+                }}
               />
             </div>
           ),
@@ -246,7 +249,9 @@ export function FalseSaintRepertoire({
                   {plainSkillText(b.fields[0]?.html ?? "")}
                 </p>
                 <div
-                  dangerouslySetInnerHTML={{ __html: b.fields[1]?.html ?? "" }}
+                  dangerouslySetInnerHTML={{
+                    __html: effectHints(b.fields[1]?.html ?? ""),
+                  }}
                 />
               </div>
             </li>

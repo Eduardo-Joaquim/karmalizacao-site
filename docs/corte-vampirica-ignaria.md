@@ -48,13 +48,13 @@ Os dragões que matou lhe renderam temor; o deus exterior, uma reputação que a
 
 **Arsenal:** Sete técnicas — uma de Água, três da subdobra de Sangue, duas kármicas e uma marcial — além da assinatura Imperium.
 
-**Domínio — Força 3 manifestada:** **Ativação:** Livre, 2 Karma, cinco rodadas, uma vez por cena. **Manifestação:** +1d20 em Força com Luta ou Atletismo. Uma vez por rodada, após um total regido por Força, escolha um dado adicional do dano-base, rolado depois do crítico, ou empurrão de 4 m por trajetória possível.
+**Domínio — Força 3 manifestada:** **Ativação:** Ação Extra, 2 Karma, cinco rodadas, uma vez por cena, com um Refinamento de Eficiência e um de Permanência. **Manifestação:** +1d20 em Força com Luta ou Atletismo. Uma vez por rodada, após um total regido por Força, escolha um dado adicional do dano-base, rolado depois do crítico, ou empurrão de 4 m por trajetória possível.
 
-**Domínio — Velocidade 3 manifestada:** **Ativação:** Livre, 2 Karma, cinco rodadas, uma vez por cena. **Manifestação:** +1d20 em ataques de Agilidade e testes de Reflexos ou Acrobacia regidos por Agilidade. Uma vez por rodada após um total ou Evasão bem-sucedida, move 2 m por passagem possível, sem novo ataque. **Essência:** CA e Deslocamento já incluem seus bônus; não os some novamente.
+**Domínio — Velocidade 3 manifestada:** **Ativação:** Ação Extra, 2 Karma, cinco rodadas, uma vez por cena, com um Refinamento de Eficiência e um de Permanência. **Manifestação:** +1d20 em ataques de Agilidade e testes de Reflexos ou Acrobacia regidos por Agilidade. Uma vez por rodada após um total ou Evasão bem-sucedida, move 2 m por passagem possível, sem novo ataque. **Essência:** CA e Deslocamento já incluem seus bônus; não os some novamente.
 
-**Domínio — Resistência 3 manifestada:** **Ativação:** Livre, 2 Karma, cinco rodadas, uma vez por cena. **Manifestação:** +1d20 em esforço físico de Constituição; Resistência física total 3 e 1 contra os demais tipos. Uma vez na Manifestação, permanece em 1 Vida quando dano a levaria a zero. Perda direta de Vida que ignora proteção não ativa a permanência. **Essência:** Resistência 1 contra qualquer tipo de dano.
+**Domínio — Resistência 3 manifestada:** **Ativação:** Ação Extra, 2 Karma, cinco rodadas, uma vez por cena, com um Refinamento de Eficiência e um de Permanência. **Manifestação:** +1d20 em esforço físico de Constituição; Resistência física total 3 e 1 contra os demais tipos. Uma vez na Manifestação, permanece em 1 Vida quando dano a levaria a zero. Perda direta de Vida que ignora proteção não ativa a permanência. **Essência:** Resistência 1 contra qualquer tipo de dano.
 
-**Domínio — Técnica 3 manifestada:** **Ativação:** Livre, 2 Karma, cinco rodadas, uma vez por cena. **Manifestação:** +1d20 ao teste principal de uma técnica contra alvo ou situação percebido. Uma vez por turno após total, pode Derrubar, Empurrar ou Desarmar um alvo atingido sem outra ação, com alcance, meio físico e teste oposto normais. **Essência:** +1 em testes mentais ou sociais treinados de Intelecto, já incluído nas rolagens.
+**Domínio — Técnica 3 manifestada:** **Ativação:** Ação Extra, 2 Karma, cinco rodadas, uma vez por cena, com um Refinamento de Eficiência e um de Permanência. **Manifestação:** +1d20 ao teste principal de uma técnica contra alvo ou situação percebido. Uma vez por turno após total, pode Derrubar, Empurrar ou Desarmar um alvo atingido sem outra ação, com alcance, meio físico e teste oposto normais. **Essência:** +1 em testes mentais ou sociais treinados de Intelecto, já incluído nas rolagens.
 
 **Condição vampírica:** Visão noturna em alcance médio. Drenagem Vital acrescenta 1d6 a um total corpo a corpo contra vivo voluntário, Agarrado ou Indefeso e recupera Vida igual ao dano adicional, até três vezes por cena. Sob sol direto, sofre Desvantagem em testes físicos e sobrenaturais, e a Drenagem não cura. Dois dias sem alimentação apropriada causam Exausto até alimentar-se e completar descanso longo.
 
@@ -169,7 +169,7 @@ Alucard fala sem pressa e raramente eleva a voz. Antes de aceitar um testemunho,
 
 #### Ficha de Combate {#alucard-combate}
 
-**Identidade:** Vampira · Assassina · Etapa VI · elite SS · 100 anos. **Vida:** 150. **Karma:** 88. **CA:** 27. **Deslocamento:** 12 m. **Atributos:** Força 5 · Agilidade 9 · Constituição 5 · Intelecto 6 · Presença 6 · Espírito 8.
+**Identidade:** Vampira · Assassina · Etapa VI · elite SS · 100 anos. **Vida:** 130. **Karma:** 115. **CA:** 26. **Deslocamento:** 12 m. **Atributos:** Força 5 · Agilidade 9 · Constituição 5 · Intelecto 6 · Presença 6 · Espírito 8.
 
 **Ações:** 1 Principal, 1 Movimento, 1 Livre e 2 Reações por rodada; uma por resolução. **Armas:** Duas adagas, Principal, 2 m, Luta, maior de 5d20 +10 contra CA, 2d8 cortante; parcial metade. Duas armas não concedem ataque extra.
 
@@ -179,9 +179,9 @@ Alucard fala sem pressa e raramente eleva a voz. Antes de aceitar um testemunho,
 
 **Primeiro Sangue:** O primeiro ataque direto de Alucard contra cada inimigo que ainda não causou dano na cena recebe **1d6 adicional** se acertar. A oportunidade é consumida pela primeira tentativa, mesmo em falha. O dado entra depois do crítico e antes do parcial; ocultar-se novamente não renova o benefício. Áreas não o ativam.
 
-**Domínio — Velocidade 3 manifestada:** **Ativação:** Livre, 2 Karma, cinco rodadas, uma vez por cena. **Manifestação:** +1d20 em ataques de Agilidade e testes de Reflexos ou Acrobacia regidos por Agilidade. Uma vez por rodada após um total ou Evasão bem-sucedida, move 2 m por passagem possível, sem novo ataque. **Essência:** Bônus de CA e metros já incluídos.
+**Domínio — Velocidade 3 manifestada:** **Ativação:** Ação Extra, 2 Karma, cinco rodadas, uma vez por cena, com um Refinamento de Eficiência e um de Permanência. **Manifestação:** +1d20 em ataques de Agilidade e testes de Reflexos ou Acrobacia regidos por Agilidade. Uma vez por rodada após um total ou Evasão bem-sucedida, move 2 m por passagem possível, sem novo ataque. **Essência:** Bônus de CA e metros já incluídos.
 
-**Domínio — Técnica 2 manifestada:** **Ativação:** Livre, 2 Karma, quatro rodadas, uma vez por cena. **Manifestação:** +1d20 ao teste principal de uma técnica contra alvo ou situação percebido. Uma vez por turno após total, pode Derrubar, Empurrar ou Desarmar um alvo atingido sem outra ação, com alcance, meio físico e teste oposto normais. **Essência:** +1 em testes mentais ou sociais treinados de Intelecto, já incluído nas rolagens indicadas.
+**Domínio — Técnica 2 manifestada:** **Ativação:** Ação Extra, 2 Karma, quatro rodadas, uma vez por cena, com um Refinamento de Eficiência. **Manifestação:** +1d20 ao teste principal de uma técnica contra alvo ou situação percebido. Uma vez por turno após total, pode Derrubar, Empurrar ou Desarmar um alvo atingido sem outra ação, com alcance, meio físico e teste oposto normais. **Essência:** +1 em testes mentais ou sociais treinados de Intelecto, já incluído nas rolagens indicadas.
 
 **Condição vampírica:** Visão noturna média; Drenagem Vital, até três vezes por cena, acrescenta 1d6 a total corpo a corpo contra vivo voluntário, Agarrado ou Indefeso e cura esse dano adicional. Sol direto impõe Desvantagem física e sobrenatural e impede a cura da Drenagem. Após dois dias sem alimentação apropriada, fica Exausta até alimentar-se e completar descanso longo.
 
@@ -189,44 +189,44 @@ Alucard fala sem pressa e raramente eleva a voz. Antes de aceitar um testemunho,
 
 **Fonte e Grau:** Karma III; Marca da Morte. **Uso:** Movimento, 13 Karma, uma criatura percebida a até 15 m, até o fim da cena. Alucard estuda respiração, apoio e rotas de fuga. A marca não exige ataque: seus ataques diretos contra a vítima recebem **+2 no teste** E **+1 de dano**. No primeiro acerto de cada rodada, o dano fixo passa a **+3**, substituindo o +1. Só um alvo pode ser marcado. A marca não revela posições ocultas nem concede percepção através de obstáculos.
 
-**Sentença preparada:** Depois de gastar uma Principal apenas observando a vítima, o próximo ataque contra ela até o fim do turno seguinte recebe **+1d20**. Esse dado é consumido pela tentativa e não acumula com outra observação. Preparar a marca ou estudar o alvo não revela Alucard por si só; ela ainda precisa permanecer escondida pelas regras normais.
+**Sentença preparada:** Depois de usar uma Ação Livre para observar a vítima percebida, uma vez por ativação de Mors, sem atacar a vítima no mesmo turno, o primeiro ataque contra ela no turno seguinte recebe **+1d20**. Esse dado é consumido pela tentativa e não acumula com outra observação. Preparar a marca ou estudar o alvo não revela Alucard por si só; ela ainda precisa permanecer escondida pelas regras normais.
 
 **Composição de Karma:** 4 Base III + 1 movimento + 2 alcance médio + 4 duração + 2 Função secundária II = 13 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ##### 2 · Tacita
 
-**Fonte e Grau:** Karma IV; Execução Silenciosa. **Uso:** Livre, 11 Karma, antes de um ataque direto de adaga contra alvo Surpreso ou para o qual Alucard esteja Oculta; uma vez por alvo por cena. O ataque mantém sua ação normal e usa Luta contra CA. Em acerto, a base das adagas passa de **2d12 para 4d8 cortante**; em crítico natural válido, usa **6d8**, sem nova multiplicação. Dados de Primeiro Sangue e outros adicionais entram uma vez, após o crítico.
+**Fonte e Grau:** Karma IV; Execução Silenciosa. **Uso:** Livre, 11 Karma, antes de um ataque direto de adaga contra alvo Surpreso ou para o qual Alucard esteja Oculta; uma vez por alvo por cena. O ataque mantém sua ação normal e usa Luta contra CA. Em acerto, a base das adagas passa de **2d8 para 4d8 cortante**; em crítico natural válido, usa **6d8**, sem nova multiplicação. Dados de Primeiro Sangue e outros adicionais entram uma vez, após o crítico.
 
-**Golpe irrecuperável:** Ignora até 2 de Resistência física. Um parcial causa metade do dano calculado e não aplica outro efeito. Falha ou Evasão bem-sucedida não causam dano. Tacita não elimina defesas e não acrescenta sua multiplicação a Acus ou Erebos; essas técnicas usam os próprios dados-base.
+**Abertura silenciosa:** Ignora até 2 de Resistência física. Se obtiver um Total enquanto estiver Oculta para o alvo, pode mover 1 m após a resolução por caminho livre, sem provocar Reação da vítima. Um parcial causa metade do dano calculado e não aplica outro efeito. Falha ou Evasão bem-sucedida não causam dano. Tacita não elimina defesas e não acrescenta sua multiplicação a Acus ou Erebos; essas técnicas usam os próprios dados-base.
 
 **Composição de Karma:** 6 Base IV + 4 livre + 1 penetração física 2 = 11 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ##### 3 · Umbra
 
-**Fonte e Grau:** Karma III; Passo Sombrio. **Uso:** Movimento, 8 Karma, uma vez por turno. Teleporta Alucard e seu equipamento até uma sombra percebida a até **15 m**, com espaço livre que comporte seu corpo. A travessia não provoca reações de percurso. Até o fim do turno, recebe **+1d20 no próximo teste de Furtividade ou ataque**, escolhendo onde gastá-lo. Não concede Oculto, não transporta uma vítima, não atravessa proibição de teleporte e não a liberta de prisão ancorada sem resolver antes o impedimento.
+**Fonte e Grau:** Karma III; Passo Sombrio. **Uso:** Movimento, 8 Karma, uma vez por turno. Teleporta Alucard e seu equipamento até uma sombra percebida a até **15 m**, com espaço livre que comporte seu corpo. A travessia não provoca reações de percurso. Até o fim do turno, recebe **+1d20 no próximo teste de Furtividade ou ataque**, escolhendo onde gastá-lo. Se o destino estiver dentro de Sepulcrum, o bônus de Furtividade dura até o início do próximo turno dela ou até ser usado. O bônus de ataque continua restrito ao turno da chegada. Não concede Oculto, não transporta uma vítima, não atravessa proibição de teleporte e não a liberta de prisão ancorada sem resolver antes o impedimento.
 
-**Composição de Karma:** 4 Base III + 1 movimento + 2 médio + 1 teste específico +2 = 8 Karma. Manutenção e outros recursos são pagos separadamente.
+**Composição de Karma:** 4 Base III + 1 movimento + 2 médio + 1 efeito menor = 8 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ##### 4 · Acus
 
-**Fonte e Grau:** Bênção IV; punhal de sangue. **Uso:** Principal, 9 Karma, alvo a até 2 m. Uma agulha hemática acompanha a adaga até o ponto escolhido; Luta contra CA. **Total:** 2d10 perfurante. Se nenhum aliado consciente da vítima estiver a até 3 m dela, acrescenta **2d6 de Sangue** E impede sua fala até o fim do próximo turno dela: o sangue forma um selo exterior sobre a boca, sem impedir respiração ou ações sem voz. A vítima pode gastar Movimento para rasgar o selo. **Parcial:** metade do dano-base, sem dados adicionais ou selo.
+**Fonte e Grau:** Bênção IV; punhal de sangue. **Uso:** Principal, 9 Karma, alvo a até 2 m. Uma agulha hemática acompanha a adaga até o ponto escolhido; Luta contra CA. **Total:** 2d10 perfurante. Se nenhum aliado consciente da vítima estiver a até 3 m dela, acrescenta **2d6 de Sangue** E impede sua fala até o fim do próximo turno dela: o sangue forma um selo exterior sobre a boca, sem impedir respiração ou ações sem voz. A vítima pode gastar Movimento para romper o selo. Para este efeito, aliados do outro lado da borda de Sepulcrum só contam se perceberem a vítima por um sentido que o anel não bloqueia. **Parcial:** metade do dano-base, sem dados adicionais ou selo.
 
 **Composição de Karma:** 6 Base IV + 3 Função secundária III = 9 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ##### 5 · Exúvia
 
-**Fonte e Grau:** Bênção IV; evasão e fuga. **Uso:** Reação, 10 Karma, contra um ataque percebido que permita Evasão. Alucard deixa uma silhueta de sangue no instante em que sai do golpe; faça a Evasão normal com **+1d20** Em Reflexos. **Se evitar completamente o ataque**, pode mover até 3 m por caminho livre sem provocar reações de saída de alcance. Se alcançar cobertura ou ocultação real, faz Furtividade oposta à Percepção de quem a procura para esconder-se. A silhueta se desfaz imediatamente. Se a Evasão falhar, sofre o resultado normal, sem barreira, cura ou deslocamento. É uma única Reação, substituindo a Evasão comum daquela resolução.
+**Fonte e Grau:** Bênção IV; evasão e fuga. **Uso:** Reação, 10 Karma, contra um ataque percebido que permita Evasão. Alucard deixa uma silhueta de sangue no instante em que sai do golpe; faça a Evasão normal com **+1d20** Em Reflexos. **Se evitar completamente o ataque**, pode mover até 3 m por caminho livre sem provocar reações de saída de alcance. Se alcançar cobertura ou ocultação real, pode fazer imediatamente Furtividade oposta à Percepção de quem a procura para esconder-se. Se atravessar a borda de Sepulcrum com esse movimento, a silhueta fica no ponto de partida até o início do próximo turno dela. Ela é puramente visual e se desfaz ao ser tocada. Se a Evasão falhar, sofre o resultado normal, sem barreira, cura ou deslocamento. É uma única Reação, substituindo a Evasão comum daquela resolução.
 
 **Composição de Karma:** 6 Base IV + 1 reação + 3 Função secundária III = 10 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
 ##### 6 · Sepulcrum
 
-**Fonte e Grau:** Bênção III; infiltração. **Uso:** Principal, 11 Karma, centro percebido a até 10 m, raio de 3 m, duas rodadas. Um anel de sangue abafa o som que cruza seu contorno. Quem está fora não ouve falas, passos ou golpes produzidos dentro, e o inverso também se aplica. Criaturas no mesmo lado do limite continuam ouvindo-se normalmente. O anel é visível, afeta aliados e não apaga luz, pegadas, cheiro ou percepção visual. Impede ordens e alertas sonoros através da borda; não anula técnicas já ativadas nem efeitos que não precisem de voz. Apenas um anel pode existir; terminar a duração ou deixar o centro a mais de 20 m de Alucard desfaz o efeito.
+**Fonte e Grau:** Bênção III; infiltração. **Uso:** Principal, 11 Karma, centro percebido a até 10 m, raio de 3 m, duas rodadas. Um anel de sangue abafa o som que cruza seu contorno. Quem está fora não ouve falas, passos ou golpes produzidos dentro, e o inverso também se aplica. Criaturas no mesmo lado do limite continuam ouvindo-se normalmente. O anel é visível, afeta aliados e não apaga luz, pegadas, cheiro ou percepção visual. Impede ordens e alertas sonoros através da borda; não anula técnicas já ativadas nem efeitos que não precisem de voz. Uma vez por ativação, como Livre no próprio turno, Alucard pode deslocar o centro até 2 m para outro ponto percebido, sem renovar a duração. Apenas um anel pode existir; terminar a duração ou deixar o centro a mais de 20 m de Alucard desfaz o efeito.
 
 **Composição de Karma:** 4 Base III + 2 alcance médio + 4 área / destinatários + 1 efeito menor = 11 Karma. Manutenção e outros recursos são pagos separadamente.
 
@@ -235,19 +235,19 @@ Alucard fala sem pressa e raramente eleva a voz. Antes de aceitar um testemunho,
 
 **Fonte e Grau:** Bênção IV; execução preparada. **Uso:** Principal, 11 Karma, uma vez por cena, alvo marcado por Mors a até 2 m, Surpreso ou para o qual Alucard esteja Oculta no início da tentativa. Ela condensa Haimaton num fio fino ao longo das adagas e ataca uma única abertura; Luta contra CA, com os bônus válidos de Mors e da preparação.
 
-**Total:** 2d10 perfurante e de Sangue, metade para cada tipo antes das reduções. Se a vítima já estiver com até metade da Vida máxima e não houver aliado consciente dela a até 3 m, os dados-base passam a **6d10**, substituindo os 4d10. O alvo não pode recuperar Vida até o início do próximo turno de Alucard. **Parcial:** Metade do dano-base aplicável, sem impedir cura. **Falha:** nenhum efeito. O ataque revela Alucard; se a vítima a perceber antes da resolução, conserva as defesas cabíveis.
+**Total:** 4d10 no total, sendo 2d10 perfurante e 2d10 de Sangue, com reduções aplicadas ao respectivo tipo. Se a vítima já estiver com até metade da Vida máxima e não houver aliado consciente dela a até 3 m, os dados-base passam a **6d10**, sendo 3d10 de cada tipo. Como em Acus, aliados do outro lado de Sepulcrum só contam se também perceberem a vítima por um sentido que o anel não bloqueia. O alvo não pode recuperar Vida até o início do próximo turno de Alucard. **Parcial:** Metade do dano-base aplicável, sem impedir cura. **Falha:** nenhum efeito. O ataque revela Alucard; se a vítima a perceber antes da resolução, conserva as defesas cabíveis.
 
 **Precisão final:** A assinatura usa sua própria base; Tacita não a multiplica nem altera seu parcial. Um crítico dobra apenas os 4d10 ou 6d10 aplicáveis. Primeiro Sangue, Mors e outros adicionais entram uma vez. Erebos não exige imobilizar a vítima, não drena Vida e não produz morte automática; encerrar a cena exige que o ataque efetivamente vença suas defesas e reduza sua Vida.
 
-**Composição de Karma:** 6 Base IV + 4 alcance longo + 1 efeito menor = 11 Karma. Manutenção e outros recursos são pagos separadamente.
+**Composição de Karma:** 6 Base IV + 4 execução condicional + 1 efeito menor = 11 Karma. Manutenção e outros recursos são pagos separadamente.
 
 
-**Comunhão Divina — Nefera:** <span data-divine-grant="nefera">Outorga litúrgica de Nefera · Asa da Balança</span> A Víbora dos Impérios. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Contenha sua fúria quando o último agressor já tiver caído. Profanação: Fingir que a carnificina é cura é desprezar ambas as faces da leoa.
+**Comunhão Divina — Nefera:** <span data-divine-grant="nefera">Outorga litúrgica de Nefera · Asa da Balança</span> A Víbora dos Impérios. O vínculo é devocional e não concede uma segunda Bênção. Preceito: Contenha sua fúria quando o último agressor já tiver caído. Profanação: Fingir que a carnificina é cura é desprezar a balança da Víbora dos Impérios.
 
 
 ##### Liturgia · Cálice da Herdeira Rubra
 
-**Fonte e Grau:** Divino IV. **Uso:** Principal, 8 Karma; 1 Favor adicional; Com uma gota própria como selo, Alucard escolhe um aliado voluntário adjacente e cura 2d10 de Vida. A gota não causa desgaste adicional. O cálice sela uma ferida, suspendendo Sangrando até o fim do turno seguinte; a condição retorna depois se sua causa não tiver sido tratada. Não transfere Haimaton, não drena outra criatura e não recupera Karma. Sem teste em voluntário; uma cura de cálice por beneficiário por cena.
+**Fonte e Grau:** Divino IV. **Uso:** Principal, 8 Karma; 1 Ponto Divino adicional; Com uma gota própria como selo, Alucard escolhe um aliado voluntário adjacente e cura 2d10 de Vida. A gota não causa desgaste adicional. O cálice sela uma ferida, encerra um Sangramento comum. Se ele vier de Ferimento Grave de Hemorragia, apenas suspende o Sangramento até o fim do próximo turno do beneficiário. O Ferimento continua sujeito ao tratamento normal. Não transfere Haimaton, não drena outra criatura e não recupera Karma. Sem teste em voluntário; uma cura de cálice por beneficiário por cena.
 
 **Composição de Karma:** 6 Base IV + 2 Amparo sagrado = 8 Karma.
 
@@ -262,15 +262,17 @@ As irmãs mantêm uma relação estreita: Alucard aprende quais sinais denunciam
 
 #### Ficha de Combate {#savia-combate}
 
-**Identidade:** Vampira · Curandeira · Etapa IV · apoio A. **Vida:** 100. **Karma:** 76. **CA:** 23. **Deslocamento:** 9 m. **Atributos:** Força 3 · Agilidade 4 · Constituição 5 · Intelecto 7 · Presença 6 · Espírito 8.
+**Identidade:** Vampira · Curandeira · Etapa IV · apoio A. **Vida:** 95. **Karma:** 86. **CA:** 23. **Deslocamento:** 9 m. **Atributos:** Força 3 · Agilidade 4 · Constituição 5 · Intelecto 7 · Presença 6 · Espírito 8.
 
 **Ações:** 1 Principal, 1 Movimento, 1 Livre e 1 Reação por rodada. **Instrumento:** Bastão de enfermaria, Principal, 2 m, Luta 1, maior de 2d20 +2 contra CA, 1d6 físico; parcial metade.
 
 **Perícias:** Medicina 3: maior de 4d20 +14 com Analítico e a Essência de Técnica. Canalização de Karma 2: maior de 4d20 +5. Percepção 2 e Investigação 2: maior de 4d20 +9 com Analítico e a Essência de Técnica. Reflexos 2: maior de 2d20 +5. Persuasão 2: maior de 3d20 +5. Atletismo 1: maior de 3d20 +2 com Constituição. Luta 1: maior de 2d20 +2. Perícias não indicadas são 0.
 
-**Domínio — Técnica 3 manifestada:** **Ativação:** Livre, 2 Karma, cinco rodadas, uma vez por cena. **Manifestação:** +1d20 ao teste principal de uma técnica contra alvo ou situação percebido. Uma vez por turno após total, pode Derrubar, Empurrar ou Desarmar um alvo atingido sem outra ação, com alcance, meio físico e teste oposto normais. **Essência:** Bônus de Intelecto já incluído nas rolagens.
+**Domínio — Técnica 3 manifestada:** **Ativação:** Ação Extra, 2 Karma, cinco rodadas, uma vez por cena, com um Refinamento de Eficiência e um de Permanência. **Manifestação:** +1d20 ao teste principal de uma técnica contra alvo ou situação percebido. Uma vez por turno após total, pode Derrubar, Empurrar ou Desarmar um alvo atingido sem outra ação, com alcance, meio físico e teste oposto normais. **Essência:** Bônus de Intelecto já incluído nas rolagens.
 
 **Condição vampírica:** Visão noturna média. Drenagem Vital exige total corpo a corpo contra vivo voluntário, Agarrado ou Indefeso; +1d6 e cura igual ao adicional, até três vezes por cena. Sol direto impõe Desvantagem física e sobrenatural e impede a cura da Drenagem. Dois dias sem alimentação apropriada causam Exausta até alimentação e descanso longo.
+
+**Cuidado protetor:** Uma vez por rodada, ao restaurar Vida efetiva de outro aliado com Salus ou Concordia, Sávia escolhe um beneficiário dessa cura. Ele recebe 1d6 de Escudo Temporário até o início do próximo turno dela.
 
 ##### 1 · Salus
 
@@ -295,9 +297,21 @@ As irmãs mantêm uma relação estreita: Alucard aprende quais sinais denunciam
 
 ##### 4 · Concordia
 
-**Fonte e Grau:** Karma III. **Uso:** Principal, 11 Karma, uma vez por cena, até três vivos a até 10 m. Cada alvo recupera **2d6 Vida**; a mesma criatura não é escolhida duas vezes. Cuidado protetor aplica-se a cada outro aliado curado. Não elimina condições por si só e não afeta mortos-vivos sem metabolismo vivo.
+**Fonte e Grau:** Karma III. **Uso:** Principal, 11 Karma, uma vez por cena, até três vivos a até 10 m. Cada alvo recupera **2d6 Vida**; a mesma criatura não é escolhida duas vezes. Apenas um dos outros aliados curados pode receber Cuidado protetor. Não elimina condições por si só e não afeta mortos-vivos sem metabolismo vivo.
 
 **Composição de Karma:** 4 Base III + 2 alcance médio + 4 área / destinatários + 1 efeito menor = 11 Karma. Manutenção e outros recursos são pagos separadamente.
+
+##### 5 · Triagem do Canal {#princesa-savia-arte-nova-1}
+
+**Fonte e Grau:** Karma III. **Uso:** Principal, 5 Karma. Um aliado vivo a até 6 m com metade da Vida máxima ou menos recebe 1d6 de Escudo Temporário até o início do próximo turno de Sávia.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
+
+##### 6 · Ponto de Atendimento {#princesa-savia-arte-nova-2}
+
+**Fonte e Grau:** Karma III. **Uso:** Principal, 5 Karma. Um aliado voluntário a até 6 m pode avançar até 2 m em direção a Sávia por passagem livre, usando sua Reação.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
 
 ## Casas nobres de Sárkora {#casas-sarkora}
 
@@ -312,13 +326,13 @@ Ela sustenta o Édito dos Nomes e disputa com o condado os recursos necessários
 
 #### Ficha de Combate {#eliska-combate}
 
-**Identidade:** Vampira · Tanque · Etapa IV · Casa Marquesal Dorne · chefe A. **Vida:** 100. **Karma:** 46. **CA:** 23. **Deslocamento:** 8 m. **Atributos:** Força 6 · Agilidade 3 · Constituição 7 · Intelecto 4 · Presença 5 · Espírito 4.
+**Identidade:** Vampira · Tanque · Etapa IV · Casa Marquesal Dorne · chefe A. **Vida:** 110. **Karma:** 52. **CA:** 24. **Deslocamento:** 8 m. **Atributos:** Força 6 · Agilidade 3 · Constituição 7 · Intelecto 4 · Presença 5 · Espírito 4.
 
 **Ações e arma:** 1 Principal, 1 Movimento, 1 Livre e 1 Reação; martelo, 2 m, Luta, maior de 3d20 +5 contra CA, 2d8 físico no total; parcial metade.
 
 **Perícias:** Luta 2: maior de 3d20 +5. Atletismo 2: maior de 4d20 +5 com Constituição. Reflexos 1: maior de 2d20 +2. Percepção 2: maior de 2d20 +7 com Analítico. Liderança 2: maior de 3d20 +5. Perícias não indicadas são 0.
 
-**Domínio — Resistência 2 manifestada:** **Ativação:** Livre, 2 Karma, quatro rodadas, uma vez por cena. **Manifestação:** +1d20 em esforço físico de Constituição; Resistência física total 3 e 1 contra os demais tipos. Uma vez na Manifestação, permanece em 1 Vida quando dano a levaria a zero. Perda direta de Vida que ignora proteção não ativa a permanência. **Essência:** Resistência 1 contra todo dano.
+**Domínio — Resistência 2 manifestada:** **Ativação:** Ação Extra, 2 Karma, quatro rodadas, uma vez por cena, com um Refinamento de Eficiência. **Manifestação:** +1d20 em esforço físico de Constituição; Resistência física total 3 e 1 contra os demais tipos. Uma vez na Manifestação, permanece em 1 Vida quando dano a levaria a zero. Perda direta de Vida que ignora proteção não ativa a permanência. **Essência:** Resistência 1 contra todo dano.
 
 **Sangue vampírico:** Visão noturna média; Drenagem Vital +1d6 e cura desse adicional em total corpo a corpo contra vivo voluntário, Agarrado ou Indefeso, três vezes por cena. Sol direto impõe Desvantagem física e sobrenatural e impede essa cura; dois dias de fome causam Exausta até alimentação e descanso longo.
 
@@ -342,6 +356,17 @@ Ela sustenta o Édito dos Nomes e disputa com o condado os recursos necessários
 
 **Composição de Karma:** 4 Base III + 1 duração = 5 Karma. Manutenção e outros recursos são pagos separadamente.
 
+##### 4 · Cunha de Basalto {#marquesado-dorne-arte-nova-1}
+
+**Fonte e Grau:** Karma III. **Uso:** Principal, 5 Karma. Eliska recebe +2 no próximo teste para resistir a deslocamento forçado antes do próprio turno.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
+
+##### 5 · Guarda dos Dois Registros {#marquesado-dorne-arte-nova-2}
+
+**Fonte e Grau:** Karma III. **Uso:** Principal, 5 Karma. Um aliado adjacente recebe 1d6 de Escudo Temporário até o início do próximo turno de Eliska.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
 
 ### Marquês Odran Kessel · Cineris {#marquesado-kessel}
 
@@ -353,13 +378,13 @@ O marquês apoia a coroa, mas teme que a investigação dos antigos expurgos alc
 
 #### Ficha de Combate {#odran-combate}
 
-**Identidade:** Vampiro · Duelista · Etapa IV · Casa Marquesal Kessel · chefe A. **Vida:** 100. **Karma:** 50. **CA:** 23. **Deslocamento:** 12 m. **Atributos:** Força 4 · Agilidade 7 · Constituição 5 · Intelecto 5 · Presença 5 · Espírito 4.
+**Identidade:** Vampiro · Duelista · Etapa IV · Casa Marquesal Kessel · chefe A. **Vida:** 95. **Karma:** 58. **CA:** 23. **Deslocamento:** 12 m. **Atributos:** Força 4 · Agilidade 7 · Constituição 5 · Intelecto 5 · Presença 5 · Espírito 4.
 
 **Ações e arma:** 1 Principal, 1 Movimento, 1 Livre e 1 Reação; sabre, 2 m, Luta, maior de 4d20 +5 contra CA, 2d8 cortante; parcial metade.
 
 **Perícias:** Luta 2 e Reflexos 2: maior de 4d20 +5. Acrobacia 1: maior de 4d20 +2. Atletismo 1: maior de 2d20 +2. Percepção 2: maior de 3d20 +7 com Analítico. Persuasão 2: maior de 3d20 +5. Perícias não indicadas são 0.
 
-**Domínio — Velocidade 2 manifestada:** **Ativação:** Livre, 2 Karma, quatro rodadas, uma vez por cena. **Manifestação:** +1d20 em ataques de Agilidade e testes de Reflexos ou Acrobacia regidos por Agilidade. Uma vez por rodada após um total ou Evasão bem-sucedida, move 2 m por passagem possível, sem novo ataque. **Essência:** CA e Deslocamento da Essência já incluídos.
+**Domínio — Velocidade 2 manifestada:** **Ativação:** Ação Extra, 2 Karma, quatro rodadas, uma vez por cena, com um Refinamento de Eficiência. **Manifestação:** +1d20 em ataques de Agilidade e testes de Reflexos ou Acrobacia regidos por Agilidade. Uma vez por rodada após um total ou Evasão bem-sucedida, move 2 m por passagem possível, sem novo ataque. **Essência:** CA e Deslocamento da Essência já incluídos.
 
 **Sangue vampírico:** Visão noturna média; Drenagem Vital +1d6 e cura desse adicional contra vivo voluntário, Agarrado ou Indefeso, três totais corpo a corpo por cena. Sol direto impõe Desvantagem física e sobrenatural e impede essa cura; dois dias de fome causam Exausto até alimentação e descanso longo.
 
@@ -383,6 +408,17 @@ O marquês apoia a coroa, mas teme que a investigação dos antigos expurgos alc
 
 **Composição de Karma:** 4 Base III + 1 reação = 5 Karma. Manutenção e outros recursos são pagos separadamente.
 
+##### 4 · Meia Guarda {#marquesado-kessel-arte-nova-1}
+
+**Fonte e Grau:** Karma III. **Uso:** Principal, 5 Karma. Odran avança até 2 m por rota livre. Se terminar adjacente a um adversário percebido, recebe +2 no próximo teste para resistir a Desarme até o próprio turno.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
+
+##### 5 · Ponta de Reserva {#marquesado-kessel-arte-nova-2}
+
+**Fonte e Grau:** Karma III. **Uso:** Principal, 5 Karma. O próximo ataque básico de Odran neste turno ignora 1 de Resistência física, uma única vez.
+
+**Composição de Karma:** 4 Base III + 1 efeito menor = 5 Karma.
 
 ### Condessa Mirela Senn · Annona {#condado-senn}
 
@@ -394,7 +430,7 @@ Curandeira da Etapa III, acompanha as coletas e conhece o preço de uma interrup
 
 #### Ficha de Combate {#mirela-combate}
 
-**Identidade:** Vampira · Curandeira · Etapa III · Casa Condal Senn · chefe B. **Vida:** 80. **Karma:** 58. **CA:** 21. **Deslocamento:** 9 m. **Atributos:** Força 3 · Agilidade 4 · Constituição 5 · Intelecto 6 · Presença 5 · Espírito 6.
+**Identidade:** Vampira · Curandeira · Etapa III · Casa Condal Senn · chefe B. **Vida:** 75. **Karma:** 64. **CA:** 21. **Deslocamento:** 9 m. **Atributos:** Força 3 · Agilidade 4 · Constituição 5 · Intelecto 6 · Presença 5 · Espírito 6.
 
 **Ações e arma:** 1 Principal, 1 Movimento, 1 Livre e 1 Reação; bastão, 2 m, Luta 1, maior de 2d20 +2 contra CA, 1d6 físico; parcial metade.
 
@@ -433,7 +469,7 @@ Ela descobre cargas clandestinas pelo que falta: uma carroça sem reserva de ág
 
 #### Ficha de Combate {#irina-combate}
 
-**Identidade:** Vampira · Ranger · Etapa III · Casa Viscondal Kost · chefe B. **Vida:** 80. **Karma:** 44. **CA:** 21. **Deslocamento:** 10 m. **Atributos:** Força 3 · Agilidade 6 · Constituição 4 · Intelecto 5 · Presença 4 · Espírito 5.
+**Identidade:** Vampira · Ranger · Etapa III · Casa Viscondal Kost · chefe B. **Vida:** 78. **Karma:** 51. **CA:** 22. **Deslocamento:** 10 m. **Atributos:** Força 3 · Agilidade 6 · Constituição 4 · Intelecto 5 · Presença 4 · Espírito 5.
 
 **Ações e arma:** 1 Principal, 1 Movimento, 1 Livre e 1 Reação; besta, 30 m, Pontaria, maior de 3d20 +5 contra CA, 1d10 perfurante; parcial metade. Um disparo por carga; Movimento recarrega.
 

@@ -8,7 +8,7 @@
 
 **Atributos:** FOR 2 · AGI 10 · CON 2 · INT 2 · PRE 12 · ESP 2.
 
-**Perícias:** Luta 2; Conjuração Vincular 2; demais 0.
+**Perícias:** Luta 2; Conjuração 2 (Vincular); demais 0.
 
 **Ataque básico — Golpe de Madeira:** ordem Atacar; 0 Karma; Corpo a corpo, até 2 m; maior de 5d20 +5 contra CA. Total: 3d8 físicos. Parcial: role o mesmo dano e divida por dois, arredondando para baixo, antes de Resistência e escudo. Falha: sem dano. Atributos não são somados ao dano.
 
@@ -38,7 +38,7 @@
 
 **Eu Avisei:** **Ação:** Reação defensiva **Custo:** 3 Karma de Geppeto **Alcance:** Um aliado ou invocação a até 5 m **Efeito:** Antes da rolagem de um ataque percebido, concede +2 CA ao protegido apenas contra aquela resolução. O protegido precisa ouvir o aviso; recalcule parcial e total com a CA aumentada. Não exige ordem ofensiva reservada. **Limites:** Consome a mesma Reação usada para Evasão ou Peso da Consciência. **Composição de Karma:** Grau I: 2 Base I, 1 Reação = 3 Karma.
 
-**Peso da Consciência:** **Ação:** Reação com ordem reservada **Custo:** 8 Karma de Geppeto **Alcance:** 15 m **Efeito:** Quando alguém quebra uma promessa voluntária feita na cena, conhecida pelo Grilo e com quebra observável, perde a Reação e fica Exausto até o fim de seu próximo turno. Exausto reduz cada d20 em 1, mínimo 1, antes de escolher o maior. O gatilho não causa dano e não exige ataque. **Limites:** Promessas impostas por controle mental não ativam o poder. Exausto não se acumula consigo. **Composição de Karma:** Grau II: 3 Base II, 1 Reação, 2 Médio, 2 Controle secundário I = 8 Karma.
+**Peso da Consciência:** **Ação:** Reação com ordem reservada **Custo:** 8 Karma de Geppeto **Alcance:** 15 m **Efeito:** Quando alguém quebra uma promessa voluntária feita na cena, conhecida pelo Grilo e com quebra observável, perde a Reação e fica Exausto até o fim de seu próximo turno. Exausto reduz em 1 o resultado de cada dado rolado, mínimo 1, antes de escolher ou somar os resultados. Isso vale para testes, dano, cura e recuperação. O gatilho não causa dano e não exige ataque. **Limites:** Promessas impostas por controle mental não ativam o poder. Exausto não se acumula consigo. **Composição de Karma:** Grau II: 3 Base II, 1 Reação, 2 Médio, 2 Controle secundário I = 8 Karma.
 
 **Limites:** Silenciado impede perguntas e avisos. Cobertura total impede observar novos acontecimentos. A voz precisa alcançar o protegido. Provas de uma promessa quebrada por Geppeto podem fazê-lo recusar uma punição injusta.
 
@@ -48,7 +48,7 @@
 
 **Atributos:** FOR 2 · AGI 2 · CON 2 · INT 2 · PRE 10 · ESP 7.
 
-**Perícias:** Conjuração Vincular 1; Percepção 1; demais 0.
+**Perícias:** Conjuração 1 (Vincular); Percepção 1; demais 0.
 
 **Ataque básico — Fagulha de Promessa:** ordem Atacar; 0 Karma; Corpo a corpo, até 2 m; maior de 5d20 +2 contra CA. Total: 2d6 kármicos. Parcial: role o mesmo dano e divida por dois, arredondando para baixo, antes de Resistência e escudo. Falha: sem dano. Atributos não são somados ao dano.
 
@@ -126,11 +126,11 @@
 
 **Atributos:** FOR 2 · AGI 7 · CON 2 · INT 2 · PRE 10 · ESP 2.
 
-**Perícias:** Conjuração Vincular 1; Atuação 1; demais 0.
+**Perícias:** Conjuração 1 (Vincular); Atuação 1; demais 0.
 
 **Ataque básico — Laço de Abandono:** ordem Atacar; 0 Karma; Corpo a corpo, até 2 m; maior de 5d20 +2 contra CA. Total: 2d6 kármicos. Parcial: role o mesmo dano e divida por dois, arredondando para baixo, antes de Resistência e escudo. Falha: sem dano. Atributos não são somados ao dano.
 
-**Terra dos Brinquedos:** **Ação:** Manifestar; uma oferta por alvo a cada rodada **Custo:** 7 Karma de Geppeto **Alcance:** Um alvo que o ouça a até 5 m **Efeito:** Oferece receber +2 no próximo teste até o fim do próximo turno ou adiar até 5 de um dano imediato até o fim do próximo turno da vítima. Antes da escolha, anuncia que aceitar concede uma Marca de Abandono e descreve o próximo estágio. Cada nova marca exige outra aceitação voluntária. **Limites:** A Reação só pode ser recuperada uma vez por rodada. Dano adiado não é reduzido, não pode ser adiado de novo e ainda chega mesmo se as marcas forem removidas. **Composição de Karma:** Grau III: 4 Base III, 1 Duas rodadas, 2 Transformação secundária II = 7 Karma.
+**Terra dos Brinquedos:** **Ação:** Manifestar; uma oferta por alvo a cada rodada **Custo:** 7 Karma de Geppeto **Alcance:** Um alvo que o ouça a até 5 m **Efeito:** Oferece receber +2 no próximo teste até o fim do próximo turno ou adiar até 5 de um dano imediato até o fim do próximo turno da vítima. Antes da escolha, anuncia que aceitar concede uma Marca de Abandono e descreve o próximo estágio. Cada nova marca exige outra aceitação voluntária. **Limites:** Dano adiado não é reduzido, não pode ser adiado de novo e ainda chega mesmo se as marcas forem removidas. **Composição de Karma:** Grau III: 4 Base III, 1 Duas rodadas, 2 Transformação secundária II = 7 Karma.
 
 **Três Marcas de Abandono:** **Ação:** Consequência das aceitações; Auxiliar para comandar a besta **Custo:** 0 Karma adicional **Efeito:** Primeira marca: ignora Amedrontado por uma rodada. Segunda: −1 em testes para ajudar ou cooperar. Terceira: transforma em besta de carga até o fim da cena, conservando Vida, CA e atributos, mas retirando fala articulada e manipulação fina. Uma ordem permite seguir, carregar, aguardar ou largar carga usando a ação normal da vítima. **Limites:** Não concede ataques gratuitos, não força agressão e não aplica três marcas com uma única aceitação.
 

@@ -1,3 +1,4 @@
+import { effectHints } from "@/lib/effect-hints";
 import { WorldBlessingCard } from "@/components/world-blessing-card";
 import { DossierOrnament, dossierTheme } from "@/components/dossier-ornament";
 import { RoyalArmamentCard } from "@/components/royal-armament-card";
@@ -19,6 +20,10 @@ export function NobleTraitCards({
 }) {
   const armament = ownerId ? getRoyalArmament(ownerId, facts) : undefined;
   const illustrated = ownerId && dossierTheme(ownerId) ? ownerId : undefined;
+  const decorate =
+    illustrated || ownerId === "candidata-sahar"
+      ? effectHints
+      : (html: string) => html;
   const hasRoyalWeapon =
     !!ownerId &&
     isRoyalArmamentOwner(ownerId) &&
@@ -87,9 +92,11 @@ export function NobleTraitCards({
                     {j > 0 && f.label && <b>{f.label}</b>}
                     <div
                       dangerouslySetInnerHTML={{
-                        __html: f.html.replace(
-                          /<span data-divine-grant=[\s\S]*?<\/span>/g,
-                          "",
+                        __html: decorate(
+                          f.html.replace(
+                            /<span data-divine-grant=[\s\S]*?<\/span>/g,
+                            "",
+                          ),
                         ),
                       }}
                     />
@@ -209,7 +216,9 @@ export function NobleTraitCards({
                     key={j}
                   >
                     {j > 0 && f.label && <b>{f.label}</b>}
-                    <div dangerouslySetInnerHTML={{ __html: f.html }} />
+                    <div
+                      dangerouslySetInnerHTML={{ __html: decorate(f.html) }}
+                    />
                   </div>
                 ))}
               </div>

@@ -22,7 +22,7 @@ Eleito para seis mandatos ao longo da carreira, Eirik preside uma república que
 
 #### Ficha de Combate {#eirik-malm-ficha}
 
-**Identidade:** Anão · Inventor · Etapa VI · chefe A · 68 anos. **Vida:** 100. **Karma:** 132. **CA:** 23. **Deslocamento:** 7 m. **Atributos:** Força 1 · Agilidade 1 · Constituição 8 · Intelecto 14 · Presença 8 · Espírito 10.
+**Identidade:** Anão · Inventor · Etapa VI · chefe A · 68 anos. **Vida:** 105. **Karma:** 122. **CA:** 24. **Deslocamento:** 7 m. **Atributos:** Força 1 · Agilidade 1 · Constituição 8 · Intelecto 14 · Presença 8 · Espírito 10.
 
 **Resolução:** Principal, Movimento, Livre e duas Reações por rodada; apenas uma resposta por resolução. Corpo a corpo até 2 m, passagem física necessária. Total supera CA; Parcial vai da metade da CA arredondada para baixo até CA − 1; falha abaixo desse limiar. Na igualdade exata com a CA, compare o Atributo do ataque ao regente da CA do defensor: somente o atacante com Atributo maior obtém Total; menor ou igual produz Parcial. Contra CA 23: Parcial 11–22, Total 24+; no resultado 23, resolva o confronto de Atributos. Um 1 natural selecionado falha; 20 natural dobra somente dano-base. Não soma Atributo ao dano. Resistências, escudos e condições seguem Capítulos 7 e 10. Condições não se renovam indefinidamente; respeitar imunidades temporárias do livro. Assinatura IV é uma utilização voluntariamente limitada por cena, não libera Grau V.
 
@@ -42,7 +42,7 @@ Eleito para seis mandatos ao longo da carreira, Eirik preside uma república que
 
 **Perícias:** Criação 2, Manifestação de Bênção 2, Controle de Água 2, Controle de Fogo 2, Canalização de Karma 2, Tática 2, Investigação 2, Atletismo 2 e Direção 2.
 
-**Arma — Chave de oficina:** Ataque básico 1d6 de impacto, Força + Luta não treinada: 1d20, sem treinamento. Sua força está no projeto, não no braço que segura a ferramenta.
+**Arma — Chave de oficina:** Ataque básico 1d6 de dano contundente, Força + Luta não treinada: 1d20, sem treinamento. Sua força está no projeto, não no braço que segura a ferramenta.
 
 **Estilo — Oficina em movimento:** Eirik mede o terreno enquanto luta. Cria um trilho onde falta apoio, transforma uma placa em ferramenta e usa a máquina destruída como matéria para o projeto seguinte. Seu corpo é o menos resistente entre os cinco governantes: Vida 100, CA 23 e deslocamento 7 m. As construções ampliam suas opções sem lhe dar a velocidade, a defesa ou a força corporal dos quatro reis.
 
@@ -120,9 +120,9 @@ Eleito para seis mandatos ao longo da carreira, Eirik preside uma república que
 
 **Descrição:** Duas bobinas se abrem ao redor de uma agulha recém-criada. Um estalo seco anuncia sua aceleração.
 
-**Efeito:** Cria uma agulha de aço entre duas bobinas magnéticas e a acelera num corredor de ar. Intelecto + Manifestação de Bênção contra CA de um alvo até 30 m. Total: 2d10 perfurantes e Derrubado; parcial metade, sem queda; falha nada. As bobinas desenham uma linha luminosa antes do disparo, tornando sua trajetória perceptível e defensável. A agulha se desfaz após a resolução; não atravessa cobertura sólida automaticamente. O conjunto inteiro é uma técnica, sem cobrar ou conceder uma segunda criação.
+**Efeito:** Cria uma agulha de aço entre duas bobinas magnéticas e a acelera num corredor de ar. Intelecto + Manifestação de Bênção contra CA de um alvo até 30 m. Total: 2d10 perfurantes e Caído; parcial metade, sem queda; falha nada. As bobinas desenham uma linha luminosa antes do disparo, tornando sua trajetória perceptível e defensável. A agulha se desfaz após a resolução; não atravessa cobertura sólida automaticamente. O conjunto inteiro é uma técnica, sem cobrar ou conceder uma segunda criação.
 
-**Composição de Karma:** 6 Base IV + 4 Alcance longo + 1 Derrubado simples = 11 Karma. Custos de Manifestação e manutenção são separados.
+**Composição de Karma:** 6 Base IV + 4 Alcance longo + 1 Caído (condição simples) = 11 Karma. Custos de Manifestação e manutenção são separados.
 
 
 ##### 8 · Aríete de Bancada {#eirik-malm-arte-8}
@@ -131,7 +131,7 @@ Eleito para seis mandatos ao longo da carreira, Eirik preside uma república que
 
 **Descrição:** Uma carcaça abandonada se torna apoio. O mecanismo se estende, golpeia e recolhe a força à oficina.
 
-**Efeito:** Uma máquina telescópica de pressão transforma o gesto de uma manivela em um golpe remoto. Exige estrutura própria ao alcance das mãos: bancada, poste, carcaça ou o chassi de Járn. Intelecto + Criação contra CA de um alvo a até 10 m em linha livre. Total: 2d10 de impacto e desloca até 5 m na direção do pistão, interrompidos por obstáculo sólido; parcial metade do dano, sem deslocamento; falha nada. O braço mecânico se recolhe depois do golpe e não ganha turno, agarrão ou dano de colisão. Contra objeto, o dano precisa superar suas proteções antes de deslocar uma peça fixada.
+**Efeito:** Uma máquina telescópica de pressão transforma o gesto de uma manivela em um golpe remoto. Exige estrutura própria ao alcance das mãos: bancada, poste, carcaça ou o chassi de Járn. Intelecto + Criação contra CA de um alvo a até 10 m em linha livre. Total: 2d10 de dano contundente e desloca até 5 m na direção do pistão, interrompidos por obstáculo sólido; parcial metade do dano, sem deslocamento; falha nada. O braço mecânico se recolhe depois do golpe e não ganha turno, agarrão ou dano de colisão. Contra objeto, o dano precisa superar suas proteções antes de deslocar uma peça fixada.
 
 **Composição de Karma:** 6 Base IV + 2 Alcance médio + 3 Movimento secundário III = 11 Karma. Custos de Manifestação e manutenção são separados.
 
@@ -142,7 +142,7 @@ Eleito para seis mandatos ao longo da carreira, Eirik preside uma república que
 
 **Descrição:** O desenho começa como um gesto no ar. Sete metros de aço, vidro e cerâmica se fecham ao redor do homem que o imaginou.
 
-**Efeito:** Eirik desenha a cabine com dois dedos. A Matéria Inorgânica preenche o desenho com aço, vidro e cerâmica; o Magnetismo ergue as placas e fecha cada junta ao redor dele. Um robô pilotado de 7 m se monta no ponto ocupado pelo prefeito, em área livre de 4×4 m e altura suficiente. Não exige sucata prévia: Eirik cria a matéria desta montagem. Uma vez por cena, até seu fim, com 2 Karma de manutenção no início de cada turno seguinte. Não é invocação nem recebe turno; piloto e máquina compartilham ações, Reações, Karma e a Vida atual de Eirik, cujo máximo é 100. A CA permanece 23. Ao montar recebe 2d6 de escudo temporário uma única vez: não cura nem cria segunda barra de Vida. Movimento 8 m, porte Grande, alcance corporal 3 m. As mãos mecânicas funcionam como ferramenta e arma: ataque básico 1d12 de impacto, Intelecto + Criação contra CA, metade no parcial. Essa substituição pertence à forma; não se soma ao dano de técnicas. Pneuma usa os bocais dos braços, Condensador cobre as placas, Câmara de Ignição nasce nas válvulas e Aríete de Bancada utiliza o chassi; cada técnica paga sua ação e custo normais. A cabine permite interação com ferramentas externas e transportar uma criatura Pequena ou Média, até sua carga confortável, com uma Movimento para embarcar; o passageiro não fica imune a ataques que alcancem a cabine. Inconsciência, falta de manutenção ou sair com Movimento encerram a forma; peças criadas se desfazem e ocupantes ficam no solo ou sujeitos à queda real da posição. Ao chegar a 0 Vida, Eirik fica Morrendo normalmente. A altura oferece alcance, mas exige espaço de manobra e suporte de peso: não concede voo ou ataques extras.
+**Efeito:** Eirik desenha a cabine com dois dedos. A Matéria Inorgânica preenche o desenho com aço, vidro e cerâmica; o Magnetismo ergue as placas e fecha cada junta ao redor dele. Um robô pilotado de 7 m se monta no ponto ocupado pelo prefeito, em área livre de 4×4 m e altura suficiente. Não exige sucata prévia: Eirik cria a matéria desta montagem. Uma vez por cena, até seu fim, com 2 Karma de manutenção no início de cada turno seguinte. Não é invocação nem recebe turno; piloto e máquina compartilham ações, Reações, Karma e a Vida atual de Eirik, cujo máximo é 100. A CA permanece 23. Ao montar recebe 2d6 de escudo temporário uma única vez: não cura nem cria segunda barra de Vida. Movimento 8 m, porte Grande, alcance corporal 3 m. As mãos mecânicas funcionam como ferramenta e arma: ataque básico 1d12 de dano contundente, Intelecto + Criação contra CA, metade no parcial. Essa substituição pertence à forma; não se soma ao dano de técnicas. Pneuma usa os bocais dos braços, Condensador cobre as placas, Câmara de Ignição nasce nas válvulas e Aríete de Bancada utiliza o chassi; cada técnica paga sua ação e custo normais. A cabine permite interação com ferramentas externas e transportar uma criatura Pequena ou Média, até sua carga confortável, com uma Movimento para embarcar; o passageiro não fica imune a ataques que alcancem a cabine. Inconsciência, falta de manutenção ou sair com Movimento encerram a forma; peças criadas se desfazem e ocupantes ficam no solo ou sujeitos à queda real da posição. Ao chegar a 0 Vida, Eirik fica Morrendo normalmente. A altura oferece alcance, mas exige espaço de manobra e suporte de peso: não concede voo ou ataques extras.
 
 **Composição de Karma:** 6 Base IV + 4 Duração cena + 3 Defesa secundária III = 13 Karma. Custos de Manifestação e manutenção são separados.
 
@@ -157,7 +157,7 @@ Conheceu Al-Aqwa nos combates clandestinos. A rivalidade nunca tornou Oren dono 
 
 #### Ficha de Combate {#oren-damar-ficha}
 
-**Identidade:** Humano de ascendência demi-humana · Pugilista · Etapa VI · chefe SS. **Vida:** 150. **Karma:** 108. **CA:** 27. **Deslocamento:** 12 m. **Atributos:** Força 8 · Agilidade 9 · Constituição 10 · Intelecto 7 · Presença 3 · Espírito 3.
+**Identidade:** Humano de ascendência demi-humana · Pugilista · Etapa VI · chefe SS. **Vida:** 145. **Karma:** 112. **CA:** 26. **Deslocamento:** 12 m. **Atributos:** Força 8 · Agilidade 9 · Constituição 10 · Intelecto 7 · Presença 3 · Espírito 3.
 
 **Resolução:** Principal, Movimento, Livre e duas Reações por rodada; apenas uma resposta por resolução. Corpo a corpo até 2 m, passagem física necessária. Total supera CA; Parcial vai da metade da CA arredondada para baixo até CA − 1; falha abaixo desse limiar. Na igualdade exata com a CA, compare o Atributo do ataque ao regente da CA do defensor: somente o atacante com Atributo maior obtém Total; menor ou igual produz Parcial. Contra CA 27: Parcial 13–26, Total 28+; no resultado 27, resolva o confronto de Atributos. Um 1 natural selecionado falha; 20 natural dobra somente dano-base. Não soma Atributo ao dano. Resistências, escudos e condições seguem Capítulos 7 e 10. Condições não se renovam indefinidamente; respeitar imunidades temporárias do livro. Assinatura IV é uma utilização voluntariamente limitada por cena, não libera Grau V.
 
@@ -171,7 +171,7 @@ Conheceu Al-Aqwa nos combates clandestinos. A rivalidade nunca tornou Oren dono 
 
 **Domínio — Técnica manifestada:** **Ativação:** Extra, 1 Karma, quatro rodadas, uma vez por cena; dois Refinamentos de Eficiência. **Manifestação:** +1d20 no teste principal de técnica percebida e, uma vez por turno após total, uma manobra Derrubar, Empurrar ou Desarmar com teste oposto normal, sem outra ação. Não some uma manobra automática ao dano: ela exige o teste. Dados das Manifestações ficam fora do teto geral; dados extras de dano entram depois do crítico. Não possui Caminho ou Domínio da Superação.
 
-**Estilo — Predador de rua:** Não mantém postura fixa. Alterna mão aberta, cotovelo, ombro e projeção; usa objetos próximos sem criar armas sobrenaturais. Ataque básico: 1d6 de impacto, Força + Luta. As técnicas não causam ferimentos permanentes automáticos.
+**Estilo — Predador de rua:** Não mantém postura fixa. Alterna mão aberta, cotovelo, ombro e projeção; usa objetos próximos sem criar armas sobrenaturais. Ataque básico: 1d6 de dano contundente, Força + Luta. As técnicas não causam ferimentos permanentes automáticos.
 
 **Perícias:** Luta 2, Atletismo 2, Reflexos 2, Tática 2, Investigação 2, Percepção 2 e Intuição 2.
 
@@ -183,9 +183,9 @@ Conheceu Al-Aqwa nos combates clandestinos. A rivalidade nunca tornou Oren dono 
 
 **Descrição:** Oren abre os braços como quem vai abraçar. As palmas chegam juntas, curtas e secas, antes que o adversário perceba que o gesto era um ataque.
 
-**Efeito:** Agilidade + Luta contra CA. Total: 1d10 de impacto e Surdo até o início do próximo turno de Oren. As palmas fecham dos dois lados da cabeça; precisa alcançar ambos os lados. Voto de contenção: usa 1d6 em vez de 1d12; sem desconto de Karma por essa escolha. Parcial: metade do dano, sem efeitos adicionais. Falha: nenhum efeito.
+**Efeito:** Agilidade + Luta contra CA. Total: 1d10 de dano contundente e Ensurdecido até o início do próximo turno de Oren. As palmas fecham dos dois lados da cabeça; precisa alcançar ambos os lados. Voto de contenção: usa 1d6 em vez de 1d10; sem desconto de Karma por essa escolha. Parcial: metade do dano, sem efeitos adicionais. Falha: nenhum efeito.
 
-**Composição de Karma:** 3 Base II + 1 Surdo simples = 4 Karma. Manifestações, manutenção e outros recursos são separados.
+**Composição de Karma:** 3 Base II + 1 Ensurdecido (condição simples) = 4 Karma. Manifestações, manutenção e outros recursos são separados.
 
 
 ##### 2 · Sem Chão {#oren-damar-arte-2}
@@ -194,7 +194,7 @@ Conheceu Al-Aqwa nos combates clandestinos. A rivalidade nunca tornou Oren dono 
 
 **Descrição:** Uma mão encontra a roupa; a outra, o eixo do quadril. Oren faz o inimigo descobrir que o lugar onde estava apoiado já não está debaixo dele.
 
-**Efeito:** Força + Luta contra CA. Total: 2d6 de impacto; desloca a vítima até 4 m para um ponto livre ao alcance da projeção. Pode lançá-la sobre uma bancada baixa ou além de um corrimão rompido, mas não atravessa parede nem acrescenta dano de colisão. Parcial: metade do dano, sem efeitos adicionais. Falha: nenhum efeito.
+**Efeito:** Força + Luta contra CA. Total: 2d6 de dano contundente; desloca a vítima até 4 m para um ponto livre ao alcance da projeção. Pode lançá-la sobre uma bancada baixa ou além de um corrimão rompido, mas não atravessa parede nem acrescenta dano de colisão. Parcial: metade do dano, sem efeitos adicionais. Falha: nenhum efeito.
 
 **Composição de Karma:** 4 Base III + 2 Movimento secundário II = 6 Karma. Manifestações, manutenção e outros recursos são separados.
 
@@ -205,7 +205,7 @@ Conheceu Al-Aqwa nos combates clandestinos. A rivalidade nunca tornou Oren dono 
 
 **Descrição:** Oren parece aceitar a aproximação. Quando o agressor termina de golpear, encontra um cotovelo vindo da altura errada.
 
-**Efeito:** Força + Luta contra CA. Total: 2d8 de impacto. Gatilho: depois de uma criatura adjacente resolver um ataque físico contra Oren. Ele precisa continuar consciente; não cancela o ataque recebido. Troca a altura do corpo e responde com cotovelo, cabeça ou ombro. Parcial: metade do dano, sem efeitos adicionais. Falha: nenhum efeito.
+**Efeito:** Força + Luta contra CA. Total: 2d8 de dano contundente. Gatilho: depois de uma criatura adjacente resolver um ataque físico contra Oren. Ele precisa continuar consciente; não cancela o ataque recebido. Troca a altura do corpo e responde com cotovelo, cabeça ou ombro. Parcial: metade do dano, sem efeitos adicionais. Falha: nenhum efeito.
 
 **Composição de Karma:** 6 Base IV + 1 Reação = 7 Karma. Manifestações, manutenção e outros recursos são separados.
 
@@ -216,7 +216,7 @@ Conheceu Al-Aqwa nos combates clandestinos. A rivalidade nunca tornou Oren dono 
 
 **Descrição:** Oren não disputa a lâmina. Fecha braço, objeto e parede num único encaixe e usa o corpo inteiro para torcer o ponto mais fraco da empunhadura.
 
-**Efeito:** Força + Luta contra CA. Total: 2d6 de impacto e Desarmar um objeto empunhado. Oren prende o objeto contra o braço ou o cenário e torce; precisa alcançar o objeto. Não copia propriedades da arma. Parcial: metade do dano, sem efeitos adicionais. Falha: nenhum efeito.
+**Efeito:** Força + Luta contra CA. Total: 2d6 de dano contundente e Desarmar um objeto empunhado. Oren prende o objeto contra o braço ou o cenário e torce; precisa alcançar o objeto. Não copia propriedades da arma. Parcial: metade do dano, sem efeitos adicionais. Falha: nenhum efeito.
 
 **Composição de Karma:** 4 Base III + 2 Controle secundário II = 6 Karma. Manifestações, manutenção e outros recursos são separados.
 
@@ -249,7 +249,7 @@ Conheceu Al-Aqwa nos combates clandestinos. A rivalidade nunca tornou Oren dono 
 
 **Descrição:** Oren abandona a distância confortável de cada adversário. Parede, corrimão e ombro viram apoios sucessivos numa investida que nunca termina onde começou.
 
-**Efeito:** Exige Força e Técnica manifestadas. Oren transforma uma sequência de apoios no cenário em uma investida irregular: pisa na parede, passa por baixo de um braço e muda de direção com um ombro. Escolhe até dois inimigos que possa alcançar por um único trajeto contínuo de até 5 m; termina em ponto livre e não atravessa barreiras ou criaturas. Faz uma rolagem de Força + Luta comparada à CA de cada alvo. Total: 2d8 de impacto em cada alvo, rolados separadamente; parcial metade do dano destinado àquela vítima; falha zero. Cada alvo só pode ser atingido uma vez, mesmo que Oren passe por ele novamente. O movimento não concede outros ataques. Pode aplicar benefícios dos Domínios somente na frequência autorizada: um dado de Força para um único alvo e uma manobra de Técnica com oposição por turno. O percurso termina após a última investida.
+**Efeito:** Exige Força e Técnica manifestadas. Oren transforma uma sequência de apoios no cenário em uma investida irregular: pisa na parede, passa por baixo de um braço e muda de direção com um ombro. Escolhe até dois inimigos que possa alcançar por um único trajeto contínuo de até 5 m; termina em ponto livre e não atravessa barreiras ou criaturas. Faz uma rolagem de Força + Luta comparada à CA de cada alvo. Total: 2d8 de dano contundente em cada alvo, rolados separadamente; parcial metade do dano destinado àquela vítima; falha zero. Cada alvo só pode ser atingido uma vez, mesmo que Oren passe por ele novamente. O movimento não concede outros ataques. Pode aplicar benefícios dos Domínios somente na frequência autorizada: um dado de Força para um único alvo e uma manobra de Técnica com oposição por turno. O percurso termina após a última investida.
 
 **Composição de Karma:** 6 Base IV + 2 Até dois alvos + 3 Movimento secundário III = 11 Karma. Manifestações, manutenção e outros recursos são separados.
 
@@ -264,7 +264,7 @@ Seu governo fiscaliza os estaleiros de dirigíveis e as fundições. Não promet
 
 #### Ficha de Combate {#haldor-rusk-ficha}
 
-**Identidade:** Anão · Pugilista · Etapa VI · chefe SS. **Vida:** 150. **Karma:** 100. **CA:** 27. **Deslocamento:** 9 m. **Atributos:** Força 7 · Agilidade 6 · Constituição 8 · Intelecto 9 · Presença 4 · Espírito 5.
+**Identidade:** Anão · Pugilista · Etapa VI · chefe SS. **Vida:** 158. **Karma:** 96. **CA:** 27. **Deslocamento:** 9 m. **Atributos:** Força 7 · Agilidade 6 · Constituição 8 · Intelecto 9 · Presença 4 · Espírito 5.
 
 **Resolução:** Principal, Movimento, Livre e duas Reações por rodada; apenas uma resposta por resolução. Corpo a corpo até 2 m, passagem física necessária. Total supera CA; Parcial vai da metade da CA arredondada para baixo até CA − 1; falha abaixo desse limiar. Na igualdade exata com a CA, compare o Atributo do ataque ao regente da CA do defensor: somente o atacante com Atributo maior obtém Total; menor ou igual produz Parcial. Contra CA 27: Parcial 13–26, Total 28+; no resultado 27, resolva o confronto de Atributos. Um 1 natural selecionado falha; 20 natural dobra somente dano-base. Não soma Atributo ao dano. Resistências, escudos e condições seguem Capítulos 7 e 10. Condições não se renovam indefinidamente; respeitar imunidades temporárias do livro. Assinatura IV é uma utilização voluntariamente limitada por cena, não libera Grau V.
 
@@ -312,7 +312,7 @@ Seu governo fiscaliza os estaleiros de dirigíveis e as fundições. Não promet
 
 **Descrição:** Duas superfícies se encontram: a borda da mão e o ponto onde os dedos apertam a arma. O golpe abre a empunhadura como uma ferramenta mal encaixada.
 
-**Efeito:** Força + Luta contra CA. Total: 2d6 de impacto e Desarmar um objeto. Se o objeto não puder ser solto, não converte o desarme em outra condição. Parcial: metade do dano, sem efeitos adicionais. Falha: nenhum efeito.
+**Efeito:** Força + Luta contra CA. Total: 2d6 de dano contundente e Desarmar um objeto. Se o objeto não puder ser solto, não converte o desarme em outra condição. Parcial: metade do dano, sem efeitos adicionais. Falha: nenhum efeito.
 
 **Composição de Karma:** 4 Base III + 2 Controle secundário II = 6 Karma. Manifestações, manutenção e outros recursos são separados.
 
@@ -356,7 +356,7 @@ Seu governo fiscaliza os estaleiros de dirigíveis e as fundições. Não promet
 
 **Descrição:** Haldor mostra com a ponta dos dedos a passagem que decidiu fechar. Não precisa persegui-la: espera que a própria aproximação traga o adversário à medida de sua mão.
 
-**Efeito:** Exige Técnica manifestada. Haldor escolhe uma linha de 4 m ao alcance e anuncia a interdição até o início de seu segundo turno seguinte. Não ergue barreira invisível: precisa permanecer a até 2 m do ponto em que pretende interceptar, consciente e com mãos livres. Uma única vez, quando um inimigo tentar atravessar a linha, gasta uma Reação e rola Agilidade + Luta contra CA: total 2d8 cortantes e Derrubado antes de prosseguir; parcial metade, sem queda. A linha então termina. A Principal reserva esse ataque futuro, não permite atacar duas vezes com a mesma técnica. Se ninguém atravessar, o Karma e a Principal continuam gastos. Pode ser contornada, atacada de fora ou superada afastando Haldor. Não causa dano automático por movimento.
+**Efeito:** Exige Técnica manifestada. Haldor escolhe uma linha de 4 m ao alcance e anuncia a interdição até o início de seu segundo turno seguinte. Não ergue barreira invisível: precisa permanecer a até 2 m do ponto em que pretende interceptar, consciente e com mãos livres. Uma única vez, quando um inimigo tentar atravessar a linha, gasta uma Reação e rola Agilidade + Luta contra CA: total 2d8 cortantes e Caído antes de prosseguir; parcial metade, sem queda. A linha então termina. A Principal reserva esse ataque futuro, não permite atacar duas vezes com a mesma técnica. Se ninguém atravessar, o Karma e a Principal continuam gastos. Pode ser contornada, atacada de fora ou superada afastando Haldor. Não causa dano automático por movimento.
 
 **Composição de Karma:** 6 Base IV + 1 Reação diferida + 3 Controle secundário III + 1 Duração dois turnos = 11 Karma. Manifestações, manutenção e outros recursos são separados.
 
@@ -371,7 +371,7 @@ Tratou o pai de Eirik e conhece a razão de sua entrada na política. Ainda assi
 
 #### Ficha de Combate {#saira-namar-ficha}
 
-**Identidade:** Demi-humana felina · Pugilista · Etapa VI · chefe SS. **Vida:** 150. **Karma:** 116. **CA:** 27. **Deslocamento:** 12 m. **Atributos:** Força 5 · Agilidade 8 · Constituição 6 · Intelecto 10 · Presença 6 · Espírito 5.
+**Identidade:** Demi-humana felina · Pugilista · Etapa VI · chefe SS. **Vida:** 138. **Karma:** 120. **CA:** 26. **Deslocamento:** 12 m. **Atributos:** Força 5 · Agilidade 8 · Constituição 6 · Intelecto 10 · Presença 6 · Espírito 5.
 
 **Resolução:** Principal, Movimento, Livre e duas Reações por rodada; apenas uma resposta por resolução. Corpo a corpo até 2 m, passagem física necessária. Total supera CA; Parcial vai da metade da CA arredondada para baixo até CA − 1; falha abaixo desse limiar. Na igualdade exata com a CA, compare o Atributo do ataque ao regente da CA do defensor: somente o atacante com Atributo maior obtém Total; menor ou igual produz Parcial. Contra CA 27: Parcial 13–26, Total 28+; no resultado 27, resolva o confronto de Atributos. Um 1 natural selecionado falha; 20 natural dobra somente dano-base. Não soma Atributo ao dano. Resistências, escudos e condições seguem Capítulos 7 e 10. Condições não se renovam indefinidamente; respeitar imunidades temporárias do livro. Assinatura IV é uma utilização voluntariamente limitada por cena, não libera Grau V.
 
@@ -385,7 +385,7 @@ Tratou o pai de Eirik e conhece a razão de sua entrada na política. Ainda assi
 
 **Domínio — Técnica manifestada:** **Ativação:** Extra, 1 Karma, quatro rodadas, uma vez por cena; dois Refinamentos de Eficiência. **Manifestação:** +1d20 no teste principal de técnica percebida e, uma vez por turno após total, uma manobra Derrubar, Empurrar ou Desarmar com teste oposto normal, sem outra ação. Não some uma manobra automática ao dano: ela exige o teste. Dados das Manifestações ficam fora do teto geral; dados extras de dano entram depois do crítico. Não possui Caminho ou Domínio da Superação.
 
-**Estilo — Arquivo corporal:** Ataque básico: 1d6 de impacto, Agilidade + Luta. Três espaços de memória de combate; começa a cena vazios. Uma técnica copiada é execução, não roubo de identidade. Não copia Bênçãos, elemento, Corrupção, invocações, assinaturas, Caminhos, Domínios, Ampliações ou votos. Guarda técnicas marciais e de Karma puro até Grau IV que tenha visto um oponente executar por completo. Usa seus próprios atributos e perícias; nas técnicas marciais respeita o alcance do próprio corpo, enquanto as técnicas de Karma puro conservam o alcance registrado na execução copiada. Paga os custos completos. Técnicas marciais usam seus atributos e Luta; técnicas de Karma puro usam seu Espírito e Canalização de Karma 2, mantendo ação, alcance, Grau, dano, custo e requisitos específicos do modelo. Ela não copia a reserva de Karma, o treino ou as Ampliações do adversário. Cópias duram até fim da cena.
+**Estilo — Arquivo corporal:** Ataque básico: 1d6 de dano contundente, Agilidade + Luta. Três espaços de memória de combate; começa a cena vazios. Uma técnica copiada é execução, não roubo de identidade. Não copia Bênçãos, elemento, Corrupção, invocações, assinaturas, Caminhos, Domínios, Ampliações ou votos. Guarda técnicas marciais e de Karma puro até Grau IV que tenha visto um oponente executar por completo. Usa seus próprios atributos e perícias; nas técnicas marciais respeita o alcance do próprio corpo, enquanto as técnicas de Karma puro conservam o alcance registrado na execução copiada. Paga os custos completos. Técnicas marciais usam seus atributos e Luta; técnicas de Karma puro usam seu Espírito e Canalização de Karma 2, mantendo ação, alcance, Grau, dano, custo e requisitos específicos do modelo. Ela não copia a reserva de Karma, o treino ou as Ampliações do adversário. Cópias duram até fim da cena.
 
 **Perícias:** Luta 2, Reflexos 2, Atletismo 2, Medicina 2, Canalização de Karma 2, Investigação 2, Percepção 2 e Tática 2.
 
@@ -419,7 +419,7 @@ Tratou o pai de Eirik e conhece a razão de sua entrada na política. Ainda assi
 
 **Descrição:** Saira toca o músculo no instante em que ele precisa contrair. O golpe seguinte do adversário encontra uma resposta corporal ligeiramente atrasada.
 
-**Efeito:** Agilidade + Luta contra CA. Total: 2d6 de impacto e −2 no próximo teste de ataque que use o membro atingido até o início do próximo turno de Saira. Escolhe o membro antes de rolar. Parcial: metade do dano, sem efeitos adicionais. Falha: nenhum efeito.
+**Efeito:** Agilidade + Luta contra CA. Total: 2d6 de dano contundente e −2 no próximo teste de ataque que use o membro atingido até o início do próximo turno de Saira. Escolhe o membro antes de rolar. Parcial: metade do dano, sem efeitos adicionais. Falha: nenhum efeito.
 
 **Composição de Karma:** 4 Base III + 1 Efeito menor = 5 Karma. Manifestações, manutenção e outros recursos são separados.
 
@@ -452,7 +452,7 @@ Tratou o pai de Eirik e conhece a razão de sua entrada na política. Ainda assi
 
 **Descrição:** Depois de ver como o inimigo segura sua arma, ela devolve o mesmo caminho em sentido contrário. A mão abre onde antes se fechava.
 
-**Efeito:** Agilidade + Luta contra CA. Total: 2d8 de impacto e Desarmar um objeto que ela alcance. Exige ter observado o alvo empunhando esse objeto num ataque nesta cena. Não usa o dano da arma desarmada. Parcial: metade do dano, sem efeitos adicionais. Falha: nenhum efeito.
+**Efeito:** Agilidade + Luta contra CA. Total: 2d8 de dano contundente e Desarmar um objeto que ela alcance. Exige ter observado o alvo empunhando esse objeto num ataque nesta cena. Não usa o dano da arma desarmada. Parcial: metade do dano, sem efeitos adicionais. Falha: nenhum efeito.
 
 **Composição de Karma:** 6 Base IV + 3 Controle secundário III = 9 Karma. Manifestações, manutenção e outros recursos são separados.
 
@@ -463,7 +463,7 @@ Tratou o pai de Eirik e conhece a razão de sua entrada na política. Ainda assi
 
 **Descrição:** Dois movimentos conhecidos atravessam a mesma postura. O primeiro oferece uma lembrança; o segundo chega antes que a defesa consiga abandoná-la.
 
-**Efeito:** Exige Técnica manifestada e duas cópias distintas registradas, marciais ou de Karma puro. Saira inicia a abertura de uma e troca a conclusão pela cadência da outra: uma guarda preparada para o primeiro movimento encontra um golpe que chega por outra direção. Ela apaga apenas UMA das duas cópias, escolhida antes da tentativa; conserva a outra para executar depois pelo custo original. Agilidade + Luta contra CA de um alvo em contato: total 2d8 de impacto e Desarmar um objeto empunhado; parcial metade, sem desarme; falha nada. A cópia apagada ainda é perdida em falha. Não executa as duas técnicas armazenadas nem soma seus danos ou condições. A memória kármica fornece o ritmo de concentração, não o alcance, elemento ou Poder do adversário. Uma vez por cena. A manobra de Técnica manifestada pode complementar o golpe com uma oposição própria, sem tornar o desarme desta assinatura automático no parcial.
+**Efeito:** Exige Técnica manifestada e duas cópias distintas registradas, marciais ou de Karma puro. Saira inicia a abertura de uma e troca a conclusão pela cadência da outra: uma guarda preparada para o primeiro movimento encontra um golpe que chega por outra direção. Ela apaga apenas UMA das duas cópias, escolhida antes da tentativa; conserva a outra para executar depois pelo custo original. Agilidade + Luta contra CA de um alvo em contato: total 2d8 de dano contundente e Desarmar um objeto empunhado; parcial metade, sem desarme; falha nada. A cópia apagada ainda é perdida em falha. Não executa as duas técnicas armazenadas nem soma seus danos ou condições. A memória kármica fornece o ritmo de concentração, não o alcance, elemento ou Poder do adversário. Uma vez por cena. A manobra de Técnica manifestada pode complementar o golpe com uma oposição própria, sem tornar o desarme desta assinatura automático no parcial.
 
 **Composição de Karma:** 6 Base IV + 3 Controle secundário III = 9 Karma. Manifestações, manutenção e outros recursos são separados.
 
@@ -478,7 +478,7 @@ Conhece Al-Aqwa e reconhece sua força sem aceitar que o combate substitua elei�
 
 #### Ficha de Combate {#idris-khar-ficha}
 
-**Identidade:** Ghoul · Pugilista · Etapa VI · chefe SS. **Vida:** 150. **Karma:** 108. **CA:** 27. **Deslocamento:** 10 m. **Atributos:** Força 10 · Agilidade 5 · Constituição 9 · Intelecto 5 · Presença 5 · Espírito 7.
+**Identidade:** Ghoul · Pugilista · Etapa VI · chefe SS. **Vida:** 152. **Karma:** 110. **CA:** 26. **Deslocamento:** 10 m. **Atributos:** Força 10 · Agilidade 5 · Constituição 9 · Intelecto 5 · Presença 5 · Espírito 7.
 
 **Resolução:** Principal, Movimento, Livre e duas Reações por rodada; apenas uma resposta por resolução. Corpo a corpo até 2 m, passagem física necessária. Total supera CA; Parcial vai da metade da CA arredondada para baixo até CA − 1; falha abaixo desse limiar. Na igualdade exata com a CA, compare o Atributo do ataque ao regente da CA do defensor: somente o atacante com Atributo maior obtém Total; menor ou igual produz Parcial. Contra CA 27: Parcial 13–26, Total 28+; no resultado 27, resolva o confronto de Atributos. Um 1 natural selecionado falha; 20 natural dobra somente dano-base. Não soma Atributo ao dano. Resistências, escudos e condições seguem Capítulos 7 e 10. Condições não se renovam indefinidamente; respeitar imunidades temporárias do livro. Assinatura IV é uma utilização voluntariamente limitada por cena, não libera Grau V.
 
@@ -494,7 +494,7 @@ Conhece Al-Aqwa e reconhece sua força sem aceitar que o combate substitua elei�
 
 **Voto — Uma Mão Basta:** Ataques deste repertório usam o punho direito. A esquerda serve para defesa e tarefas comuns. Se atacar ofensivamente com a esquerda, estas técnicas ficam indisponíveis até o próximo descanso longo seguro; ataques básicos comuns continuam possíveis. Não recebe desconto automático ou dado de dano por obedecer ao voto.
 
-**Estilo — Punho solar:** Ataque básico: 1d6 de impacto, Força + Luta. Distância curta, quadril firme e uma única trajetória de impacto; sem elemento Fogo. O sol é um epíteto. Não transforma dano recebido em recurso.
+**Estilo — Punho solar:** Ataque básico: 1d6 de dano contundente, Força + Luta. Distância curta, quadril firme e uma única trajetória de impacto; sem elemento Fogo. O sol é um epíteto. Não transforma dano recebido em recurso.
 
 **Perícias:** Luta 2, Atletismo 2, Reflexos 2, Percepção 2, Intuição 2 e Liderança 2.
 
@@ -506,7 +506,7 @@ Conhece Al-Aqwa e reconhece sua força sem aceitar que o combate substitua elei�
 
 **Descrição:** Idris lança um punho curto, sem inclinar o corpo para procurá-lo. A ameaça está inteira ali, antes do balanço que o adversário esperava enxergar.
 
-**Efeito:** Força + Luta contra CA. Total: 1d10 de impacto. Soco curto para medir o alcance. Parcial: metade do dano, sem efeitos adicionais. Falha: nenhum efeito.
+**Efeito:** Força + Luta contra CA. Total: 1d10 de dano contundente. Soco curto para medir o alcance. Parcial: metade do dano, sem efeitos adicionais. Falha: nenhum efeito.
 
 **Composição de Karma:** 3 Base II = 3 Karma. Manifestações, manutenção e outros recursos são separados.
 
@@ -528,7 +528,7 @@ Conhece Al-Aqwa e reconhece sua força sem aceitar que o combate substitua elei�
 
 **Descrição:** O punho direito entra pelo centro da postura e empurra o ar dos pulmões junto com o corpo. Idris não corre atrás da vítima para aumentar o golpe.
 
-**Efeito:** Força + Luta contra CA. Total: 2d6 de impacto e empurra 2 m, interrompidos por obstáculo sólido. Não avança junto gratuitamente. Parcial: metade do dano, sem efeitos adicionais. Falha: nenhum efeito.
+**Efeito:** Força + Luta contra CA. Total: 2d6 de dano contundente e empurra 2 m, interrompidos por obstáculo sólido. Não avança junto gratuitamente. Parcial: metade do dano, sem efeitos adicionais. Falha: nenhum efeito.
 
 **Composição de Karma:** 4 Base III + 1 Efeito menor = 5 Karma. Manifestações, manutenção e outros recursos são separados.
 
@@ -539,7 +539,7 @@ Conhece Al-Aqwa e reconhece sua força sem aceitar que o combate substitua elei�
 
 **Descrição:** O ombro desce sobre a linha do punho. O impacto encontra o tronco e força o apoio a responder por um peso que chegou depressa demais.
 
-**Efeito:** Força + Luta contra CA. Total: 2d8 de impacto e Derrubado. Exige Força manifestada e alvo ao alcance físico do punho. Não maximiza dados. Parcial: metade do dano, sem efeitos adicionais. Falha: nenhum efeito.
+**Efeito:** Força + Luta contra CA. Total: 2d8 de dano contundente e Caído. Exige Força manifestada e alvo ao alcance físico do punho. Não maximiza dados. Parcial: metade do dano, sem efeitos adicionais. Falha: nenhum efeito.
 
 **Composição de Karma:** 6 Base IV + 3 Controle secundário III = 9 Karma. Manifestações, manutenção e outros recursos são separados.
 
@@ -561,7 +561,7 @@ Conhece Al-Aqwa e reconhece sua força sem aceitar que o combate substitua elei�
 
 **Descrição:** O golpe recebido faz a guarda ceder, mas o punho direito permanece fechado. Idris responde enquanto o agressor ainda precisa recolher o próprio braço.
 
-**Efeito:** Força + Luta contra CA. Total: 2d8 de impacto. Gatilho: depois de receber dano de inimigo adjacente e permanecer consciente. O dano recebido não é cancelado e não aumenta este golpe. Parcial: metade do dano, sem efeitos adicionais. Falha: nenhum efeito.
+**Efeito:** Força + Luta contra CA. Total: 2d8 de dano contundente. Gatilho: depois de receber dano de inimigo adjacente e permanecer consciente. O dano recebido não é cancelado e não aumenta este golpe. Parcial: metade do dano, sem efeitos adicionais. Falha: nenhum efeito.
 
 **Composição de Karma:** 6 Base IV + 1 Reação = 7 Karma. Manifestações, manutenção e outros recursos são separados.
 
@@ -572,6 +572,6 @@ Conhece Al-Aqwa e reconhece sua força sem aceitar que o combate substitua elei�
 
 **Descrição:** Por um instante, todo o corpo de Idris parece terminar nos nós da mão direita. O soco não procura uma segunda chance: atravessa a primeira distância e decide onde ela acaba.
 
-**Efeito:** Exige Força e Técnica manifestadas. Idris precisa começar o turno em contato com o alvo e renuncia ao seu Movimento nessa rodada. O pé de trás finca no chão; o quadril, o ombro e o punho direito chegam como uma única peça. Força + Luta contra CA: total 2d8 de impacto e projeta o alvo até 5 m diretamente para trás, interrompidos por barreira sólida; parcial metade, sem projeção; falha nada. Uma tentativa por cena, acertando ou não. O benefício de dano da Força pode acrescentar um único d12 se ainda estiver disponível na rodada; a manobra de Técnica exige sua oposição normal e um meio corporal possível. Não soma dano de colisão. Depois de executar, Idris conserva a posição até o próximo turno, podendo defender-se e usar Reações, mas sem deslocamentos voluntários. Ser deslocado por inimigo não cancela o dano já causado.
+**Efeito:** Exige Força e Técnica manifestadas. Idris precisa começar o turno em contato com o alvo e renuncia ao seu Movimento nessa rodada. O pé de trás finca no chão; o quadril, o ombro e o punho direito chegam como uma única peça. Força + Luta contra CA: total 2d8 de dano contundente e projeta o alvo até 5 m diretamente para trás, interrompidos por barreira sólida; parcial metade, sem projeção; falha nada. Uma tentativa por cena, acertando ou não. O benefício de dano da Força pode acrescentar um único d12 se ainda estiver disponível na rodada; a manobra de Técnica exige sua oposição normal e um meio corporal possível. Não soma dano de colisão. Depois de executar, Idris conserva a posição até o próximo turno, podendo defender-se e usar Reações, mas sem deslocamentos voluntários. Ser deslocado por inimigo não cancela o dano já causado.
 
 **Composição de Karma:** 6 Base IV + 3 Movimento secundário III = 9 Karma. Manifestações são pagas separadamente.
